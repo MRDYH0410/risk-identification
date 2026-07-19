@@ -1,0 +1,31 @@
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Compressed backup files
+*.zip
+
+# 已确认不上传的大型生成文件
+identification/output/sentences_scored_llm_ctx.csv

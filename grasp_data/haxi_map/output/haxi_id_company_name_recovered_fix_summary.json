@@ -1,0 +1,13 @@
+{
+  "input_recovered_csv": "C:\\D\\algorithm\\pythonProject\\grasp_data\\haxi_map\\output\\haxi_id_company_name_recovered.csv",
+  "output_fixed_csv": "C:\\D\\algorithm\\pythonProject\\grasp_data\\haxi_map\\output\\haxi_id_company_name_recovered_fixed.csv",
+  "output_still_failed_csv": "C:\\D\\algorithm\\pythonProject\\grasp_data\\haxi_map\\output\\haxi_id_company_name_recovered_company_security_still_failed.csv",
+  "total_records": 174,
+  "company_security_problem_rows": 76,
+  "success_this_run": 40,
+  "failed_this_run": 36,
+  "skipped_this_run": 0,
+  "overwrite_recovered_csv": false,
+  "resume_from_bad_index": 1,
+  "finished_at": "2026-05-22 18:55:39"
+}

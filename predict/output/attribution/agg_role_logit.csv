@@ -1,0 +1,2647 @@
+company_id,role,z_label,C_logit
+ACE Aviation Holdings,Analyst,1,0.5819294692547414
+ACE Aviation Holdings,Analyst,2,-0.7651950422786864
+ACE Aviation Holdings,Analyst,3,0.18326557302395433
+ACE Aviation Holdings,Operator,1,0.17395706364348562
+ACE Aviation Holdings,Operator,2,0.24107748179214217
+ACE Aviation Holdings,Operator,3,-0.41503454543562
+AG&E Holdings,Analyst,1,0.6478067997466238
+AG&E Holdings,Analyst,2,-0.8053826313347864
+AG&E Holdings,Analyst,3,0.15757583158817193
+AG&E Holdings,CEO,1,1.3045895474738542
+AG&E Holdings,CEO,2,-0.8577122595656421
+AG&E Holdings,CEO,3,-0.44687728790819986
+AG&E Holdings,CFO,1,0.7038272722024352
+AG&E Holdings,CFO,2,-0.3436332155733908
+AG&E Holdings,CFO,3,-0.36019405662903503
+AG&E Holdings,IR,1,0.33405140340716133
+AG&E Holdings,IR,2,-0.7957770339773901
+AG&E Holdings,IR,3,0.46172563057023674
+AG&E Holdings,Operator,1,0.17239077923838583
+AG&E Holdings,Operator,2,0.23181828825890624
+AG&E Holdings,Operator,3,-0.40420906749728425
+AG&E Holdings,President,1,0.04983862102816978
+AG&E Holdings,President,2,-0.7127970318754989
+AG&E Holdings,President,3,0.6629584108473396
+Acorda Therapeutics,Analyst,1,0.6789923404336274
+Acorda Therapeutics,Analyst,2,-0.8237470379642715
+Acorda Therapeutics,Analyst,3,0.14475469753065348
+Acorda Therapeutics,CEO,1,1.3452152490993492
+Acorda Therapeutics,CEO,2,-0.8494513112870639
+Acorda Therapeutics,CEO,3,-0.4957639378122733
+Acorda Therapeutics,CFO,1,0.6318887688839694
+Acorda Therapeutics,CFO,2,-0.294528186221071
+Acorda Therapeutics,CFO,3,-0.3373605826628887
+Acorda Therapeutics,CTO,1,-0.15627151796528124
+Acorda Therapeutics,CTO,2,-0.3685144734425274
+Acorda Therapeutics,CTO,3,0.5247859914078173
+Acorda Therapeutics,Operator,1,0.1696504557116276
+Acorda Therapeutics,Operator,2,0.21883838793216492
+Acorda Therapeutics,Operator,3,-0.3884888436437845
+Acorda Therapeutics,President,1,0.07721629116557159
+Acorda Therapeutics,President,2,-0.7367577873221752
+Acorda Therapeutics,President,3,0.6595414961566137
+Activision Blizzard,Analyst,1,0.5598622919460559
+Activision Blizzard,Analyst,2,-0.7501936200510889
+Activision Blizzard,Analyst,3,0.19033132810504227
+Activision Blizzard,Operator,1,0.17077885659596334
+Activision Blizzard,Operator,2,0.22565861952567656
+Activision Blizzard,Operator,3,-0.39643747612163205
+Airspan Networks Holdings,Analyst,1,0.6564899477089761
+Airspan Networks Holdings,Analyst,2,-0.8107464885169529
+Airspan Networks Holdings,Analyst,3,0.15425654080798618
+Airspan Networks Holdings,CEO,1,1.3146586227689598
+Airspan Networks Holdings,CEO,2,-0.8539659242514887
+Airspan Networks Holdings,CEO,3,-0.46069269851745903
+Allkem Ltd.,Analyst,1,0.6662930035122987
+Allkem Ltd.,Analyst,2,-0.8154587691269884
+Allkem Ltd.,Analyst,3,0.1491657656146991
+Allkem Ltd.,CEO,1,1.4419663138867944
+Allkem Ltd.,CEO,2,-0.8262623267464502
+Allkem Ltd.,CEO,3,-0.6157039871403318
+AmericanWest Bancorporation,Analyst,1,0.6483457800291035
+AmericanWest Bancorporation,Analyst,2,-0.8054487159724513
+AmericanWest Bancorporation,Analyst,3,0.15710293594335714
+AmericanWest Bancorporation,Operator,1,0.17709153286327595
+AmericanWest Bancorporation,Operator,2,0.2594038441557093
+AmericanWest Bancorporation,Operator,3,-0.4364953770189777
+Argo Group International Holdings,Analyst,1,0.6578348917650992
+Argo Group International Holdings,Analyst,2,-0.811416051524948
+Argo Group International Holdings,Analyst,3,0.153581159759858
+Argo Group International Holdings,CEO,1,1.2688263501316654
+Argo Group International Holdings,CEO,2,-0.8678512165983135
+Argo Group International Holdings,CEO,3,-0.4009751335333397
+Argo Group International Holdings,CFO,1,0.6251037405732403
+Argo Group International Holdings,CFO,2,-0.28837368264111174
+Argo Group International Holdings,CFO,3,-0.33673005793211885
+Argo Group International Holdings,Head,1,-0.7238012625464701
+Argo Group International Holdings,Head,2,0.21615493648445505
+Argo Group International Holdings,Head,3,0.5076463260620154
+Argo Group International Holdings,IR,1,0.2533486188246186
+Argo Group International Holdings,IR,2,-0.759549081065847
+Argo Group International Holdings,IR,3,0.5062004622412364
+Argo Group International Holdings,Operator,1,0.17058741547739645
+Argo Group International Holdings,Operator,2,0.2229484482984124
+Argo Group International Holdings,Operator,3,-0.3935358637758009
+Argo Group International Holdings,President,1,0.023990905850133498
+Argo Group International Holdings,President,2,-0.6887502982565225
+Argo Group International Holdings,President,3,0.6647593924063997
+Audacy,Analyst,1,0.6665201827057983
+Audacy,Analyst,2,-0.8166120792205519
+Audacy,Analyst,3,0.1500918965147631
+Audacy,CEO,1,1.2764733850462184
+Audacy,CEO,2,-0.8652259500875443
+Audacy,CEO,3,-0.411247434958662
+Audacy,CFO,1,0.5954134484906941
+Audacy,CFO,2,-0.2677846767509139
+Audacy,CFO,3,-0.3276287717397704
+Audacy,Operator,1,0.16991148455929767
+Audacy,Operator,2,0.22330132098233912
+Audacy,Operator,3,-0.3932128055416288
+Avid Technology,Analyst,1,0.6377896249383731
+Avid Technology,Analyst,2,-0.8001422640233788
+Avid Technology,Analyst,3,0.1623526390850151
+Avid Technology,CEO,1,1.3419489124031758
+Avid Technology,CEO,2,-0.8473564025446843
+Avid Technology,CEO,3,-0.49459250985847936
+Avid Technology,CFO,1,0.7139812025603988
+Avid Technology,CFO,2,-0.34952082845664095
+Avid Technology,CFO,3,-0.3644603741037485
+Avid Technology,CTO,1,-0.2002014710450683
+Avid Technology,CTO,2,-0.36762521367414536
+Avid Technology,CTO,3,0.5678266847192226
+Avid Technology,IR,1,0.30462821920836136
+Avid Technology,IR,2,-0.7813619687820244
+Avid Technology,IR,3,0.4767337495736711
+Avid Technology,Operator,1,0.17854373347011332
+Avid Technology,Operator,2,0.268790300572675
+Avid Technology,Operator,3,-0.4473340340427808
+Avid Technology,President,1,0.03953051862398057
+Avid Technology,President,2,-0.7018717039592435
+Avid Technology,President,3,0.6623411853352736
+Axion International Holdings,Analyst,1,0.636818867657506
+Axion International Holdings,Analyst,2,-0.7990792752246171
+Axion International Holdings,Analyst,3,0.16226040756712057
+Axion International Holdings,CEO,1,1.3217236005094004
+Axion International Holdings,CEO,2,-0.8527694219671792
+Axion International Holdings,CEO,3,-0.46895417854220905
+Axion International Holdings,CFO,1,0.7537436275801983
+Axion International Holdings,CFO,2,-0.38132713763412696
+Axion International Holdings,CFO,3,-0.37241648994606225
+Axion International Holdings,IR,1,0.30258214360252966
+Axion International Holdings,IR,2,-0.7818842530849535
+Axion International Holdings,IR,3,0.4793021094824319
+Axion International Holdings,Operator,1,0.18323013209103642
+Axion International Holdings,Operator,2,0.2948720154019135
+Axion International Holdings,Operator,3,-0.4781021474929427
+BSQUARE Corp.,Analyst,1,0.6559453238993779
+BSQUARE Corp.,Analyst,2,-0.8109260575915791
+BSQUARE Corp.,Analyst,3,0.1549807336922107
+BSQUARE Corp.,CEO,1,1.3160160421332112
+BSQUARE Corp.,CEO,2,-0.8530776365078183
+BSQUARE Corp.,CEO,3,-0.4629384056253807
+BSQUARE Corp.,CFO,1,0.6738204260107606
+BSQUARE Corp.,CFO,2,-0.32084407009576776
+BSQUARE Corp.,CFO,3,-0.35297635591498344
+BSQUARE Corp.,CTO,1,-0.16635120417813545
+BSQUARE Corp.,CTO,2,-0.368736220147734
+BSQUARE Corp.,CTO,3,0.5350874243258782
+BSQUARE Corp.,Chair,1,-0.41552933310188866
+BSQUARE Corp.,Chair,2,-0.13328536168294852
+BSQUARE Corp.,Chair,3,0.5488146947848461
+BSQUARE Corp.,IR,1,0.2434967284467448
+BSQUARE Corp.,IR,2,-0.7542953551657652
+BSQUARE Corp.,IR,3,0.5107986267190285
+BSQUARE Corp.,Operator,1,0.18263908254001326
+BSQUARE Corp.,Operator,2,0.2872216955235891
+BSQUARE Corp.,Operator,3,-0.46986077806359505
+Basic Energy Services,Analyst,1,0.6408757712684207
+Basic Energy Services,Analyst,2,-0.8009572905952904
+Basic Energy Services,Analyst,3,0.160081519326879
+Basic Energy Services,CEO,1,1.198309503659011
+Basic Energy Services,CEO,2,-0.8850244431836621
+Basic Energy Services,CEO,3,-0.31328506047533683
+Basic Energy Services,CFO,1,0.5907736208446493
+Basic Energy Services,CFO,2,-0.2653500302814053
+Basic Energy Services,CFO,3,-0.3254235905632342
+Basic Energy Services,Operator,1,0.17723457945776616
+Basic Energy Services,Operator,2,0.25907869986257115
+Basic Energy Services,Operator,3,-0.43631327932032976
+Boardriders,Analyst,1,0.5641236580267864
+Boardriders,Analyst,2,-0.7535773372366921
+Boardriders,Analyst,3,0.18945367920991496
+Boardriders,Operator,1,0.17842013764975004
+Boardriders,Operator,2,0.26545184913348563
+Boardriders,Operator,3,-0.44387198678322815
+BowFlex,Analyst,1,0.6349447592200352
+BowFlex,Analyst,2,-0.798459686123212
+BowFlex,Analyst,3,0.1635149269031861
+BowFlex,CEO,1,1.3497551859459775
+BowFlex,CEO,2,-0.8467582203666874
+BowFlex,CEO,3,-0.5029969655792781
+BowFlex,CFO,1,0.6533794476479426
+BowFlex,CFO,2,-0.3080590953254868
+BowFlex,CFO,3,-0.3453203523224463
+BowFlex,COO,1,-0.5714587829267654
+BowFlex,COO,2,-0.38554617534250346
+BowFlex,COO,3,0.9570049582692701
+BowFlex,Head,1,-0.6852687797088675
+BowFlex,Head,2,0.19963825537502972
+BowFlex,Head,3,0.4856305243338382
+BowFlex,IR,1,0.28058189188448185
+BowFlex,IR,2,-0.7716963879575517
+BowFlex,IR,3,0.49111449607307794
+BowFlex,Operator,1,0.17954896994417155
+BowFlex,Operator,2,0.2745699128097414
+BowFlex,Operator,3,-0.4541188827539056
+BowFlex,President,1,0.03883650714548052
+BowFlex,President,2,-0.7011596434026717
+BowFlex,President,3,0.662323136257202
+CDC Corp.,Analyst,1,0.6260418120220637
+CDC Corp.,Analyst,2,-0.7916063039536079
+CDC Corp.,Analyst,3,0.1655644919315537
+CDC Corp.,CEO,1,1.3587242243513118
+CDC Corp.,CEO,2,-0.845788221453104
+CDC Corp.,CEO,3,-0.5129360028981957
+CDC Corp.,CFO,1,0.8608825152535788
+CDC Corp.,CFO,2,-0.4529619100103518
+CDC Corp.,CFO,3,-0.40792060524321827
+CDC Corp.,IR,1,0.1792965266482483
+CDC Corp.,IR,2,-0.7255169119280038
+CDC Corp.,IR,3,0.5462203852797636
+CDC Corp.,Operator,1,0.17529805785670288
+CDC Corp.,Operator,2,0.24914492794935356
+CDC Corp.,Operator,3,-0.4244429858060488
+CIRCOR International,Analyst,1,0.6388296644573053
+CIRCOR International,Analyst,2,-0.8002407549752959
+CIRCOR International,Analyst,3,0.16141109051799998
+CIRCOR International,CEO,1,1.4030529993076675
+CIRCOR International,CEO,2,-0.83501130029178
+CIRCOR International,CEO,3,-0.5680416990158752
+CIRCOR International,Operator,1,0.17572825870155934
+CIRCOR International,Operator,2,0.2531536668492354
+CIRCOR International,Operator,3,-0.42888192555078714
+CWC Energy Services Corp.,Analyst,1,0.6629891779688606
+CWC Energy Services Corp.,Analyst,2,-0.8136777042362494
+CWC Energy Services Corp.,Analyst,3,0.15068852626739818
+CWC Energy Services Corp.,CEO,1,1.314125490027216
+CWC Energy Services Corp.,CEO,2,-0.8577244437990921
+CWC Energy Services Corp.,CEO,3,-0.4564010462281115
+CalAmp Corp.,Analyst,1,0.6587581345781136
+CalAmp Corp.,Analyst,2,-0.812525094365721
+CalAmp Corp.,Analyst,3,0.15376695978761667
+CalAmp Corp.,CEO,1,1.3657199727952278
+CalAmp Corp.,CEO,2,-0.839804283674328
+CalAmp Corp.,CEO,3,-0.5259156891208877
+CalAmp Corp.,CFO,1,0.6454387192102559
+CalAmp Corp.,CFO,2,-0.30202519451367005
+CalAmp Corp.,CFO,3,-0.34341352469657627
+CalAmp Corp.,CTO,1,-0.18786420514657187
+CalAmp Corp.,CTO,2,-0.3683259162780162
+CalAmp Corp.,CTO,3,0.5561901214245968
+CalAmp Corp.,IR,1,0.27699756573469725
+CalAmp Corp.,IR,2,-0.7697735674168324
+CalAmp Corp.,IR,3,0.4927760016821432
+CalAmp Corp.,Operator,1,0.17735592091761715
+CalAmp Corp.,Operator,2,0.2626784124344178
+CalAmp Corp.,Operator,3,-0.4400343333520274
+CalAmp Corp.,President,1,0.03134713644764015
+CalAmp Corp.,President,2,-0.6941999863581111
+CalAmp Corp.,President,3,0.6628528499104817
+Callon Petroleum Co.,Analyst,1,0.649398014363142
+Callon Petroleum Co.,Analyst,2,-0.8058182920610077
+Callon Petroleum Co.,Analyst,3,0.15642027769787514
+Callon Petroleum Co.,CEO,1,1.366254944759726
+Callon Petroleum Co.,CEO,2,-0.843455449902992
+Callon Petroleum Co.,CEO,3,-0.5227994948567218
+Callon Petroleum Co.,CFO,1,0.6901127981400339
+Callon Petroleum Co.,CFO,2,-0.3355941378499798
+Callon Petroleum Co.,CFO,3,-0.35451866029004475
+Callon Petroleum Co.,CTO,1,-0.21458308158931141
+Callon Petroleum Co.,CTO,2,-0.36770203990126893
+Callon Petroleum Co.,CTO,3,0.5822851214905894
+Callon Petroleum Co.,IR,1,0.2638213148883728
+Callon Petroleum Co.,IR,2,-0.7644144776690318
+Callon Petroleum Co.,IR,3,0.5005931627806671
+Callon Petroleum Co.,Operator,1,0.1727575113203973
+Callon Petroleum Co.,Operator,2,0.23309098501252895
+Callon Petroleum Co.,Operator,3,-0.4058484963329185
+Callon Petroleum Co.,President,1,0.03094670821891049
+Callon Petroleum Co.,President,2,-0.6959692518387671
+Callon Petroleum Co.,President,3,0.6650225436198673
+Cambridge Bancorp,Analyst,1,0.6480715480609698
+Cambridge Bancorp,Analyst,2,-0.8056692506633527
+Cambridge Bancorp,Analyst,3,0.15759770260239214
+Cambridge Bancorp,CEO,1,1.440264798522095
+Cambridge Bancorp,CEO,2,-0.8232400424914513
+Cambridge Bancorp,CEO,3,-0.6170247560306313
+Cano Petroleum,Analyst,1,0.610096642097141
+Cano Petroleum,Analyst,2,-0.7825587499945394
+Cano Petroleum,Analyst,3,0.17246210789740773
+Cano Petroleum,Operator,1,0.18270658627858155
+Cano Petroleum,Operator,2,0.2859626891712669
+Cano Petroleum,Operator,3,-0.4686692754498412
+Carrols Restaurant Group,Analyst,1,0.6356269729107574
+Carrols Restaurant Group,Analyst,2,-0.7984981026697786
+Carrols Restaurant Group,Analyst,3,0.1628711297590307
+Carrols Restaurant Group,CEO,1,1.3360379490351626
+Carrols Restaurant Group,CEO,2,-0.8508605524810104
+Carrols Restaurant Group,CEO,3,-0.48517739655413994
+Carrols Restaurant Group,Operator,1,0.17204972663467635
+Carrols Restaurant Group,Operator,2,0.231670405904022
+Carrols Restaurant Group,Operator,3,-0.40372013253869055
+Centamin Plc,Analyst,1,0.6449745322502423
+Centamin Plc,Analyst,2,-0.8023343877974691
+Centamin Plc,Analyst,3,0.1573598555472362
+Centamin Plc,CEO,1,1.3292911746995009
+Centamin Plc,CEO,2,-0.8547890941074605
+Centamin Plc,CEO,3,-0.47450208059202825
+Centamin Plc,CFO,1,0.6521005279861597
+Centamin Plc,CFO,2,-0.3113052457586825
+Centamin Plc,CFO,3,-0.3407952822274676
+Centamin Plc,COO,1,-0.570224495533284
+Centamin Plc,COO,2,-0.3923359610523639
+Centamin Plc,COO,3,0.9625604565856494
+Centamin Plc,Chair,1,-0.4078521775266357
+Centamin Plc,Chair,2,-0.14005423481779952
+Centamin Plc,Chair,3,0.5479064123444444
+Centamin Plc,Head,1,-0.6664137247280781
+Centamin Plc,Head,2,0.19141048362173851
+Centamin Plc,Head,3,0.4750032411063401
+Centamin Plc,IR,1,0.2400629477749852
+Centamin Plc,IR,2,-0.7544907183110557
+Centamin Plc,IR,3,0.5144277705360786
+Centamin Plc,Operator,1,0.17685973214210862
+Centamin Plc,Operator,2,0.24922858655385066
+Centamin Plc,Operator,3,-0.42608831869595165
+Cineworld Group Plc,Analyst,1,0.6205055221305003
+Cineworld Group Plc,Analyst,2,-0.7886351019828618
+Cineworld Group Plc,Analyst,3,0.16812957985237098
+Cineworld Group Plc,CEO,1,1.386051179123244
+Cineworld Group Plc,CEO,2,-0.8397764906656023
+Cineworld Group Plc,CEO,3,-0.5462746884576294
+Cineworld Group Plc,CTO,1,-0.21178991268348754
+Cineworld Group Plc,CTO,2,-0.3676632058237594
+Cineworld Group Plc,CTO,3,0.5794531185072559
+Cloud Peak Energy,Analyst,1,0.6737514411724803
+Cloud Peak Energy,Analyst,2,-0.8200427671157904
+Cloud Peak Energy,Analyst,3,0.1462913259433195
+Cloud Peak Energy,CEO,1,1.2175179620039678
+Cloud Peak Energy,CEO,2,-0.8833029538118777
+Cloud Peak Energy,CEO,3,-0.334215008192078
+Cloud Peak Energy,CFO,1,0.6232533524433481
+Cloud Peak Energy,CFO,2,-0.289668420913448
+Cloud Peak Energy,CFO,3,-0.33358493152989044
+Cloud Peak Energy,IR,1,0.18229593511506909
+Cloud Peak Energy,IR,2,-0.7285016851734736
+Cloud Peak Energy,IR,3,0.5462057500584125
+Cloud Peak Energy,Operator,1,0.17296193900037543
+Cloud Peak Energy,Operator,2,0.23404779556316718
+Cloud Peak Energy,Operator,3,-0.40700973456353473
+Cloud Peak Energy,President,1,0.05870601257395906
+Cloud Peak Energy,President,2,-0.722769861339181
+Cloud Peak Energy,President,3,0.6640638487652323
+Cobalt International Energy,Analyst,1,0.6807113519109087
+Cobalt International Energy,Analyst,2,-0.823931004171362
+Cobalt International Energy,Analyst,3,0.1432196522604626
+Cobalt International Energy,CEO,1,1.3227070909467717
+Cobalt International Energy,CEO,2,-0.8553275421800719
+Cobalt International Energy,CEO,3,-0.4673795487666876
+Cobalt International Energy,CFO,1,0.4362948643601171
+Cobalt International Energy,CFO,2,-0.1607526251907544
+Cobalt International Energy,CFO,3,-0.2755422391693523
+Cobalt International Energy,Operator,1,0.1690648147224236
+Cobalt International Energy,Operator,2,0.21160107236218526
+Cobalt International Energy,Operator,3,-0.3806658870846008
+Coldwater Creek,Analyst,1,0.6355149995819774
+Coldwater Creek,Analyst,2,-0.7987406019003067
+Coldwater Creek,Analyst,3,0.16322560231833852
+Coldwater Creek,CEO,1,1.3233047669198523
+Coldwater Creek,CEO,2,-0.8529646285719648
+Coldwater Creek,CEO,3,-0.47034013834787547
+Coldwater Creek,Operator,1,0.17789607817984127
+Coldwater Creek,Operator,2,0.26530172349299996
+Coldwater Creek,Operator,3,-0.4431978016728338
+Computer Task Group,Analyst,1,0.6519824804804722
+Computer Task Group,Analyst,2,-0.8084009428995145
+Computer Task Group,Analyst,3,0.15641846241905155
+Computer Task Group,CEO,1,1.2788476078935858
+Computer Task Group,CEO,2,-0.864590774524071
+Computer Task Group,CEO,3,-0.41425683336950275
+Computer Task Group,CFO,1,0.7534581755046253
+Computer Task Group,CFO,2,-0.38026796567217064
+Computer Task Group,CFO,3,-0.37319020983244555
+Computer Task Group,CTO,1,-0.17326769102676645
+Computer Task Group,CTO,2,-0.3684243353961443
+Computer Task Group,CTO,3,0.5416920264229196
+Computer Task Group,Chair,1,-0.4126413235897281
+Computer Task Group,Chair,2,-0.13285640711381
+Computer Task Group,Chair,3,0.545497730703547
+Computer Task Group,IR,1,0.20284515086192395
+Computer Task Group,IR,2,-0.7364463749538765
+Computer Task Group,IR,3,0.5336012240919605
+Computer Task Group,Operator,1,0.1816063582906546
+Computer Task Group,Operator,2,0.28419520813117477
+Computer Task Group,Operator,3,-0.465801566421822
+Computer Task Group,President,1,0.03551670013952421
+Computer Task Group,President,2,-0.6980546846973031
+Computer Task Group,President,3,0.6625379845577897
+Computer Task Group,VP,1,-1.5209193216096284
+Computer Task Group,VP,2,0.4006918496859696
+Computer Task Group,VP,3,1.1202274719236602
+Consolidated Communications Holdings,Analyst,1,0.6560789352673448
+Consolidated Communications Holdings,Analyst,2,-0.8108762274889538
+Consolidated Communications Holdings,Analyst,3,0.15479729222161825
+Consolidated Communications Holdings,CEO,1,1.308815769940728
+Consolidated Communications Holdings,CEO,2,-0.8557807657942302
+Consolidated Communications Holdings,CEO,3,-0.4530350041464854
+Consolidated Communications Holdings,CFO,1,0.6454446989588887
+Consolidated Communications Holdings,CFO,2,-0.30228086692155803
+Consolidated Communications Holdings,CFO,3,-0.34316383203732104
+Consolidated Communications Holdings,COO,1,-0.5731152430647133
+Consolidated Communications Holdings,COO,2,-0.3854297180315295
+Consolidated Communications Holdings,COO,3,0.958544961096244
+Consolidated Communications Holdings,IR,1,0.22914326189776374
+Consolidated Communications Holdings,IR,2,-0.7488086403438611
+Consolidated Communications Holdings,IR,3,0.5196653784461055
+Consolidated Communications Holdings,Operator,1,0.17648558754344212
+Consolidated Communications Holdings,Operator,2,0.25843989714533466
+Consolidated Communications Holdings,Operator,3,-0.4349254846887692
+Consolidated Communications Holdings,President,1,0.002752740212431312
+Consolidated Communications Holdings,President,2,-0.6688184939063974
+Consolidated Communications Holdings,President,3,0.6660657536939772
+Constar International,Analyst,1,0.6518468251862164
+Constar International,Analyst,2,-0.8068943150068991
+Constar International,Analyst,3,0.1550474898206922
+Constar International,CEO,1,1.2408116142673817
+Constar International,CEO,2,-0.8734758036290277
+Constar International,CEO,3,-0.3673358106383421
+Constar International,CFO,1,0.6530673851788634
+Constar International,CFO,2,-0.30819339416092617
+Constar International,CFO,3,-0.3448739910179277
+Constar International,IR,1,0.19357250259399333
+Constar International,IR,2,-0.7336457896946597
+Constar International,IR,3,0.5400732871006744
+Constar International,Operator,1,0.16522404114591233
+Constar International,Operator,2,0.19610506891418783
+Constar International,Operator,3,-0.36132911006009183
+Corinthian Colleges,Analyst,1,0.5846386986641259
+Corinthian Colleges,Analyst,2,-0.7661321766990309
+Corinthian Colleges,Analyst,3,0.18149347803491434
+Corinthian Colleges,Operator,1,0.167733333246989
+Corinthian Colleges,Operator,2,0.21274042316357786
+Corinthian Colleges,Operator,3,-0.3804737564105587
+Crestwood Equity Partners LP,Analyst,1,0.6588456280446688
+Crestwood Equity Partners LP,Analyst,2,-0.8115213698552286
+Crestwood Equity Partners LP,Analyst,3,0.1526757418105692
+Crestwood Equity Partners LP,CEO,1,1.3807303005289497
+Crestwood Equity Partners LP,CEO,2,-0.8346225987934481
+Crestwood Equity Partners LP,CEO,3,-0.5461077017354892
+Crestwood Equity Partners LP,CFO,1,0.7653511133321983
+Crestwood Equity Partners LP,CFO,2,-0.3893650391443227
+Crestwood Equity Partners LP,CFO,3,-0.37598607418786645
+Crestwood Equity Partners LP,Operator,1,0.17834980717468513
+Crestwood Equity Partners LP,Operator,2,0.2659831436881477
+Crestwood Equity Partners LP,Operator,3,-0.44433295086282537
+Denbury,Analyst,1,0.6729818420329403
+Denbury,Analyst,2,-0.8196349184593905
+Denbury,Analyst,3,0.14665307642645964
+Denbury,CEO,1,1.4077845816023402
+Denbury,CEO,2,-0.8306784126637694
+Denbury,CEO,3,-0.5771061689385585
+Denbury,CFO,1,0.6310205069485119
+Denbury,CFO,2,-0.2942189379171646
+Denbury,CFO,3,-0.3368015690313375
+Denbury,Operator,1,0.17753074733236968
+Denbury,Operator,2,0.2582585739446353
+Denbury,Operator,3,-0.4357893212769974
+Dex Liquidating Co.,Analyst,1,0.6471929958756504
+Dex Liquidating Co.,Analyst,2,-0.8052380281444113
+Dex Liquidating Co.,Analyst,3,0.15804503226877023
+Dex Liquidating Co.,CEO,1,1.359700105894976
+Dex Liquidating Co.,CEO,2,-0.8421382503940443
+Dex Liquidating Co.,CEO,3,-0.5175618555009196
+Dex Liquidating Co.,CFO,1,0.7846295339622993
+Dex Liquidating Co.,CFO,2,-0.4007103820029842
+Dex Liquidating Co.,CFO,3,-0.383919151959306
+Dex Liquidating Co.,IR,1,0.3063734231934359
+Dex Liquidating Co.,IR,2,-0.782827753422877
+Dex Liquidating Co.,IR,3,0.4764543302294493
+Dex Liquidating Co.,Operator,1,0.1736114677966388
+Dex Liquidating Co.,Operator,2,0.24046260362864486
+Dex Liquidating Co.,Operator,3,-0.41407407142527586
+Dex Liquidating Co.,President,1,0.0450799904781502
+Dex Liquidating Co.,President,2,-0.707082908688988
+Dex Liquidating Co.,President,3,0.6620029182108486
+Diamond Offshore Drilling,Analyst,1,0.6868168354189043
+Diamond Offshore Drilling,Analyst,2,-0.8275074202059874
+Diamond Offshore Drilling,Analyst,3,0.14069058478709254
+Diamond Offshore Drilling,CEO,1,1.431519228019444
+Diamond Offshore Drilling,CEO,2,-0.8230897999041309
+Diamond Offshore Drilling,CEO,3,-0.6084294281153007
+Diamond Offshore Drilling,CFO,1,0.5582066714999288
+Diamond Offshore Drilling,CFO,2,-0.24397389042453704
+Diamond Offshore Drilling,CFO,3,-0.3142327810753817
+Diamond Offshore Drilling,Operator,1,0.1699568567078971
+Diamond Offshore Drilling,Operator,2,0.21689954984068488
+Diamond Offshore Drilling,Operator,3,-0.386856406548574
+Dune Energy,Analyst,1,0.6448642144376981
+Dune Energy,Analyst,2,-0.8024594138959413
+Dune Energy,Analyst,3,0.15759519945825262
+Dune Energy,CEO,1,0.8773182349830044
+Dune Energy,CEO,2,-0.9696175434701414
+Dune Energy,CEO,3,0.09229930848714833
+Dune Energy,Operator,1,0.1766656781676607
+Dune Energy,Operator,2,0.25337289673417623
+Dune Energy,Operator,3,-0.4300385749018294
+DynaVox,Analyst,1,0.6530547965190416
+DynaVox,Analyst,2,-0.8090924774821217
+DynaVox,Analyst,3,0.15603768096308943
+DynaVox,CEO,1,1.199986565102917
+DynaVox,CEO,2,-0.8851494529853232
+DynaVox,CEO,3,-0.3148371121175818
+DynaVox,CTO,1,-0.18848069778140478
+DynaVox,CTO,2,-0.36841546918701706
+DynaVox,CTO,3,0.5568961669684307
+DynaVox,Operator,1,0.16765693209443067
+DynaVox,Operator,2,0.21279027345574153
+DynaVox,Operator,3,-0.38044720555016404
+Eagle Bulk Shipping,Analyst,1,0.6522193365930542
+Eagle Bulk Shipping,Analyst,2,-0.8073825635985683
+Eagle Bulk Shipping,Analyst,3,0.15516322700552349
+Eagle Bulk Shipping,CEO,1,1.294904527852986
+Eagle Bulk Shipping,CEO,2,-0.8648529286012365
+Eagle Bulk Shipping,CEO,3,-0.4300515992517375
+Eagle Bulk Shipping,CFO,1,0.6563541510425325
+Eagle Bulk Shipping,CFO,2,-0.3142186251532464
+Eagle Bulk Shipping,CFO,3,-0.3421355258892765
+Eagle Bulk Shipping,IR,1,0.2841598471541513
+Eagle Bulk Shipping,IR,2,-0.7739308537027062
+Eagle Bulk Shipping,IR,3,0.489771006548563
+Eagle Bulk Shipping,Operator,1,0.17058477898442018
+Eagle Bulk Shipping,Operator,2,0.2194193075142843
+Eagle Bulk Shipping,Operator,3,-0.3900040864986965
+Ebix,Analyst,1,0.6478298774782381
+Ebix,Analyst,2,-0.8054552555868966
+Ebix,Analyst,3,0.1576253781086678
+Ebix,CEO,1,1.3115943228059594
+Ebix,CEO,2,-0.8568318827180768
+Ebix,CEO,3,-0.4547624400878704
+Ebix,CFO,1,0.639764868520133
+Ebix,CFO,2,-0.2983082020698184
+Ebix,CFO,3,-0.34145666645030504
+Ebix,IR,1,0.2444861531667783
+Ebix,IR,2,-0.7552705934191983
+Ebix,IR,3,0.5107844402524282
+Ebix,Operator,1,0.18109815516677372
+Ebix,Operator,2,0.27868673023987345
+Ebix,Operator,3,-0.45978488540663986
+Ebix,President,1,0.025496221045690645
+Ebix,President,2,-0.6891309541404709
+Ebix,President,3,0.6636347330947912
+Education Holdings 1,Analyst,1,0.5895113447214835
+Education Holdings 1,Analyst,2,-0.768745999665627
+Education Holdings 1,Analyst,3,0.17923465494415286
+Education Holdings 1,Operator,1,0.1736340111507316
+Education Holdings 1,Operator,2,0.24262100634532216
+Education Holdings 1,Operator,3,-0.4162550174960461
+Electroglas,Analyst,1,0.6063484320442172
+Electroglas,Analyst,2,-0.7796508270204364
+Electroglas,Analyst,3,0.17330239497622849
+Electroglas,Operator,1,0.17509073192403027
+Electroglas,Operator,2,0.24998406951143776
+Electroglas,Operator,3,-0.42507480143546034
+Empresas ICA SAB de CV,Analyst,1,0.657279540876306
+Empresas ICA SAB de CV,Analyst,2,-0.8104555681865105
+Empresas ICA SAB de CV,Analyst,3,0.15317602731021382
+Empresas ICA SAB de CV,CEO,1,1.374283235562461
+Empresas ICA SAB de CV,CEO,2,-0.8429857945104257
+Empresas ICA SAB de CV,CEO,3,-0.5312974410520233
+Empresas ICA SAB de CV,CFO,1,0.6911025126885726
+Empresas ICA SAB de CV,CFO,2,-0.33758862043063276
+Empresas ICA SAB de CV,CFO,3,-0.3535138922579304
+Empresas ICA SAB de CV,COO,1,-0.5703552766102438
+Empresas ICA SAB de CV,COO,2,-0.38661766139923764
+Empresas ICA SAB de CV,COO,3,0.9569729380094828
+Empresas ICA SAB de CV,CTO,1,-0.17936541761155866
+Empresas ICA SAB de CV,CTO,2,-0.3679373013664633
+Empresas ICA SAB de CV,CTO,3,0.5473027189780308
+Empresas ICA SAB de CV,Head,1,-0.7149324323374192
+Empresas ICA SAB de CV,Head,2,0.21225752858385008
+Empresas ICA SAB de CV,Head,3,0.5026749037535694
+Empresas ICA SAB de CV,IR,1,0.23035413583932807
+Empresas ICA SAB de CV,IR,2,-0.7499994042492315
+Empresas ICA SAB de CV,IR,3,0.5196452684099114
+Empresas ICA SAB de CV,Operator,1,0.17774751794489607
+Empresas ICA SAB de CV,Operator,2,0.2614644668809829
+Empresas ICA SAB de CV,Operator,3,-0.4392119848258715
+Encore Wire Corp. (Delaware),Analyst,1,0.6401025845579307
+Encore Wire Corp. (Delaware),Analyst,2,-0.8008199123874737
+Encore Wire Corp. (Delaware),Analyst,3,0.1607173278295524
+Encore Wire Corp. (Delaware),CEO,1,1.370584704589271
+Encore Wire Corp. (Delaware),CEO,2,-0.8407321258797488
+Encore Wire Corp. (Delaware),CEO,3,-0.52985257870951
+Encore Wire Corp. (Delaware),CFO,1,0.7265357776268269
+Encore Wire Corp. (Delaware),CFO,2,-0.36027975066684265
+Encore Wire Corp. (Delaware),CFO,3,-0.36625602695997495
+Encore Wire Corp. (Delaware),CIO,1,3.966478325496171
+Encore Wire Corp. (Delaware),CIO,2,-1.4448699863386336
+Encore Wire Corp. (Delaware),CIO,3,-2.5216083391575372
+Encore Wire Corp. (Delaware),IR,1,0.29454402570496463
+Encore Wire Corp. (Delaware),IR,2,-0.7781897218019078
+Encore Wire Corp. (Delaware),IR,3,0.4836456960969513
+Encore Wire Corp. (Delaware),Operator,1,0.17748972011955796
+Encore Wire Corp. (Delaware),Operator,2,0.26054271412325847
+Encore Wire Corp. (Delaware),Operator,3,-0.4380324342428089
+Encore Wire Corp. (Delaware),President,1,0.041009295218180794
+Encore Wire Corp. (Delaware),President,2,-0.7038000751307951
+Encore Wire Corp. (Delaware),President,3,0.6627907799126249
+Energy Conversion Devices,Analyst,1,0.6460164522553642
+Energy Conversion Devices,Analyst,2,-0.803822424687175
+Energy Conversion Devices,Analyst,3,0.15780597243182007
+Energy Conversion Devices,CEO,1,1.3342215073494241
+Energy Conversion Devices,CEO,2,-0.8519872262831447
+Energy Conversion Devices,CEO,3,-0.4822342810662672
+Energy Conversion Devices,CFO,1,0.7394406845612985
+Energy Conversion Devices,CFO,2,-0.3678464526668812
+Energy Conversion Devices,CFO,3,-0.371594231894408
+Energy Conversion Devices,IR,1,0.2891859663118201
+Energy Conversion Devices,IR,2,-0.7749700052358827
+Energy Conversion Devices,IR,3,0.48578403892407074
+Energy Conversion Devices,Operator,1,0.17569263773676944
+Energy Conversion Devices,Operator,2,0.25094707850490194
+Energy Conversion Devices,Operator,3,-0.4266397162416637
+Essential Energy Services Ltd.,Analyst,1,0.6637844776119146
+Essential Energy Services Ltd.,Analyst,2,-0.8144841724036922
+Essential Energy Services Ltd.,Analyst,3,0.15069969479178694
+Essential Energy Services Ltd.,CEO,1,1.2818623133234557
+Essential Energy Services Ltd.,CEO,2,-0.8644751568279657
+Essential Energy Services Ltd.,CEO,3,-0.41738715649547786
+Essential Energy Services Ltd.,CFO,1,0.6619881987524232
+Essential Energy Services Ltd.,CFO,2,-0.3152390005654468
+Essential Energy Services Ltd.,CFO,3,-0.346749198186967
+Essential Energy Services Ltd.,COO,1,-0.5716347208891016
+Essential Energy Services Ltd.,COO,2,-0.38918132188107
+Essential Energy Services Ltd.,COO,3,0.9608160427701731
+Essential Energy Services Ltd.,CTO,1,-0.23454549963298732
+Essential Energy Services Ltd.,CTO,2,-0.3675911765252045
+Essential Energy Services Ltd.,CTO,3,0.6021366761582009
+Essential Energy Services Ltd.,IR,1,0.2756418795508413
+Essential Energy Services Ltd.,IR,2,-0.7697229011770503
+Essential Energy Services Ltd.,IR,3,0.49408102162621725
+Essential Energy Services Ltd.,President,1,0.029533492340065595
+Essential Energy Services Ltd.,President,2,-0.6936214393602265
+Essential Energy Services Ltd.,President,3,0.6640879470201717
+Exide Technologies LLC,Analyst,1,0.5832046470404391
+Exide Technologies LLC,Analyst,2,-0.7643059334165131
+Exide Technologies LLC,Analyst,3,0.18110128637608328
+Exide Technologies LLC,Operator,1,0.16866388674379196
+Exide Technologies LLC,Operator,2,0.21532422208054003
+Exide Technologies LLC,Operator,3,-0.38398810882432394
+FLYHT Aerospace Solutions Ltd.,Analyst,1,0.656320276959736
+FLYHT Aerospace Solutions Ltd.,Analyst,2,-0.8104659095497687
+FLYHT Aerospace Solutions Ltd.,Analyst,3,0.154145632590042
+FLYHT Aerospace Solutions Ltd.,CEO,1,1.3095114797929048
+FLYHT Aerospace Solutions Ltd.,CEO,2,-0.8574643181912794
+FLYHT Aerospace Solutions Ltd.,CEO,3,-0.45204716160161323
+FLYHT Aerospace Solutions Ltd.,CFO,1,0.5996526442336338
+FLYHT Aerospace Solutions Ltd.,CFO,2,-0.27078829958916223
+FLYHT Aerospace Solutions Ltd.,CFO,3,-0.32886434464446174
+FLYHT Aerospace Solutions Ltd.,IR,1,0.21290565421682195
+FLYHT Aerospace Solutions Ltd.,IR,2,-0.7414219191500417
+FLYHT Aerospace Solutions Ltd.,IR,3,0.5285162649332278
+FLYHT Aerospace Solutions Ltd.,Operator,1,0.18117500182903476
+FLYHT Aerospace Solutions Ltd.,Operator,2,0.27979735851548904
+FLYHT Aerospace Solutions Ltd.,Operator,3,-0.46097236034451655
+FLYHT Aerospace Solutions Ltd.,President,1,0.02024362916743066
+FLYHT Aerospace Solutions Ltd.,President,2,-0.6851102109239895
+FLYHT Aerospace Solutions Ltd.,President,3,0.6648665817565699
+Fleetwood Enterprises,Analyst,1,0.6052054938005034
+Fleetwood Enterprises,Analyst,2,-0.7776096937000296
+Fleetwood Enterprises,Analyst,3,0.17240419989953565
+Fleetwood Enterprises,Operator,1,0.16874618954394616
+Fleetwood Enterprises,Operator,2,0.21487549667442388
+Fleetwood Enterprises,Operator,3,-0.38362168621836196
+Foundation HealthCare,Analyst,1,0.648236750297513
+Foundation HealthCare,Analyst,2,-0.8061580559089319
+Foundation HealthCare,Analyst,3,0.1579213056114282
+Foundation HealthCare,CEO,1,1.3764843209467297
+Foundation HealthCare,CEO,2,-0.8373439173681105
+Foundation HealthCare,CEO,3,-0.5391404035786069
+Foundation HealthCare,CFO,1,0.7158540049163393
+Foundation HealthCare,CFO,2,-0.35017751950509857
+Foundation HealthCare,CFO,3,-0.36567648541123143
+Foundation HealthCare,CTO,1,-0.23474696654787042
+Foundation HealthCare,CTO,2,-0.3673638073033979
+Foundation HealthCare,CTO,3,0.6021107738512774
+Foundation HealthCare,IR,1,0.342459870213196
+Foundation HealthCare,IR,2,-0.799366855403956
+Foundation HealthCare,IR,3,0.4569069851907681
+Foundation HealthCare,Operator,1,0.18682903147430108
+Foundation HealthCare,Operator,2,0.30610470165396697
+Foundation HealthCare,Operator,3,-0.4929337331282611
+Foundation HealthCare,President,1,0.030839244698072137
+Foundation HealthCare,President,2,-0.6944055788831173
+Foundation HealthCare,President,3,0.663566334185056
+Fraser Papers,Analyst,1,0.6492737803202799
+Fraser Papers,Analyst,2,-0.8049754870558072
+Fraser Papers,Analyst,3,0.15570170673553677
+Fraser Papers,Operator,1,0.17385154761427168
+Fraser Papers,Operator,2,0.24368295079822164
+Fraser Papers,Operator,3,-0.41753449841248563
+Frozen Food Express Industries,Analyst,1,0.6253672624116906
+Frozen Food Express Industries,Analyst,2,-0.7917338250873593
+Frozen Food Express Industries,Analyst,3,0.16636656267567806
+Frozen Food Express Industries,CEO,1,1.395178604261848
+Frozen Food Express Industries,CEO,2,-0.8370894511938682
+Frozen Food Express Industries,CEO,3,-0.5580891530679674
+Frozen Food Express Industries,CFO,1,0.6665371742201996
+Frozen Food Express Industries,CFO,2,-0.3173512600283048
+Frozen Food Express Industries,CFO,3,-0.34918591419188544
+Frozen Food Express Industries,IR,1,0.20853729081446692
+Frozen Food Express Industries,IR,2,-0.7383764180480583
+Frozen Food Express Industries,IR,3,0.5298391272335995
+Frozen Food Express Industries,Operator,1,0.17918471399826685
+Frozen Food Express Industries,Operator,2,0.26912689741288326
+Frozen Food Express Industries,Operator,3,-0.44831161141114273
+GSE Systems,Analyst,1,0.6526598158822053
+GSE Systems,Analyst,2,-0.8081862968238271
+GSE Systems,Analyst,3,0.1555264809416312
+GSE Systems,CEO,1,1.2964455981904095
+GSE Systems,CEO,2,-0.8608933199365045
+GSE Systems,CEO,3,-0.43555227825389287
+GSE Systems,CFO,1,0.635356959837509
+GSE Systems,CFO,2,-0.29475446057579163
+GSE Systems,CFO,3,-0.3406024992617076
+GSE Systems,CTO,1,-0.19277168230774006
+GSE Systems,CTO,2,-0.3678694063054921
+GSE Systems,CTO,3,0.560641088613241
+GSE Systems,IR,1,0.22083944946366893
+GSE Systems,IR,2,-0.7448643398592629
+GSE Systems,IR,3,0.524024890395602
+GSE Systems,Operator,1,0.1745219475530981
+GSE Systems,Operator,2,0.24497600077067605
+GSE Systems,Operator,3,-0.4194979483237664
+GSE Systems,President,1,0.016500113626470074
+GSE Systems,President,2,-0.681115233914471
+GSE Systems,President,3,0.6646151202880121
+GTT Communications,Analyst,1,0.655226662559831
+GTT Communications,Analyst,2,-0.8100977164575951
+GTT Communications,Analyst,3,0.15487105389777336
+GTT Communications,CEO,1,1.375064990157108
+GTT Communications,CEO,2,-0.8395808608676902
+GTT Communications,CEO,3,-0.5354841292894054
+GTT Communications,CFO,1,0.612612824693392
+GTT Communications,CFO,2,-0.2794700464841697
+GTT Communications,CFO,3,-0.33314277820921256
+GTT Communications,CTO,1,-0.18757704295361893
+GTT Communications,CTO,2,-0.36825281362425144
+GTT Communications,CTO,3,0.5558298565778792
+GTT Communications,Chair,1,-0.4132704142944092
+GTT Communications,Chair,2,-0.13195224148311302
+GTT Communications,Chair,3,0.5452226557775312
+GTT Communications,IR,1,0.22612495452778542
+GTT Communications,IR,2,-0.7465591617413981
+GTT Communications,IR,3,0.5204342072136209
+GTT Communications,Operator,1,0.17220058462465931
+GTT Communications,Operator,2,0.2282035817211715
+GTT Communications,Operator,3,-0.400404166345823
+GTT Communications,President,1,0.03285180301200677
+GTT Communications,President,2,-0.6959353732235019
+GTT Communications,President,3,0.6630835702115059
+GeoPharma,Analyst,1,0.5910629334698846
+GeoPharma,Analyst,2,-0.770675299892984
+GeoPharma,Analyst,3,0.1796123664231087
+GeoPharma,Operator,1,0.17447923710599128
+GeoPharma,Operator,2,0.24514413745428604
+GeoPharma,Operator,3,-0.41962337456026955
+Geokinetics,Analyst,1,0.5925630981461227
+Geokinetics,Analyst,2,-0.7707870018978455
+Geokinetics,Analyst,3,0.17822390375173225
+Geokinetics,Operator,1,0.17147549164889908
+Geokinetics,Operator,2,0.22815715441562118
+Geokinetics,Operator,3,-0.3996326460645124
+Geokinetics,President,1,0.02802703143695698
+Geokinetics,President,2,-0.6926180537134632
+Geokinetics,President,3,0.6645910222765169
+Greenhill & Co.,Analyst,1,0.6841746266686384
+Greenhill & Co.,Analyst,2,-0.826809360151665
+Greenhill & Co.,Analyst,3,0.14263473348303599
+Greenhill & Co.,CEO,1,1.4424178828588115
+Greenhill & Co.,CEO,2,-0.8216381667403619
+Greenhill & Co.,CEO,3,-0.6207797161184372
+Greenhill & Co.,CTO,1,-0.14841440173927556
+Greenhill & Co.,CTO,2,-0.36849394182799095
+Greenhill & Co.,CTO,3,0.5169083435672751
+Guaranty Financial Group,Analyst,1,0.5666748793837508
+Guaranty Financial Group,Analyst,2,-0.7536714945446672
+Guaranty Financial Group,Analyst,3,0.18699661516092567
+Guaranty Financial Group,Operator,1,0.17001121102237315
+Guaranty Financial Group,Operator,2,0.2212373921845125
+Guaranty Financial Group,Operator,3,-0.3912486032068776
+HNI HoldCo,Analyst,1,0.6420251281336122
+HNI HoldCo,Analyst,2,-0.8016365824855829
+HNI HoldCo,Analyst,3,0.1596114543519799
+HNI HoldCo,CEO,1,1.1763912111558579
+HNI HoldCo,CEO,2,-0.8925525247338253
+HNI HoldCo,CEO,3,-0.2838386864220206
+HNI HoldCo,CFO,1,0.7739831611840045
+HNI HoldCo,CFO,2,-0.39194559534322015
+HNI HoldCo,CFO,3,-0.3820375658407751
+HNI HoldCo,IR,1,-0.02015608516210793
+HNI HoldCo,IR,2,-0.6355529320739198
+HNI HoldCo,IR,3,0.6557090172360357
+HNI HoldCo,Operator,1,0.17179692593937995
+HNI HoldCo,Operator,2,0.23200330412009995
+HNI HoldCo,Operator,3,-0.4038002300594721
+Hamilton Thorne Ltd.,Analyst,1,0.6592565109919977
+Hamilton Thorne Ltd.,Analyst,2,-0.8126555733694159
+Hamilton Thorne Ltd.,Analyst,3,0.15339906237742745
+Hamilton Thorne Ltd.,CEO,1,1.303277047607716
+Hamilton Thorne Ltd.,CEO,2,-0.8588433155053686
+Hamilton Thorne Ltd.,CEO,3,-0.44443373210233506
+Hamilton Thorne Ltd.,CFO,1,0.6938083258647987
+Hamilton Thorne Ltd.,CFO,2,-0.3357963012989045
+Hamilton Thorne Ltd.,CFO,3,-0.3580120245658847
+Hamilton Thorne Ltd.,IR,1,0.2885128199417917
+Hamilton Thorne Ltd.,IR,2,-0.7748259340211112
+Hamilton Thorne Ltd.,IR,3,0.48631311407932754
+Hawaiian Holdings,Analyst,1,0.6709880609629121
+Hawaiian Holdings,Analyst,2,-0.8188911807347358
+Hawaiian Holdings,Analyst,3,0.147903119771833
+Hawaiian Holdings,CEO,1,1.2966429651258462
+Hawaiian Holdings,CEO,2,-0.8619465029043483
+Hawaiian Holdings,CEO,3,-0.43469646222148584
+Hawaiian Holdings,CFO,1,0.6524385972171727
+Hawaiian Holdings,CFO,2,-0.30885205673113647
+Hawaiian Holdings,CFO,3,-0.34358654048602666
+Hawaiian Holdings,CTO,1,-0.1765910057768942
+Hawaiian Holdings,CTO,2,-0.36822674681819734
+Hawaiian Holdings,CTO,3,0.5448177525951003
+Hawaiian Holdings,IR,1,0.30259145323493175
+Hawaiian Holdings,IR,2,-0.7825282705540129
+Hawaiian Holdings,IR,3,0.4799368173190892
+Hawaiian Holdings,Operator,1,0.1734649414102717
+Hawaiian Holdings,Operator,2,0.23866486262234188
+Hawaiian Holdings,Operator,3,-0.41212980403260574
+Hawaiian Holdings,President,1,0.03698424062667631
+Hawaiian Holdings,President,2,-0.7011690147595299
+Hawaiian Holdings,President,3,0.6641847741328643
+Haynes International,Analyst,1,0.631420295687072
+Haynes International,Analyst,2,-0.795824698034291
+Haynes International,Analyst,3,0.16440440234722825
+Haynes International,CEO,1,1.349673415809242
+Haynes International,CEO,2,-0.8468615305041072
+Haynes International,CEO,3,-0.5028118853051227
+Haynes International,CFO,1,0.7075452815960775
+Haynes International,CFO,2,-0.34777478665710654
+Haynes International,CFO,3,-0.3597704949389616
+Haynes International,IR,1,0.2618480728939638
+Haynes International,IR,2,-0.763760006578731
+Haynes International,IR,3,0.5019119336847753
+Haynes International,Operator,1,0.17216902535142092
+Haynes International,Operator,2,0.2320926045227607
+Haynes International,Operator,3,-0.4042616298741737
+Haynes International,President,1,0.035785989170432644
+Haynes International,President,2,-0.698926214955006
+Haynes International,President,3,0.663140225784584
+Heritage-Crystal Clean,Analyst,1,0.6417679820662326
+Heritage-Crystal Clean,Analyst,2,-0.8019435244636444
+Heritage-Crystal Clean,Analyst,3,0.16017554239742113
+Heritage-Crystal Clean,CEO,1,1.3447653745135402
+Heritage-Crystal Clean,CEO,2,-0.8478596664479046
+Heritage-Crystal Clean,CEO,3,-0.4969057080656234
+Heritage-Crystal Clean,CFO,1,0.6533116440103106
+Heritage-Crystal Clean,CFO,2,-0.30877505569355435
+Heritage-Crystal Clean,CFO,3,-0.3445365883167467
+Heritage-Crystal Clean,COO,1,-0.5715384508925034
+Heritage-Crystal Clean,COO,2,-0.38451727232880295
+Heritage-Crystal Clean,COO,3,0.9560557232213077
+Heritage-Crystal Clean,IR,1,0.26119989424398793
+Heritage-Crystal Clean,IR,2,-0.7632888233580298
+Heritage-Crystal Clean,IR,3,0.50208892911405
+Heritage-Crystal Clean,Operator,1,0.16449147877619305
+Heritage-Crystal Clean,Operator,2,0.19359062844888048
+Heritage-Crystal Clean,Operator,3,-0.35808210722506517
+Heritage-Crystal Clean,President,1,0.06602073005252403
+Heritage-Crystal Clean,President,2,-0.7269860135377926
+Heritage-Crystal Clean,President,3,0.6609652834852788
+Hersha Hospitality Trust,Analyst,1,0.674265099547077
+Hersha Hospitality Trust,Analyst,2,-0.8208935285023077
+Hersha Hospitality Trust,Analyst,3,0.14662842895524014
+Hersha Hospitality Trust,CEO,1,1.2926047094747686
+Hersha Hospitality Trust,CEO,2,-0.8630600252368166
+Hersha Hospitality Trust,CEO,3,-0.4295446842379399
+Hersha Hospitality Trust,CFO,1,0.6499935740810312
+Hersha Hospitality Trust,CFO,2,-0.30707105200892293
+Hersha Hospitality Trust,CFO,3,-0.34292252207209883
+Hersha Hospitality Trust,COO,1,-0.5717502036223442
+Hersha Hospitality Trust,COO,2,-0.3870054042206678
+Hersha Hospitality Trust,COO,3,0.9587556078430134
+Hersha Hospitality Trust,CTO,1,-0.19191403462552234
+Hersha Hospitality Trust,CTO,2,-0.36793993779790646
+Hersha Hospitality Trust,CTO,3,0.5598539724234377
+Hersha Hospitality Trust,IR,1,0.22098241905703497
+Hersha Hospitality Trust,IR,2,-0.7453941186199703
+Hersha Hospitality Trust,IR,3,0.5244116995629433
+Hersha Hospitality Trust,Operator,1,0.16931516842324257
+Hersha Hospitality Trust,Operator,2,0.2174885995626574
+Hersha Hospitality Trust,Operator,3,-0.38680376798589194
+Hibbett,Analyst,1,0.6259947790932886
+Hibbett,Analyst,2,-0.7928723579362973
+Hibbett,Analyst,3,0.16687757884301804
+Hibbett,CEO,1,0.9112811660757071
+Hibbett,CEO,2,-0.9605625807087055
+Hibbett,CEO,3,0.04928141463300982
+Hibbett,Operator,1,0.1829384312589169
+Hibbett,Operator,2,0.2900778932045203
+Hibbett,Operator,3,-0.4730163244634301
+Hill International,Analyst,1,0.6529325738339059
+Hill International,Analyst,2,-0.8082052959732902
+Hill International,Analyst,3,0.15527272213939347
+Hill International,CEO,1,1.2966364040280072
+Hill International,CEO,2,-0.8602669490635784
+Hill International,CEO,3,-0.43636945496441676
+Hill International,CFO,1,0.6577081253214114
+Hill International,CFO,2,-0.3119319084135972
+Hill International,CFO,3,-0.34577621690780475
+Hill International,COO,1,-0.571260468718465
+Hill International,COO,2,-0.38747271640496445
+Hill International,COO,3,0.9587331851234308
+Hill International,CTO,1,-0.22299135097961786
+Hill International,CTO,2,-0.3678215980530334
+Hill International,CTO,3,0.5908129490326602
+Hill International,IR,1,0.21404987071439
+Hill International,IR,2,-0.7419368142624068
+Hill International,IR,3,0.5278869435480249
+Hill International,Operator,1,0.17731798859432749
+Hill International,Operator,2,0.2581885412274182
+Hill International,Operator,3,-0.4355065298217382
+Hill International,President,1,0.028971074748683448
+Hill International,President,2,-0.6930810973481473
+Hill International,President,3,0.6641100225994746
+Hipcricket,Analyst,1,0.6489225919201415
+Hipcricket,Analyst,2,-0.806280063064739
+Hipcricket,Analyst,3,0.15735747114460694
+Hipcricket,CEO,1,1.4620654484040236
+Hipcricket,CEO,2,-0.8116381381810978
+Hipcricket,CEO,3,-0.6504273102229134
+Hipcricket,IR,1,0.12829436666289418
+Hipcricket,IR,2,-0.7041106725307882
+Hipcricket,IR,3,0.575816305867902
+Hipcricket,Operator,1,0.17632112327568938
+Hipcricket,Operator,2,0.25374418196777415
+Hipcricket,Operator,3,-0.4300653052434559
+Holly Energy Partners LP,Analyst,1,0.6475474268203703
+Holly Energy Partners LP,Analyst,2,-0.8048017431599608
+Holly Energy Partners LP,Analyst,3,0.1572543163395999
+Holly Energy Partners LP,CEO,1,1.3346001962780354
+Holly Energy Partners LP,CEO,2,-0.8503290241955261
+Holly Energy Partners LP,CEO,3,-0.48427117208249715
+Holly Energy Partners LP,CFO,1,0.6880817468678813
+Holly Energy Partners LP,CFO,2,-0.3328637057163217
+Holly Energy Partners LP,CFO,3,-0.3552180411515501
+Holly Energy Partners LP,IR,1,0.31823254593508776
+Holly Energy Partners LP,IR,2,-0.7879425098219145
+Holly Energy Partners LP,IR,3,0.46970996388683484
+Holly Energy Partners LP,Operator,1,0.17590819923653697
+Holly Energy Partners LP,Operator,2,0.2511723355646668
+Holly Energy Partners LP,Operator,3,-0.4270805348011961
+HollySys Automation Technologies Ltd.,Analyst,1,0.6312375992380725
+HollySys Automation Technologies Ltd.,Analyst,2,-0.7954127686327069
+HollySys Automation Technologies Ltd.,Analyst,3,0.16417516939464377
+HollySys Automation Technologies Ltd.,CEO,1,1.2495326733164025
+HollySys Automation Technologies Ltd.,CEO,2,-0.8737284646894024
+HollySys Automation Technologies Ltd.,CEO,3,-0.37580420862698816
+HollySys Automation Technologies Ltd.,CFO,1,0.6665718247910773
+HollySys Automation Technologies Ltd.,CFO,2,-0.31909371828489447
+HollySys Automation Technologies Ltd.,CFO,3,-0.3474781065061734
+HollySys Automation Technologies Ltd.,IR,1,0.16517098399555152
+HollySys Automation Technologies Ltd.,IR,2,-0.7211228563907542
+HollySys Automation Technologies Ltd.,IR,3,0.5559518723952107
+HollySys Automation Technologies Ltd.,Operator,1,0.1728924001472241
+HollySys Automation Technologies Ltd.,Operator,2,0.22769098398625384
+HollySys Automation Technologies Ltd.,Operator,3,-0.40058338413347006
+Home Capital Group,Analyst,1,0.6601893548649949
+Home Capital Group,Analyst,2,-0.8126802587049489
+Home Capital Group,Analyst,3,0.15249090383996333
+Home Capital Group,CEO,1,1.2241036008165622
+Home Capital Group,CEO,2,-0.8802774140039443
+Home Capital Group,CEO,3,-0.34382618681260596
+Home Capital Group,CFO,1,0.5871968282478984
+Home Capital Group,CFO,2,-0.26317077396076505
+Home Capital Group,CFO,3,-0.3240260542871235
+Home Capital Group,CTO,1,-0.2152074678573938
+Home Capital Group,CTO,2,-0.3676946007083087
+Home Capital Group,CTO,3,0.5829020685657115
+Home Capital Group,Chair,1,-0.40912270255130234
+Home Capital Group,Chair,2,-0.13282801998599722
+Home Capital Group,Chair,3,0.5419507225373084
+Home Capital Group,IR,1,0.20069923280700497
+Home Capital Group,IR,2,-0.7363235108383719
+Home Capital Group,IR,3,0.5356242780313749
+Home Capital Group,Operator,1,0.17591258896326095
+Home Capital Group,Operator,2,0.25108654093257454
+Home Capital Group,Operator,3,-0.4269991298958278
+Home Capital Group,President,1,0.05260862583466895
+Home Capital Group,President,2,-0.7152207756347752
+Home Capital Group,President,3,0.6626121498001167
+Home Capital Group,VP,1,-1.6065616773234228
+Home Capital Group,VP,2,0.3789039784710865
+Home Capital Group,VP,3,1.2276576988523378
+Hooper Holmes,Analyst,1,0.6474518198964408
+Hooper Holmes,Analyst,2,-0.8055926528925534
+Hooper Holmes,Analyst,3,0.15814083299612197
+Hooper Holmes,CEO,1,1.3235904909492975
+Hooper Holmes,CEO,2,-0.8518524607484592
+Hooper Holmes,CEO,3,-0.471738030200826
+Hooper Holmes,CFO,1,0.6404406752145808
+Hooper Holmes,CFO,2,-0.29789162165070504
+Hooper Holmes,CFO,3,-0.3425490535638662
+Hooper Holmes,CTO,1,-0.2052931826431278
+Hooper Holmes,CTO,2,-0.36810314277198286
+Hooper Holmes,CTO,3,0.5733963254151195
+Hooper Holmes,IR,1,0.2282435988824592
+Hooper Holmes,IR,2,-0.748039292908373
+Hooper Holmes,IR,3,0.5197956940259217
+Hooper Holmes,Operator,1,0.17371878487307732
+Hooper Holmes,Operator,2,0.24300797062118074
+Hooper Holmes,Operator,3,-0.4167267554942503
+Hooper Holmes,President,1,0.012482113002009132
+Hooper Holmes,President,2,-0.6779724239671477
+Hooper Holmes,President,3,0.6654903109651495
+ION Geophysical Corp.,Analyst,1,0.6776023928445712
+ION Geophysical Corp.,Analyst,2,-0.8229375776279668
+ION Geophysical Corp.,Analyst,3,0.1453351847834049
+ION Geophysical Corp.,CEO,1,1.3390025892789796
+ION Geophysical Corp.,CEO,2,-0.8477362536368347
+ION Geophysical Corp.,CEO,3,-0.49126633564213273
+ION Geophysical Corp.,CFO,1,0.5774747317770119
+ION Geophysical Corp.,CFO,2,-0.2540458248234892
+ION Geophysical Corp.,CFO,3,-0.3234289069535128
+ION Geophysical Corp.,CTO,1,-0.1699709986450374
+ION Geophysical Corp.,CTO,2,-0.36837543882699375
+ION Geophysical Corp.,CTO,3,0.5383464374720398
+ION Geophysical Corp.,Head,1,-0.7075215311261995
+ION Geophysical Corp.,Head,2,0.2091583083967945
+ION Geophysical Corp.,Head,3,0.49836322272940525
+ION Geophysical Corp.,IR,1,0.11878855225999327
+ION Geophysical Corp.,IR,2,-0.6981526806784089
+ION Geophysical Corp.,IR,3,0.5793641284184237
+ION Geophysical Corp.,Operator,1,0.17193383744185511
+ION Geophysical Corp.,Operator,2,0.23078105149674447
+ION Geophysical Corp.,Operator,3,-0.40271488893859175
+ION Geophysical Corp.,President,1,0.013704690068462672
+ION Geophysical Corp.,President,2,-0.679040973164496
+ION Geophysical Corp.,President,3,0.6653362830960443
+Icpw Liquidation Corp.,Analyst,1,0.5821444212441775
+Icpw Liquidation Corp.,Analyst,2,-0.764052971374969
+Icpw Liquidation Corp.,Analyst,3,0.18190855013080076
+Icpw Liquidation Corp.,CEO,1,1.350111947951118
+Icpw Liquidation Corp.,CEO,2,-0.8467173692394575
+Icpw Liquidation Corp.,CEO,3,-0.5033945787116485
+Icpw Liquidation Corp.,CTO,1,-0.20030960458040922
+Icpw Liquidation Corp.,CTO,2,-0.3679677507212728
+Icpw Liquidation Corp.,CTO,3,0.5682773553016909
+Icpw Liquidation Corp.,Operator,1,0.17896287895644658
+Icpw Liquidation Corp.,Operator,2,0.2667885572864031
+Icpw Liquidation Corp.,Operator,3,-0.4457514362428423
+ImmunoGen,Analyst,1,0.6980160386712031
+ImmunoGen,Analyst,2,-0.8349985589982785
+ImmunoGen,Analyst,3,0.13698252032708463
+ImmunoGen,CEO,1,1.3455729347304137
+ImmunoGen,CEO,2,-0.8479858229086121
+ImmunoGen,CEO,3,-0.4975871118217895
+ImmunoGen,CFO,1,0.6221265932886433
+ImmunoGen,CFO,2,-0.2884291853855709
+ImmunoGen,CFO,3,-0.33369740790306285
+ImmunoGen,IR,1,0.09904520559835076
+ImmunoGen,IR,2,-0.6903426890442462
+ImmunoGen,IR,3,0.5912974834459035
+ImmunoGen,Operator,1,0.1745409162039923
+ImmunoGen,Operator,2,0.24519198992982577
+ImmunoGen,Operator,3,-0.4197329061338104
+ImmunoGen,President,1,-0.054151847990223934
+ImmunoGen,President,2,-0.6180318284509129
+ImmunoGen,President,3,0.6721836764411486
+ImmunoGen,VP,1,-1.4805374266097977
+ImmunoGen,VP,2,0.41071299833288044
+ImmunoGen,VP,3,1.069824428276919
+Imperial Logistics Ltd.,Analyst,1,0.645255501116322
+Imperial Logistics Ltd.,Analyst,2,-0.8031527475824194
+Imperial Logistics Ltd.,Analyst,3,0.15789724646610678
+Imperial Logistics Ltd.,CEO,1,1.2877839895694159
+Imperial Logistics Ltd.,CEO,2,-0.8639643363451253
+Imperial Logistics Ltd.,CEO,3,-0.42381965322427845
+Imperial Logistics Ltd.,CFO,1,0.6586201757078637
+Imperial Logistics Ltd.,CFO,2,-0.3145596516281924
+Imperial Logistics Ltd.,CFO,3,-0.34406052407966176
+Imperial Logistics Ltd.,Head,1,-0.7081241434064152
+Imperial Logistics Ltd.,Head,2,0.2093062435226966
+Imperial Logistics Ltd.,Head,3,0.49881789988371883
+Imperial Logistics Ltd.,IR,1,0.19206073960725117
+Imperial Logistics Ltd.,IR,2,-0.7323106373880078
+Imperial Logistics Ltd.,IR,3,0.5402498977807647
+Imperial Logistics Ltd.,President,1,0.028971594740755065
+Imperial Logistics Ltd.,President,2,-0.6934147245187123
+Imperial Logistics Ltd.,President,3,0.664443129777968
+Indigo Books & Music,Analyst,1,0.6297016638310812
+Indigo Books & Music,Analyst,2,-0.7948637190459238
+Indigo Books & Music,Analyst,3,0.16516205521485205
+Indigo Books & Music,CEO,1,1.3048986130777038
+Indigo Books & Music,CEO,2,-0.8577908873998378
+Indigo Books & Music,CEO,3,-0.447107725677854
+Indigo Books & Music,CFO,1,0.7126927130015357
+Indigo Books & Music,CFO,2,-0.35050197340132083
+Indigo Books & Music,CFO,3,-0.36219073960020554
+Indigo Books & Music,Head,1,-0.6766462691327985
+Indigo Books & Music,Head,2,0.1960234491657823
+Indigo Books & Music,Head,3,0.4806228199670166
+Indigo Books & Music,IR,1,0.2575175893770448
+Indigo Books & Music,IR,2,-0.761808359911974
+Indigo Books & Music,IR,3,0.5042907705349373
+Indigo Books & Music,Operator,1,0.17660906384298047
+Indigo Books & Music,Operator,2,0.24942963668651977
+Indigo Books & Music,Operator,3,-0.4260387005294926
+Internap Holding LLC,Analyst,1,0.6492516909016378
+Internap Holding LLC,Analyst,2,-0.8068899052868205
+Internap Holding LLC,Analyst,3,0.1576382143851921
+Internap Holding LLC,CEO,1,1.3401848593313694
+Internap Holding LLC,CEO,2,-0.8481376927559506
+Internap Holding LLC,CEO,3,-0.4920471665754067
+Internap Holding LLC,Operator,1,0.17216895363148255
+Internap Holding LLC,Operator,2,0.23749400167469398
+Internap Holding LLC,Operator,3,-0.40966295530616875
+Interphase Corp.,Analyst,1,0.62179065133516
+Interphase Corp.,Analyst,2,-0.7899293197320185
+Interphase Corp.,Analyst,3,0.16813866839686784
+Interphase Corp.,CEO,1,1.3655114362294627
+Interphase Corp.,CEO,2,-0.8392255362255046
+Interphase Corp.,CEO,3,-0.5262859000039458
+Interphase Corp.,CFO,1,0.8417963361299162
+Interphase Corp.,CFO,2,-0.43800220187827454
+Interphase Corp.,CFO,3,-0.40379413425163285
+Interphase Corp.,IR,1,0.26034870465529214
+Interphase Corp.,IR,2,-0.7604788898839627
+Interphase Corp.,IR,3,0.5001301852286786
+Interphase Corp.,Operator,1,0.18081730228500284
+Interphase Corp.,Operator,2,0.2827799284611319
+Interphase Corp.,Operator,3,-0.4635972307461276
+Interphase Corp.,President,1,0.02954037808234572
+Interphase Corp.,President,2,-0.6926438320969335
+Interphase Corp.,President,3,0.6631034540145986
+Invacare Corp.,Analyst,1,0.6639691088888353
+Invacare Corp.,Analyst,2,-0.8152978414455121
+Invacare Corp.,Analyst,3,0.1513287325566861
+Invacare Corp.,CEO,1,1.2934371976570298
+Invacare Corp.,CEO,2,-0.8601943276530795
+Invacare Corp.,CEO,3,-0.4332428700039383
+Invacare Corp.,CFO,1,0.6015771561306624
+Invacare Corp.,CFO,2,-0.27153377346356533
+Invacare Corp.,CFO,3,-0.3300433826670872
+Invacare Corp.,CTO,1,-0.1750819021522801
+Invacare Corp.,CTO,2,-0.3683905322381167
+Invacare Corp.,CTO,3,0.5434724343904056
+Invacare Corp.,IR,1,0.20004358149181325
+Invacare Corp.,IR,2,-0.7353252467618208
+Invacare Corp.,IR,3,0.5352816652700155
+Invacare Corp.,Operator,1,0.17631351300100415
+Invacare Corp.,Operator,2,0.2583187874787558
+Invacare Corp.,Operator,3,-0.4346323004797523
+Iteris,Analyst,1,0.6601685549715773
+Iteris,Analyst,2,-0.8134494295736784
+Iteris,Analyst,3,0.15328087460211032
+Iteris,CEO,1,1.2993798936746113
+Iteris,CEO,2,-0.8568648039961739
+Iteris,CEO,3,-0.44251508967842534
+Iteris,CFO,1,0.6819680795278406
+Iteris,CFO,2,-0.3265864436564938
+Iteris,CFO,3,-0.3553816358713373
+Iteris,IR,1,0.2835772194947587
+Iteris,IR,2,-0.7720656058517354
+Iteris,IR,3,0.4884883863569848
+Iteris,Operator,1,0.1753155898904657
+Iteris,Operator,2,0.2521788599161533
+Iteris,Operator,3,-0.42749444980661133
+Iteris,President,1,0.01868924761773138
+Iteris,President,2,-0.6821334761082527
+Iteris,President,3,0.6634442284905324
+Jackson Hewitt Tax Service,Analyst,1,0.5908789897159408
+Jackson Hewitt Tax Service,Analyst,2,-0.7700174387372956
+Jackson Hewitt Tax Service,Analyst,3,0.179138449021364
+Jackson Hewitt Tax Service,Operator,1,0.17480712821976485
+Jackson Hewitt Tax Service,Operator,2,0.24851578086420673
+Jackson Hewitt Tax Service,Operator,3,-0.42332290908396386
+James River Coal Co.,Analyst,1,0.5614781243142909
+James River Coal Co.,Analyst,2,-0.7512132726631633
+James River Coal Co.,Analyst,3,0.18973514834888183
+James River Coal Co.,Operator,1,0.17515463693410113
+James River Coal Co.,Operator,2,0.24434834345397347
+James River Coal Co.,Operator,3,-0.4195029803880669
+KAZ Minerals Ltd.,Analyst,1,0.6502483638684342
+KAZ Minerals Ltd.,Analyst,2,-0.8057105678512707
+KAZ Minerals Ltd.,Analyst,3,0.15546220398284588
+KAZ Minerals Ltd.,CEO,1,1.3849317082523314
+KAZ Minerals Ltd.,CEO,2,-0.8391805800679546
+KAZ Minerals Ltd.,CEO,3,-0.5457511281843646
+KAZ Minerals Ltd.,President,1,0.03117855510522892
+KAZ Minerals Ltd.,President,2,-0.6966546682545093
+KAZ Minerals Ltd.,President,3,0.665476113149291
+Kaman Corp.,Analyst,1,0.6432357311265084
+Kaman Corp.,Analyst,2,-0.8029397623461607
+Kaman Corp.,Analyst,3,0.15970403121966165
+Kaman Corp.,CEO,1,1.34312384560532
+Kaman Corp.,CEO,2,-0.8477076579219515
+Kaman Corp.,CEO,3,-0.49541618768335643
+Kaman Corp.,CFO,1,0.6904617636370188
+Kaman Corp.,CFO,2,-0.33423343546345224
+Kaman Corp.,CFO,3,-0.35622832817355704
+Kaman Corp.,IR,1,0.28109553148186556
+Kaman Corp.,IR,2,-0.7710013376760172
+Kaman Corp.,IR,3,0.4899058061941598
+Kaman Corp.,Operator,1,0.17116469352078054
+Kaman Corp.,Operator,2,0.22859420960491328
+Kaman Corp.,Operator,3,-0.39975890312568596
+Kaman Corp.,President,1,0.0585207109781069
+Kaman Corp.,President,2,-0.7200555853081951
+Kaman Corp.,President,3,0.6615348743300987
+LL Flooring Holdings,Analyst,1,0.6550730964877962
+LL Flooring Holdings,Analyst,2,-0.8102877119342864
+LL Flooring Holdings,Analyst,3,0.15521461544649937
+LL Flooring Holdings,CEO,1,1.2969881180744516
+LL Flooring Holdings,CEO,2,-0.8607601065293882
+LL Flooring Holdings,CEO,3,-0.4362280115450512
+LL Flooring Holdings,CFO,1,0.04768211439918532
+LL Flooring Holdings,CFO,2,0.11940335779773413
+LL Flooring Holdings,CFO,3,-0.16708547219690745
+LL Flooring Holdings,Operator,1,0.16922274792390155
+LL Flooring Holdings,Operator,2,0.21860686125948464
+LL Flooring Holdings,Operator,3,-0.38782960918337805
+Lakeland Bancorp,Analyst,1,0.63632986849043
+Lakeland Bancorp,Analyst,2,-0.7987744228150958
+Lakeland Bancorp,Analyst,3,0.1624445543246751
+Lakeland Bancorp,CEO,1,1.4319974944494172
+Lakeland Bancorp,CEO,2,-0.8281375777218685
+Lakeland Bancorp,CEO,3,-0.6038599167275364
+Lannett Co.,Analyst,1,0.6612357748753144
+Lannett Co.,Analyst,2,-0.8134106978760336
+Lannett Co.,Analyst,3,0.15217492300072852
+Lannett Co.,CEO,1,1.3321269970399041
+Lannett Co.,CEO,2,-0.8511262743557246
+Lannett Co.,CEO,3,-0.4810007226841672
+Lannett Co.,CFO,1,0.6079485022630424
+Lannett Co.,CFO,2,-0.2771289068592175
+Lannett Co.,CFO,3,-0.3308195954038152
+Lannett Co.,CTO,1,-0.2141335398499261
+Lannett Co.,CTO,2,-0.3678005300024432
+Lannett Co.,CTO,3,0.5819340698523784
+Lannett Co.,Head,1,-0.6779059643220153
+Lannett Co.,Head,2,0.19632591514328976
+Lannett Co.,Head,3,0.48158004917872593
+Lannett Co.,IR,1,0.23365700672508255
+Lannett Co.,IR,2,-0.7506190384044356
+Lannett Co.,IR,3,0.5169620316793611
+Lannett Co.,Operator,1,0.17687740690010717
+Lannett Co.,Operator,2,0.25719075787151324
+Lannett Co.,Operator,3,-0.43406816477161286
+Lannett Co.,President,1,0.07545063201789642
+Lannett Co.,President,2,-0.7376916876046068
+Lannett Co.,President,3,0.6622410555867205
+Liminal BioSciences,Analyst,1,0.6699996335528899
+Liminal BioSciences,Analyst,2,-0.8182115380704842
+Liminal BioSciences,Analyst,3,0.14821190451760358
+Liminal BioSciences,CEO,1,1.3505257511387356
+Liminal BioSciences,CEO,2,-0.8471223366461533
+Liminal BioSciences,CEO,3,-0.5034034144925701
+Liminal BioSciences,CFO,1,0.5680736311764775
+Liminal BioSciences,CFO,2,-0.24930990937403036
+Liminal BioSciences,CFO,3,-0.3187637218024372
+Liminal BioSciences,IR,1,0.1734876250742508
+Liminal BioSciences,IR,2,-0.7248138765765306
+Liminal BioSciences,IR,3,0.5513262515022879
+Liminal BioSciences,Operator,1,0.17957563615438749
+Liminal BioSciences,Operator,2,0.26438269302460937
+Liminal BioSciences,Operator,3,-0.4439583291789895
+Liminal BioSciences,President,1,0.01887676575410239
+Liminal BioSciences,President,2,-0.6842253749636149
+Liminal BioSciences,President,3,0.6653486092095234
+Logistec Corp.,Analyst,1,0.6663513341115485
+Logistec Corp.,Analyst,2,-0.8158900651305426
+Logistec Corp.,Analyst,3,0.14953873101900358
+Logistec Corp.,CEO,1,1.2176664386022513
+Logistec Corp.,CEO,2,-0.8825878941954851
+Logistec Corp.,CEO,3,-0.3350785444067541
+Luby's,Analyst,1,0.6225942081439908
+Luby's,Analyst,2,-0.7908254311372747
+Luby's,Analyst,3,0.16823122299329318
+Luby's,CEO,1,1.3398962274241457
+Luby's,CEO,2,-0.8491266275660747
+Luby's,CEO,3,-0.4907695998580586
+Luby's,CFO,1,0.7349068882571944
+Luby's,CFO,2,-0.3648311124050613
+Luby's,CFO,3,-0.37007577585212387
+Luby's,COO,1,-0.5723243924648954
+Luby's,COO,2,-0.3891928161703229
+Luby's,COO,3,0.9615172086352197
+Luby's,IR,1,0.26845734541021893
+Luby's,IR,2,-0.7662772996954146
+Luby's,IR,3,0.49781995428520365
+Luby's,Operator,1,0.17812106315783086
+Luby's,Operator,2,0.26465501945651665
+Luby's,Operator,3,-0.4427760826143401
+Luby's,President,1,0.053470714536059345
+Luby's,President,2,-0.7146520212356418
+Luby's,President,3,0.661181306699593
+Luby's,VP,1,-1.5973791517256342
+Luby's,VP,2,0.3815887632167318
+Luby's,VP,3,1.2157903885089036
+M.D.C. Holdings,Analyst,1,0.6669269581637159
+M.D.C. Holdings,Analyst,2,-0.8172014588242749
+M.D.C. Holdings,Analyst,3,0.15027450066056833
+M.D.C. Holdings,CEO,1,1.3956976342544123
+M.D.C. Holdings,CEO,2,-0.833696102641027
+M.D.C. Holdings,CEO,3,-0.5620015316133731
+M.D.C. Holdings,Operator,1,0.17492373945764125
+M.D.C. Holdings,Operator,2,0.24859023382507994
+M.D.C. Holdings,Operator,3,-0.42351397328271356
+MF Global Holdings Ltd.,Analyst,1,0.5627430496808348
+MF Global Holdings Ltd.,Analyst,2,-0.7512085856051764
+MF Global Holdings Ltd.,Analyst,3,0.18846553592435097
+MF Global Holdings Ltd.,Operator,1,0.16976002162984088
+MF Global Holdings Ltd.,Operator,2,0.22031205461147135
+MF Global Holdings Ltd.,Operator,3,-0.39007207624130424
+Macatawa Bank Corp.,Analyst,1,0.6188088150297313
+Macatawa Bank Corp.,Analyst,2,-0.786945836738361
+Macatawa Bank Corp.,Analyst,3,0.16813702170863903
+Macatawa Bank Corp.,Operator,1,0.17696530447087938
+Macatawa Bank Corp.,Operator,2,0.25950598276027964
+Macatawa Bank Corp.,Operator,3,-0.4364712872311515
+Mace Security International,Analyst,1,0.635008896151884
+Mace Security International,Analyst,2,-0.7979334009614796
+Mace Security International,Analyst,3,0.1629245048096049
+Mace Security International,CEO,1,1.3289928827902664
+Mace Security International,CEO,2,-0.8510094200531502
+Mace Security International,CEO,3,-0.47798346273710396
+Mace Security International,CFO,1,0.6948024516249413
+Mace Security International,CFO,2,-0.3374530290774153
+Mace Security International,CFO,3,-0.35734942254751656
+Mace Security International,CTO,1,-0.20061584834711021
+Mace Security International,CTO,2,-0.3680492010643717
+Mace Security International,CTO,3,0.5686650494114908
+Mace Security International,IR,1,0.23951475024001737
+Mace Security International,IR,2,-0.7530874803975374
+Mace Security International,IR,3,0.513572730157528
+Mace Security International,Operator,1,0.17625099728004637
+Mace Security International,Operator,2,0.2538506882140683
+Mace Security International,Operator,3,-0.430101685494107
+Mace Security International,President,1,0.03332578509109073
+Mace Security International,President,2,-0.6967233318814512
+Mace Security International,President,3,0.6633975467903711
+Magellan Midstream Partners LP,Analyst,1,0.6538949245941356
+Magellan Midstream Partners LP,Analyst,2,-0.8088084345501181
+Magellan Midstream Partners LP,Analyst,3,0.15491350995599174
+Magellan Midstream Partners LP,CEO,1,1.384589624434235
+Magellan Midstream Partners LP,CEO,2,-0.8384122526961446
+Magellan Midstream Partners LP,CEO,3,-0.5461773717380782
+Magellan Midstream Partners LP,CFO,1,0.7760159954457946
+Magellan Midstream Partners LP,CFO,2,-0.39333400404139374
+Magellan Midstream Partners LP,CFO,3,-0.38268199140439185
+Magellan Midstream Partners LP,IR,1,0.32453369098782303
+Magellan Midstream Partners LP,IR,2,-0.7899055190136878
+Magellan Midstream Partners LP,IR,3,0.4653718280258729
+Magellan Midstream Partners LP,Operator,1,0.17606054385073944
+Magellan Midstream Partners LP,Operator,2,0.2552021120698657
+Magellan Midstream Partners LP,Operator,3,-0.43126265592059765
+Marathon Oil Corp.,Analyst,1,0.6514745164779225
+Marathon Oil Corp.,Analyst,2,-0.8068738474330117
+Marathon Oil Corp.,Analyst,3,0.15539933095509853
+Marathon Oil Corp.,CEO,1,1.296929537272095
+Marathon Oil Corp.,CEO,2,-0.8609723711169778
+Marathon Oil Corp.,CEO,3,-0.4359571661551052
+Marathon Oil Corp.,Operator,1,0.18043822033877455
+Marathon Oil Corp.,Operator,2,0.2746276085518313
+Marathon Oil Corp.,Operator,3,-0.45506582889059854
+Masonite International Corp.,Analyst,1,0.6643043232621293
+Masonite International Corp.,Analyst,2,-0.8154905747461503
+Masonite International Corp.,Analyst,3,0.15118625148403034
+Masonite International Corp.,CEO,1,1.4459871898690613
+Masonite International Corp.,CEO,2,-0.8237850589570044
+Masonite International Corp.,CEO,3,-0.6222021309120446
+Masonite International Corp.,CTO,1,-0.182994498014408
+Masonite International Corp.,CTO,2,-0.3683176626157088
+Masonite International Corp.,CTO,3,0.5513121606301257
+Masonite International Corp.,Operator,1,0.17111116578163982
+Masonite International Corp.,Operator,2,0.22645793546774945
+Masonite International Corp.,Operator,3,-0.39756910124938133
+Masonite International Corp.,President,1,0.025767756600150238
+Masonite International Corp.,President,2,-0.6895883908741802
+Masonite International Corp.,President,3,0.6638206342740409
+MediaValet,Analyst,1,0.6360521055041227
+MediaValet,Analyst,2,-0.7987353222749449
+MediaValet,Analyst,3,0.16268321677083156
+MediaValet,CEO,1,1.4019960328817163
+MediaValet,CEO,2,-0.8292659796467463
+MediaValet,CEO,3,-0.5727300532349575
+Midway Games,Analyst,1,0.6139439228577984
+Midway Games,Analyst,2,-0.784096186283932
+Midway Games,Analyst,3,0.17015226342614276
+Midway Games,Operator,1,0.17826459208794573
+Midway Games,Operator,2,0.26563959585730906
+Midway Games,Operator,3,-0.44390418794524733
+Midwest Banc Holdings,Analyst,1,0.6003427199690625
+Midwest Banc Holdings,Analyst,2,-0.7750832356698915
+Midwest Banc Holdings,Analyst,3,0.1747405157008382
+Midwest Banc Holdings,Operator,1,0.17101592540528748
+Midwest Banc Holdings,Operator,2,0.22676492558666717
+Midwest Banc Holdings,Operator,3,-0.3977808509919467
+Minerva Bunkering,Analyst,1,0.6486704854836117
+Minerva Bunkering,Analyst,2,-0.8054483166478305
+Minerva Bunkering,Analyst,3,0.1567778311642281
+Minerva Bunkering,CEO,1,1.3179937523113407
+Minerva Bunkering,CEO,2,-0.8609413726713833
+Minerva Bunkering,CEO,3,-0.45705237963994516
+Minerva Bunkering,CFO,1,0.4804531520147945
+Minerva Bunkering,CFO,2,-0.18949287523364447
+Minerva Bunkering,CFO,3,-0.2909602767811397
+Minerva Bunkering,CTO,1,-0.17913739760829256
+Minerva Bunkering,CTO,2,-0.3680932922729028
+Minerva Bunkering,CTO,3,0.5472306898812042
+Minerva Bunkering,Operator,1,0.1801938007467846
+Minerva Bunkering,Operator,2,0.27087273451663274
+Minerva Bunkering,Operator,3,-0.45106653526341
+Mirati Therapeutics,Analyst,1,0.6783964113588072
+Mirati Therapeutics,Analyst,2,-0.8233870468833179
+Mirati Therapeutics,Analyst,3,0.14499063552451993
+Mirati Therapeutics,CEO,1,1.405044828804096
+Mirati Therapeutics,CEO,2,-0.8341613323977498
+Mirati Therapeutics,CEO,3,-0.5708834964063338
+Mirati Therapeutics,CFO,1,0.6563588116224266
+Mirati Therapeutics,CFO,2,-0.3117951736137812
+Mirati Therapeutics,CFO,3,-0.3445636380086358
+Movie Gallery,Analyst,1,0.5993233034555824
+Movie Gallery,Analyst,2,-0.7773973816140443
+Movie Gallery,Analyst,3,0.17807407815847123
+Movie Gallery,CEO,1,1.3365883583550673
+Movie Gallery,CEO,2,-0.848154522356422
+Movie Gallery,CEO,3,-0.4884338359986331
+Movie Gallery,Operator,1,0.17645659972808286
+Movie Gallery,Operator,2,0.25769209849456687
+Movie Gallery,Operator,3,-0.4341486982226421
+NXXI,Analyst,1,0.5525199056384436
+NXXI,Analyst,2,-0.7462778350993637
+NXXI,Analyst,3,0.19375792946092937
+NXXI,Operator,1,0.17639849719333547
+NXXI,Operator,2,0.25287733394613743
+NXXI,Operator,3,-0.42927583113946527
+National Instruments Corp.,Analyst,1,0.6774936294024658
+National Instruments Corp.,Analyst,2,-0.8233898160201033
+National Instruments Corp.,Analyst,3,0.14589618661764678
+National Instruments Corp.,CEO,1,1.3349010211473684
+National Instruments Corp.,CEO,2,-0.8492901492082473
+National Instruments Corp.,CEO,3,-0.4856108719391089
+National Instruments Corp.,CFO,1,0.7042737397264265
+National Instruments Corp.,CFO,2,-0.3446188949191945
+National Instruments Corp.,CFO,3,-0.35965484480722265
+National Instruments Corp.,COO,1,-0.5715867591631851
+National Instruments Corp.,COO,2,-0.39940094540181315
+National Instruments Corp.,COO,3,0.9709877045649999
+National Instruments Corp.,Head,1,-0.6999646681562617
+National Instruments Corp.,Head,2,0.20592818355923992
+National Instruments Corp.,Head,3,0.494036484597022
+National Instruments Corp.,IR,1,0.3319906099889829
+National Instruments Corp.,IR,2,-0.7941776804881208
+National Instruments Corp.,IR,3,0.462187070499146
+National Instruments Corp.,Operator,1,0.1753700567033752
+National Instruments Corp.,Operator,2,0.25385526414157056
+National Instruments Corp.,Operator,3,-0.42922532084493814
+National RV Holdings,Analyst,1,0.5683169033414985
+National RV Holdings,Analyst,2,-0.7581372153788454
+National RV Holdings,Analyst,3,0.1898203120373562
+National RV Holdings,Operator,1,0.1755395090425955
+National RV Holdings,Operator,2,0.25186616587222865
+National RV Holdings,Operator,3,-0.42740567491481646
+Navios Maritime Holdings,Analyst,1,0.6312032258862532
+Navios Maritime Holdings,Analyst,2,-0.7946886998218988
+Navios Maritime Holdings,Analyst,3,0.16348547393565485
+Navios Maritime Holdings,CEO,1,1.3003620342119446
+Navios Maritime Holdings,CEO,2,-0.8628881786255652
+Navios Maritime Holdings,CEO,3,-0.43747385558636737
+Navios Maritime Holdings,CFO,1,0.7082433480133348
+Navios Maritime Holdings,CFO,2,-0.35060363846360765
+Navios Maritime Holdings,CFO,3,-0.3576397095497178
+Navios Maritime Holdings,Chair,1,-0.4056884937204787
+Navios Maritime Holdings,Chair,2,-0.1370172955002405
+Navios Maritime Holdings,Chair,3,0.5427057892207282
+Navios Maritime Holdings,Operator,1,0.17385275131867617
+Navios Maritime Holdings,Operator,2,0.23470130503714642
+Navios Maritime Holdings,Operator,3,-0.4085540563558148
+Navios Maritime Holdings,President,1,0.04297796594321573
+Navios Maritime Holdings,President,2,-0.7083029814150827
+Navios Maritime Holdings,President,3,0.6653250154718775
+Newcrest Mining Ltd.,Analyst,1,0.6572307660286589
+Newcrest Mining Ltd.,Analyst,2,-0.809697298438613
+Newcrest Mining Ltd.,Analyst,3,0.1524665324099636
+Newcrest Mining Ltd.,CEO,1,1.3912420117404447
+Newcrest Mining Ltd.,CEO,2,-0.8398810547304149
+Newcrest Mining Ltd.,CEO,3,-0.5513609570100174
+Newcrest Mining Ltd.,CFO,1,0.6356487982988175
+Newcrest Mining Ltd.,CFO,2,-0.2989845863137799
+Newcrest Mining Ltd.,CFO,3,-0.33666421198502805
+Newcrest Mining Ltd.,IR,1,0.24501626843192062
+Newcrest Mining Ltd.,IR,2,-0.7561444460252341
+Newcrest Mining Ltd.,IR,3,0.5111281775933216
+Newcrest Mining Ltd.,Operator,1,0.18033325760699573
+Newcrest Mining Ltd.,Operator,2,0.2675834958368224
+Newcrest Mining Ltd.,Operator,3,-0.44791675344381066
+NextGen Healthcare,Analyst,1,0.6485922828446542
+NextGen Healthcare,Analyst,2,-0.8064081544616123
+NextGen Healthcare,Analyst,3,0.1578158716169675
+NextGen Healthcare,CEO,1,1.3410952445307978
+NextGen Healthcare,CEO,2,-0.846813481981344
+NextGen Healthcare,CEO,3,-0.49428176254944145
+NextGen Healthcare,CFO,1,0.689447279632294
+NextGen Healthcare,CFO,2,-0.3342078800779109
+NextGen Healthcare,CFO,3,-0.35523939955437367
+NextGen Healthcare,IR,1,0.17976300041330087
+NextGen Healthcare,IR,2,-0.725880241358829
+NextGen Healthcare,IR,3,0.5461172409455363
+NextGen Healthcare,Operator,1,0.17538286530948635
+NextGen Healthcare,Operator,2,0.25380122486362744
+NextGen Healthcare,Operator,3,-0.42918409017310616
+NuStar Energy LP,Analyst,1,0.6492294111955677
+NuStar Energy LP,Analyst,2,-0.8058492499642544
+NuStar Energy LP,Analyst,3,0.15661983876869617
+NuStar Energy LP,CEO,1,1.3548371384684872
+NuStar Energy LP,CEO,2,-0.8464097052189288
+NuStar Energy LP,CEO,3,-0.5084274332495461
+NuStar Energy LP,CFO,1,0.8097227207963344
+NuStar Energy LP,CFO,2,-0.41940552003664583
+NuStar Energy LP,CFO,3,-0.3903172007596796
+NuStar Energy LP,IR,1,0.20503133122555894
+NuStar Energy LP,IR,2,-0.7367222921882417
+NuStar Energy LP,IR,3,0.5316909609626908
+NuStar Energy LP,Operator,1,0.17834863258582986
+NuStar Energy LP,Operator,2,0.2660959117171751
+NuStar Energy LP,Operator,3,-0.4444445443029975
+NuVasive,Analyst,1,0.6454080377214979
+NuVasive,Analyst,2,-0.8042739323424837
+NuVasive,Analyst,3,0.15886589462099526
+NuVasive,CEO,1,1.3005184212290009
+NuVasive,CEO,2,-0.8560639368574328
+NuVasive,CEO,3,-0.44445448437155577
+NuVasive,CFO,1,0.7468035559914075
+NuVasive,CFO,2,-0.37161688191881304
+NuVasive,CFO,3,-0.3751866740725853
+NuVasive,COO,1,-0.5719986045160652
+NuVasive,COO,2,-0.39022464858257533
+NuVasive,COO,3,0.962223253098642
+NuVasive,IR,1,0.3034268818182748
+NuVasive,IR,2,-0.7809483790275425
+NuVasive,IR,3,0.47752149720927584
+NuVasive,Operator,1,0.17688017668760078
+NuVasive,Operator,2,0.26103276901036204
+NuVasive,Operator,3,-0.4379129456979553
+NuVasive,President,1,0.04533836976165653
+NuVasive,President,2,-0.7056939803983462
+NuVasive,President,3,0.6603556106367003
+OPP Liquidating Co.,Analyst,1,0.6258926958124607
+OPP Liquidating Co.,Analyst,2,-0.7928165547103845
+OPP Liquidating Co.,Analyst,3,0.16692385889793318
+OPP Liquidating Co.,CEO,1,1.3836722208182857
+OPP Liquidating Co.,CEO,2,-0.8387261208742102
+OPP Liquidating Co.,CEO,3,-0.5449460999440634
+OPP Liquidating Co.,CFO,1,0.8493228165658931
+OPP Liquidating Co.,CFO,2,-0.4443443071370741
+OPP Liquidating Co.,CFO,3,-0.40497850942881025
+OPP Liquidating Co.,CTO,1,-0.21203466937307386
+OPP Liquidating Co.,CTO,2,-0.3678761591850039
+OPP Liquidating Co.,CTO,3,0.5799108285580867
+OPP Liquidating Co.,Chair,1,-0.4122651571633119
+OPP Liquidating Co.,Chair,2,-0.13266616432937506
+OPP Liquidating Co.,Chair,3,0.544931321492696
+OPP Liquidating Co.,IR,1,0.33921325856753654
+OPP Liquidating Co.,IR,2,-0.7959259169470347
+OPP Liquidating Co.,IR,3,0.45671265837950636
+OPP Liquidating Co.,Operator,1,0.17996238988062724
+OPP Liquidating Co.,Operator,2,0.27332966099382083
+OPP Liquidating Co.,Operator,3,-0.45329205087444063
+OPP Liquidating Co.,President,1,0.040742515482473735
+OPP Liquidating Co.,President,2,-0.7029740242545169
+OPP Liquidating Co.,President,3,0.6622315087720538
+Old ANR LLC,Analyst,1,0.6198569887072986
+Old ANR LLC,Analyst,2,-0.7874203915768334
+Old ANR LLC,Analyst,3,0.16756340286954424
+Old ANR LLC,Operator,1,0.17115123027825394
+Old ANR LLC,Operator,2,0.2257806050901982
+Old ANR LLC,Operator,3,-0.3969318353684442
+Old API Wind-down Ltd.,Analyst,1,0.6656612558388513
+Old API Wind-down Ltd.,Analyst,2,-0.8159340020240861
+Old API Wind-down Ltd.,Analyst,3,0.15027274618524414
+Old API Wind-down Ltd.,CEO,1,1.4110543976292138
+Old API Wind-down Ltd.,CEO,2,-0.8307922145944172
+Old API Wind-down Ltd.,CEO,3,-0.5802621830347843
+OneSoft Solutions,CEO,1,1.3094304818114
+OneSoft Solutions,CEO,2,-0.8564747486841535
+OneSoft Solutions,CEO,3,-0.45295573312723425
+OneSoft Solutions,CFO,1,0.86844683131216
+OneSoft Solutions,CFO,2,-0.46026339808141564
+OneSoft Solutions,CFO,3,-0.40818343323073575
+OneSoft Solutions,President,1,0.02893246343379892
+OneSoft Solutions,President,2,-0.6919137345521953
+OneSoft Solutions,President,3,0.6629812711184071
+OpSens,Analyst,1,0.6674304043430891
+OpSens,Analyst,2,-0.8174118610989137
+OpSens,Analyst,3,0.14998145675583405
+OpSens,CEO,1,1.2842214204077498
+OpSens,CEO,2,-0.8623412135951826
+OpSens,CEO,3,-0.42188020681255517
+OpSens,CFO,1,0.7745027734950787
+OpSens,CFO,2,-0.3921676783903513
+OpSens,CFO,3,-0.3823350951047183
+OpSens,IR,1,0.24602398494129266
+OpSens,IR,2,-0.7554236570436841
+OpSens,IR,3,0.5093996721023996
+OpSens,Operator,1,0.18842824484142867
+OpSens,Operator,2,0.3047654995277081
+OpSens,Operator,3,-0.4931937443691299
+Orbital Infrastructure Group,Analyst,1,0.6486014914984739
+Orbital Infrastructure Group,Analyst,2,-0.8059931321882432
+Orbital Infrastructure Group,Analyst,3,0.15739164068977868
+Orbital Infrastructure Group,CEO,1,1.3235127982261294
+Orbital Infrastructure Group,CEO,2,-0.8530495683029501
+Orbital Infrastructure Group,CEO,3,-0.47046322992316725
+Orbital Infrastructure Group,CFO,1,0.6581517315211136
+Orbital Infrastructure Group,CFO,2,-0.31205340612081295
+Orbital Infrastructure Group,CFO,3,-0.346098325400291
+Orbital Infrastructure Group,CTO,1,-0.20463022482114468
+Orbital Infrastructure Group,CTO,2,-0.3678201190201839
+Orbital Infrastructure Group,CTO,3,0.5724503438413375
+Orbital Infrastructure Group,Chair,1,-0.41205854191073576
+Orbital Infrastructure Group,Chair,2,-0.13176261858553304
+Orbital Infrastructure Group,Chair,3,0.5438211604962777
+Orbital Infrastructure Group,IR,1,0.27011901525261484
+Orbital Infrastructure Group,IR,2,-0.7668660015415072
+Orbital Infrastructure Group,IR,3,0.49674698628890035
+Orbital Infrastructure Group,Operator,1,0.18682903147430108
+Orbital Infrastructure Group,Operator,2,0.30610470165396697
+Orbital Infrastructure Group,Operator,3,-0.4929337331282611
+Orbital Infrastructure Group,President,1,0.04286000574872844
+Orbital Infrastructure Group,President,2,-0.7053653345921989
+Orbital Infrastructure Group,President,3,0.662505328843481
+Overseas Shipholding Group,Analyst,1,0.6767402001067824
+Overseas Shipholding Group,Analyst,2,-0.8219664285304797
+Overseas Shipholding Group,Analyst,3,0.1452262284237067
+Overseas Shipholding Group,CEO,1,1.3237136288844784
+Overseas Shipholding Group,CEO,2,-0.8564278851757259
+Overseas Shipholding Group,CEO,3,-0.4672857437087403
+Overseas Shipholding Group,CFO,1,0.5700737604065491
+Overseas Shipholding Group,CFO,2,-0.2515119599007551
+Overseas Shipholding Group,CFO,3,-0.3185618005057842
+Overseas Shipholding Group,CTO,1,-0.17526736224713002
+Overseas Shipholding Group,CTO,2,-0.3681489293854245
+Overseas Shipholding Group,CTO,3,0.5434162916325633
+Overseas Shipholding Group,Head,1,-0.7258551991205209
+Overseas Shipholding Group,Head,2,0.2170221767786336
+Overseas Shipholding Group,Head,3,0.5088330223418875
+Overseas Shipholding Group,IR,1,0.1626715624711706
+Overseas Shipholding Group,IR,2,-0.7199925805857539
+Overseas Shipholding Group,IR,3,0.5573210181145913
+Overseas Shipholding Group,Operator,1,0.17820671482827333
+Overseas Shipholding Group,Operator,2,0.26003193928197466
+Overseas Shipholding Group,Operator,3,-0.4382386541102405
+Overseas Shipholding Group,President,1,0.037231539976482125
+Overseas Shipholding Group,President,2,-0.7024852793506925
+Overseas Shipholding Group,President,3,0.665253739374221
+Overseas Shipholding Group,SVP,1,2.7268561457317553
+Overseas Shipholding Group,SVP,2,-0.9902324897549715
+Overseas Shipholding Group,SVP,3,-1.736623655976784
+P&F Industries,Analyst,1,0.6324327943718748
+P&F Industries,Analyst,2,-0.7961879714181324
+P&F Industries,Analyst,3,0.16375517704626696
+P&F Industries,CEO,1,1.420416180217981
+P&F Industries,CEO,2,-0.8293556817110687
+P&F Industries,CEO,3,-0.5910604985069
+P&F Industries,CFO,1,0.8195556023137743
+P&F Industries,CFO,2,-0.4278137614747406
+P&F Industries,CFO,3,-0.39174184083902486
+P&F Industries,IR,1,0.18181275833014193
+P&F Industries,IR,2,-0.7271872597571224
+P&F Industries,IR,3,0.5453745014269885
+P&F Industries,Operator,1,0.17971833059230763
+P&F Industries,Operator,2,0.27251165512367054
+P&F Industries,Operator,3,-0.45222998571597084
+P&F Industries,President,1,0.03562271196365176
+P&F Industries,President,2,-0.6989005462112877
+P&F Industries,President,3,0.6632778342476466
+PCTEL,Analyst,1,0.6473326535720617
+PCTEL,Analyst,2,-0.8058738674481429
+PCTEL,Analyst,3,0.1585412138760907
+PCTEL,CEO,1,1.3453698297619059
+PCTEL,CEO,2,-0.8454011248436615
+PCTEL,CEO,3,-0.4999687049182321
+PCTEL,CFO,1,0.7508458594567473
+PCTEL,CFO,2,-0.37504476572634765
+PCTEL,CFO,3,-0.37580109373039033
+PCTEL,IR,1,0.2956563132683272
+PCTEL,IR,2,-0.7775026926205488
+PCTEL,IR,3,0.48184637935222985
+PCTEL,Operator,1,0.17805842822340387
+PCTEL,Operator,2,0.2673214104291013
+PCTEL,Operator,3,-0.4453798386524977
+PCTEL,President,1,0.043038588191647804
+PCTEL,President,2,-0.704516760718871
+PCTEL,President,3,0.6614781725272338
+PDC Energy,Analyst,1,0.6435015572671057
+PDC Energy,Analyst,2,-0.8022657204528678
+PDC Energy,Analyst,3,0.1587641631857715
+PDC Energy,CEO,1,1.4000012230211007
+PDC Energy,CEO,2,-0.832126613508272
+PDC Energy,CEO,3,-0.5678746095128164
+PDC Energy,CTO,1,-0.1641775895997611
+PDC Energy,CTO,2,-0.3684155223601431
+PDC Energy,CTO,3,0.532593111959913
+PDC Energy,Operator,1,0.1768281637090769
+PDC Energy,Operator,2,0.2557903827141098
+PDC Energy,Operator,3,-0.4326185464231791
+PFF Bancorp,Analyst,1,0.6352052668042902
+PFF Bancorp,Analyst,2,-0.7966400224724591
+PFF Bancorp,Analyst,3,0.16143475566817825
+PFF Bancorp,Operator,1,0.17903601969688543
+PFF Bancorp,Operator,2,0.26939069999693654
+PFF Bancorp,Operator,3,-0.44842671969381454
+PFSweb,Analyst,1,0.6749383787575515
+PFSweb,Analyst,2,-0.8217282795195333
+PFSweb,Analyst,3,0.14678990076199122
+PFSweb,CEO,1,1.2998381235704424
+PFSweb,CEO,2,-0.8581961555032884
+PFSweb,CEO,3,-0.44164196806714157
+PFSweb,CFO,1,0.6687096141638038
+PFSweb,CFO,2,-0.31840675713259387
+PFSweb,CFO,3,-0.3503028570312004
+PFSweb,CIO,1,3.9877327513993195
+PFSweb,CIO,2,-1.4519050144088963
+PFSweb,CIO,3,-2.535827736990423
+PFSweb,COO,1,-0.5717694365247482
+PFSweb,COO,2,-0.3923657662814795
+PFSweb,COO,3,0.9641352028062291
+PFSweb,CTO,1,-0.17027802661816485
+PFSweb,CTO,2,-0.3680523508829682
+PFSweb,CTO,3,0.5383303775011419
+PFSweb,EVP,1,1.2927599932415572
+PFSweb,EVP,2,-0.46636815573891205
+PFSweb,EVP,3,-0.826391837502645
+PFSweb,IR,1,0.25408439499534685
+PFSweb,IR,2,-0.7592383553422628
+PFSweb,IR,3,0.5051539603469241
+PFSweb,Operator,1,0.16966983746591888
+PFSweb,Operator,2,0.21896896877637437
+PFSweb,Operator,3,-0.3886388062422852
+PFSweb,President,1,0.017673618229998612
+PFSweb,President,2,-0.6822453108216833
+PFSweb,President,3,0.6645716925916956
+PGS ASA,Analyst,1,0.6619987843004635
+PGS ASA,Analyst,2,-0.8133844152811885
+PGS ASA,Analyst,3,0.15138563098073438
+PGS ASA,CEO,1,1.2774247024701713
+PGS ASA,CEO,2,-0.8671202330312173
+PGS ASA,CEO,3,-0.41030446943894194
+PGS ASA,CFO,1,0.5929952924616171
+PGS ASA,CFO,2,-0.26744493185940543
+PGS ASA,CFO,3,-0.32555036060220194
+PGS ASA,IR,1,0.25703239419172075
+PGS ASA,IR,2,-0.7614754964987817
+PGS ASA,IR,3,0.5044431023070689
+PGS ASA,Operator,1,0.17527059717705315
+PGS ASA,Operator,2,0.2459808974987422
+PGS ASA,Operator,3,-0.4212514946757876
+PGS ASA,President,1,0.023047106051497915
+PGS ASA,President,2,-0.6867265055278964
+PGS ASA,President,3,0.6636793994764095
+PGT Innovations,Analyst,1,0.6357604486674401
+PGT Innovations,Analyst,2,-0.7986202175112657
+PGT Innovations,Analyst,3,0.16285976884383485
+PGT Innovations,CEO,1,1.3141423849291973
+PGT Innovations,CEO,2,-0.856025162595377
+PGT Innovations,CEO,3,-0.45811722233380836
+PGT Innovations,CFO,1,0.7530670014892711
+PGT Innovations,CFO,2,-0.3765088635624124
+PGT Innovations,CFO,3,-0.3765581379268495
+PGT Innovations,CTO,1,-0.21542898727397267
+PGT Innovations,CTO,2,-0.3680029491046753
+PGT Innovations,CTO,3,0.5834319363786569
+PGT Innovations,Head,1,-0.7043845228302703
+PGT Innovations,Head,2,0.20807182696172777
+PGT Innovations,Head,3,0.4963126958685429
+PGT Innovations,IR,1,0.35578152922398154
+PGT Innovations,IR,2,-0.8036013433104106
+PGT Innovations,IR,3,0.44781981408643723
+PGT Innovations,Operator,1,0.17390953218415064
+PGT Innovations,Operator,2,0.24594104857195814
+PGT Innovations,Operator,3,-0.41985058075610104
+PHH Liquidation Trust,Analyst,1,0.6390366070437747
+PHH Liquidation Trust,Analyst,2,-0.8003072336719954
+PHH Liquidation Trust,Analyst,3,0.16127062662822997
+PHH Liquidation Trust,CEO,1,1.3528556920183425
+PHH Liquidation Trust,CEO,2,-0.8499218644426323
+PHH Liquidation Trust,CEO,3,-0.502933827575698
+PHH Liquidation Trust,Operator,1,0.1809511499366221
+PHH Liquidation Trust,Operator,2,0.2821511330436965
+PHH Liquidation Trust,Operator,3,-0.4631022829803113
+Pareteum Corp.,Analyst,1,0.6636243380456839
+Pareteum Corp.,Analyst,2,-0.8147802188066201
+Pareteum Corp.,Analyst,3,0.1511558807609456
+Pareteum Corp.,CEO,1,1.4183497123268693
+Pareteum Corp.,CEO,2,-0.8294708853848304
+Pareteum Corp.,CEO,3,-0.5888788269420266
+Pareteum Corp.,CFO,1,0.5981255465313045
+Pareteum Corp.,CFO,2,-0.26874744659604755
+Pareteum Corp.,CFO,3,-0.3293780999352471
+Pareteum Corp.,CTO,1,-0.14209705647763765
+Pareteum Corp.,CTO,2,-0.36864465192901763
+Pareteum Corp.,CTO,3,0.5107417084066639
+Pareteum Corp.,Operator,1,0.18682903147430108
+Pareteum Corp.,Operator,2,0.30610470165396697
+Pareteum Corp.,Operator,3,-0.4929337331282611
+Pareteum Corp.,President,1,0.022782365098230374
+Pareteum Corp.,President,2,-0.6870730353899805
+Pareteum Corp.,President,3,0.664290670291761
+Park Lawn Corp.,Analyst,1,0.657257029183646
+Park Lawn Corp.,Analyst,2,-0.8111245025572009
+Park Lawn Corp.,Analyst,3,0.15386747337356432
+Park Lawn Corp.,CEO,1,1.2307662424828405
+Park Lawn Corp.,CEO,2,-0.8757839676336422
+Park Lawn Corp.,CEO,3,-0.3549822748491864
+Particle Drilling Technologies,Analyst,1,0.5631650834190931
+Particle Drilling Technologies,Analyst,2,-0.752685718036549
+Particle Drilling Technologies,Analyst,3,0.18952063461746524
+Particle Drilling Technologies,Operator,1,0.16757924851677186
+Particle Drilling Technologies,Operator,2,0.2067330430405204
+Particle Drilling Technologies,Operator,3,-0.37431229155728407
+Pennsylvania Real Estate Investment Trust,Analyst,1,0.6532644790078044
+Pennsylvania Real Estate Investment Trust,Analyst,2,-0.8087683775047003
+Pennsylvania Real Estate Investment Trust,Analyst,3,0.15550389849690538
+Pennsylvania Real Estate Investment Trust,CEO,1,1.2805090526037475
+Pennsylvania Real Estate Investment Trust,CEO,2,-0.8652097516417727
+Pennsylvania Real Estate Investment Trust,CEO,3,-0.4152993009619626
+Pennsylvania Real Estate Investment Trust,CFO,1,0.658200951227617
+Pennsylvania Real Estate Investment Trust,CFO,2,-0.31129476677078427
+Pennsylvania Real Estate Investment Trust,CFO,3,-0.3469061844568232
+Pennsylvania Real Estate Investment Trust,Operator,1,0.17433185123804584
+Pennsylvania Real Estate Investment Trust,Operator,2,0.24475683917908575
+Pennsylvania Real Estate Investment Trust,Operator,3,-0.4190886904171239
+Perficient,Analyst,1,0.6303588657530587
+Perficient,Analyst,2,-0.7954537173536522
+Perficient,Analyst,3,0.1650948516006029
+Perficient,CEO,1,1.3554449652433895
+Perficient,CEO,2,-0.8447762300563737
+Perficient,CEO,3,-0.5106687351870038
+Perficient,CFO,1,0.7467894952198083
+Perficient,CFO,2,-0.37406235642748353
+Perficient,CFO,3,-0.37272713879231556
+Perficient,CTO,1,-0.22218646776650922
+Perficient,CTO,2,-0.3679243765692261
+Perficient,CTO,3,0.5901108443357442
+Perficient,Operator,1,0.1805849149339711
+Perficient,Operator,2,0.27661097048742955
+Perficient,Operator,3,-0.4571958854213933
+Pernix Therapeutics Holdings,Analyst,1,0.6565237279100047
+Pernix Therapeutics Holdings,Analyst,2,-0.8106874200212014
+Pernix Therapeutics Holdings,Analyst,3,0.15416369211120615
+Pernix Therapeutics Holdings,CEO,1,1.331450532448794
+Pernix Therapeutics Holdings,CEO,2,-0.8527648491502529
+Pernix Therapeutics Holdings,CEO,3,-0.4786856832985288
+Pernix Therapeutics Holdings,CFO,1,0.6223999016519047
+Pernix Therapeutics Holdings,CFO,2,-0.28733244360465
+Pernix Therapeutics Holdings,CFO,3,-0.33506745804724514
+Pernix Therapeutics Holdings,CTO,1,-0.18001245278678144
+Pernix Therapeutics Holdings,CTO,2,-0.36816164791811523
+Pernix Therapeutics Holdings,CTO,3,0.5481741007049055
+Pernix Therapeutics Holdings,Head,1,-0.7178094377094215
+Pernix Therapeutics Holdings,Head,2,0.21368184281839478
+Pernix Therapeutics Holdings,Head,3,0.5041275948910271
+Pernix Therapeutics Holdings,IR,1,0.24981242346671179
+Pernix Therapeutics Holdings,IR,2,-0.7583370231322101
+Pernix Therapeutics Holdings,IR,3,0.5085245996655063
+Pernix Therapeutics Holdings,Operator,1,0.17588071735952976
+Pernix Therapeutics Holdings,Operator,2,0.2526054283131999
+Pernix Therapeutics Holdings,Operator,3,-0.4284861456727221
+Pernix Therapeutics Holdings,President,1,0.03360888190195911
+Pernix Therapeutics Holdings,President,2,-0.697371409168253
+Pernix Therapeutics Holdings,President,3,0.6637625272663046
+PetroQuest Energy,Analyst,1,0.6691341450015702
+PetroQuest Energy,Analyst,2,-0.8173717280875218
+PetroQuest Energy,Analyst,3,0.148237583085961
+PetroQuest Energy,CEO,1,1.4176056054856536
+PetroQuest Energy,CEO,2,-0.8276357550954052
+PetroQuest Energy,CEO,3,-0.589969850390236
+PetroQuest Energy,Operator,1,0.1773673569601963
+PetroQuest Energy,Operator,2,0.2576172919714981
+PetroQuest Energy,Operator,3,-0.43498464893168687
+Piksel,Analyst,1,0.6628560120343451
+Piksel,Analyst,2,-0.8143927381326052
+Piksel,Analyst,3,0.15153672609826938
+Piksel,CEO,1,1.3402396466832798
+Piksel,CEO,2,-0.8487842539403971
+Piksel,CEO,3,-0.4914553927428705
+Piksel,CFO,1,0.732506530185289
+Piksel,CFO,2,-0.36437392409895014
+Piksel,CFO,3,-0.3681326060863296
+Piksel,IR,1,0.18490652523737883
+Piksel,IR,2,-0.7280162699847281
+Piksel,IR,3,0.5431097447473574
+Piksel,Operator,1,0.17534540212456592
+Piksel,Operator,2,0.247712666257494
+Piksel,Operator,3,-0.4230580683820522
+Pinnacle Airlines Corp.,Analyst,1,0.6567510037907105
+Pinnacle Airlines Corp.,Analyst,2,-0.8104348350837391
+Pinnacle Airlines Corp.,Analyst,3,0.15368383129303792
+Pinnacle Airlines Corp.,CEO,1,1.4045733170827062
+Pinnacle Airlines Corp.,CEO,2,-0.8365046473449236
+Pinnacle Airlines Corp.,CEO,3,-0.5680686697377703
+Pinnacle Airlines Corp.,Operator,1,0.17197517877804905
+Pinnacle Airlines Corp.,Operator,2,0.23073502229762202
+Pinnacle Airlines Corp.,Operator,3,-0.40271020107566324
+Point.360,Analyst,1,0.5984524053365867
+Point.360,Analyst,2,-0.7750347469417459
+Point.360,Analyst,3,0.17658234160516847
+Point.360,CEO,1,1.308956152211509
+Point.360,CEO,2,-0.8540673042253775
+Point.360,CEO,3,-0.4548888479861193
+Point.360,CFO,1,0.6789748827747948
+Point.360,CFO,2,-0.3256870029434888
+Point.360,CFO,3,-0.3532878798312967
+Point.360,Operator,1,0.1806170042256675
+Point.360,Operator,2,0.27685148981561614
+Point.360,Operator,3,-0.4574684940412763
+Quadrant 4 Systems Corp.,Analyst,1,0.6639860434382158
+Quadrant 4 Systems Corp.,Analyst,2,-0.8151214221447087
+Quadrant 4 Systems Corp.,Analyst,3,0.15113537870650232
+Quadrant 4 Systems Corp.,CEO,1,1.2902792248326433
+Quadrant 4 Systems Corp.,CEO,2,-0.860526932086323
+Quadrant 4 Systems Corp.,CEO,3,-0.429752292746308
+Quadrant 4 Systems Corp.,Chair,1,-0.4110522073934972
+Quadrant 4 Systems Corp.,Chair,2,-0.13771411776207973
+Quadrant 4 Systems Corp.,Chair,3,0.5487663251555859
+Quicksilver Resources,Analyst,1,0.6822615944471018
+Quicksilver Resources,Analyst,2,-0.8251042719393913
+Quicksilver Resources,Analyst,3,0.14284267749229895
+Quicksilver Resources,CEO,1,1.424687326951985
+Quicksilver Resources,CEO,2,-0.8265269303208781
+Quicksilver Resources,CEO,3,-0.5981603966310945
+Quicksilver Resources,Operator,1,0.17619066173361553
+Quicksilver Resources,Operator,2,0.2523975338536907
+Quicksilver Resources,Operator,3,-0.4285881955872986
+R.H. Donnelley Corp.,Analyst,1,0.5693146172874567
+R.H. Donnelley Corp.,Analyst,2,-0.7567676673422363
+R.H. Donnelley Corp.,Analyst,3,0.18745305005478888
+R.H. Donnelley Corp.,Operator,1,0.17370814950623437
+R.H. Donnelley Corp.,Operator,2,0.24351442798223827
+R.H. Donnelley Corp.,Operator,3,-0.4172225774884649
+R1 RCM,Analyst,1,0.6656502672859128
+R1 RCM,Analyst,2,-0.816441801437592
+R1 RCM,Analyst,3,0.15079153415168858
+R1 RCM,CEO,1,1.2730602689202097
+R1 RCM,CEO,2,-0.8643332455306771
+R1 RCM,CEO,3,-0.40872702338952066
+R1 RCM,CFO,1,0.6774301346601881
+R1 RCM,CFO,2,-0.3243040582078849
+R1 RCM,CFO,3,-0.35312607645229377
+R1 RCM,COO,1,-0.5717585141311725
+R1 RCM,COO,2,-0.3864850317667875
+R1 RCM,COO,3,0.9582435458979615
+R1 RCM,IR,1,0.2335228087074233
+R1 RCM,IR,2,-0.7499782181960605
+R1 RCM,IR,3,0.5164554094886453
+R1 RCM,Operator,1,0.16856771390787778
+R1 RCM,Operator,2,0.21584414891740733
+R1 RCM,Operator,3,-0.384411862825277
+R1 RCM,President,1,0.011776009754839958
+R1 RCM,President,2,-0.6766601392120095
+R1 RCM,President,3,0.6648841294571807
+R1 RCM,SVP,1,2.7343935982922773
+R1 RCM,SVP,2,-0.9927991242832421
+R1 RCM,SVP,3,-1.7415944740090352
+RAIT Financial Trust,Analyst,1,0.6340035380171964
+RAIT Financial Trust,Analyst,2,-0.7970741021072505
+RAIT Financial Trust,Analyst,3,0.16307056409006337
+RAIT Financial Trust,CEO,1,1.3631896629035904
+RAIT Financial Trust,CEO,2,-0.8447432193726788
+RAIT Financial Trust,CEO,3,-0.5184464435308994
+RAIT Financial Trust,CFO,1,0.7139309397353314
+RAIT Financial Trust,CFO,2,-0.35180760252445864
+RAIT Financial Trust,CFO,3,-0.3621233372108635
+RAIT Financial Trust,COO,1,-0.5724756724554704
+RAIT Financial Trust,COO,2,-0.39409011224761104
+RAIT Financial Trust,COO,3,0.9665657847030829
+RAIT Financial Trust,CTO,1,-0.20991002232680672
+RAIT Financial Trust,CTO,2,-0.36780834079618535
+RAIT Financial Trust,CTO,3,0.5777183631230011
+RAIT Financial Trust,IR,1,0.3102528192436615
+RAIT Financial Trust,IR,2,-0.7855836394791881
+RAIT Financial Trust,IR,3,0.47533082023553463
+RAIT Financial Trust,Operator,1,0.1724180694556575
+RAIT Financial Trust,Operator,2,0.23174970659852434
+RAIT Financial Trust,Operator,3,-0.404167776054174
+RPT Realty,Analyst,1,0.6548736135412592
+RPT Realty,Analyst,2,-0.8095537050716657
+RPT Realty,Analyst,3,0.15468009153041584
+RPT Realty,CEO,1,1.257818726475141
+RPT Realty,CEO,2,-0.8715899584285134
+RPT Realty,CEO,3,-0.38622876804661554
+RPT Realty,CFO,1,0.7140220972189324
+RPT Realty,CFO,2,-0.35293038227743034
+RPT Realty,CFO,3,-0.3610917149414927
+RPT Realty,CTO,1,-0.1984035362118622
+RPT Realty,CTO,2,-0.3681244806182433
+RPT Realty,CTO,3,0.5665280168301144
+RPT Realty,IR,1,0.3001583361679538
+RPT Realty,IR,2,-0.7810398762604822
+RPT Realty,IR,3,0.4808815400925367
+RPT Realty,Operator,1,0.17049641988230235
+RPT Realty,Operator,2,0.22478153113599159
+RPT Realty,Operator,3,-0.39527795101828594
+RPT Realty,President,1,0.059329084890977324
+RPT Realty,President,2,-0.721338893407823
+RPT Realty,President,3,0.662009808516856
+Rand Logistics,Analyst,1,0.6552068950323123
+Rand Logistics,Analyst,2,-0.8095929398050306
+Rand Logistics,Analyst,3,0.15438604477272758
+Rand Logistics,CEO,1,1.2725197692582024
+Rand Logistics,CEO,2,-0.8683312361628727
+Rand Logistics,CEO,3,-0.4041885330953179
+Rand Logistics,CFO,1,0.6400284758927428
+Rand Logistics,CFO,2,-0.3003650497652357
+Rand Logistics,CFO,3,-0.33966342612749756
+Rand Logistics,CTO,1,-0.17122427190446965
+Rand Logistics,CTO,2,-0.36824918472790547
+Rand Logistics,CTO,3,0.539473456632384
+Rand Logistics,Chair,1,-0.40574785014078046
+Rand Logistics,Chair,2,-0.13024808178911337
+Rand Logistics,Chair,3,0.5359959319299026
+Rand Logistics,Head,1,-0.6852168279290216
+Rand Logistics,Head,2,0.19960086774561436
+Rand Logistics,Head,3,0.4856159601834077
+Rand Logistics,IR,1,0.2522738606895398
+Rand Logistics,IR,2,-0.7598249917015115
+Rand Logistics,IR,3,0.5075511310119797
+Rand Logistics,Operator,1,0.17020420091185143
+Rand Logistics,Operator,2,0.2191286464736447
+Rand Logistics,Operator,3,-0.3893328473854881
+Rand Logistics,President,1,0.020453374705141948
+Rand Logistics,President,2,-0.686462398552062
+Rand Logistics,President,3,0.666009023846931
+Rentech,Analyst,1,0.6631836334275026
+Rentech,Analyst,2,-0.8139899107185871
+Rentech,Analyst,3,0.15080627729109375
+Rentech,CEO,1,1.3095279693173458
+Rentech,CEO,2,-0.8580766179544838
+Rentech,CEO,3,-0.4514513513628499
+Rentech,CFO,1,0.6557895892803741
+Rentech,CFO,2,-0.3111116161325923
+Rentech,CFO,3,-0.34467797314777227
+Rentech,IR,1,0.2282525351324672
+Rentech,IR,2,-0.7485662828478791
+Rentech,IR,3,0.5203137477154199
+Rentech,Operator,1,0.16924641279024358
+Rentech,Operator,2,0.21454977798503103
+Rentech,Operator,3,-0.3837961907752666
+Rentech,President,1,0.021243544230833106
+Rentech,President,2,-0.6864533372173838
+Rentech,President,3,0.6652097929865616
+Revenir Energy,Analyst,1,0.6471455163695976
+Revenir Energy,Analyst,2,-0.8045247520550508
+Revenir Energy,Analyst,3,0.15737923568546267
+Revenir Energy,CEO,1,1.4336098861485147
+Revenir Energy,CEO,2,-0.8260181267371096
+Revenir Energy,CEO,3,-0.6075917594113927
+Revlon Group Holdings LLC,Analyst,1,0.6407016461709117
+Revlon Group Holdings LLC,Analyst,2,-0.8015476515071743
+Revlon Group Holdings LLC,Analyst,3,0.16084600533627194
+Revlon Group Holdings LLC,CEO,1,1.3540081283428975
+Revlon Group Holdings LLC,CEO,2,-0.8440677381895787
+Revlon Group Holdings LLC,CEO,3,-0.5099403901533065
+Revlon Group Holdings LLC,CFO,1,0.6382957949210384
+Revlon Group Holdings LLC,CFO,2,-0.29782868291268777
+Revlon Group Holdings LLC,CFO,3,-0.340467112008341
+Revlon Group Holdings LLC,IR,1,0.23044262019586292
+Revlon Group Holdings LLC,IR,2,-0.7492663976757201
+Revlon Group Holdings LLC,IR,3,0.5188237774798653
+Revlon Group Holdings LLC,Operator,1,0.17342511130976979
+Revlon Group Holdings LLC,Operator,2,0.23899237681514968
+Revlon Group Holdings LLC,Operator,3,-0.41241748812491164
+Revlon Group Holdings LLC,President,1,0.054115539044492685
+Revlon Group Holdings LLC,President,2,-0.7166992472448364
+Revlon Group Holdings LLC,President,3,0.6625837082003542
+Rite Aid Corp.,Analyst,1,0.6666575124753276
+Rite Aid Corp.,Analyst,2,-0.8167108120500142
+Rite Aid Corp.,Analyst,3,0.15005329957469588
+Rite Aid Corp.,CEO,1,1.423003889269401
+Rite Aid Corp.,CEO,2,-0.8291788525790418
+Rite Aid Corp.,CEO,3,-0.593825036690347
+Rite Aid Corp.,Operator,1,0.17444636340172248
+Rite Aid Corp.,Operator,2,0.24655351091551184
+Rite Aid Corp.,Operator,3,-0.4209998743172266
+Roust Corp.,Analyst,1,0.6047528508554735
+Roust Corp.,Analyst,2,-0.7780670016861398
+Roust Corp.,Analyst,3,0.17331415083067558
+Roust Corp.,CEO,1,1.3109410903661178
+Roust Corp.,CEO,2,-0.8586657818794108
+Roust Corp.,CEO,3,-0.45227530848669484
+Roust Corp.,CFO,1,0.6971886159746394
+Roust Corp.,CFO,2,-0.3423528385733279
+Roust Corp.,CFO,3,-0.35483577740130234
+Roust Corp.,IR,1,0.14049191931329258
+Roust Corp.,IR,2,-0.7085259333950635
+Roust Corp.,IR,3,0.568034014081779
+Roust Corp.,Operator,1,0.17334880050302653
+Roust Corp.,Operator,2,0.23630736714297856
+Roust Corp.,Operator,3,-0.4096561676459973
+SONIFI Solutions,Analyst,1,0.5976669491546454
+SONIFI Solutions,Analyst,2,-0.7748072405427427
+SONIFI Solutions,Analyst,3,0.17714029138810675
+SONIFI Solutions,Operator,1,0.18039575014743325
+SONIFI Solutions,Operator,2,0.2787737871093237
+SONIFI Solutions,Operator,3,-0.4591695372567496
+SP Plus Corp.,Analyst,1,0.6732108523503713
+SP Plus Corp.,Analyst,2,-0.8205495745056078
+SP Plus Corp.,Analyst,3,0.14733872215524593
+SP Plus Corp.,CEO,1,1.2738882870672594
+SP Plus Corp.,CEO,2,-0.866019284571
+SP Plus Corp.,CEO,3,-0.40786900249624725
+SP Plus Corp.,CFO,1,0.6036194615126891
+SP Plus Corp.,CFO,2,-0.273138084539288
+SP Plus Corp.,CFO,3,-0.3304813769733913
+SP Plus Corp.,IR,1,0.21974254108464217
+SP Plus Corp.,IR,2,-0.7442900466877052
+SP Plus Corp.,IR,3,0.5245475056030711
+SP Plus Corp.,Operator,1,0.17075468621744816
+SP Plus Corp.,Operator,2,0.22516683882803232
+SP Plus Corp.,Operator,3,-0.39592152504547246
+SRC Liquidation LLC,Analyst,1,0.6454201056090243
+SRC Liquidation LLC,Analyst,2,-0.8041686912844384
+SRC Liquidation LLC,Analyst,3,0.15874858567542333
+SRC Liquidation LLC,CEO,1,1.2973663513270095
+SRC Liquidation LLC,CEO,2,-0.8586319385435016
+SRC Liquidation LLC,CEO,3,-0.4387344127834957
+SRC Liquidation LLC,CFO,1,0.6731780214588666
+SRC Liquidation LLC,CFO,2,-0.32171141655877056
+SRC Liquidation LLC,CFO,3,-0.3514666049000866
+SRC Liquidation LLC,CTO,1,-0.19894142147364316
+SRC Liquidation LLC,CTO,2,-0.3681635328722125
+SRC Liquidation LLC,CTO,3,0.5671049543458645
+SRC Liquidation LLC,IR,1,0.22525555117625695
+SRC Liquidation LLC,IR,2,-0.7467973123131635
+SRC Liquidation LLC,IR,3,0.5215417611369146
+SRC Liquidation LLC,Operator,1,0.17557109558098752
+SRC Liquidation LLC,Operator,2,0.2527828197773208
+SRC Liquidation LLC,Operator,3,-0.4283539153583007
+SRC Liquidation LLC,President,1,0.028248319230416805
+SRC Liquidation LLC,President,2,-0.6920887892837324
+SRC Liquidation LLC,President,3,0.6638404700533264
+SRC Liquidation LLC,VP,1,-1.5107249275827115
+SRC Liquidation LLC,VP,2,0.40332127288359715
+SRC Liquidation LLC,VP,3,1.1074036546991155
+Sculptor Capital Management,Analyst,1,0.6704450700393889
+Sculptor Capital Management,Analyst,2,-0.8186339642221101
+Sculptor Capital Management,Analyst,3,0.14818889418273043
+Sculptor Capital Management,CEO,1,1.3346661239412234
+Sculptor Capital Management,CEO,2,-0.8537315549759479
+Sculptor Capital Management,CEO,3,-0.48093456896526343
+Sculptor Capital Management,CTO,1,-0.18170233716458395
+Sculptor Capital Management,CTO,2,-0.3682026615266698
+Sculptor Capital Management,CTO,3,0.5499049986912625
+Sculptor Capital Management,Operator,1,0.1694034299493939
+Sculptor Capital Management,Operator,2,0.21411109825166424
+Sculptor Capital Management,Operator,3,-0.38351452820105014
+Seagen,Analyst,1,0.6825569166901404
+Seagen,Analyst,2,-0.8258451847527795
+Seagen,Analyst,3,0.14328826806264838
+Seagen,CEO,1,1.4245201710094464
+Seagen,CEO,2,-0.8276522234708937
+Seagen,CEO,3,-0.5968679475385403
+Seagen,Operator,1,0.1697689758064279
+Seagen,Operator,2,0.22023873171445535
+Seagen,Operator,3,-0.39000770752087527
+Sears Holdings Corp.,CEO,1,1.2419565089168576
+Sears Holdings Corp.,CEO,2,-0.8744158056583442
+Sears Holdings Corp.,CEO,3,-0.3675407032585014
+Sears Holdings Corp.,CFO,1,0.5884641583026448
+Sears Holdings Corp.,CFO,2,-0.2625192862780888
+Sears Holdings Corp.,CFO,3,-0.32594487202454614
+Sears Holdings Corp.,President,1,0.019283107437369683
+Sears Holdings Corp.,President,2,-0.6843314031641096
+Sears Holdings Corp.,President,3,0.6650482957267507
+Sequential Brands Group,Analyst,1,0.6285474613226525
+Sequential Brands Group,Analyst,2,-0.7939865567096114
+Sequential Brands Group,Analyst,3,0.1654390953869682
+Sequential Brands Group,CEO,1,1.3780002950062284
+Sequential Brands Group,CEO,2,-0.8405633755635977
+Sequential Brands Group,CEO,3,-0.5374369194426185
+Sequential Brands Group,CFO,1,0.7097374198220734
+Sequential Brands Group,CFO,2,-0.3485421925123352
+Sequential Brands Group,CFO,3,-0.36119522730972886
+Sequential Brands Group,Chair,1,-0.41360423499044113
+Sequential Brands Group,Chair,2,-0.13444881003377435
+Sequential Brands Group,Chair,3,0.5480530450242245
+Sequential Brands Group,IR,1,0.2794726730992779
+Sequential Brands Group,IR,2,-0.7715645006251972
+Sequential Brands Group,IR,3,0.49209182752592745
+Sequential Brands Group,President,1,0.04593154820227605
+Sequential Brands Group,President,2,-0.7088324067603712
+Sequential Brands Group,President,3,0.6629008585581055
+SilverBow Resources,Analyst,1,0.6453290694147156
+SilverBow Resources,Analyst,2,-0.803418059448952
+SilverBow Resources,Analyst,3,0.15808899003424565
+SilverBow Resources,CEO,1,1.326375762509407
+SilverBow Resources,CEO,2,-0.851728664339495
+SilverBow Resources,CEO,3,-0.4746470981698998
+SilverBow Resources,Operator,1,0.17244415470673363
+SilverBow Resources,Operator,2,0.2317840051334335
+SilverBow Resources,Operator,3,-0.4042281598401592
+Six Flags,Analyst,1,0.5590024982422355
+Six Flags,Analyst,2,-0.7514970378737604
+Six Flags,Analyst,3,0.1924945396315343
+Six Flags,Operator,1,0.17198427815789097
+Six Flags,Operator,2,0.23100506235215318
+Six Flags,Operator,3,-0.40298934051003626
+Southwestern Energy Co.,Analyst,1,0.6138975096915251
+Southwestern Energy Co.,Analyst,2,-0.7840995532850554
+Southwestern Energy Co.,Analyst,3,0.17020204359353946
+Southwestern Energy Co.,Operator,1,0.17772964151224016
+Southwestern Energy Co.,Operator,2,0.2596517806945973
+Southwestern Energy Co.,Operator,3,-0.43738142220683
+Sovra,Analyst,1,0.6449223879241406
+Sovra,Analyst,2,-0.80397277658253
+Sovra,Analyst,3,0.15905038865839874
+Sovra,CEO,1,1.2888305689810813
+Sovra,CEO,2,-0.8636670320301281
+Sovra,CEO,3,-0.4251635369509412
+Sovra,President,1,0.026134568023747966
+Sovra,President,2,-0.6897990141121151
+Sovra,President,3,0.6636644460883778
+Spectrum Pharmaceuticals,Analyst,1,0.6751954655675237
+Spectrum Pharmaceuticals,Analyst,2,-0.8215272105752228
+Spectrum Pharmaceuticals,Analyst,3,0.14633174500770843
+Spectrum Pharmaceuticals,CEO,1,1.3663945795759436
+Spectrum Pharmaceuticals,CEO,2,-0.8435574907731186
+Spectrum Pharmaceuticals,CEO,3,-0.5228370888028129
+Spectrum Pharmaceuticals,CFO,1,0.6628064607202236
+Spectrum Pharmaceuticals,CFO,2,-0.314049614097456
+Spectrum Pharmaceuticals,CFO,3,-0.3487568466227581
+Spectrum Pharmaceuticals,CTO,1,-0.1757860212043052
+Spectrum Pharmaceuticals,CTO,2,-0.3682547678215266
+Spectrum Pharmaceuticals,CTO,3,0.5440407890258406
+Spectrum Pharmaceuticals,IR,1,0.24841306340645766
+Spectrum Pharmaceuticals,IR,2,-0.7574758847828702
+Spectrum Pharmaceuticals,IR,3,0.5090628213764206
+Spectrum Pharmaceuticals,Operator,1,0.17674548408211932
+Spectrum Pharmaceuticals,Operator,2,0.25325391171650846
+Spectrum Pharmaceuticals,Operator,3,-0.4299993957986201
+Spectrum Pharmaceuticals,President,1,0.007191696736195775
+Spectrum Pharmaceuticals,President,2,-0.6740342281104064
+Spectrum Pharmaceuticals,President,3,0.6668425313742218
+Stericycle,Analyst,1,0.6460936865783014
+Stericycle,Analyst,2,-0.8043644807174093
+Stericycle,Analyst,3,0.15827079413911738
+Stericycle,CEO,1,1.3338301251243114
+Stericycle,CEO,2,-0.8523491375549724
+Stericycle,CEO,3,-0.48148098756932683
+Stericycle,Operator,1,0.18440909482437423
+Stericycle,Operator,2,0.2971376133254096
+Stericycle,Operator,3,-0.4815467081497767
+SunPower Corp.,Analyst,1,0.6460081820643195
+SunPower Corp.,Analyst,2,-0.804319666473005
+SunPower Corp.,Analyst,3,0.15831148440869483
+SunPower Corp.,CEO,1,1.3994790861643611
+SunPower Corp.,CEO,2,-0.8359840232803445
+SunPower Corp.,CEO,3,-0.5634950628840042
+SunPower Corp.,Operator,1,0.17799331040194
+SunPower Corp.,Operator,2,0.26303009283068723
+SunPower Corp.,Operator,3,-0.44102340323261974
+Surgalign Holdings,Analyst,1,0.6546441295563926
+Surgalign Holdings,Analyst,2,-0.8099198041125073
+Surgalign Holdings,Analyst,3,0.15527567455612398
+Surgalign Holdings,CEO,1,1.2322759258549372
+Surgalign Holdings,CEO,2,-0.8769492307907165
+Surgalign Holdings,CEO,3,-0.35532669506420844
+Surgalign Holdings,CTO,1,-0.18695367536539265
+Surgalign Holdings,CTO,2,-0.36834774516317037
+Surgalign Holdings,CTO,3,0.5553014205285719
+Sycamore Networks,Analyst,1,0.6186573557081464
+Sycamore Networks,Analyst,2,-0.7872258843733749
+Sycamore Networks,Analyst,3,0.16856852866523786
+Sycamore Networks,Operator,1,0.17313346078172542
+Sycamore Networks,Operator,2,0.24046384195959325
+Sycamore Networks,Operator,3,-0.4135973027413109
+Synergy Pharmaceuticals LLC,Analyst,1,0.6935756971008242
+Synergy Pharmaceuticals LLC,Analyst,2,-0.8324284254487005
+Synergy Pharmaceuticals LLC,Analyst,3,0.13885272834788565
+Synergy Pharmaceuticals LLC,CEO,1,1.2238285875537163
+Synergy Pharmaceuticals LLC,CEO,2,-0.879730227841591
+Synergy Pharmaceuticals LLC,CEO,3,-0.34409835971211317
+TBS International Plc,Analyst,1,0.5913431052841768
+TBS International Plc,Analyst,2,-0.7701414808216204
+TBS International Plc,Analyst,3,0.1787983755374529
+TBS International Plc,CEO,1,1.4359156971582723
+TBS International Plc,CEO,2,-0.8268237711833588
+TBS International Plc,CEO,3,-0.609091925974901
+TBS International Plc,Operator,1,0.17513004871103177
+TBS International Plc,Operator,2,0.24181382382561895
+TBS International Plc,Operator,3,-0.416943872536643
+TBS International Plc,President,1,0.03282880405412631
+TBS International Plc,President,2,-0.6982427137654716
+TBS International Plc,President,3,0.665413909711356
+TMST,Analyst,1,0.59833978665219
+TMST,Analyst,2,-0.7754760894779283
+TMST,Analyst,3,0.1771363028257477
+TMST,Operator,1,0.17714874683558504
+TMST,Operator,2,0.25845163858536757
+TMST,Operator,3,-0.43560038542094515
+TOUSA,Analyst,1,0.577080777018556
+TOUSA,Analyst,2,-0.7618826353663788
+TOUSA,Analyst,3,0.1848018583478322
+TOUSA,Operator,1,0.1736139050968739
+TOUSA,Operator,2,0.2438271963640286
+TOUSA,Operator,3,-0.41744110146089486
+Tandy Brands Accessories,Analyst,1,0.6049165868776321
+Tandy Brands Accessories,Analyst,2,-0.7800553853631689
+Tandy Brands Accessories,Analyst,3,0.17513879848554625
+Tandy Brands Accessories,Operator,1,0.17779268421411565
+Tandy Brands Accessories,Operator,2,0.26358574022294046
+Tandy Brands Accessories,Operator,3,-0.4413784244370486
+The Great Atlantic & Pacific Tea Co.,Analyst,1,0.5924306462943149
+The Great Atlantic & Pacific Tea Co.,Analyst,2,-0.769622185698234
+The Great Atlantic & Pacific Tea Co.,Analyst,3,0.17719153940392846
+The Great Atlantic & Pacific Tea Co.,Operator,1,0.1650191923055913
+The Great Atlantic & Pacific Tea Co.,Operator,2,0.1956217754525884
+The Great Atlantic & Pacific Tea Co.,Operator,3,-0.36064096775817134
+The Parent Co.,Operator,1,0.18682903147430108
+The Parent Co.,Operator,2,0.30610470165396697
+The Parent Co.,Operator,3,-0.4929337331282611
+The Penn Traffic Co.,Analyst,1,0.5639108660924577
+The Penn Traffic Co.,Analyst,2,-0.7521894031506958
+The Penn Traffic Co.,Analyst,3,0.18827853705824746
+The Penn Traffic Co.,Operator,1,0.16770203183051122
+The Penn Traffic Co.,Operator,2,0.20824341372644056
+The Penn Traffic Co.,Operator,3,-0.37594544555694365
+Town Sports International Holdings,Analyst,1,0.6391231462278488
+Town Sports International Holdings,Analyst,2,-0.800339597109137
+Town Sports International Holdings,Analyst,3,0.1612164508812976
+Town Sports International Holdings,CEO,1,1.3555096837033072
+Town Sports International Holdings,CEO,2,-0.8457788879702077
+Town Sports International Holdings,CEO,3,-0.5097307957330872
+Town Sports International Holdings,CFO,1,0.6821888767999791
+Town Sports International Holdings,CFO,2,-0.32976938168877334
+Town Sports International Holdings,CFO,3,-0.35241949511119636
+Town Sports International Holdings,IR,1,0.3397883245191221
+Town Sports International Holdings,IR,2,-0.7984167908644302
+Town Sports International Holdings,IR,3,0.4586284663453162
+Town Sports International Holdings,Operator,1,0.17844288718406187
+Town Sports International Holdings,Operator,2,0.2658489266719539
+Town Sports International Holdings,Operator,3,-0.44429181385600836
+Trailer Bridge,Analyst,1,0.6001628613321661
+Trailer Bridge,Analyst,2,-0.7771671815226484
+Trailer Bridge,Analyst,3,0.17700432019049162
+Trailer Bridge,Operator,1,0.17594060209089646
+Trailer Bridge,Operator,2,0.25312377237217554
+Trailer Bridge,Operator,3,-0.4290643744630644
+Triangle Petroleum Corp.,Analyst,1,0.6475726510063547
+Triangle Petroleum Corp.,Analyst,2,-0.8046958658412189
+Triangle Petroleum Corp.,Analyst,3,0.15712321483487354
+Triangle Petroleum Corp.,CEO,1,1.3671020891485872
+Triangle Petroleum Corp.,CEO,2,-0.8429755396942975
+Triangle Petroleum Corp.,CEO,3,-0.5241265494542776
+Triangle Petroleum Corp.,COO,1,-0.5709525560542472
+Triangle Petroleum Corp.,COO,2,-0.3905238792175547
+Triangle Petroleum Corp.,COO,3,0.9614764352718035
+Triangle Petroleum Corp.,VP,1,-1.571534669547566
+Triangle Petroleum Corp.,VP,2,0.3881166320797646
+Triangle Petroleum Corp.,VP,3,1.1834180374678032
+Trico Marine Services,Analyst,1,0.594166696772354
+Trico Marine Services,Analyst,2,-0.7717108054114465
+Trico Marine Services,Analyst,3,0.17754410863910197
+Trico Marine Services,Operator,1,0.17288792331242728
+Trico Marine Services,Operator,2,0.23441440271303493
+Trico Marine Services,Operator,3,-0.40730232602545435
+Tricon Residential,Analyst,1,0.6503545128166445
+Tricon Residential,Analyst,2,-0.8068867395422226
+Tricon Residential,Analyst,3,0.15653222672558736
+Tricon Residential,CEO,1,1.2351423229443372
+Tricon Residential,CEO,2,-0.8769621999695821
+Tricon Residential,CEO,3,-0.35818012297474305
+Tricon Residential,CFO,1,0.6104574041260514
+Tricon Residential,CFO,2,-0.27814361793919595
+Tricon Residential,CFO,3,-0.33231378618684576
+Tricon Residential,CTO,1,-0.2355010868824325
+Tricon Residential,CTO,2,-0.3671884126747597
+Tricon Residential,CTO,3,0.6026894995572013
+Tricon Residential,IR,1,0.2903423019012593
+Tricon Residential,IR,2,-0.7764741765561278
+Tricon Residential,IR,3,0.4861318746548767
+Tricon Residential,Operator,1,0.17253314314979196
+Tricon Residential,Operator,2,0.22783961220157703
+Tricon Residential,Operator,3,-0.4003727553513612
+TrueContext Corp.,Analyst,1,0.6288925238871953
+TrueContext Corp.,Analyst,2,-0.7945436802149626
+TrueContext Corp.,Analyst,3,0.16565115632777666
+TrueContext Corp.,CEO,1,1.3539913742667231
+TrueContext Corp.,CEO,2,-0.8447568593891225
+TrueContext Corp.,CEO,3,-0.5092345148775885
+TrueContext Corp.,CFO,1,0.7736466064733114
+TrueContext Corp.,CFO,2,-0.3923604766061602
+TrueContext Corp.,CFO,3,-0.38128612986714205
+TrueContext Corp.,IR,1,0.37969265838805133
+TrueContext Corp.,IR,2,-0.8161089875498324
+TrueContext Corp.,IR,3,0.4364163291617892
+TrueContext Corp.,Operator,1,0.18096242787442365
+TrueContext Corp.,Operator,2,0.27850228143616784
+TrueContext Corp.,Operator,3,-0.4594647093105842
+Uni-S (R)lect,Analyst,1,0.6368629122334983
+Uni-S (R)lect,Analyst,2,-0.7991253109455604
+Uni-S (R)lect,Analyst,3,0.1622623987120714
+Uni-S (R)lect,CEO,1,1.3606556295303542
+Uni-S (R)lect,CEO,2,-0.8447212271599609
+Uni-S (R)lect,CEO,3,-0.515934402370381
+Uni-S (R)lect,CFO,1,0.5623407358559586
+Uni-S (R)lect,CFO,2,-0.24146647184747327
+Uni-S (R)lect,CFO,3,-0.3208742640084753
+Uni-S (R)lect,COO,1,-0.5707219610803579
+Uni-S (R)lect,COO,2,-0.3778382392568651
+Uni-S (R)lect,COO,3,0.9485602003372243
+Uni-S (R)lect,IR,1,0.24869827908512876
+Uni-S (R)lect,IR,2,-0.7562305904123628
+Uni-S (R)lect,IR,3,0.5075323113272422
+Uni-S (R)lect,Operator,1,0.18462599957720244
+Uni-S (R)lect,Operator,2,0.29605295872288173
+Uni-S (R)lect,Operator,3,-0.48067895830007706
+Uni-S (R)lect,President,1,0.07706331040629467
+Uni-S (R)lect,President,2,-0.7382865454302017
+Uni-S (R)lect,President,3,0.6612232350239171
+UniTek Global Services,Analyst,1,0.6536061731029466
+UniTek Global Services,Analyst,2,-0.8091440692838827
+UniTek Global Services,Analyst,3,0.15553789618094546
+UniTek Global Services,CEO,1,1.3483142484546107
+UniTek Global Services,CEO,2,-0.8449116812748891
+UniTek Global Services,CEO,3,-0.5034025671797092
+UniTek Global Services,CFO,1,0.682032432658852
+UniTek Global Services,CFO,2,-0.3283154735840629
+UniTek Global Services,CFO,3,-0.35371695907477985
+UniTek Global Services,CTO,1,-0.1815928116135462
+UniTek Global Services,CTO,2,-0.3679787788760637
+UniTek Global Services,CTO,3,0.5495715904896187
+UniTek Global Services,Chair,1,-0.413058813274871
+UniTek Global Services,Chair,2,-0.13260045159828573
+UniTek Global Services,Chair,3,0.5456592648731657
+UniTek Global Services,Head,1,-0.7119432120284863
+UniTek Global Services,Head,2,0.21101026765944442
+UniTek Global Services,Head,3,0.500932944369042
+UniTek Global Services,IR,1,0.24240401966210257
+UniTek Global Services,IR,2,-0.7541140194391015
+UniTek Global Services,IR,3,0.5117099997770069
+UniTek Global Services,Operator,1,0.17426048216810783
+UniTek Global Services,Operator,2,0.24412209701640744
+UniTek Global Services,Operator,3,-0.4183825791845076
+UniTek Global Services,President,1,0.05526212254317065
+UniTek Global Services,President,2,-0.7168537425253971
+UniTek Global Services,President,3,0.661591619982237
+VIVUS,Analyst,1,0.6732860042901697
+VIVUS,Analyst,2,-0.8204726998540072
+VIVUS,Analyst,3,0.1471866955638468
+VIVUS,CEO,1,1.26120425761845
+VIVUS,CEO,2,-0.8701449158241163
+VIVUS,CEO,3,-0.3910593417943216
+VIVUS,CFO,1,0.5677644367305873
+VIVUS,CFO,2,-0.2500594800609946
+VIVUS,CFO,3,-0.3177049566695828
+VIVUS,Operator,1,0.17198699931370445
+VIVUS,Operator,2,0.23109252458601698
+VIVUS,Operator,3,-0.4030795238997136
+VJGJ,Analyst,1,0.6731434722744962
+VJGJ,Analyst,2,-0.8205435265845519
+VJGJ,Analyst,3,0.14740005431006492
+VJGJ,CEO,1,1.2867543475780987
+VJGJ,CEO,2,-0.8627821148911272
+VJGJ,CEO,3,-0.42397223268695927
+VJGJ,CFO,1,0.563350409605715
+VJGJ,CFO,2,-0.2447553862220309
+VJGJ,CFO,3,-0.31859502338367424
+VJGJ,CTO,1,-0.26017662456781243
+VJGJ,CTO,2,-0.36717599468127116
+VJGJ,CTO,3,0.6273526192490928
+VJGJ,IR,1,0.15332755109016505
+VJGJ,IR,2,-0.7141802117262949
+VJGJ,IR,3,0.5608526606361379
+VJGJ,Operator,1,0.16875341398461077
+VJGJ,Operator,2,0.21328915975726803
+VJGJ,Operator,3,-0.3820425737418707
+VJGJ,President,1,0.023898266110929586
+VJGJ,President,2,-0.6880080095425185
+VJGJ,President,3,0.6641097434315998
+Vector Group Ltd.,Analyst,1,0.652456550205592
+Vector Group Ltd.,Analyst,2,-0.8080265878402566
+Vector Group Ltd.,Analyst,3,0.1555700376346739
+Vector Group Ltd.,CEO,1,1.2943240726652994
+Vector Group Ltd.,CEO,2,-0.8620336245770797
+Vector Group Ltd.,CEO,3,-0.43229044808820755
+Vector Group Ltd.,CFO,1,0.5847660224803435
+Vector Group Ltd.,CFO,2,-0.2606273454658629
+Vector Group Ltd.,CFO,3,-0.3241386770144707
+Vector Group Ltd.,COO,1,-0.5715805258209508
+Vector Group Ltd.,COO,2,-0.3895941493727828
+Vector Group Ltd.,COO,3,0.9611746751937349
+Vector Group Ltd.,CTO,1,-0.14513229670494887
+Vector Group Ltd.,CTO,2,-0.3685041934572693
+Vector Group Ltd.,CTO,3,0.5136364901622269
+Vector Group Ltd.,IR,1,0.28429688953239024
+Vector Group Ltd.,IR,2,-0.7736819140732664
+Vector Group Ltd.,IR,3,0.4893850245408842
+Vector Group Ltd.,Operator,1,0.16981869231167354
+Vector Group Ltd.,Operator,2,0.21949169716904607
+Vector Group Ltd.,Operator,3,-0.3893103894807116
+Vector Group Ltd.,President,1,0.02502980899459091
+Vector Group Ltd.,President,2,-0.6896155017170273
+Vector Group Ltd.,President,3,0.6645856927224473
+Verso Technologies,Analyst,1,0.5832752195912191
+Verso Technologies,Analyst,2,-0.765664508253194
+Verso Technologies,Analyst,3,0.18238928866198434
+Verso Technologies,Operator,1,0.17614711437863675
+Verso Technologies,Operator,2,0.25466377091177383
+Verso Technologies,Operator,3,-0.43081088529040296
+Vigie SA,Analyst,1,0.678143842497677
+Vigie SA,Analyst,2,-0.822643645596437
+Vigie SA,Analyst,3,0.1444998030987694
+Vigie SA,CEO,1,1.2455969881857176
+Vigie SA,CEO,2,-0.8771416488929031
+Vigie SA,CEO,3,-0.3684553392928026
+Vigie SA,CFO,1,0.6103449896580805
+Vigie SA,CFO,2,-0.2815463789233379
+Vigie SA,CFO,3,-0.32879861073473293
+Vigie SA,CTO,1,-0.17107957061463738
+Vigie SA,CTO,2,-0.3679322151065475
+Vigie SA,CTO,3,0.5390117857211937
+Vigie SA,IR,1,0.05710585693773301
+Vigie SA,IR,2,-0.672180462287736
+Vigie SA,IR,3,0.6150746053500109
+Vigie SA,Operator,1,0.18134147937569486
+Vigie SA,Operator,2,0.2654893438637105
+Vigie SA,Operator,3,-0.44683082323939805
+Vigie SA,President,1,0.02517059669893293
+Vigie SA,President,2,-0.6903181973559279
+Vigie SA,President,3,0.6651476006570058
+Waterman Logistics,Analyst,1,0.6697837344976405
+Waterman Logistics,Analyst,2,-0.8178187626824013
+Waterman Logistics,Analyst,3,0.14803502818477018
+Waterman Logistics,CEO,1,1.2810219250553534
+Waterman Logistics,CEO,2,-0.8660504338778472
+Waterman Logistics,CEO,3,-0.4149714911774941
+Waterman Logistics,CFO,1,0.6215761442992773
+Waterman Logistics,CFO,2,-0.2882465437708124
+Waterman Logistics,CFO,3,-0.33332960052845534
+Waterman Logistics,CTO,1,-0.17346595796501418
+Waterman Logistics,CTO,2,-0.36802970691234893
+Waterman Logistics,CTO,3,0.5414956648773719
+Waterman Logistics,IR,1,0.24612116506959328
+Waterman Logistics,IR,2,-0.7571892526419567
+Waterman Logistics,IR,3,0.5110680875723714
+Waterman Logistics,Operator,1,0.16879473107956527
+Waterman Logistics,Operator,2,0.21073366291637002
+Waterman Logistics,Operator,3,-0.3795283939959272
+Waterman Logistics,President,1,0.004558341290479322
+Waterman Logistics,President,2,-0.6721049436479949
+Waterman Logistics,President,3,0.6675466023575267
+WestRock Co.,Analyst,1,0.6329136987016205
+WestRock Co.,Analyst,2,-0.7963599138007605
+WestRock Co.,Analyst,3,0.16344621509914936
+WestRock Co.,CEO,1,1.4074455250984121
+WestRock Co.,CEO,2,-0.8334409855367784
+WestRock Co.,CEO,3,-0.5740045395616215
+Winthrop Realty Trust,Analyst,1,0.6547781127274654
+Winthrop Realty Trust,Analyst,2,-0.8092650876778941
+Winthrop Realty Trust,Analyst,3,0.15448697495043803
+Winthrop Realty Trust,CEO,1,1.2636729647082678
+Winthrop Realty Trust,CEO,2,-0.8704953556735344
+Winthrop Realty Trust,CEO,3,-0.3931776090347213
+Winthrop Realty Trust,CTO,1,-0.13110728379180558
+Winthrop Realty Trust,CTO,2,-0.36862521963896555
+Winthrop Realty Trust,CTO,3,0.4997325034307798
+Winthrop Realty Trust,IR,1,0.23152828292507627
+Winthrop Realty Trust,IR,2,-0.7502831125734979
+Winthrop Realty Trust,IR,3,0.5187548296484294
+Winthrop Realty Trust,Operator,1,0.17252433495942343
+Winthrop Realty Trust,Operator,2,0.2327940705225966
+Winthrop Realty Trust,Operator,3,-0.40531840548201215
+Winthrop Realty Trust,President,1,0.020286022035382593
+Winthrop Realty Trust,President,2,-0.6856750961973956
+Winthrop Realty Trust,President,3,0.6653890741620239
+Wireless Telecom Group,Analyst,1,0.6470031498878266
+Wireless Telecom Group,Analyst,2,-0.8053482821537754
+Wireless Telecom Group,Analyst,3,0.15834513226595823
+Wireless Telecom Group,CEO,1,1.3264277537678721
+Wireless Telecom Group,CEO,2,-0.8500423772951031
+Wireless Telecom Group,CEO,3,-0.4763853764727568
+Wireless Telecom Group,CFO,1,0.6923945692153143
+Wireless Telecom Group,CFO,2,-0.3356868185583866
+Wireless Telecom Group,CFO,3,-0.35670775065691823
+Wireless Telecom Group,CIO,1,3.9638573417812806
+Wireless Telecom Group,CIO,2,-1.4440775526205116
+Wireless Telecom Group,CIO,3,-2.519779789160769
+Wireless Telecom Group,CTO,1,-0.18773591863806086
+Wireless Telecom Group,CTO,2,-0.3683464593801865
+Wireless Telecom Group,CTO,3,0.5560823780182562
+Wireless Telecom Group,IR,1,0.3217039395902629
+Wireless Telecom Group,IR,2,-0.7899662546437773
+Wireless Telecom Group,IR,3,0.46826231505352256
+Wm Morrison Supermarkets Ltd.,Analyst,1,0.6297933888641782
+Wm Morrison Supermarkets Ltd.,Analyst,2,-0.7941922558646338
+Wm Morrison Supermarkets Ltd.,Analyst,3,0.164398867000465
+Wm Morrison Supermarkets Ltd.,CEO,1,1.3676824283358058
+Wm Morrison Supermarkets Ltd.,CEO,2,-0.8463687526996625
+Wm Morrison Supermarkets Ltd.,CEO,3,-0.5213136756361311
+Wm Morrison Supermarkets Ltd.,CFO,1,0.746142519101124
+Wm Morrison Supermarkets Ltd.,CFO,2,-0.3762608242201282
+Wm Morrison Supermarkets Ltd.,CFO,3,-0.36988169488098654
+Wm Morrison Supermarkets Ltd.,IR,1,0.2532409369902375
+Wm Morrison Supermarkets Ltd.,IR,2,-0.7602807657575924
+Wm Morrison Supermarkets Ltd.,IR,3,0.5070398287673629
+Wm Morrison Supermarkets Ltd.,Operator,1,0.17875785785305642
+Wm Morrison Supermarkets Ltd.,Operator,2,0.25571519257050523
+Wm Morrison Supermarkets Ltd.,Operator,3,-0.4344730504235542
+Xinergy Ltd.,Analyst,1,0.6588628100226848
+Xinergy Ltd.,Analyst,2,-0.8112080357547189
+Xinergy Ltd.,Analyst,3,0.15234522573204373
+Xinergy Ltd.,CEO,1,1.348244232347554
+Xinergy Ltd.,CEO,2,-0.8476002507164694
+Xinergy Ltd.,CEO,3,-0.5006439816310726
+Xinergy Ltd.,CFO,1,0.6777997833934017
+Xinergy Ltd.,CFO,2,-0.32715133661820084
+Xinergy Ltd.,CFO,3,-0.3506484467751914
+Xinergy Ltd.,IR,1,0.26312613989295364
+Xinergy Ltd.,IR,2,-0.7643917678311305
+Xinergy Ltd.,IR,3,0.501265627938185
+Xinergy Ltd.,President,1,0.03318078749079976
+Xinergy Ltd.,President,2,-0.6972855499130002
+Xinergy Ltd.,President,3,0.6641047624222113
+eMagin Corp.,Analyst,1,0.6294226724462896
+eMagin Corp.,Analyst,2,-0.794752965117584
+eMagin Corp.,Analyst,3,0.1653302926713037
+eMagin Corp.,CEO,1,1.351869042379916
+eMagin Corp.,CEO,2,-0.844527063021483
+eMagin Corp.,CEO,3,-0.5073419793584211
+eMagin Corp.,CFO,1,0.7314855576831506
+eMagin Corp.,CFO,2,-0.3623023249770582
+eMagin Corp.,CFO,3,-0.36918323270608305
+eMagin Corp.,COO,1,-0.5722249611959722
+eMagin Corp.,COO,2,-0.3855757198734666
+eMagin Corp.,COO,3,0.95780068106944
+eMagin Corp.,CTO,1,-0.20397244670591008
+eMagin Corp.,CTO,2,-0.3679033096952695
+eMagin Corp.,CTO,3,0.5718757564011885
+eMagin Corp.,IR,1,0.28477645371748844
+eMagin Corp.,IR,2,-0.7733896285220322
+eMagin Corp.,IR,3,0.4886131748045519
+eMagin Corp.,Operator,1,0.1790913870982069
+eMagin Corp.,Operator,2,0.2708657015049356
+eMagin Corp.,Operator,3,-0.4499570886031351
+eMagin Corp.,President,1,0.04025830105486576
+eMagin Corp.,President,2,-0.7023933076531932
+eMagin Corp.,President,3,0.6621350065983382

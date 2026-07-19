@@ -1,0 +1,174 @@
+﻿type,file,error
+type_1,13005U101_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,132152109_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,192025104_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,203916101_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,204157101_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,21925G201_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,292562105_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_1,302578109_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,319427100_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,33647C202_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_1,395259104_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_1,40424G108_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,427825500_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_1,511637100_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,554225102_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,571653104_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,59748B108_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_1,62600N103_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,638517102_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt', 'Total Assets']"
+type_1,664826104_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_1,70213Q108_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,74971D101_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,795226109_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,811246107_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_1,89157H106_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,90983A109_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_1,92549X409_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_1,930888102_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_1,94624Q101_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,AFFCF-USA_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_1,CEM-USA_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_1,ERRSF-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_1,FEN-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,G0464B107_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Total Assets']"
+type_1,HMCBF-USA_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_1,JPS-USA_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_1,MIMZF-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_1,MNP-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,NBO-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,NBW-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,OSSIF-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_1,SBN-TSE_balance_sheet.xlsx,"缺少字段: ['Total Current Liabilities', 'Long-Term Debt']"
+type_1,SMMF-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,TCN-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_1,TXTUF-USA_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_1,UBP-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_1,VMNGF-USA_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_2,03058P109_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_2,03852X100_balance_sheet.xlsx,缺少字段: ['ST Debt & Curr. Portion LT Debt']
+type_2,19075F304_balance_sheet.xlsx,缺少字段: ['ST Debt & Curr. Portion LT Debt']
+type_2,21750M109_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_2,220873103_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_2,337907109_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_2,40108N106_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_2,439104209_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_2,44932Q103_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_2,477046106_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_2,55277J108_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_2,598251106_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_2,673836102_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_2,69331W104_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_2,709102800_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_2,749136107_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_2,749227864_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_2,871639308_balance_sheet.xlsx,缺少字段: ['ST Debt & Curr. Portion LT Debt']
+type_2,885218800_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_2,98180T300_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,03058P109_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,03852X100_balance_sheet.xlsx,缺少字段: ['ST Debt & Curr. Portion LT Debt']
+type_3,04271B307_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,06652B103_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,09065H402_balance_sheet.xlsx,缺少字段: ['ST Debt & Curr. Portion LT Debt']
+type_3,125528109_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,127608107_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,13607T205_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,13679U106_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,14056D105_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,17313T268_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,17313T276_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,19075F304_balance_sheet.xlsx,缺少字段: ['ST Debt & Curr. Portion LT Debt']
+type_3,197231103_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,200334100_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,21201Q105_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,21750M109_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,21988G239_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,21988G429_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,220873103_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,22284R101_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,24242T104_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,276217106_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,276650108_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,29269P109_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,30729M207_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,31634N108_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,319420105_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,32020V100_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,320851108_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,337907109_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,37948T103_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,40108N106_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,404232100_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,439104209_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,44932Q103_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,470890203_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,477046106_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,493939102_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,53218Q109_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,55277J108_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,570655100_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,58734P105_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,598251106_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,615314101_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,653351106_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,673828208_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,673836102_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,678046103_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,683960108_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,69331W104_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,709102800_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,749136107_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,749227864_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,759543200_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,81201R107_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,81941R102_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,823213103_balance_sheet.xlsx,缺少字段: ['ST Debt & Curr. Portion LT Debt']
+type_3,84920F107_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,852590207_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,86769Q102_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,871206405_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,871639308_balance_sheet.xlsx,缺少字段: ['ST Debt & Curr. Portion LT Debt']
+type_3,872606108_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,885218800_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,886410109_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,891013104_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,895919108_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,89616F105_balance_sheet.xlsx,"缺少字段: ['Total Current Liabilities', 'Long-Term Debt']"
+type_3,89904P104_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,966389108_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,969450105_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,976391300_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,98180T300_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,ACAVF-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,AZP-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,BKLYY-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,BPOPN-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,CHHB-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,CIQ.UT-TSE_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,CMK-USA_balance_sheet.xlsx,缺少字段: ['Total Current Liabilities']
+type_3,CVYPF-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,FEO-USA_balance_sheet.xlsx,"缺少字段: ['Total Current Liabilities', 'Long-Term Debt']"
+type_3,G66202105_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,IF-TSX_balance_sheet.xlsx,"缺少字段: ['Total Current Liabilities', 'Long-Term Debt']"
+type_3,IFO-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,IID-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,IRL-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,KSM-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,LNC.PRF-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Total Assets']"
+type_3,M15633106_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,M8790M112_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,MSK-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,MWG.XX1-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,MWO-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,MWR-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,NPBCO-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,NUCL-USA_balance_sheet.xlsx,缺少字段: ['Long-Term Debt']
+type_3,ONB.PRB-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,OSNDF-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt']"
+type_3,SCMFO-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"
+type_3,SGZ-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Long-Term Debt', 'Total Assets']"
+type_3,TGILF-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Long-Term Debt']"
+type_3,TMK.PRA-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Total Assets']"
+type_3,WRB.PRA-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities', 'Total Assets']"
+type_3,ZB.PRB-USA_balance_sheet.xlsx,"缺少字段: ['ST Debt & Curr. Portion LT Debt', 'Total Current Liabilities']"

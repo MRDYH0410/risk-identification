@@ -1,0 +1,11 @@
+﻿feature,formula,source,used_in_core_model_a
+firm_return_1y,"ln(P_m,t / P_m,t-12)",one year stock/calculate_outcome,True
+default_point_used,"max(ST debt and current portion LT debt, total current liabilities) + 0.5 * long-term debt",debt in current liabilities/calculate_output,False
+distance_to_default,"merton_dd_proxy if available, else ln(total assets / default point)",constructed in finance_identification,True
+merton_dd_proxy,"[ln((E+D)/D) + (r - 0.5*sigma_V^2)] / sigma_V, with E=price*shares and sigma_V=(E/(E+D))*sigma_E",price history + ratio analysis + debt + TB3MS,False
+tb3ms_decimal,TB3MS / 100 matched to firm reference month,3-Month Treasury Bill Rate/TB3MS.xlsx,True
+market_return_1y,"ln(SPX_t / SPX_t-12), matched to firm reference month",requires true S&P 500 price history file,True
+roa,FactSet Return on Assets,Ratio Analysis/output,False
+current_ratio,FactSet Current Ratio,Ratio Analysis/output,False
+cfo_current_liabilities,FactSet CFO / Current Liabilities,Ratio Analysis/output,False
+total_debt_total_assets_pct,FactSet Total Debt / Total Assets,Ratio Analysis/output,False

@@ -1,0 +1,3572 @@
+{
+  "type_1": {
+    "00507V109_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 83.0,
+      "data49_total_current_liabilities": 3555.0,
+      "short_term_debt": 3555.0,
+      "data51_long_term_debt": 3773.0,
+      "default_point": 5441.5,
+      "total_assets": 27383.0
+    },
+    "05367P100_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 14.746,
+      "data49_total_current_liabilities": 190.617,
+      "short_term_debt": 190.617,
+      "data51_long_term_debt": 193.474,
+      "default_point": 287.354,
+      "total_assets": 287.453
+    },
+    "11776U300_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 362.0,
+      "data49_total_current_liabilities": 5712.0,
+      "short_term_debt": 5712.0,
+      "data51_long_term_debt": 1051.0,
+      "default_point": 6237.5,
+      "total_assets": 42430.0
+    },
+    "13123X508_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 646.962,
+      "short_term_debt": 646.962,
+      "data51_long_term_debt": 1918.655,
+      "default_point": 1606.2894999999999,
+      "total_assets": 7069.986
+    },
+    "14574X104_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 56.583,
+      "data49_total_current_liabilities": 204.955,
+      "short_term_debt": 204.955,
+      "data51_long_term_debt": 1179.928,
+      "default_point": 794.9190000000001,
+      "total_assets": 1848.598
+    },
+    "16150R104_balance_sheet": {
+      "period": "AUG '23",
+      "data45_st_debt_curr_portion_lt_debt": 1.485,
+      "data49_total_current_liabilities": 41.664,
+      "short_term_debt": 41.664,
+      "data51_long_term_debt": 110.11,
+      "default_point": 96.719,
+      "total_assets": 600.806
+    },
+    "168615102_balance_sheet": {
+      "period": "JAN '23",
+      "data45_st_debt_curr_portion_lt_debt": 153.202,
+      "data49_total_current_liabilities": 451.162,
+      "short_term_debt": 451.162,
+      "data51_long_term_debt": 398.409,
+      "default_point": 650.3665,
+      "total_assets": 1187.841
+    },
+    "17273K109_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 6.102,
+      "data49_total_current_liabilities": 194.105,
+      "short_term_debt": 194.105,
+      "data51_long_term_debt": 535.014,
+      "default_point": 461.61199999999997,
+      "total_assets": 1012.687
+    },
+    "205477102_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 5.905,
+      "data49_total_current_liabilities": 51.933,
+      "short_term_debt": 51.933,
+      "data51_long_term_debt": 12.466,
+      "default_point": 58.166,
+      "total_assets": 181.619
+    },
+    "209034107_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 26.681,
+      "data49_total_current_liabilities": 317.245,
+      "short_term_debt": 317.245,
+      "data51_long_term_debt": 2158.483,
+      "default_point": 1396.4865,
+      "total_assets": 3865.221
+    },
+    "22161J206_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 14439.0,
+      "data49_total_current_liabilities": 21751.0,
+      "short_term_debt": 21751.0,
+      "data51_long_term_debt": 667.0,
+      "default_point": 22084.5,
+      "total_assets": 33256.0
+    },
+    "226344208_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 12.8,
+      "data49_total_current_liabilities": 510.2,
+      "short_term_debt": 510.2,
+      "data51_long_term_debt": 3395.7,
+      "default_point": 2208.0499999999997,
+      "total_assets": 6567.0
+    },
+    "25470M109_balance_sheet": {
+      "period": "DEC '24",
+      "data45_st_debt_curr_portion_lt_debt": 1444.178,
+      "data49_total_current_liabilities": 5407.411,
+      "short_term_debt": 5407.411,
+      "data51_long_term_debt": 23844.726,
+      "default_point": 17329.773999999998,
+      "total_assets": 46516.817
+    },
+    "29076N206_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 2320.0,
+      "data49_total_current_liabilities": 6961.0,
+      "short_term_debt": 6961.0,
+      "data51_long_term_debt": 13608.0,
+      "default_point": 13765.0,
+      "total_assets": 73107.0
+    },
+    "36227K205_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 1044.0,
+      "data49_total_current_liabilities": 16343.0,
+      "short_term_debt": 16343.0,
+      "data51_long_term_debt": 994.0,
+      "default_point": 16840.0,
+      "total_assets": 22805.0
+    },
+    "419879101_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 137.242,
+      "data49_total_current_liabilities": 1145.401,
+      "short_term_debt": 1145.401,
+      "data51_long_term_debt": 1900.387,
+      "default_point": 2095.5945,
+      "total_assets": 4168.018
+    },
+    "420877201_balance_sheet": {
+      "period": "SEP '23",
+      "data45_st_debt_curr_portion_lt_debt": 0.302,
+      "data49_total_current_liabilities": 76.789,
+      "short_term_debt": 76.789,
+      "data51_long_term_debt": 122.021,
+      "default_point": 137.7995,
+      "total_assets": 706.281
+    },
+    "42726M106_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 27.277,
+      "data49_total_current_liabilities": 115.751,
+      "short_term_debt": 115.751,
+      "data51_long_term_debt": 190.121,
+      "default_point": 210.81150000000002,
+      "total_assets": 811.669
+    },
+    "428567101_balance_sheet": {
+      "period": "JAN '24",
+      "data45_st_debt_curr_portion_lt_debt": 117.282,
+      "data49_total_current_liabilities": 236.214,
+      "short_term_debt": 236.214,
+      "data51_long_term_debt": 247.072,
+      "default_point": 359.75,
+      "total_assets": 909.222
+    },
+    "435763107_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 5.357,
+      "data49_total_current_liabilities": 85.824,
+      "short_term_debt": 85.824,
+      "data51_long_term_debt": 1620.567,
+      "default_point": 896.1075,
+      "total_assets": 2747.502
+    },
+    "45253H101_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 12.755,
+      "data49_total_current_liabilities": 121.858,
+      "short_term_debt": 121.858,
+      "data51_long_term_debt": 34.597,
+      "default_point": 139.1565,
+      "total_assets": 348.936
+    },
+    "45779C107_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 380.98,
+      "data49_total_current_liabilities": 2280.312,
+      "short_term_debt": 2280.312,
+      "data51_long_term_debt": 2879.294,
+      "default_point": 3719.959,
+      "total_assets": 11707.676
+    },
+    "46564T107_balance_sheet": {
+      "period": "MAR '24",
+      "data45_st_debt_curr_portion_lt_debt": 2.233,
+      "data49_total_current_liabilities": 43.33,
+      "short_term_debt": 43.33,
+      "data51_long_term_debt": 6.21,
+      "default_point": 46.434999999999995,
+      "total_assets": 126.112
+    },
+    "483548103_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 205.433,
+      "data49_total_current_liabilities": 342.8,
+      "short_term_debt": 342.8,
+      "data51_long_term_debt": 363.478,
+      "default_point": 524.539,
+      "total_assets": 1498.655
+    },
+    "53272L202_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 735.0,
+      "data49_total_current_liabilities": 10103.0,
+      "short_term_debt": 10103.0,
+      "data51_long_term_debt": 752.0,
+      "default_point": 10479.0,
+      "total_assets": 50459.0
+    },
+    "552676108_balance_sheet": {
+      "period": "DEC '25",
+      "data45_st_debt_curr_portion_lt_debt": 134.62,
+      "data49_total_current_liabilities": 790.959,
+      "short_term_debt": 790.959,
+      "data51_long_term_debt": 1486.814,
+      "default_point": 1534.366,
+      "total_assets": 6672.048
+    },
+    "559080106_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 31.0,
+      "data49_total_current_liabilities": 725.5,
+      "short_term_debt": 725.5,
+      "data51_long_term_debt": 5131.9,
+      "default_point": 3291.45,
+      "total_assets": 7707.7
+    },
+    "565849106_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 2166.0,
+      "data49_total_current_liabilities": 3922.0,
+      "short_term_debt": 3922.0,
+      "data51_long_term_debt": 3510.0,
+      "default_point": 5677.0,
+      "total_assets": 20798.0
+    },
+    "575385109_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 69.799,
+      "data49_total_current_liabilities": 394.584,
+      "short_term_debt": 394.584,
+      "data51_long_term_debt": 1265.695,
+      "default_point": 1027.4315,
+      "total_assets": 2685.379
+    },
+    "60468T105_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 7.844,
+      "data49_total_current_liabilities": 159.448,
+      "short_term_debt": 159.448,
+      "data51_long_term_debt": 43.661,
+      "default_point": 181.2785,
+      "total_assets": 1202.647
+    },
+    "636518102_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 38.834,
+      "data49_total_current_liabilities": 522.875,
+      "short_term_debt": 522.875,
+      "data51_long_term_debt": 547.225,
+      "default_point": 796.4875,
+      "total_assets": 2358.538
+    },
+    "65343C102_balance_sheet": {
+      "period": "MAR '23",
+      "data45_st_debt_curr_portion_lt_debt": 3.826,
+      "data49_total_current_liabilities": 198.111,
+      "short_term_debt": 198.111,
+      "data51_long_term_debt": 270.938,
+      "default_point": 333.58,
+      "total_assets": 896.101
+    },
+    "67058H102_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 11.139,
+      "data49_total_current_liabilities": 220.986,
+      "short_term_debt": 220.986,
+      "data51_long_term_debt": 3548.283,
+      "default_point": 1995.1275,
+      "total_assets": 4897.281
+    },
+    "670704105_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 458.075,
+      "data49_total_current_liabilities": 716.048,
+      "short_term_debt": 716.048,
+      "data51_long_term_debt": 548.008,
+      "default_point": 990.052,
+      "total_assets": 2224.505
+    },
+    "692830508_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 8590.0,
+      "data49_total_current_liabilities": 14443.0,
+      "short_term_debt": 14443.0,
+      "data51_long_term_debt": 4535.0,
+      "default_point": 16710.5,
+      "total_assets": 61004.0
+    },
+    "69325Q105_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 578.0,
+      "data49_total_current_liabilities": 17253.0,
+      "short_term_debt": 17253.0,
+      "data51_long_term_debt": 3400.0,
+      "default_point": 18953.0,
+      "total_assets": 89875.0
+    },
+    "69327R101_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 5.987,
+      "data49_total_current_liabilities": 1420.192,
+      "short_term_debt": 1420.192,
+      "data51_long_term_debt": 1355.825,
+      "default_point": 2098.1045,
+      "total_assets": 8215.766
+    },
+    "69336V101_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 20.368,
+      "data49_total_current_liabilities": 134.188,
+      "short_term_debt": 134.188,
+      "data51_long_term_debt": 726.132,
+      "default_point": 497.25399999999996,
+      "total_assets": 1645.317
+    },
+    "71375U101_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 7.0,
+      "data49_total_current_liabilities": 78.472,
+      "short_term_debt": 78.472,
+      "data51_long_term_debt": 413.32,
+      "default_point": 285.132,
+      "total_assets": 1064.604
+    },
+    "717098206_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 8.356,
+      "data49_total_current_liabilities": 87.753,
+      "short_term_debt": 87.753,
+      "data51_long_term_debt": 25.5,
+      "default_point": 100.503,
+      "total_assets": 204.662
+    },
+    "723787107_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 224.0,
+      "data49_total_current_liabilities": 2974.0,
+      "short_term_debt": 2974.0,
+      "data51_long_term_debt": 5536.0,
+      "default_point": 5742.0,
+      "total_assets": 37188.0
+    },
+    "731728200_balance_sheet": {
+      "period": "JAN '23",
+      "data45_st_debt_curr_portion_lt_debt": 59.393,
+      "data49_total_current_liabilities": 786.867,
+      "short_term_debt": 786.867,
+      "data51_long_term_debt": 96.973,
+      "default_point": 835.3534999999999,
+      "total_assets": 5969.324
+    },
+    "77634L105_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 92.1,
+      "data49_total_current_liabilities": 346.2,
+      "short_term_debt": 346.2,
+      "data51_long_term_debt": 1648.3,
+      "default_point": 1170.35,
+      "total_assets": 4960.2
+    },
+    "78469C103_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 72.7,
+      "data49_total_current_liabilities": 337.4,
+      "short_term_debt": 337.4,
+      "data51_long_term_debt": 493.6,
+      "default_point": 584.2,
+      "total_assets": 1151.9
+    },
+    "81181C104_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 14.517,
+      "data49_total_current_liabilities": 818.404,
+      "short_term_debt": 818.404,
+      "data51_long_term_debt": 43.474,
+      "default_point": 840.141,
+      "total_assets": 3674.532
+    },
+    "83001P109_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 308.749,
+      "data49_total_current_liabilities": 423.447,
+      "short_term_debt": 423.447,
+      "data51_long_term_debt": 829.526,
+      "default_point": 838.21,
+      "total_assets": 2907.652
+    },
+    "845467109_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 44.0,
+      "data49_total_current_liabilities": 1729.0,
+      "short_term_debt": 1729.0,
+      "data51_long_term_debt": 4054.0,
+      "default_point": 3756.0,
+      "total_assets": 11991.0
+    },
+    "84763A108_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 0.761,
+      "data49_total_current_liabilities": 42.685,
+      "short_term_debt": 42.685,
+      "data51_long_term_debt": 29.722,
+      "default_point": 57.54600000000001,
+      "total_assets": 103.338
+    },
+    "855668109_balance_sheet": {
+      "period": "JUN '23",
+      "data45_st_debt_curr_portion_lt_debt": 6.65,
+      "data49_total_current_liabilities": 39.563,
+      "short_term_debt": 39.563,
+      "data51_long_term_debt": 8.696,
+      "default_point": 43.911,
+      "total_assets": 192.802
+    },
+    "858912108_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 126.0,
+      "data49_total_current_liabilities": 718.0,
+      "short_term_debt": 718.0,
+      "data51_long_term_debt": 1656.7,
+      "default_point": 1546.35,
+      "total_assets": 5352.6
+    },
+    "887133205_balance_sheet": {
+      "period": "SEP '23",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 214.055,
+      "short_term_debt": 214.055,
+      "data51_long_term_debt": 0.0,
+      "default_point": 214.055,
+      "total_assets": 14795.875
+    },
+    "92240M108_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 3.714,
+      "data49_total_current_liabilities": 144.923,
+      "short_term_debt": 144.923,
+      "data51_long_term_debt": 1379.988,
+      "default_point": 834.917,
+      "total_assets": 963.524
+    },
+    "928563402_balance_sheet": {
+      "period": "JAN '23",
+      "data45_st_debt_curr_portion_lt_debt": 1153.0,
+      "data49_total_current_liabilities": 12391.0,
+      "short_term_debt": 12391.0,
+      "data51_long_term_debt": 10324.0,
+      "default_point": 17553.0,
+      "total_assets": 31237.0
+    },
+    "96145D105_balance_sheet": {
+      "period": "SEP '23",
+      "data45_st_debt_curr_portion_lt_debt": 735.4,
+      "data49_total_current_liabilities": 4919.4,
+      "short_term_debt": 4919.4,
+      "data51_long_term_debt": 8550.6,
+      "default_point": 9194.7,
+      "total_assets": 27443.7
+    },
+    "976524108_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 251.0,
+      "data49_total_current_liabilities": 3547.0,
+      "short_term_debt": 3547.0,
+      "data51_long_term_debt": 364.0,
+      "default_point": 3729.0,
+      "total_assets": 45195.0
+    },
+    "98978C105_balance_sheet": {
+      "period": "AUG '23",
+      "data45_st_debt_curr_portion_lt_debt": 1.339064,
+      "data49_total_current_liabilities": 12.594471,
+      "short_term_debt": 12.594471,
+      "data51_long_term_debt": 34.855256,
+      "default_point": 30.022098999999997,
+      "total_assets": 103.804573
+    },
+    "CAWLF-USA_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 0.6384,
+      "data49_total_current_liabilities": 10.958338,
+      "short_term_debt": 10.958338,
+      "data51_long_term_debt": 31.100041,
+      "default_point": 26.5083585,
+      "total_assets": 220.711465
+    },
+    "CELTF-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 1.7,
+      "data49_total_current_liabilities": 96.334,
+      "short_term_debt": 96.334,
+      "data51_long_term_debt": 3.4,
+      "default_point": 98.034,
+      "total_assets": 1523.243
+    },
+    "CRPOF-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 300.494464,
+      "data49_total_current_liabilities": 1318.358865,
+      "short_term_debt": 1318.358865,
+      "data51_long_term_debt": 1404.781587,
+      "default_point": 2020.7496585,
+      "total_assets": 23847.894737
+    },
+    "CURUF-USA_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 14.616776,
+      "data49_total_current_liabilities": 1670.805565,
+      "short_term_debt": 1670.805565,
+      "data51_long_term_debt": 0.0,
+      "default_point": 1670.805565,
+      "total_assets": 15040.484151
+    },
+    "CWEGF-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 0.485363,
+      "data49_total_current_liabilities": 47.103746,
+      "short_term_debt": 47.103746,
+      "data51_long_term_debt": 57.269832,
+      "default_point": 75.738662,
+      "total_assets": 1314.064159
+    },
+    "DNRCQ-USA_balance_sheet": {
+      "period": "DEC '19",
+      "data45_st_debt_curr_portion_lt_debt": 23.141,
+      "data49_total_current_liabilities": 364.242,
+      "short_term_debt": 364.242,
+      "data51_long_term_debt": 2195.642,
+      "default_point": 1462.0629999999999,
+      "total_assets": 4853.706
+    },
+    "DOFSQ-USA_balance_sheet": {
+      "period": "DEC '20",
+      "data45_st_debt_curr_portion_lt_debt": 5.072,
+      "data49_total_current_liabilities": 201.439,
+      "short_term_debt": 201.439,
+      "data51_long_term_debt": 141.194,
+      "default_point": 272.036,
+      "total_assets": 5177.653
+    },
+    "ECMXF-USA_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 311.366471,
+      "short_term_debt": 311.366471,
+      "data51_long_term_debt": 0.0,
+      "default_point": 311.366471,
+      "total_assets": 4540.242813
+    },
+    "EEYUF-USA_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 3.127053,
+      "data49_total_current_liabilities": 15.716447,
+      "short_term_debt": 15.716447,
+      "data51_long_term_debt": 4.791321,
+      "default_point": 18.1121075,
+      "total_assets": 111.093398
+    },
+    "FLYLF-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 1290.008342,
+      "data49_total_current_liabilities": 5213.330047,
+      "short_term_debt": 5213.330047,
+      "data51_long_term_debt": 3941.842864,
+      "default_point": 7184.2514790000005,
+      "total_assets": 10014.121796
+    },
+    "G45667105_balance_sheet": {
+      "period": "JUN '23",
+      "data45_st_debt_curr_portion_lt_debt": 17.118,
+      "data49_total_current_liabilities": 470.145,
+      "short_term_debt": 470.145,
+      "data51_long_term_debt": 17.878,
+      "default_point": 479.084,
+      "total_assets": 1684.848
+    },
+    "GWSAF-USA_balance_sheet": {
+      "period": "OCT '23",
+      "data45_st_debt_curr_portion_lt_debt": 1192.744102,
+      "data49_total_current_liabilities": 7823.471997,
+      "short_term_debt": 7823.471997,
+      "data51_long_term_debt": 3425.71655,
+      "default_point": 9536.330272,
+      "total_assets": 78998.792725
+    },
+    "GXSFF-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 232.497346,
+      "short_term_debt": 232.497346,
+      "data51_long_term_debt": 0.0,
+      "default_point": 232.497346,
+      "total_assets": 7039.467617
+    },
+    "HTLZF-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 5.895099,
+      "data49_total_current_liabilities": 17.030582,
+      "short_term_debt": 17.030582,
+      "data51_long_term_debt": 22.058764,
+      "default_point": 28.059964,
+      "total_assets": 110.729959
+    },
+    "IBXNF-USA_balance_sheet": {
+      "period": "JUL '23",
+      "data45_st_debt_curr_portion_lt_debt": 161.705603,
+      "data49_total_current_liabilities": 1366.070275,
+      "short_term_debt": 1366.070275,
+      "data51_long_term_debt": 1083.516049,
+      "default_point": 1907.8282995,
+      "total_assets": 12787.354986
+    },
+    "IDGBF-USA_balance_sheet": {
+      "period": "MAR '23",
+      "data45_st_debt_curr_portion_lt_debt": 51.103558,
+      "data49_total_current_liabilities": 242.299479,
+      "short_term_debt": 242.299479,
+      "data51_long_term_debt": 316.462113,
+      "default_point": 400.5305355,
+      "total_assets": 545.373333
+    },
+    "LTKAF-USA_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 29.587,
+      "data49_total_current_liabilities": 175.382,
+      "short_term_debt": 175.382,
+      "data51_long_term_debt": 381.61,
+      "default_point": 366.187,
+      "total_assets": 983.672
+    },
+    "MACE-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 1571.0,
+      "data49_total_current_liabilities": 2673.0,
+      "short_term_debt": 2673.0,
+      "data51_long_term_debt": 1393.0,
+      "default_point": 3369.5,
+      "total_assets": 7495.0
+    },
+    "MECVF-USA_balance_sheet": {
+      "period": "MAR '23",
+      "data45_st_debt_curr_portion_lt_debt": 1.497026,
+      "data49_total_current_liabilities": 45.102893,
+      "short_term_debt": 45.102893,
+      "data51_long_term_debt": 6.939816,
+      "default_point": 48.572801,
+      "total_assets": 245.31422
+    },
+    "MPAD-USA_balance_sheet": {
+      "period": "NOV '23",
+      "data45_st_debt_curr_portion_lt_debt": 432.0,
+      "data49_total_current_liabilities": 4723.0,
+      "short_term_debt": 4723.0,
+      "data51_long_term_debt": 15316.0,
+      "default_point": 12381.0,
+      "total_assets": 55307.0
+    },
+    "NCMGF-USA_balance_sheet": {
+      "period": "JUN '23",
+      "data45_st_debt_curr_portion_lt_debt": 45.0,
+      "data49_total_current_liabilities": 984.0,
+      "short_term_debt": 984.0,
+      "data51_long_term_debt": 2000.0,
+      "default_point": 1984.0,
+      "total_assets": 17521.0
+    },
+    "OPSSF-USA_balance_sheet": {
+      "period": "AUG '23",
+      "data45_st_debt_curr_portion_lt_debt": 729.372113,
+      "data49_total_current_liabilities": 6488.257511,
+      "short_term_debt": 6488.257511,
+      "data51_long_term_debt": 6076.393806,
+      "default_point": 9526.454414,
+      "total_assets": 37570.973059
+    },
+    "OROCF-USA_balance_sheet": {
+      "period": "JUN '23",
+      "data45_st_debt_curr_portion_lt_debt": 55.848,
+      "data49_total_current_liabilities": 445.846,
+      "short_term_debt": 445.846,
+      "data51_long_term_debt": 271.673,
+      "default_point": 581.6825,
+      "total_assets": 5217.193
+    },
+    "OSGIQ-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 108.577,
+      "data49_total_current_liabilities": 169.488,
+      "short_term_debt": 169.488,
+      "data51_long_term_debt": 465.317,
+      "default_point": 402.1465,
+      "total_assets": 1157.078
+    },
+    "PGSVY-USA_balance_sheet": {
+      "period": "DEC '20",
+      "data45_st_debt_curr_portion_lt_debt": 1190.5,
+      "data49_total_current_liabilities": 1519.5,
+      "short_term_debt": 1519.5,
+      "data51_long_term_debt": 118.5,
+      "default_point": 1578.75,
+      "total_assets": 2093.8
+    },
+    "PLM-USA_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 94.518,
+      "data49_total_current_liabilities": 99.499,
+      "short_term_debt": 99.499,
+      "data51_long_term_debt": 0.205,
+      "default_point": 99.6015,
+      "total_assets": 492.853
+    },
+    "PPRRF-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 332.781,
+      "data49_total_current_liabilities": 12560.001,
+      "short_term_debt": 12560.001,
+      "data51_long_term_debt": 6511.383,
+      "default_point": 15815.692500000001,
+      "total_assets": 15457.291
+    },
+    "PRRWF-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 5.982989,
+      "data49_total_current_liabilities": 45.497124,
+      "short_term_debt": 45.497124,
+      "data51_long_term_debt": 231.762825,
+      "default_point": 161.3785365,
+      "total_assets": 1271.79364
+    },
+    "RGDFF-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 152.943273,
+      "data49_total_current_liabilities": 4703.863188,
+      "short_term_debt": 4703.863188,
+      "data51_long_term_debt": 321.069316,
+      "default_point": 4864.397846,
+      "total_assets": 58229.296982
+    },
+    "SFYWQ-USA_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 324.9,
+      "data49_total_current_liabilities": 333.053,
+      "short_term_debt": 333.053,
+      "data51_long_term_debt": 0.0,
+      "default_point": 333.053,
+      "total_assets": 524.998
+    },
+    "SGNLF-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 244.99545,
+      "data49_total_current_liabilities": 1509.54118,
+      "short_term_debt": 1509.54118,
+      "data51_long_term_debt": 17208.114667,
+      "default_point": 10113.598513500001,
+      "total_assets": 72297.145457
+    },
+    "TROIF-USA_balance_sheet": {
+      "period": "JUN '24",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 247.748018,
+      "short_term_debt": 247.748018,
+      "data51_long_term_debt": 0.0,
+      "default_point": 247.748018,
+      "total_assets": 52.47634
+    },
+    "UNIEF-USA_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 26.535,
+      "data49_total_current_liabilities": 426.379,
+      "short_term_debt": 426.379,
+      "data51_long_term_debt": 309.542,
+      "default_point": 581.15,
+      "total_assets": 1332.687
+    },
+    "VRXWF-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 2839.08236,
+      "data49_total_current_liabilities": 14346.024572,
+      "short_term_debt": 14346.024572,
+      "data51_long_term_debt": 18.881389,
+      "default_point": 14355.4652665,
+      "total_assets": 7169.639769
+    },
+    "Y2187A119_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 159.843,
+      "data49_total_current_liabilities": 212.847,
+      "short_term_debt": 212.847,
+      "data51_long_term_debt": 332.689,
+      "default_point": 379.1915,
+      "total_assets": 1147.954
+    },
+    "Y62197119_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 42.634,
+      "data49_total_current_liabilities": 118.103,
+      "short_term_debt": 118.103,
+      "data51_long_term_debt": 676.075,
+      "default_point": 456.14050000000003,
+      "total_assets": 937.24
+    }
+  },
+  "type_2": {
+    "00108M102_balance_sheet": {
+      "period": "DEC '17",
+      "data45_st_debt_curr_portion_lt_debt": 841.0,
+      "data49_total_current_liabilities": 2318.0,
+      "short_term_debt": 2318.0,
+      "data51_long_term_debt": 1517.0,
+      "default_point": 3076.5,
+      "total_assets": 5622.0
+    },
+    "00484M700_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 187.731,
+      "data49_total_current_liabilities": 227.773,
+      "short_term_debt": 227.773,
+      "data51_long_term_debt": 3.166,
+      "default_point": 229.356,
+      "total_assets": 117.745
+    },
+    "02076X102_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 1317.375,
+      "data49_total_current_liabilities": 1809.981,
+      "short_term_debt": 1809.981,
+      "data51_long_term_debt": 30.551,
+      "default_point": 1825.2565,
+      "total_assets": 9783.517
+    },
+    "02860R204_balance_sheet": {
+      "period": "DEC '13",
+      "data45_st_debt_curr_portion_lt_debt": 5541.419,
+      "data49_total_current_liabilities": 14014.426,
+      "short_term_debt": 14014.426,
+      "data51_long_term_debt": 0.0,
+      "default_point": 14014.426,
+      "total_assets": 19320.059
+    },
+    "05070N202_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 1961.654,
+      "data49_total_current_liabilities": 2187.946,
+      "short_term_debt": 2187.946,
+      "data51_long_term_debt": 201.802,
+      "default_point": 2288.8469999999998,
+      "total_assets": 2059.991
+    },
+    "05462D101_balance_sheet": {
+      "period": "DEC '14",
+      "data45_st_debt_curr_portion_lt_debt": 5011.738,
+      "data49_total_current_liabilities": 10643.661,
+      "short_term_debt": 10643.661,
+      "data51_long_term_debt": 22885.646,
+      "default_point": 22086.484,
+      "total_assets": 17776.535
+    },
+    "09858M204_balance_sheet": {
+      "period": "SEP '14",
+      "data45_st_debt_curr_portion_lt_debt": 89.562,
+      "data49_total_current_liabilities": 8551.24,
+      "short_term_debt": 8551.24,
+      "data51_long_term_debt": 19053.518,
+      "default_point": 18077.999,
+      "total_assets": 5101.567
+    },
+    "128126208_balance_sheet": {
+      "period": "FEB '23",
+      "data45_st_debt_curr_portion_lt_debt": 5.589,
+      "data49_total_current_liabilities": 106.5,
+      "short_term_debt": 106.5,
+      "data51_long_term_debt": 239.73,
+      "default_point": 226.365,
+      "total_assets": 380.12
+    },
+    "137225108_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 7457.998,
+      "short_term_debt": 7457.998,
+      "data51_long_term_debt": 11697.231,
+      "default_point": 13306.6135,
+      "total_assets": 59552.077
+    },
+    "137801106_balance_sheet": {
+      "period": "JUN '11",
+      "data45_st_debt_curr_portion_lt_debt": 95348.0,
+      "data49_total_current_liabilities": 110763.0,
+      "short_term_debt": 110763.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 110763.0,
+      "total_assets": 65437.0
+    },
+    "153435102_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 1402.805,
+      "data49_total_current_liabilities": 1829.948,
+      "short_term_debt": 1829.948,
+      "data51_long_term_debt": 0.499,
+      "default_point": 1830.1975,
+      "total_assets": 1767.552
+    },
+    "18911Q102_balance_sheet": {
+      "period": "DEC '18",
+      "data45_st_debt_curr_portion_lt_debt": 2.012,
+      "data49_total_current_liabilities": 118.296,
+      "short_term_debt": 118.296,
+      "data51_long_term_debt": 398.649,
+      "default_point": 317.6205,
+      "total_assets": 928.656
+    },
+    "193068202_balance_sheet": {
+      "period": "JAN '13",
+      "data45_st_debt_curr_portion_lt_debt": 0.577,
+      "data49_total_current_liabilities": 146.383,
+      "short_term_debt": 146.383,
+      "data51_long_term_debt": 63.784,
+      "default_point": 178.275,
+      "total_assets": 345.908
+    },
+    "21036U206_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 5.0,
+      "data49_total_current_liabilities": 90.603,
+      "short_term_debt": 90.603,
+      "data51_long_term_debt": 167.919,
+      "default_point": 174.5625,
+      "total_assets": 406.264
+    },
+    "218868107_balance_sheet": {
+      "period": "JUN '13",
+      "data45_st_debt_curr_portion_lt_debt": 4.904,
+      "data49_total_current_liabilities": 251.244,
+      "short_term_debt": 251.244,
+      "data51_long_term_debt": 134.181,
+      "default_point": 318.3345,
+      "total_assets": 1028.744
+    },
+    "229675103_balance_sheet": {
+      "period": "JUN '14",
+      "data45_st_debt_curr_portion_lt_debt": 67.971274,
+      "data49_total_current_liabilities": 83.396284,
+      "short_term_debt": 83.396284,
+      "data51_long_term_debt": 0.0,
+      "default_point": 83.396284,
+      "total_assets": 124.971142
+    },
+    "252366109_balance_sheet": {
+      "period": "JUN '17",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 11432.0,
+      "short_term_debt": 11432.0,
+      "data51_long_term_debt": 3473.0,
+      "default_point": 13168.5,
+      "total_assets": 8871.0
+    },
+    "265338707_balance_sheet": {
+      "period": "DEC '13",
+      "data45_st_debt_curr_portion_lt_debt": 0.994895,
+      "data49_total_current_liabilities": 21.029157,
+      "short_term_debt": 21.029157,
+      "data51_long_term_debt": 84.18094,
+      "default_point": 63.11962700000001,
+      "total_assets": 249.506361
+    },
+    "26841Y103_balance_sheet": {
+      "period": "MAR '16",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 229.816,
+      "short_term_debt": 229.816,
+      "data51_long_term_debt": 0.0,
+      "default_point": 229.816,
+      "total_assets": 759.442
+    },
+    "278715206_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 650.489,
+      "data49_total_current_liabilities": 831.537,
+      "short_term_debt": 831.537,
+      "data51_long_term_debt": 6.772,
+      "default_point": 834.923,
+      "total_assets": 1537.555
+    },
+    "27922Y202_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 116.0,
+      "data49_total_current_liabilities": 34350.0,
+      "short_term_debt": 34350.0,
+      "data51_long_term_debt": 5227.0,
+      "default_point": 36963.5,
+      "total_assets": 53786.0
+    },
+    "28141C104_balance_sheet": {
+      "period": "DEC '11",
+      "data45_st_debt_curr_portion_lt_debt": 9.131,
+      "data49_total_current_liabilities": 59.83,
+      "short_term_debt": 59.83,
+      "data51_long_term_debt": 137.175,
+      "default_point": 128.41750000000002,
+      "total_assets": 228.353
+    },
+    "285324109_balance_sheet": {
+      "period": "MAY '08",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 13391.0,
+      "short_term_debt": 13391.0,
+      "data51_long_term_debt": 23610.0,
+      "default_point": 25196.0,
+      "total_assets": 43361.0
+    },
+    "292659109_balance_sheet": {
+      "period": "JUN '11",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 70.497,
+      "short_term_debt": 70.497,
+      "data51_long_term_debt": 251.244,
+      "default_point": 196.119,
+      "total_assets": 388.478
+    },
+    "294251103_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 7416.0,
+      "data49_total_current_liabilities": 17217.0,
+      "short_term_debt": 17217.0,
+      "data51_long_term_debt": 4561.0,
+      "default_point": 19497.5,
+      "total_assets": 28879.0
+    },
+    "302051206_balance_sheet": {
+      "period": "MAR '14",
+      "data45_st_debt_curr_portion_lt_debt": 292.444,
+      "data49_total_current_liabilities": 829.611,
+      "short_term_debt": 829.611,
+      "data51_long_term_debt": 15.533,
+      "default_point": 837.3774999999999,
+      "total_assets": 2032.788
+    },
+    "303698104_balance_sheet": {
+      "period": "SEP '07",
+      "data45_st_debt_curr_portion_lt_debt": 49.235,
+      "data49_total_current_liabilities": 140.459,
+      "short_term_debt": 140.459,
+      "data51_long_term_debt": 25.767,
+      "default_point": 153.3425,
+      "total_assets": 357.397
+    },
+    "339099103_balance_sheet": {
+      "period": "APR '08",
+      "data45_st_debt_curr_portion_lt_debt": 109.568,
+      "data49_total_current_liabilities": 274.887,
+      "short_term_debt": 274.887,
+      "data51_long_term_debt": 176.287,
+      "default_point": 363.0305,
+      "total_assets": 625.571
+    },
+    "340689306_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 84912.163,
+      "data49_total_current_liabilities": 105016.138,
+      "short_term_debt": 105016.138,
+      "data51_long_term_debt": 20472.982,
+      "default_point": 115252.629,
+      "total_assets": 75091.312
+    },
+    "350405205_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 9.389057,
+      "data49_total_current_liabilities": 34.431708,
+      "short_term_debt": 34.431708,
+      "data51_long_term_debt": 71.304373,
+      "default_point": 70.0838945,
+      "total_assets": 122.716254
+    },
+    "359360104_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 3.04,
+      "data49_total_current_liabilities": 47.358,
+      "short_term_debt": 47.358,
+      "data51_long_term_debt": 43.106,
+      "default_point": 68.911,
+      "total_assets": 133.036
+    },
+    "364664201_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 4104.54,
+      "data49_total_current_liabilities": 11727.211,
+      "short_term_debt": 11727.211,
+      "data51_long_term_debt": 0.0,
+      "default_point": 11727.211,
+      "total_assets": 13806.876
+    },
+    "37250A106_balance_sheet": {
+      "period": "MAR '09",
+      "data45_st_debt_curr_portion_lt_debt": 15957.224,
+      "data49_total_current_liabilities": 33734.286,
+      "short_term_debt": 33734.286,
+      "data51_long_term_debt": 9205.377,
+      "default_point": 38336.9745,
+      "total_assets": 50395.146
+    },
+    "372910307_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 353.7,
+      "data49_total_current_liabilities": 515.937,
+      "short_term_debt": 515.937,
+      "data51_long_term_debt": 158.14,
+      "default_point": 595.0070000000001,
+      "total_assets": 392.896
+    },
+    "37991A100_balance_sheet": {
+      "period": "DEC '08",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 2647.0,
+      "short_term_debt": 2647.0,
+      "data51_long_term_debt": 284.0,
+      "default_point": 2789.0,
+      "total_assets": 12311.0
+    },
+    "390064103_balance_sheet": {
+      "period": "FEB '11",
+      "data45_st_debt_curr_portion_lt_debt": 23.722,
+      "data49_total_current_liabilities": 343.618,
+      "short_term_debt": 343.618,
+      "data51_long_term_debt": 350.0,
+      "default_point": 518.6179999999999,
+      "total_assets": 2644.849
+    },
+    "40173B102_balance_sheet": {
+      "period": "JUN '11",
+      "data45_st_debt_curr_portion_lt_debt": 2155.746,
+      "data49_total_current_liabilities": 3937.452,
+      "short_term_debt": 3937.452,
+      "data51_long_term_debt": 157.589,
+      "default_point": 4016.2465,
+      "total_assets": 8733.851
+    },
+    "402738108_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 3864.0,
+      "data49_total_current_liabilities": 22652.0,
+      "short_term_debt": 22652.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 22652.0,
+      "total_assets": 14778.0
+    },
+    "404906109_balance_sheet": {
+      "period": "OCT '08",
+      "data45_st_debt_curr_portion_lt_debt": 39.149,
+      "data49_total_current_liabilities": 1624.47,
+      "short_term_debt": 1624.47,
+      "data51_long_term_debt": 2590.196,
+      "default_point": 2919.568,
+      "total_assets": 13033.252
+    },
+    "433507100_balance_sheet": {
+      "period": "FEB '14",
+      "data45_st_debt_curr_portion_lt_debt": 2210.045,
+      "data49_total_current_liabilities": 10057.884,
+      "short_term_debt": 10057.884,
+      "data51_long_term_debt": 0.0,
+      "default_point": 10057.884,
+      "total_assets": 67711.152
+    },
+    "45776K102_balance_sheet": {
+      "period": "JUN '10",
+      "data45_st_debt_curr_portion_lt_debt": 1.433,
+      "data49_total_current_liabilities": 26.268,
+      "short_term_debt": 26.268,
+      "data51_long_term_debt": 288.403,
+      "default_point": 170.4695,
+      "total_assets": 140.681
+    },
+    "45885A409_balance_sheet": {
+      "period": "DEC '19",
+      "data45_st_debt_curr_portion_lt_debt": 447.531,
+      "data49_total_current_liabilities": 485.579,
+      "short_term_debt": 485.579,
+      "data51_long_term_debt": 242.343,
+      "default_point": 606.7505,
+      "total_assets": 599.354
+    },
+    "460321201_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 156.807,
+      "data49_total_current_liabilities": 217.303,
+      "short_term_debt": 217.303,
+      "data51_long_term_debt": 0.0,
+      "default_point": 217.303,
+      "total_assets": 346.302
+    },
+    "461203101_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 6.68,
+      "data49_total_current_liabilities": 220.135,
+      "short_term_debt": 220.135,
+      "data51_long_term_debt": 419.34,
+      "default_point": 429.80499999999995,
+      "total_assets": 770.969
+    },
+    "462044207_balance_sheet": {
+      "period": "DEC '20",
+      "data45_st_debt_curr_portion_lt_debt": 151.301,
+      "data49_total_current_liabilities": 226.089,
+      "short_term_debt": 226.089,
+      "data51_long_term_debt": 38.372,
+      "default_point": 245.275,
+      "total_assets": 193.593
+    },
+    "468202106_balance_sheet": {
+      "period": "APR '10",
+      "data45_st_debt_curr_portion_lt_debt": 30.0,
+      "data49_total_current_liabilities": 95.015,
+      "short_term_debt": 95.015,
+      "data51_long_term_debt": 244.0,
+      "default_point": 217.015,
+      "total_assets": 350.434
+    },
+    "470355207_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 126.771,
+      "short_term_debt": 126.771,
+      "data51_long_term_debt": 546.407,
+      "default_point": 399.97450000000003,
+      "total_assets": 1204.121
+    },
+    "486026107_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 25769.0,
+      "data49_total_current_liabilities": 55548.0,
+      "short_term_debt": 55548.0,
+      "data51_long_term_debt": 22913.0,
+      "default_point": 67004.5,
+      "total_assets": 81606.0
+    },
+    "516012200_balance_sheet": {
+      "period": "JUN '22",
+      "data45_st_debt_curr_portion_lt_debt": 2.064,
+      "data49_total_current_liabilities": 104.94,
+      "short_term_debt": 104.94,
+      "data51_long_term_debt": 624.942,
+      "default_point": 417.411,
+      "total_assets": 484.435
+    },
+    "524706108_balance_sheet": {
+      "period": "DEC '19",
+      "data45_st_debt_curr_portion_lt_debt": 2.254,
+      "data49_total_current_liabilities": 116.876,
+      "short_term_debt": 116.876,
+      "data51_long_term_debt": 370.961,
+      "default_point": 302.3565,
+      "total_assets": 1048.945
+    },
+    "536769201_balance_sheet": {
+      "period": "DEC '02",
+      "data45_st_debt_curr_portion_lt_debt": 1497.101,
+      "data49_total_current_liabilities": 2868.417,
+      "short_term_debt": 2868.417,
+      "data51_long_term_debt": 41.491,
+      "default_point": 2889.1625,
+      "total_assets": 4238.27
+    },
+    "540211109_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 346.691,
+      "data49_total_current_liabilities": 450.897,
+      "short_term_debt": 450.897,
+      "data51_long_term_debt": 0.576,
+      "default_point": 451.185,
+      "total_assets": 272.092
+    },
+    "55003T107_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 31.815,
+      "data49_total_current_liabilities": 187.222,
+      "short_term_debt": 187.222,
+      "data51_long_term_debt": 182.651,
+      "default_point": 278.5475,
+      "total_assets": 535.574
+    },
+    "553166109_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 64.249,
+      "data49_total_current_liabilities": 216.987,
+      "short_term_debt": 216.987,
+      "data51_long_term_debt": 0.0,
+      "default_point": 216.987,
+      "total_assets": 266.275
+    },
+    "58463F104_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 107466.0,
+      "data49_total_current_liabilities": 139189.0,
+      "short_term_debt": 139189.0,
+      "data51_long_term_debt": 70.0,
+      "default_point": 139224.0,
+      "total_assets": 96365.0
+    },
+    "59479Q100_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 1838.0,
+      "short_term_debt": 1838.0,
+      "data51_long_term_debt": 9320.0,
+      "default_point": 6498.0,
+      "total_assets": 5509.0
+    },
+    "598148104_balance_sheet": {
+      "period": "DEC '08",
+      "data45_st_debt_curr_portion_lt_debt": 224.937,
+      "data49_total_current_liabilities": 327.64,
+      "short_term_debt": 327.64,
+      "data51_long_term_debt": 0.0,
+      "default_point": 327.64,
+      "total_assets": 181.22
+    },
+    "624581203_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 883.366,
+      "data49_total_current_liabilities": 1038.374,
+      "short_term_debt": 1038.374,
+      "data51_long_term_debt": 0.0,
+      "default_point": 1038.374,
+      "total_assets": 662.172
+    },
+    "637277104_balance_sheet": {
+      "period": "DEC '06",
+      "data45_st_debt_curr_portion_lt_debt": 31.302,
+      "data49_total_current_liabilities": 94.004,
+      "short_term_debt": 94.004,
+      "data51_long_term_debt": 0.124,
+      "default_point": 94.066,
+      "total_assets": 135.524
+    },
+    "63910B102_balance_sheet": {
+      "period": "MAR '24",
+      "data45_st_debt_curr_portion_lt_debt": 20857.0,
+      "data49_total_current_liabilities": 41436.0,
+      "short_term_debt": 41436.0,
+      "data51_long_term_debt": 11624.0,
+      "default_point": 47248.0,
+      "total_assets": 86307.0
+    },
+    "67069V108_balance_sheet": {
+      "period": "JUN '11",
+      "data45_st_debt_curr_portion_lt_debt": 17178.0,
+      "data49_total_current_liabilities": 18066.0,
+      "short_term_debt": 18066.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 18066.0,
+      "total_assets": 3463.0
+    },
+    "68559A208_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 158.564,
+      "data49_total_current_liabilities": 292.873,
+      "short_term_debt": 292.873,
+      "data51_long_term_debt": 120.551,
+      "default_point": 353.1485,
+      "total_assets": 271.571
+    },
+    "68572N104_balance_sheet": {
+      "period": "DEC '18",
+      "data45_st_debt_curr_portion_lt_debt": 187.356,
+      "data49_total_current_liabilities": 216.439,
+      "short_term_debt": 216.439,
+      "data51_long_term_debt": 0.031,
+      "default_point": 216.4545,
+      "total_assets": 334.185
+    },
+    "68627W109_balance_sheet": {
+      "period": "DEC '03",
+      "data45_st_debt_curr_portion_lt_debt": 8525.0,
+      "data49_total_current_liabilities": 12664.0,
+      "short_term_debt": 12664.0,
+      "data51_long_term_debt": 103.0,
+      "default_point": 12715.5,
+      "total_assets": 17464.0
+    },
+    "696639103_balance_sheet": {
+      "period": "MAR '10",
+      "data45_st_debt_curr_portion_lt_debt": 42.249,
+      "data49_total_current_liabilities": 102.949,
+      "short_term_debt": 102.949,
+      "data51_long_term_debt": 195.388,
+      "default_point": 200.643,
+      "total_assets": 357.753
+    },
+    "69945P107_balance_sheet": {
+      "period": "JAN '08",
+      "data45_st_debt_curr_portion_lt_debt": 3186.718,
+      "data49_total_current_liabilities": 21188.102,
+      "short_term_debt": 21188.102,
+      "data51_long_term_debt": 14.959,
+      "default_point": 21195.5815,
+      "total_assets": 97002.75
+    },
+    "69946T207_balance_sheet": {
+      "period": "DEC '20",
+      "data45_st_debt_curr_portion_lt_debt": 8450.0,
+      "data49_total_current_liabilities": 67567.0,
+      "short_term_debt": 67567.0,
+      "data51_long_term_debt": 1425.0,
+      "default_point": 68279.5,
+      "total_assets": 63111.0
+    },
+    "70212G101_balance_sheet": {
+      "period": "SEP '08",
+      "data45_st_debt_curr_portion_lt_debt": 92.928,
+      "data49_total_current_liabilities": 1297.753,
+      "short_term_debt": 1297.753,
+      "data51_long_term_debt": 15.381,
+      "default_point": 1305.4434999999999,
+      "total_assets": 5364.157
+    },
+    "707832309_balance_sheet": {
+      "period": "JAN '09",
+      "data45_st_debt_curr_portion_lt_debt": 18.815,
+      "data49_total_current_liabilities": 74.155,
+      "short_term_debt": 74.155,
+      "data51_long_term_debt": 26.781,
+      "default_point": 87.5455,
+      "total_assets": 193.714
+    },
+    "71376C100_balance_sheet": {
+      "period": "JAN '17",
+      "data45_st_debt_curr_portion_lt_debt": 1.237,
+      "data49_total_current_liabilities": 59.555,
+      "short_term_debt": 59.555,
+      "data51_long_term_debt": 125.366,
+      "default_point": 122.238,
+      "total_assets": 310.3
+    },
+    "71426V306_balance_sheet": {
+      "period": "DEC '17",
+      "data45_st_debt_curr_portion_lt_debt": 3.664,
+      "data49_total_current_liabilities": 93.801,
+      "short_term_debt": 93.801,
+      "data51_long_term_debt": 279.976,
+      "default_point": 233.789,
+      "total_assets": 205.492
+    },
+    "716748306_balance_sheet": {
+      "period": "DEC '18",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 23.565,
+      "short_term_debt": 23.565,
+      "data51_long_term_debt": 49.738,
+      "default_point": 48.434,
+      "total_assets": 137.287
+    },
+    "723443107_balance_sheet": {
+      "period": "DEC '11",
+      "data45_st_debt_curr_portion_lt_debt": 64.597,
+      "data49_total_current_liabilities": 262.863,
+      "short_term_debt": 262.863,
+      "data51_long_term_debt": 717.959,
+      "default_point": 621.8425,
+      "total_assets": 1475.416
+    },
+    "730529104_balance_sheet": {
+      "period": "DEC '08",
+      "data45_st_debt_curr_portion_lt_debt": 42.157,
+      "data49_total_current_liabilities": 83.415,
+      "short_term_debt": 83.415,
+      "data51_long_term_debt": 0.0,
+      "default_point": 83.415,
+      "total_assets": 125.375
+    },
+    "73932U103_balance_sheet": {
+      "period": "SEP '09",
+      "data45_st_debt_curr_portion_lt_debt": 2620.795,
+      "data49_total_current_liabilities": 3053.944,
+      "short_term_debt": 3053.944,
+      "data51_long_term_debt": 1483.689,
+      "default_point": 3795.7885,
+      "total_assets": 1253.45
+    },
+    "74112J108_balance_sheet": {
+      "period": "MAR '11",
+      "data45_st_debt_curr_portion_lt_debt": 37556.45,
+      "data49_total_current_liabilities": 53969.885,
+      "short_term_debt": 53969.885,
+      "data51_long_term_debt": 5281.631,
+      "default_point": 56610.7005,
+      "total_assets": 49506.263
+    },
+    "74735A104_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 10391.888,
+      "data49_total_current_liabilities": 16387.22,
+      "short_term_debt": 16387.22,
+      "data51_long_term_debt": 4500.912,
+      "default_point": 18637.676,
+      "total_assets": 37153.898
+    },
+    "74837R104_balance_sheet": {
+      "period": "DEC '14",
+      "data45_st_debt_curr_portion_lt_debt": 2037.305,
+      "data49_total_current_liabilities": 2141.037,
+      "short_term_debt": 2141.037,
+      "data51_long_term_debt": 0.0,
+      "default_point": 2141.037,
+      "total_assets": 1214.302
+    },
+    "74838C106_balance_sheet": {
+      "period": "OCT '15",
+      "data45_st_debt_curr_portion_lt_debt": 333.395,
+      "data49_total_current_liabilities": 572.26,
+      "short_term_debt": 572.26,
+      "data51_long_term_debt": 0.903,
+      "default_point": 572.7115,
+      "total_assets": 922.523
+    },
+    "74955W307_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 993.528,
+      "data49_total_current_liabilities": 2375.83,
+      "short_term_debt": 2375.83,
+      "data51_long_term_debt": 8633.004,
+      "default_point": 6692.332,
+      "total_assets": 4498.794
+    },
+    "752182105_balance_sheet": {
+      "period": "MAR '17",
+      "data45_st_debt_curr_portion_lt_debt": 200.279,
+      "data49_total_current_liabilities": 224.973,
+      "short_term_debt": 224.973,
+      "data51_long_term_debt": 0.0,
+      "default_point": 224.973,
+      "total_assets": 265.875
+    },
+    "760112201_balance_sheet": {
+      "period": "DEC '16",
+      "data45_st_debt_curr_portion_lt_debt": 11.237,
+      "data49_total_current_liabilities": 48.8,
+      "short_term_debt": 48.8,
+      "data51_long_term_debt": 103.733,
+      "default_point": 100.6665,
+      "total_assets": 312.717
+    },
+    "761525609_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 752.9,
+      "data49_total_current_liabilities": 1260.0,
+      "short_term_debt": 1260.0,
+      "data51_long_term_debt": 12.2,
+      "default_point": 1266.1,
+      "total_assets": 2489.8
+    },
+    "767754872_balance_sheet": {
+      "period": "FEB '23",
+      "data45_st_debt_curr_portion_lt_debt": 508.735,
+      "data49_total_current_liabilities": 2713.237,
+      "short_term_debt": 2713.237,
+      "data51_long_term_debt": 5310.781,
+      "default_point": 5368.6275000000005,
+      "total_assets": 8457.69
+    },
+    "776338204_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 300.0,
+      "data49_total_current_liabilities": 19397.0,
+      "short_term_debt": 19397.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 19397.0,
+      "total_assets": 17220.0
+    },
+    "812350106_balance_sheet": {
+      "period": "JAN '18",
+      "data45_st_debt_curr_portion_lt_debt": 1883.0,
+      "data49_total_current_liabilities": 4915.0,
+      "short_term_debt": 4915.0,
+      "data51_long_term_debt": 2496.0,
+      "default_point": 6163.0,
+      "total_assets": 7554.0
+    },
+    "853887206_balance_sheet": {
+      "period": "DEC '13",
+      "data45_st_debt_curr_portion_lt_debt": 5.589,
+      "data49_total_current_liabilities": 125.357,
+      "short_term_debt": 125.357,
+      "data51_long_term_debt": 263.88,
+      "default_point": 257.297,
+      "total_assets": 480.877
+    },
+    "867652406_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 355.508,
+      "data49_total_current_liabilities": 883.919,
+      "short_term_debt": 883.919,
+      "data51_long_term_debt": 23.868,
+      "default_point": 895.853,
+      "total_assets": 1347.084
+    },
+    "86882C204_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 182.0,
+      "data49_total_current_liabilities": 21147.0,
+      "short_term_debt": 21147.0,
+      "data51_long_term_debt": 11334.0,
+      "default_point": 26814.0,
+      "total_assets": 70242.0
+    },
+    "872962105_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 7.8,
+      "data49_total_current_liabilities": 450.8,
+      "short_term_debt": 450.8,
+      "data51_long_term_debt": 1753.8,
+      "default_point": 1327.7,
+      "total_assets": 1762.0
+    },
+    "875378101_balance_sheet": {
+      "period": "JUN '12",
+      "data45_st_debt_curr_portion_lt_debt": 11810.0,
+      "data49_total_current_liabilities": 25251.0,
+      "short_term_debt": 25251.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 25251.0,
+      "total_assets": 56456.0
+    },
+    "878769108_balance_sheet": {
+      "period": "JUN '04",
+      "data45_st_debt_curr_portion_lt_debt": 1889.729,
+      "data49_total_current_liabilities": 6401.118,
+      "short_term_debt": 6401.118,
+      "data51_long_term_debt": 0.0,
+      "default_point": 6401.118,
+      "total_assets": 10752.68
+    },
+    "879698306_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 4344.0,
+      "data49_total_current_liabilities": 11386.0,
+      "short_term_debt": 11386.0,
+      "data51_long_term_debt": 1029.0,
+      "default_point": 11900.5,
+      "total_assets": 11543.0
+    },
+    "885573204_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 600.0,
+      "short_term_debt": 600.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 600.0,
+      "total_assets": 0.0
+    },
+    "892782103_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 85.3747,
+      "data49_total_current_liabilities": 98.921874,
+      "short_term_debt": 98.921874,
+      "data51_long_term_debt": 17.795827,
+      "default_point": 107.8197875,
+      "total_assets": 116.401306
+    },
+    "89376N108_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 57.498,
+      "short_term_debt": 57.498,
+      "data51_long_term_debt": 273.352,
+      "default_point": 194.17399999999998,
+      "total_assets": 406.276
+    },
+    "89600B201_balance_sheet": {
+      "period": "JAN '16",
+      "data45_st_debt_curr_portion_lt_debt": 114.088,
+      "data49_total_current_liabilities": 217.192,
+      "short_term_debt": 217.192,
+      "data51_long_term_debt": 789.043,
+      "default_point": 611.7135000000001,
+      "total_assets": 753.148
+    },
+    "896106200_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 52.585,
+      "data49_total_current_liabilities": 214.154,
+      "short_term_debt": 214.154,
+      "data51_long_term_debt": 681.312,
+      "default_point": 554.81,
+      "total_assets": 1076.259
+    },
+    "89675K102_balance_sheet": {
+      "period": "JUN '08",
+      "data45_st_debt_curr_portion_lt_debt": 20193.0,
+      "data49_total_current_liabilities": 28661.0,
+      "short_term_debt": 28661.0,
+      "data51_long_term_debt": 55216.0,
+      "default_point": 56269.0,
+      "total_assets": 40625.0
+    },
+    "91324T302_balance_sheet": {
+      "period": "DEC '13",
+      "data45_st_debt_curr_portion_lt_debt": 12.351,
+      "data49_total_current_liabilities": 79.237,
+      "short_term_debt": 79.237,
+      "data51_long_term_debt": 177.553,
+      "default_point": 168.0135,
+      "total_assets": 270.548
+    },
+    "91729G509_balance_sheet": {
+      "period": "MAR '12",
+      "data45_st_debt_curr_portion_lt_debt": 244.667,
+      "data49_total_current_liabilities": 1617.378,
+      "short_term_debt": 1617.378,
+      "data51_long_term_debt": 2958.634,
+      "default_point": 3096.6949999999997,
+      "total_assets": 4967.722
+    },
+    "925317208_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 17331.0,
+      "data49_total_current_liabilities": 33130.0,
+      "short_term_debt": 33130.0,
+      "data51_long_term_debt": 2858.0,
+      "default_point": 34559.0,
+      "total_assets": 34263.0
+    },
+    "928551308_balance_sheet": {
+      "period": "DEC '19",
+      "data45_st_debt_curr_portion_lt_debt": 183.773,
+      "data49_total_current_liabilities": 225.146,
+      "short_term_debt": 225.146,
+      "data51_long_term_debt": 59.323,
+      "default_point": 254.80749999999998,
+      "total_assets": 218.308
+    },
+    "932036106_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 26.586,
+      "data49_total_current_liabilities": 48.253,
+      "short_term_debt": 48.253,
+      "data51_long_term_debt": 21.204,
+      "default_point": 58.855000000000004,
+      "total_assets": 123.622
+    },
+    "ANWWQ-USA_balance_sheet": {
+      "period": "DEC '17",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 0.0,
+      "short_term_debt": 0.0,
+      "data51_long_term_debt": 1007.896,
+      "default_point": 503.948,
+      "total_assets": 1766.203
+    },
+    "BAS.XX2-USA_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 48.651,
+      "data49_total_current_liabilities": 169.555,
+      "short_term_debt": 169.555,
+      "data51_long_term_debt": 828.664,
+      "default_point": 583.887,
+      "total_assets": 1138.181
+    },
+    "CNWGQ-USA_balance_sheet": {
+      "period": "DEC '21",
+      "data45_st_debt_curr_portion_lt_debt": 717.4,
+      "data49_total_current_liabilities": 1561.6,
+      "short_term_debt": 1561.6,
+      "data51_long_term_debt": 8512.4,
+      "default_point": 5817.799999999999,
+      "total_assets": 10553.2
+    },
+    "FRPPF-USA_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 83.7,
+      "data49_total_current_liabilities": 166.9,
+      "short_term_debt": 166.9,
+      "data51_long_term_debt": 0.0,
+      "default_point": 166.9,
+      "total_assets": 273.4
+    },
+    "G2022L114_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 73.273,
+      "data49_total_current_liabilities": 205.472,
+      "short_term_debt": 205.472,
+      "data51_long_term_debt": 0.238,
+      "default_point": 205.591,
+      "total_assets": 514.457
+    },
+    "G8657Q104_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 332.259,
+      "data49_total_current_liabilities": 380.507,
+      "short_term_debt": 380.507,
+      "data51_long_term_debt": 0.0,
+      "default_point": 380.507,
+      "total_assets": 686.321
+    },
+    "KITDQ-USA_balance_sheet": {
+      "period": "DEC '11",
+      "data45_st_debt_curr_portion_lt_debt": 6.577,
+      "data49_total_current_liabilities": 84.947,
+      "short_term_debt": 84.947,
+      "data51_long_term_debt": 11.959,
+      "default_point": 90.9265,
+      "total_assets": 498.18
+    },
+    "MIMOQ-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 152448.0,
+      "data49_total_current_liabilities": 194322.0,
+      "short_term_debt": 194322.0,
+      "data51_long_term_debt": 547.0,
+      "default_point": 194595.5,
+      "total_assets": 47272.0
+    },
+    "PTSXQ-USA_balance_sheet": {
+      "period": "JUN '16",
+      "data45_st_debt_curr_portion_lt_debt": 5244.0,
+      "data49_total_current_liabilities": 8714.0,
+      "short_term_debt": 8714.0,
+      "data51_long_term_debt": 5947.0,
+      "default_point": 11687.5,
+      "total_assets": 20542.0
+    },
+    "TRMPQ-USA_balance_sheet": {
+      "period": "DEC '11",
+      "data45_st_debt_curr_portion_lt_debt": 3.967,
+      "data49_total_current_liabilities": 80.412,
+      "short_term_debt": 80.412,
+      "data51_long_term_debt": 299.676,
+      "default_point": 230.25,
+      "total_assets": 581.866
+    },
+    "V10064109_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 23.727286,
+      "data49_total_current_liabilities": 33.590035,
+      "short_term_debt": 33.590035,
+      "data51_long_term_debt": 49.777585,
+      "default_point": 58.4788275,
+      "total_assets": 164.389583
+    },
+    "XRGYQ-USA_balance_sheet": {
+      "period": "DEC '13",
+      "data45_st_debt_curr_portion_lt_debt": 0.329526,
+      "data49_total_current_liabilities": 9.965599,
+      "short_term_debt": 9.965599,
+      "data51_long_term_debt": 215.586111,
+      "default_point": 117.75865449999999,
+      "total_assets": 139.371649
+    }
+  },
+  "type_3": {
+    "00108M102_balance_sheet": {
+      "period": "DEC '17",
+      "data45_st_debt_curr_portion_lt_debt": 841.0,
+      "data49_total_current_liabilities": 2318.0,
+      "short_term_debt": 2318.0,
+      "data51_long_term_debt": 1517.0,
+      "default_point": 3076.5,
+      "total_assets": 5622.0
+    },
+    "00210S104_balance_sheet": {
+      "period": "DEC '04",
+      "data45_st_debt_curr_portion_lt_debt": 332.177,
+      "data49_total_current_liabilities": 614.67,
+      "short_term_debt": 614.67,
+      "data51_long_term_debt": 2555.592,
+      "default_point": 1892.466,
+      "total_assets": 4755.266
+    },
+    "00484M700_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 187.731,
+      "data49_total_current_liabilities": 227.773,
+      "short_term_debt": 227.773,
+      "data51_long_term_debt": 3.166,
+      "default_point": 229.356,
+      "total_assets": 117.745
+    },
+    "02076X102_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 1317.375,
+      "data49_total_current_liabilities": 1809.981,
+      "short_term_debt": 1809.981,
+      "data51_long_term_debt": 30.551,
+      "default_point": 1825.2565,
+      "total_assets": 9783.517
+    },
+    "02860R204_balance_sheet": {
+      "period": "DEC '13",
+      "data45_st_debt_curr_portion_lt_debt": 5541.419,
+      "data49_total_current_liabilities": 14014.426,
+      "short_term_debt": 14014.426,
+      "data51_long_term_debt": 0.0,
+      "default_point": 14014.426,
+      "total_assets": 19320.059
+    },
+    "05070N202_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 1961.654,
+      "data49_total_current_liabilities": 2187.946,
+      "short_term_debt": 2187.946,
+      "data51_long_term_debt": 201.802,
+      "default_point": 2288.8469999999998,
+      "total_assets": 2059.991
+    },
+    "05462D101_balance_sheet": {
+      "period": "DEC '14",
+      "data45_st_debt_curr_portion_lt_debt": 5011.738,
+      "data49_total_current_liabilities": 10643.661,
+      "short_term_debt": 10643.661,
+      "data51_long_term_debt": 22885.646,
+      "default_point": 22086.484,
+      "total_assets": 17776.535
+    },
+    "09858M204_balance_sheet": {
+      "period": "SEP '14",
+      "data45_st_debt_curr_portion_lt_debt": 89.562,
+      "data49_total_current_liabilities": 8551.24,
+      "short_term_debt": 8551.24,
+      "data51_long_term_debt": 19053.518,
+      "default_point": 18077.999,
+      "total_assets": 5101.567
+    },
+    "127703106_balance_sheet": {
+      "period": "MAR '11",
+      "data45_st_debt_curr_portion_lt_debt": 9127.0,
+      "data49_total_current_liabilities": 39264.0,
+      "short_term_debt": 39264.0,
+      "data51_long_term_debt": 16280.0,
+      "default_point": 47404.0,
+      "total_assets": 90313.0
+    },
+    "128126208_balance_sheet": {
+      "period": "FEB '23",
+      "data45_st_debt_curr_portion_lt_debt": 5.589,
+      "data49_total_current_liabilities": 106.5,
+      "short_term_debt": 106.5,
+      "data51_long_term_debt": 239.73,
+      "default_point": 226.365,
+      "total_assets": 380.12
+    },
+    "137225108_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 7457.998,
+      "short_term_debt": 7457.998,
+      "data51_long_term_debt": 11697.231,
+      "default_point": 13306.6135,
+      "total_assets": 59552.077
+    },
+    "137801106_balance_sheet": {
+      "period": "JUN '11",
+      "data45_st_debt_curr_portion_lt_debt": 95348.0,
+      "data49_total_current_liabilities": 110763.0,
+      "short_term_debt": 110763.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 110763.0,
+      "total_assets": 65437.0
+    },
+    "153435102_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 1402.805,
+      "data49_total_current_liabilities": 1829.948,
+      "short_term_debt": 1829.948,
+      "data51_long_term_debt": 0.499,
+      "default_point": 1830.1975,
+      "total_assets": 1767.552
+    },
+    "15745J205_balance_sheet": {
+      "period": "DEC '11",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 547.999018,
+      "short_term_debt": 547.999018,
+      "data51_long_term_debt": 0.0,
+      "default_point": 547.999018,
+      "total_assets": 11332.187577
+    },
+    "158496109_balance_sheet": {
+      "period": "DEC '08",
+      "data45_st_debt_curr_portion_lt_debt": 12.229,
+      "data49_total_current_liabilities": 187.632,
+      "short_term_debt": 187.632,
+      "data51_long_term_debt": 300.851,
+      "default_point": 338.0575,
+      "total_assets": 645.009
+    },
+    "165159104_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 6.9,
+      "data49_total_current_liabilities": 237.3,
+      "short_term_debt": 237.3,
+      "data51_long_term_debt": 508.4,
+      "default_point": 491.5,
+      "total_assets": 1213.7
+    },
+    "18911Q102_balance_sheet": {
+      "period": "DEC '18",
+      "data45_st_debt_curr_portion_lt_debt": 2.012,
+      "data49_total_current_liabilities": 118.296,
+      "short_term_debt": 118.296,
+      "data51_long_term_debt": 398.649,
+      "default_point": 317.6205,
+      "total_assets": 928.656
+    },
+    "193068202_balance_sheet": {
+      "period": "JAN '13",
+      "data45_st_debt_curr_portion_lt_debt": 0.577,
+      "data49_total_current_liabilities": 146.383,
+      "short_term_debt": 146.383,
+      "data51_long_term_debt": 63.784,
+      "default_point": 178.275,
+      "total_assets": 345.908
+    },
+    "206156200_balance_sheet": {
+      "period": "JUN '08",
+      "data45_st_debt_curr_portion_lt_debt": 17621.0,
+      "data49_total_current_liabilities": 35604.0,
+      "short_term_debt": 35604.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 35604.0,
+      "total_assets": 70602.0
+    },
+    "21036U206_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 5.0,
+      "data49_total_current_liabilities": 90.603,
+      "short_term_debt": 90.603,
+      "data51_long_term_debt": 167.919,
+      "default_point": 174.5625,
+      "total_assets": 406.264
+    },
+    "211919105_balance_sheet": {
+      "period": "JAN '10",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 2911.0,
+      "short_term_debt": 2911.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 2911.0,
+      "total_assets": 13535.0
+    },
+    "218868107_balance_sheet": {
+      "period": "JUN '13",
+      "data45_st_debt_curr_portion_lt_debt": 4.904,
+      "data49_total_current_liabilities": 251.244,
+      "short_term_debt": 251.244,
+      "data51_long_term_debt": 134.181,
+      "default_point": 318.3345,
+      "total_assets": 1028.744
+    },
+    "229675103_balance_sheet": {
+      "period": "JUN '14",
+      "data45_st_debt_curr_portion_lt_debt": 67.971274,
+      "data49_total_current_liabilities": 83.396284,
+      "short_term_debt": 83.396284,
+      "data51_long_term_debt": 0.0,
+      "default_point": 83.396284,
+      "total_assets": 124.971142
+    },
+    "233269109_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 1930.9,
+      "data49_total_current_liabilities": 3570.822,
+      "short_term_debt": 3570.822,
+      "data51_long_term_debt": 3163.696,
+      "default_point": 5152.67,
+      "total_assets": 9386.128
+    },
+    "252366109_balance_sheet": {
+      "period": "JUN '17",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 11432.0,
+      "short_term_debt": 11432.0,
+      "data51_long_term_debt": 3473.0,
+      "default_point": 13168.5,
+      "total_assets": 8871.0
+    },
+    "25536K303_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 630.701,
+      "short_term_debt": 630.701,
+      "data51_long_term_debt": 0.0,
+      "default_point": 630.701,
+      "total_assets": 3727.239
+    },
+    "25614C108_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 1321.0,
+      "short_term_debt": 1321.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 1321.0,
+      "total_assets": 6850.0
+    },
+    "257231100_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 2349.0,
+      "data49_total_current_liabilities": 10146.0,
+      "short_term_debt": 10146.0,
+      "data51_long_term_debt": 83.0,
+      "default_point": 10187.5,
+      "total_assets": 16390.0
+    },
+    "265338707_balance_sheet": {
+      "period": "DEC '13",
+      "data45_st_debt_curr_portion_lt_debt": 0.994895,
+      "data49_total_current_liabilities": 21.029157,
+      "short_term_debt": 21.029157,
+      "data51_long_term_debt": 84.18094,
+      "default_point": 63.11962700000001,
+      "total_assets": 249.506361
+    },
+    "26817F104_balance_sheet": {
+      "period": "JUN '13",
+      "data45_st_debt_curr_portion_lt_debt": 15478.0,
+      "data49_total_current_liabilities": 25655.0,
+      "short_term_debt": 25655.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 25655.0,
+      "total_assets": 34941.0
+    },
+    "26841Y103_balance_sheet": {
+      "period": "MAR '16",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 229.816,
+      "short_term_debt": 229.816,
+      "data51_long_term_debt": 0.0,
+      "default_point": 229.816,
+      "total_assets": 759.442
+    },
+    "278715206_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 650.489,
+      "data49_total_current_liabilities": 831.537,
+      "short_term_debt": 831.537,
+      "data51_long_term_debt": 6.772,
+      "default_point": 834.923,
+      "total_assets": 1537.555
+    },
+    "27876L206_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 330.0,
+      "data49_total_current_liabilities": 3235.428,
+      "short_term_debt": 3235.428,
+      "data51_long_term_debt": 0.0,
+      "default_point": 3235.428,
+      "total_assets": 805.09
+    },
+    "27922Y202_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 116.0,
+      "data49_total_current_liabilities": 34350.0,
+      "short_term_debt": 34350.0,
+      "data51_long_term_debt": 5227.0,
+      "default_point": 36963.5,
+      "total_assets": 53786.0
+    },
+    "28141C104_balance_sheet": {
+      "period": "DEC '11",
+      "data45_st_debt_curr_portion_lt_debt": 9.131,
+      "data49_total_current_liabilities": 59.83,
+      "short_term_debt": 59.83,
+      "data51_long_term_debt": 137.175,
+      "default_point": 128.41750000000002,
+      "total_assets": 228.353
+    },
+    "285324109_balance_sheet": {
+      "period": "MAY '08",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 13391.0,
+      "short_term_debt": 13391.0,
+      "data51_long_term_debt": 23610.0,
+      "default_point": 25196.0,
+      "total_assets": 43361.0
+    },
+    "292659109_balance_sheet": {
+      "period": "JUN '11",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 70.497,
+      "short_term_debt": 70.497,
+      "data51_long_term_debt": 251.244,
+      "default_point": 196.119,
+      "total_assets": 388.478
+    },
+    "294251103_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 7416.0,
+      "data49_total_current_liabilities": 17217.0,
+      "short_term_debt": 17217.0,
+      "data51_long_term_debt": 4561.0,
+      "default_point": 19497.5,
+      "total_assets": 28879.0
+    },
+    "297612202_balance_sheet": {
+      "period": "DEC '06",
+      "data45_st_debt_curr_portion_lt_debt": 11.558,
+      "data49_total_current_liabilities": 1065.829,
+      "short_term_debt": 1065.829,
+      "data51_long_term_debt": 45.556,
+      "default_point": 1088.607,
+      "total_assets": 17910.521
+    },
+    "30033R306_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 57.355,
+      "short_term_debt": 57.355,
+      "data51_long_term_debt": 427.04,
+      "default_point": 270.875,
+      "total_assets": 424.47
+    },
+    "302051206_balance_sheet": {
+      "period": "MAR '14",
+      "data45_st_debt_curr_portion_lt_debt": 292.444,
+      "data49_total_current_liabilities": 829.611,
+      "short_term_debt": 829.611,
+      "data51_long_term_debt": 15.533,
+      "default_point": 837.3774999999999,
+      "total_assets": 2032.788
+    },
+    "30225W204_balance_sheet": {
+      "period": "MAY '10",
+      "data45_st_debt_curr_portion_lt_debt": 2374.375,
+      "data49_total_current_liabilities": 3677.781,
+      "short_term_debt": 3677.781,
+      "data51_long_term_debt": 0.0,
+      "default_point": 3677.781,
+      "total_assets": 2621.364
+    },
+    "30252D103_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 611.848,
+      "short_term_debt": 611.848,
+      "data51_long_term_debt": 0.0,
+      "default_point": 611.848,
+      "total_assets": 4697.468
+    },
+    "303698104_balance_sheet": {
+      "period": "SEP '07",
+      "data45_st_debt_curr_portion_lt_debt": 49.235,
+      "data49_total_current_liabilities": 140.459,
+      "short_term_debt": 140.459,
+      "data51_long_term_debt": 25.767,
+      "default_point": 153.3425,
+      "total_assets": 357.397
+    },
+    "339099103_balance_sheet": {
+      "period": "APR '08",
+      "data45_st_debt_curr_portion_lt_debt": 109.568,
+      "data49_total_current_liabilities": 274.887,
+      "short_term_debt": 274.887,
+      "data51_long_term_debt": 176.287,
+      "default_point": 363.0305,
+      "total_assets": 625.571
+    },
+    "340689306_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 84912.163,
+      "data49_total_current_liabilities": 105016.138,
+      "short_term_debt": 105016.138,
+      "data51_long_term_debt": 20472.982,
+      "default_point": 115252.629,
+      "total_assets": 75091.312
+    },
+    "350405205_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 9.389057,
+      "data49_total_current_liabilities": 34.431708,
+      "short_term_debt": 34.431708,
+      "data51_long_term_debt": 71.304373,
+      "default_point": 70.0838945,
+      "total_assets": 122.716254
+    },
+    "359360104_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 3.04,
+      "data49_total_current_liabilities": 47.358,
+      "short_term_debt": 47.358,
+      "data51_long_term_debt": 43.106,
+      "default_point": 68.911,
+      "total_assets": 133.036
+    },
+    "360921209_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 172.331,
+      "short_term_debt": 172.331,
+      "data51_long_term_debt": 105.0,
+      "default_point": 224.831,
+      "total_assets": 618.441
+    },
+    "362393100_balance_sheet": {
+      "period": "DEC '19",
+      "data45_st_debt_curr_portion_lt_debt": 109.7,
+      "data49_total_current_liabilities": 486.9,
+      "short_term_debt": 486.9,
+      "data51_long_term_debt": 3502.8,
+      "default_point": 2238.3,
+      "total_assets": 4757.7
+    },
+    "364664201_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 4104.54,
+      "data49_total_current_liabilities": 11727.211,
+      "short_term_debt": 11727.211,
+      "data51_long_term_debt": 0.0,
+      "default_point": 11727.211,
+      "total_assets": 13806.876
+    },
+    "365900109_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 275.0,
+      "data49_total_current_liabilities": 2554.0,
+      "short_term_debt": 2554.0,
+      "data51_long_term_debt": 2768.0,
+      "default_point": 3938.0,
+      "total_assets": 2750.0
+    },
+    "368537106_balance_sheet": {
+      "period": "DEC '18",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 516.692,
+      "short_term_debt": 516.692,
+      "data51_long_term_debt": 4131.886,
+      "default_point": 2582.635,
+      "total_assets": 2519.22
+    },
+    "37250A106_balance_sheet": {
+      "period": "MAR '09",
+      "data45_st_debt_curr_portion_lt_debt": 15957.224,
+      "data49_total_current_liabilities": 33734.286,
+      "short_term_debt": 33734.286,
+      "data51_long_term_debt": 9205.377,
+      "default_point": 38336.9745,
+      "total_assets": 50395.146
+    },
+    "372910307_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 353.7,
+      "data49_total_current_liabilities": 515.937,
+      "short_term_debt": 515.937,
+      "data51_long_term_debt": 158.14,
+      "default_point": 595.0070000000001,
+      "total_assets": 392.896
+    },
+    "37991A100_balance_sheet": {
+      "period": "DEC '08",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 2647.0,
+      "short_term_debt": 2647.0,
+      "data51_long_term_debt": 284.0,
+      "default_point": 2789.0,
+      "total_assets": 12311.0
+    },
+    "383485109_balance_sheet": {
+      "period": "JAN '08",
+      "data45_st_debt_curr_portion_lt_debt": 1.525,
+      "data49_total_current_liabilities": 74.084,
+      "short_term_debt": 74.084,
+      "data51_long_term_debt": 124.128,
+      "default_point": 136.148,
+      "total_assets": 331.994
+    },
+    "390064103_balance_sheet": {
+      "period": "FEB '11",
+      "data45_st_debt_curr_portion_lt_debt": 23.722,
+      "data49_total_current_liabilities": 343.618,
+      "short_term_debt": 343.618,
+      "data51_long_term_debt": 350.0,
+      "default_point": 518.6179999999999,
+      "total_assets": 2644.849
+    },
+    "400095204_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 1.041,
+      "data49_total_current_liabilities": 106.492,
+      "short_term_debt": 106.492,
+      "data51_long_term_debt": 116.999,
+      "default_point": 164.9915,
+      "total_assets": 286.946
+    },
+    "40173B102_balance_sheet": {
+      "period": "JUN '11",
+      "data45_st_debt_curr_portion_lt_debt": 2155.746,
+      "data49_total_current_liabilities": 3937.452,
+      "short_term_debt": 3937.452,
+      "data51_long_term_debt": 157.589,
+      "default_point": 4016.2465,
+      "total_assets": 8733.851
+    },
+    "402738108_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 3864.0,
+      "data49_total_current_liabilities": 22652.0,
+      "short_term_debt": 22652.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 22652.0,
+      "total_assets": 14778.0
+    },
+    "404906109_balance_sheet": {
+      "period": "OCT '08",
+      "data45_st_debt_curr_portion_lt_debt": 39.149,
+      "data49_total_current_liabilities": 1624.47,
+      "short_term_debt": 1624.47,
+      "data51_long_term_debt": 2590.196,
+      "default_point": 2919.568,
+      "total_assets": 13033.252
+    },
+    "410252100_balance_sheet": {
+      "period": "APR '12",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 10837.0,
+      "short_term_debt": 10837.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 10837.0,
+      "total_assets": 11606.0
+    },
+    "422210302_balance_sheet": {
+      "period": "DEC '04",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 945.0,
+      "short_term_debt": 945.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 945.0,
+      "total_assets": 14778.0
+    },
+    "431466101_balance_sheet": {
+      "period": "DEC '21",
+      "data45_st_debt_curr_portion_lt_debt": 31.726,
+      "data49_total_current_liabilities": 107.424,
+      "short_term_debt": 107.424,
+      "data51_long_term_debt": 48.44,
+      "default_point": 131.644,
+      "total_assets": 283.057
+    },
+    "433507100_balance_sheet": {
+      "period": "FEB '14",
+      "data45_st_debt_curr_portion_lt_debt": 2210.045,
+      "data49_total_current_liabilities": 10057.884,
+      "short_term_debt": 10057.884,
+      "data51_long_term_debt": 0.0,
+      "default_point": 10057.884,
+      "total_assets": 67711.152
+    },
+    "450909106_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 731.591,
+      "short_term_debt": 731.591,
+      "data51_long_term_debt": 0.0,
+      "default_point": 731.591,
+      "total_assets": 9762.833
+    },
+    "45776K102_balance_sheet": {
+      "period": "JUN '10",
+      "data45_st_debt_curr_portion_lt_debt": 1.433,
+      "data49_total_current_liabilities": 26.268,
+      "short_term_debt": 26.268,
+      "data51_long_term_debt": 288.403,
+      "default_point": 170.4695,
+      "total_assets": 140.681
+    },
+    "45885A409_balance_sheet": {
+      "period": "DEC '19",
+      "data45_st_debt_curr_portion_lt_debt": 447.531,
+      "data49_total_current_liabilities": 485.579,
+      "short_term_debt": 485.579,
+      "data51_long_term_debt": 242.343,
+      "default_point": 606.7505,
+      "total_assets": 599.354
+    },
+    "460321201_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 156.807,
+      "data49_total_current_liabilities": 217.303,
+      "short_term_debt": 217.303,
+      "data51_long_term_debt": 0.0,
+      "default_point": 217.303,
+      "total_assets": 346.302
+    },
+    "460593106_balance_sheet": {
+      "period": "DEC '14",
+      "data45_st_debt_curr_portion_lt_debt": 3500.0,
+      "data49_total_current_liabilities": 6460.0,
+      "short_term_debt": 6460.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 6460.0,
+      "total_assets": 13684.0
+    },
+    "461203101_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 6.68,
+      "data49_total_current_liabilities": 220.135,
+      "short_term_debt": 220.135,
+      "data51_long_term_debt": 419.34,
+      "default_point": 429.80499999999995,
+      "total_assets": 770.969
+    },
+    "462044207_balance_sheet": {
+      "period": "DEC '20",
+      "data45_st_debt_curr_portion_lt_debt": 151.301,
+      "data49_total_current_liabilities": 226.089,
+      "short_term_debt": 226.089,
+      "data51_long_term_debt": 38.372,
+      "default_point": 245.275,
+      "total_assets": 193.593
+    },
+    "468202106_balance_sheet": {
+      "period": "APR '10",
+      "data45_st_debt_curr_portion_lt_debt": 30.0,
+      "data49_total_current_liabilities": 95.015,
+      "short_term_debt": 95.015,
+      "data51_long_term_debt": 244.0,
+      "default_point": 217.015,
+      "total_assets": 350.434
+    },
+    "470355207_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 126.771,
+      "short_term_debt": 126.771,
+      "data51_long_term_debt": 546.407,
+      "default_point": 399.97450000000003,
+      "total_assets": 1204.121
+    },
+    "486026107_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 25769.0,
+      "data49_total_current_liabilities": 55548.0,
+      "short_term_debt": 55548.0,
+      "data51_long_term_debt": 22913.0,
+      "default_point": 67004.5,
+      "total_assets": 81606.0
+    },
+    "516012200_balance_sheet": {
+      "period": "JUN '22",
+      "data45_st_debt_curr_portion_lt_debt": 2.064,
+      "data49_total_current_liabilities": 104.94,
+      "short_term_debt": 104.94,
+      "data51_long_term_debt": 624.942,
+      "default_point": 417.411,
+      "total_assets": 484.435
+    },
+    "524706108_balance_sheet": {
+      "period": "DEC '19",
+      "data45_st_debt_curr_portion_lt_debt": 2.254,
+      "data49_total_current_liabilities": 116.876,
+      "short_term_debt": 116.876,
+      "data51_long_term_debt": 370.961,
+      "default_point": 302.3565,
+      "total_assets": 1048.945
+    },
+    "536769201_balance_sheet": {
+      "period": "DEC '02",
+      "data45_st_debt_curr_portion_lt_debt": 1497.101,
+      "data49_total_current_liabilities": 2868.417,
+      "short_term_debt": 2868.417,
+      "data51_long_term_debt": 41.491,
+      "default_point": 2889.1625,
+      "total_assets": 4238.27
+    },
+    "540211109_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 346.691,
+      "data49_total_current_liabilities": 450.897,
+      "short_term_debt": 450.897,
+      "data51_long_term_debt": 0.576,
+      "default_point": 451.185,
+      "total_assets": 272.092
+    },
+    "549282101_balance_sheet": {
+      "period": "AUG '20",
+      "data45_st_debt_curr_portion_lt_debt": 3.903,
+      "data49_total_current_liabilities": 30.259,
+      "short_term_debt": 30.259,
+      "data51_long_term_debt": 71.945,
+      "default_point": 66.2315,
+      "total_assets": 177.403
+    },
+    "55003T107_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 31.815,
+      "data49_total_current_liabilities": 187.222,
+      "short_term_debt": 187.222,
+      "data51_long_term_debt": 182.651,
+      "default_point": 278.5475,
+      "total_assets": 535.574
+    },
+    "552688202_balance_sheet": {
+      "period": "DEC '06",
+      "data45_st_debt_curr_portion_lt_debt": 140.981,
+      "data49_total_current_liabilities": 861.574,
+      "short_term_debt": 861.574,
+      "data51_long_term_debt": 7468.78,
+      "default_point": 4595.964,
+      "total_assets": 5999.725
+    },
+    "553166109_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 64.249,
+      "data49_total_current_liabilities": 216.987,
+      "short_term_debt": 216.987,
+      "data51_long_term_debt": 0.0,
+      "default_point": 216.987,
+      "total_assets": 266.275
+    },
+    "577776107_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 2699.0,
+      "short_term_debt": 2699.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 2699.0,
+      "total_assets": 83221.0
+    },
+    "58446X206_balance_sheet": {
+      "period": "JUN '10",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 2681.069,
+      "short_term_debt": 2681.069,
+      "data51_long_term_debt": 3335.487,
+      "default_point": 4348.8125,
+      "total_assets": 14286.263
+    },
+    "58463F104_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 107466.0,
+      "data49_total_current_liabilities": 139189.0,
+      "short_term_debt": 139189.0,
+      "data51_long_term_debt": 70.0,
+      "default_point": 139224.0,
+      "total_assets": 96365.0
+    },
+    "58508M205_balance_sheet": {
+      "period": "DEC '14",
+      "data45_st_debt_curr_portion_lt_debt": 80.817,
+      "data49_total_current_liabilities": 4516.697,
+      "short_term_debt": 4516.697,
+      "data51_long_term_debt": 131.104,
+      "default_point": 4582.249,
+      "total_assets": 4114.971
+    },
+    "59479Q100_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 1838.0,
+      "short_term_debt": 1838.0,
+      "data51_long_term_debt": 9320.0,
+      "default_point": 6498.0,
+      "total_assets": 5509.0
+    },
+    "598148104_balance_sheet": {
+      "period": "DEC '08",
+      "data45_st_debt_curr_portion_lt_debt": 224.937,
+      "data49_total_current_liabilities": 327.64,
+      "short_term_debt": 327.64,
+      "data51_long_term_debt": 0.0,
+      "default_point": 327.64,
+      "total_assets": 181.22
+    },
+    "598709301_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 29.0,
+      "data49_total_current_liabilities": 227.1,
+      "short_term_debt": 227.1,
+      "data51_long_term_debt": 231.9,
+      "default_point": 343.05,
+      "total_assets": 602.9
+    },
+    "624581203_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 883.366,
+      "data49_total_current_liabilities": 1038.374,
+      "short_term_debt": 1038.374,
+      "data51_long_term_debt": 0.0,
+      "default_point": 1038.374,
+      "total_assets": 662.172
+    },
+    "62856T101_balance_sheet": {
+      "period": "JUN '14",
+      "data45_st_debt_curr_portion_lt_debt": 23.55,
+      "data49_total_current_liabilities": 127.667,
+      "short_term_debt": 127.667,
+      "data51_long_term_debt": 0.0,
+      "default_point": 127.667,
+      "total_assets": 186.21
+    },
+    "637277104_balance_sheet": {
+      "period": "DEC '06",
+      "data45_st_debt_curr_portion_lt_debt": 31.302,
+      "data49_total_current_liabilities": 94.004,
+      "short_term_debt": 94.004,
+      "data51_long_term_debt": 0.124,
+      "default_point": 94.066,
+      "total_assets": 135.524
+    },
+    "63910B102_balance_sheet": {
+      "period": "MAR '24",
+      "data45_st_debt_curr_portion_lt_debt": 20857.0,
+      "data49_total_current_liabilities": 41436.0,
+      "short_term_debt": 41436.0,
+      "data51_long_term_debt": 11624.0,
+      "default_point": 47248.0,
+      "total_assets": 86307.0
+    },
+    "640522108_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 658.0,
+      "data49_total_current_liabilities": 7333.0,
+      "short_term_debt": 7333.0,
+      "data51_long_term_debt": 182.0,
+      "default_point": 7424.0,
+      "total_assets": 36239.0
+    },
+    "66704V101_balance_sheet": {
+      "period": "DEC '08",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 2311.0,
+      "short_term_debt": 2311.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 2311.0,
+      "total_assets": 68321.0
+    },
+    "67069V108_balance_sheet": {
+      "period": "JUN '11",
+      "data45_st_debt_curr_portion_lt_debt": 17178.0,
+      "data49_total_current_liabilities": 18066.0,
+      "short_term_debt": 18066.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 18066.0,
+      "total_assets": 3463.0
+    },
+    "670711100_balance_sheet": {
+      "period": "JUN '09",
+      "data45_st_debt_curr_portion_lt_debt": 186.062,
+      "data49_total_current_liabilities": 8120.896,
+      "short_term_debt": 8120.896,
+      "data51_long_term_debt": 2029.205,
+      "default_point": 9135.4985,
+      "total_assets": 18939.803
+    },
+    "68559A208_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 158.564,
+      "data49_total_current_liabilities": 292.873,
+      "short_term_debt": 292.873,
+      "data51_long_term_debt": 120.551,
+      "default_point": 353.1485,
+      "total_assets": 271.571
+    },
+    "68572N104_balance_sheet": {
+      "period": "DEC '18",
+      "data45_st_debt_curr_portion_lt_debt": 187.356,
+      "data49_total_current_liabilities": 216.439,
+      "short_term_debt": 216.439,
+      "data51_long_term_debt": 0.031,
+      "default_point": 216.4545,
+      "total_assets": 334.185
+    },
+    "68627W109_balance_sheet": {
+      "period": "DEC '03",
+      "data45_st_debt_curr_portion_lt_debt": 8525.0,
+      "data49_total_current_liabilities": 12664.0,
+      "short_term_debt": 12664.0,
+      "data51_long_term_debt": 103.0,
+      "default_point": 12715.5,
+      "total_assets": 17464.0
+    },
+    "69342M103_balance_sheet": {
+      "period": "AUG '13",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 1170.0,
+      "short_term_debt": 1170.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 1170.0,
+      "total_assets": 20681.0
+    },
+    "696639103_balance_sheet": {
+      "period": "MAR '10",
+      "data45_st_debt_curr_portion_lt_debt": 42.249,
+      "data49_total_current_liabilities": 102.949,
+      "short_term_debt": 102.949,
+      "data51_long_term_debt": 195.388,
+      "default_point": 200.643,
+      "total_assets": 357.753
+    },
+    "699058103_balance_sheet": {
+      "period": "DEC '18",
+      "data45_st_debt_curr_portion_lt_debt": 284.016,
+      "data49_total_current_liabilities": 2036.932,
+      "short_term_debt": 2036.932,
+      "data51_long_term_debt": 0.0,
+      "default_point": 2036.932,
+      "total_assets": 24783.742
+    },
+    "69945P107_balance_sheet": {
+      "period": "JAN '08",
+      "data45_st_debt_curr_portion_lt_debt": 3186.718,
+      "data49_total_current_liabilities": 21188.102,
+      "short_term_debt": 21188.102,
+      "data51_long_term_debt": 14.959,
+      "default_point": 21195.5815,
+      "total_assets": 97002.75
+    },
+    "69946T207_balance_sheet": {
+      "period": "DEC '20",
+      "data45_st_debt_curr_portion_lt_debt": 8450.0,
+      "data49_total_current_liabilities": 67567.0,
+      "short_term_debt": 67567.0,
+      "data51_long_term_debt": 1425.0,
+      "default_point": 68279.5,
+      "total_assets": 63111.0
+    },
+    "70212G101_balance_sheet": {
+      "period": "SEP '08",
+      "data45_st_debt_curr_portion_lt_debt": 92.928,
+      "data49_total_current_liabilities": 1297.753,
+      "short_term_debt": 1297.753,
+      "data51_long_term_debt": 15.381,
+      "default_point": 1305.4434999999999,
+      "total_assets": 5364.157
+    },
+    "707832309_balance_sheet": {
+      "period": "JAN '09",
+      "data45_st_debt_curr_portion_lt_debt": 18.815,
+      "data49_total_current_liabilities": 74.155,
+      "short_term_debt": 74.155,
+      "data51_long_term_debt": 26.781,
+      "default_point": 87.5455,
+      "total_assets": 193.714
+    },
+    "71376C100_balance_sheet": {
+      "period": "JAN '17",
+      "data45_st_debt_curr_portion_lt_debt": 1.237,
+      "data49_total_current_liabilities": 59.555,
+      "short_term_debt": 59.555,
+      "data51_long_term_debt": 125.366,
+      "default_point": 122.238,
+      "total_assets": 310.3
+    },
+    "71426V306_balance_sheet": {
+      "period": "DEC '17",
+      "data45_st_debt_curr_portion_lt_debt": 3.664,
+      "data49_total_current_liabilities": 93.801,
+      "short_term_debt": 93.801,
+      "data51_long_term_debt": 279.976,
+      "default_point": 233.789,
+      "total_assets": 205.492
+    },
+    "716748306_balance_sheet": {
+      "period": "DEC '18",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 23.565,
+      "short_term_debt": 23.565,
+      "data51_long_term_debt": 49.738,
+      "default_point": 48.434,
+      "total_assets": 137.287
+    },
+    "723443107_balance_sheet": {
+      "period": "DEC '11",
+      "data45_st_debt_curr_portion_lt_debt": 64.597,
+      "data49_total_current_liabilities": 262.863,
+      "short_term_debt": 262.863,
+      "data51_long_term_debt": 717.959,
+      "default_point": 621.8425,
+      "total_assets": 1475.416
+    },
+    "730529104_balance_sheet": {
+      "period": "DEC '08",
+      "data45_st_debt_curr_portion_lt_debt": 42.157,
+      "data49_total_current_liabilities": 83.415,
+      "short_term_debt": 83.415,
+      "data51_long_term_debt": 0.0,
+      "default_point": 83.415,
+      "total_assets": 125.375
+    },
+    "73932U103_balance_sheet": {
+      "period": "SEP '09",
+      "data45_st_debt_curr_portion_lt_debt": 2620.795,
+      "data49_total_current_liabilities": 3053.944,
+      "short_term_debt": 3053.944,
+      "data51_long_term_debt": 1483.689,
+      "default_point": 3795.7885,
+      "total_assets": 1253.45
+    },
+    "74112J108_balance_sheet": {
+      "period": "MAR '11",
+      "data45_st_debt_curr_portion_lt_debt": 37556.45,
+      "data49_total_current_liabilities": 53969.885,
+      "short_term_debt": 53969.885,
+      "data51_long_term_debt": 5281.631,
+      "default_point": 56610.7005,
+      "total_assets": 49506.263
+    },
+    "74367R102_balance_sheet": {
+      "period": "DEC '08",
+      "data45_st_debt_curr_portion_lt_debt": 15933.6915,
+      "data49_total_current_liabilities": 28824.3405,
+      "short_term_debt": 28824.3405,
+      "data51_long_term_debt": 7407.0,
+      "default_point": 32527.8405,
+      "total_assets": 45398.7375
+    },
+    "74735A104_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 10391.888,
+      "data49_total_current_liabilities": 16387.22,
+      "short_term_debt": 16387.22,
+      "data51_long_term_debt": 4500.912,
+      "default_point": 18637.676,
+      "total_assets": 37153.898
+    },
+    "74836T101_balance_sheet": {
+      "period": "OCT '16",
+      "data45_st_debt_curr_portion_lt_debt": 2383.207,
+      "data49_total_current_liabilities": 5941.298,
+      "short_term_debt": 5941.298,
+      "data51_long_term_debt": 229.873,
+      "default_point": 6056.2345,
+      "total_assets": 3348.088
+    },
+    "74837R104_balance_sheet": {
+      "period": "DEC '14",
+      "data45_st_debt_curr_portion_lt_debt": 2037.305,
+      "data49_total_current_liabilities": 2141.037,
+      "short_term_debt": 2141.037,
+      "data51_long_term_debt": 0.0,
+      "default_point": 2141.037,
+      "total_assets": 1214.302
+    },
+    "74838C106_balance_sheet": {
+      "period": "OCT '15",
+      "data45_st_debt_curr_portion_lt_debt": 333.395,
+      "data49_total_current_liabilities": 572.26,
+      "short_term_debt": 572.26,
+      "data51_long_term_debt": 0.903,
+      "default_point": 572.7115,
+      "total_assets": 922.523
+    },
+    "74955W307_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 993.528,
+      "data49_total_current_liabilities": 2375.83,
+      "short_term_debt": 2375.83,
+      "data51_long_term_debt": 8633.004,
+      "default_point": 6692.332,
+      "total_assets": 4498.794
+    },
+    "752182105_balance_sheet": {
+      "period": "MAR '17",
+      "data45_st_debt_curr_portion_lt_debt": 200.279,
+      "data49_total_current_liabilities": 224.973,
+      "short_term_debt": 224.973,
+      "data51_long_term_debt": 0.0,
+      "default_point": 224.973,
+      "total_assets": 265.875
+    },
+    "760112201_balance_sheet": {
+      "period": "DEC '16",
+      "data45_st_debt_curr_portion_lt_debt": 11.237,
+      "data49_total_current_liabilities": 48.8,
+      "short_term_debt": 48.8,
+      "data51_long_term_debt": 103.733,
+      "default_point": 100.6665,
+      "total_assets": 312.717
+    },
+    "761525609_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 752.9,
+      "data49_total_current_liabilities": 1260.0,
+      "short_term_debt": 1260.0,
+      "data51_long_term_debt": 12.2,
+      "default_point": 1266.1,
+      "total_assets": 2489.8
+    },
+    "767754872_balance_sheet": {
+      "period": "FEB '23",
+      "data45_st_debt_curr_portion_lt_debt": 508.735,
+      "data49_total_current_liabilities": 2713.237,
+      "short_term_debt": 2713.237,
+      "data51_long_term_debt": 5310.781,
+      "default_point": 5368.6275000000005,
+      "total_assets": 8457.69
+    },
+    "776338204_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 300.0,
+      "data49_total_current_liabilities": 19397.0,
+      "short_term_debt": 19397.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 19397.0,
+      "total_assets": 17220.0
+    },
+    "783774102_balance_sheet": {
+      "period": "JAN '05",
+      "data45_st_debt_curr_portion_lt_debt": null,
+      "data49_total_current_liabilities": 20284.0,
+      "short_term_debt": 20284.0,
+      "data51_long_term_debt": 4458.0,
+      "default_point": 22513.0,
+      "total_assets": 80544.0
+    },
+    "80517Q100_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": null,
+      "data49_total_current_liabilities": 31.616,
+      "short_term_debt": 31.616,
+      "data51_long_term_debt": 222.914,
+      "default_point": 143.07299999999998,
+      "total_assets": 119.206
+    },
+    "812350106_balance_sheet": {
+      "period": "JAN '18",
+      "data45_st_debt_curr_portion_lt_debt": 1883.0,
+      "data49_total_current_liabilities": 4915.0,
+      "short_term_debt": 4915.0,
+      "data51_long_term_debt": 2496.0,
+      "default_point": 6163.0,
+      "total_assets": 7554.0
+    },
+    "81734P206_balance_sheet": {
+      "period": "DEC '20",
+      "data45_st_debt_curr_portion_lt_debt": 453.186,
+      "data49_total_current_liabilities": 476.666,
+      "short_term_debt": 476.666,
+      "data51_long_term_debt": 2.776,
+      "default_point": 478.054,
+      "total_assets": 595.809
+    },
+    "833570104_balance_sheet": {
+      "period": "DEC '08",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 3059.0,
+      "short_term_debt": 3059.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 3059.0,
+      "total_assets": 95237.0
+    },
+    "853887206_balance_sheet": {
+      "period": "DEC '13",
+      "data45_st_debt_curr_portion_lt_debt": 5.589,
+      "data49_total_current_liabilities": 125.357,
+      "short_term_debt": 125.357,
+      "data51_long_term_debt": 263.88,
+      "default_point": 257.297,
+      "total_assets": 480.877
+    },
+    "867652406_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 355.508,
+      "data49_total_current_liabilities": 883.919,
+      "short_term_debt": 883.919,
+      "data51_long_term_debt": 23.868,
+      "default_point": 895.853,
+      "total_assets": 1347.084
+    },
+    "86882C204_balance_sheet": {
+      "period": "DEC '22",
+      "data45_st_debt_curr_portion_lt_debt": 182.0,
+      "data49_total_current_liabilities": 21147.0,
+      "short_term_debt": 21147.0,
+      "data51_long_term_debt": 11334.0,
+      "default_point": 26814.0,
+      "total_assets": 70242.0
+    },
+    "872443601_balance_sheet": {
+      "period": "MAR '12",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 271.284,
+      "short_term_debt": 271.284,
+      "data51_long_term_debt": 100.0,
+      "default_point": 321.284,
+      "total_assets": 392.794
+    },
+    "872962105_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 7.8,
+      "data49_total_current_liabilities": 450.8,
+      "short_term_debt": 450.8,
+      "data51_long_term_debt": 1753.8,
+      "default_point": 1327.7,
+      "total_assets": 1762.0
+    },
+    "87311M102_balance_sheet": {
+      "period": "DEC '08",
+      "data45_st_debt_curr_portion_lt_debt": 221.427,
+      "data49_total_current_liabilities": 301.788,
+      "short_term_debt": 301.788,
+      "data51_long_term_debt": 0.0,
+      "default_point": 301.788,
+      "total_assets": 486.85
+    },
+    "875378101_balance_sheet": {
+      "period": "JUN '12",
+      "data45_st_debt_curr_portion_lt_debt": 11810.0,
+      "data49_total_current_liabilities": 25251.0,
+      "short_term_debt": 25251.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 25251.0,
+      "total_assets": 56456.0
+    },
+    "87873L104_balance_sheet": {
+      "period": "DEC '11",
+      "data45_st_debt_curr_portion_lt_debt": 538.206,
+      "data49_total_current_liabilities": 2004.229,
+      "short_term_debt": 2004.229,
+      "data51_long_term_debt": 2498.692,
+      "default_point": 3253.575,
+      "total_assets": 8509.658
+    },
+    "878769108_balance_sheet": {
+      "period": "JUN '04",
+      "data45_st_debt_curr_portion_lt_debt": 1889.729,
+      "data49_total_current_liabilities": 6401.118,
+      "short_term_debt": 6401.118,
+      "data51_long_term_debt": 0.0,
+      "default_point": 6401.118,
+      "total_assets": 10752.68
+    },
+    "87960W203_balance_sheet": {
+      "period": "DEC '20",
+      "data45_st_debt_curr_portion_lt_debt": 872.0,
+      "data49_total_current_liabilities": 23121.0,
+      "short_term_debt": 23121.0,
+      "data51_long_term_debt": 164012.0,
+      "default_point": 105127.0,
+      "total_assets": 90025.0
+    },
+    "879698306_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 4344.0,
+      "data49_total_current_liabilities": 11386.0,
+      "short_term_debt": 11386.0,
+      "data51_long_term_debt": 1029.0,
+      "default_point": 11900.5,
+      "total_assets": 11543.0
+    },
+    "88289Q307_balance_sheet": {
+      "period": "DEC '21",
+      "data45_st_debt_curr_portion_lt_debt": 8298.137,
+      "data49_total_current_liabilities": 9723.028,
+      "short_term_debt": 9723.028,
+      "data51_long_term_debt": 0.0,
+      "default_point": 9723.028,
+      "total_assets": 72.653
+    },
+    "88554L108_balance_sheet": {
+      "period": "DEC '04",
+      "data45_st_debt_curr_portion_lt_debt": 2.757,
+      "data49_total_current_liabilities": 38.791,
+      "short_term_debt": 38.791,
+      "data51_long_term_debt": 3.985,
+      "default_point": 40.7835,
+      "total_assets": 111.801
+    },
+    "885573204_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 600.0,
+      "short_term_debt": 600.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 600.0,
+      "total_assets": 0.0
+    },
+    "89214A102_balance_sheet": {
+      "period": "DEC '19",
+      "data45_st_debt_curr_portion_lt_debt": 252.909,
+      "data49_total_current_liabilities": 328.009,
+      "short_term_debt": 328.009,
+      "data51_long_term_debt": 542.374,
+      "default_point": 599.196,
+      "total_assets": 794.278
+    },
+    "892782103_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 85.3747,
+      "data49_total_current_liabilities": 98.921874,
+      "short_term_debt": 98.921874,
+      "data51_long_term_debt": 17.795827,
+      "default_point": 107.8197875,
+      "total_assets": 116.401306
+    },
+    "89376N108_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 57.498,
+      "short_term_debt": 57.498,
+      "data51_long_term_debt": 273.352,
+      "default_point": 194.17399999999998,
+      "total_assets": 406.276
+    },
+    "89600B201_balance_sheet": {
+      "period": "JAN '16",
+      "data45_st_debt_curr_portion_lt_debt": 114.088,
+      "data49_total_current_liabilities": 217.192,
+      "short_term_debt": 217.192,
+      "data51_long_term_debt": 789.043,
+      "default_point": 611.7135000000001,
+      "total_assets": 753.148
+    },
+    "896106200_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 52.585,
+      "data49_total_current_liabilities": 214.154,
+      "short_term_debt": 214.154,
+      "data51_long_term_debt": 681.312,
+      "default_point": 554.81,
+      "total_assets": 1076.259
+    },
+    "89675K102_balance_sheet": {
+      "period": "JUN '08",
+      "data45_st_debt_curr_portion_lt_debt": 20193.0,
+      "data49_total_current_liabilities": 28661.0,
+      "short_term_debt": 28661.0,
+      "data51_long_term_debt": 55216.0,
+      "default_point": 56269.0,
+      "total_assets": 40625.0
+    },
+    "89678J102_balance_sheet": {
+      "period": "DEC '19",
+      "data45_st_debt_curr_portion_lt_debt": 12938.911,
+      "data49_total_current_liabilities": 18112.016,
+      "short_term_debt": 18112.016,
+      "data51_long_term_debt": 0.0,
+      "default_point": 18112.016,
+      "total_assets": 13.605
+    },
+    "91324T302_balance_sheet": {
+      "period": "DEC '13",
+      "data45_st_debt_curr_portion_lt_debt": 12.351,
+      "data49_total_current_liabilities": 79.237,
+      "short_term_debt": 79.237,
+      "data51_long_term_debt": 177.553,
+      "default_point": 168.0135,
+      "total_assets": 270.548
+    },
+    "91729G509_balance_sheet": {
+      "period": "MAR '12",
+      "data45_st_debt_curr_portion_lt_debt": 244.667,
+      "data49_total_current_liabilities": 1617.378,
+      "short_term_debt": 1617.378,
+      "data51_long_term_debt": 2958.634,
+      "default_point": 3096.6949999999997,
+      "total_assets": 4967.722
+    },
+    "925317208_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 17331.0,
+      "data49_total_current_liabilities": 33130.0,
+      "short_term_debt": 33130.0,
+      "data51_long_term_debt": 2858.0,
+      "default_point": 34559.0,
+      "total_assets": 34263.0
+    },
+    "925912107_balance_sheet": {
+      "period": "DEC '04",
+      "data45_st_debt_curr_portion_lt_debt": 9.325,
+      "data49_total_current_liabilities": 84.865,
+      "short_term_debt": 84.865,
+      "data51_long_term_debt": 0.344,
+      "default_point": 85.03699999999999,
+      "total_assets": 106.148
+    },
+    "928366202_balance_sheet": {
+      "period": "DEC '14",
+      "data45_st_debt_curr_portion_lt_debt": 1994.671,
+      "data49_total_current_liabilities": 4824.227,
+      "short_term_debt": 4824.227,
+      "data51_long_term_debt": 18.639,
+      "default_point": 4833.5464999999995,
+      "total_assets": 723.903
+    },
+    "928551308_balance_sheet": {
+      "period": "DEC '19",
+      "data45_st_debt_curr_portion_lt_debt": 183.773,
+      "data49_total_current_liabilities": 225.146,
+      "short_term_debt": 225.146,
+      "data51_long_term_debt": 59.323,
+      "default_point": 254.80749999999998,
+      "total_assets": 218.308
+    },
+    "932036106_balance_sheet": {
+      "period": "DEC '07",
+      "data45_st_debt_curr_portion_lt_debt": 26.586,
+      "data49_total_current_liabilities": 48.253,
+      "short_term_debt": 48.253,
+      "data51_long_term_debt": 21.204,
+      "default_point": 58.855000000000004,
+      "total_assets": 123.622
+    },
+    "98415T109_balance_sheet": {
+      "period": "JUN '11",
+      "data45_st_debt_curr_portion_lt_debt": 9724.0,
+      "data49_total_current_liabilities": 14518.0,
+      "short_term_debt": 14518.0,
+      "data51_long_term_debt": 19975.0,
+      "default_point": 24505.5,
+      "total_assets": 23958.0
+    },
+    "98871Y105_balance_sheet": {
+      "period": "DEC '18",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 86.315,
+      "short_term_debt": 86.315,
+      "data51_long_term_debt": 1287.123,
+      "default_point": 729.8765000000001,
+      "total_assets": 3187.365
+    },
+    "ANWWQ-USA_balance_sheet": {
+      "period": "DEC '17",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 0.0,
+      "short_term_debt": 0.0,
+      "data51_long_term_debt": 1007.896,
+      "default_point": 503.948,
+      "total_assets": 1766.203
+    },
+    "AONEQ-USA_balance_sheet": {
+      "period": "DEC '11",
+      "data45_st_debt_curr_portion_lt_debt": 41.903,
+      "data49_total_current_liabilities": 119.12,
+      "short_term_debt": 119.12,
+      "data51_long_term_debt": 160.091,
+      "default_point": 199.1655,
+      "total_assets": 625.902
+    },
+    "ATDEF-USA_balance_sheet": {
+      "period": "DEC '16",
+      "data45_st_debt_curr_portion_lt_debt": 2209.756534,
+      "data49_total_current_liabilities": 7592.87424,
+      "short_term_debt": 7592.87424,
+      "data51_long_term_debt": 397.162671,
+      "default_point": 7791.4555755,
+      "total_assets": 5067.97062
+    },
+    "BAS.XX2-USA_balance_sheet": {
+      "period": "DEC '15",
+      "data45_st_debt_curr_portion_lt_debt": 48.651,
+      "data49_total_current_liabilities": 169.555,
+      "short_term_debt": 169.555,
+      "data51_long_term_debt": 828.664,
+      "default_point": 583.887,
+      "total_assets": 1138.181
+    },
+    "CNWGQ-USA_balance_sheet": {
+      "period": "DEC '21",
+      "data45_st_debt_curr_portion_lt_debt": 717.4,
+      "data49_total_current_liabilities": 1561.6,
+      "short_term_debt": 1561.6,
+      "data51_long_term_debt": 8512.4,
+      "default_point": 5817.799999999999,
+      "total_assets": 10553.2
+    },
+    "CPKPY-USA_balance_sheet": {
+      "period": "DEC '20",
+      "data45_st_debt_curr_portion_lt_debt": 384.122391,
+      "data49_total_current_liabilities": 1227.966234,
+      "short_term_debt": 1227.966234,
+      "data51_long_term_debt": 1272.108853,
+      "default_point": 1864.0206604999998,
+      "total_assets": 6597.274588
+    },
+    "FRPPF-USA_balance_sheet": {
+      "period": "DEC '09",
+      "data45_st_debt_curr_portion_lt_debt": 83.7,
+      "data49_total_current_liabilities": 166.9,
+      "short_term_debt": 166.9,
+      "data51_long_term_debt": 0.0,
+      "default_point": 166.9,
+      "total_assets": 273.4
+    },
+    "FUAIY-USA_balance_sheet": {
+      "period": "MAR '21",
+      "data45_st_debt_curr_portion_lt_debt": 2.343891,
+      "data49_total_current_liabilities": 188.361991,
+      "short_term_debt": 188.361991,
+      "data51_long_term_debt": 1.067873,
+      "default_point": 188.8959275,
+      "total_assets": 667.61086
+    },
+    "G2022L114_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 73.273,
+      "data49_total_current_liabilities": 205.472,
+      "short_term_debt": 205.472,
+      "data51_long_term_debt": 0.238,
+      "default_point": 205.591,
+      "total_assets": 514.457
+    },
+    "G8657Q104_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 332.259,
+      "data49_total_current_liabilities": 380.507,
+      "short_term_debt": 380.507,
+      "data51_long_term_debt": 0.0,
+      "default_point": 380.507,
+      "total_assets": 686.321
+    },
+    "GBAMF-USA_balance_sheet": {
+      "period": "DEC '12",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 825.206,
+      "short_term_debt": 825.206,
+      "data51_long_term_debt": 0.0,
+      "default_point": 825.206,
+      "total_assets": 22141.917
+    },
+    "ICAYY-USA_balance_sheet": {
+      "period": "DEC '16",
+      "data45_st_debt_curr_portion_lt_debt": 1820.599859,
+      "data49_total_current_liabilities": 3291.158556,
+      "short_term_debt": 3291.158556,
+      "data51_long_term_debt": 1673.388443,
+      "default_point": 4127.8527775,
+      "total_assets": 5424.119263
+    },
+    "IHLDY-USA_balance_sheet": {
+      "period": "JUN '21",
+      "data45_st_debt_curr_portion_lt_debt": 269.561411,
+      "data49_total_current_liabilities": 964.089994,
+      "short_term_debt": 964.089994,
+      "data51_long_term_debt": 440.514751,
+      "default_point": 1184.3473695,
+      "total_assets": 2124.065482
+    },
+    "KITDQ-USA_balance_sheet": {
+      "period": "DEC '11",
+      "data45_st_debt_curr_portion_lt_debt": 6.577,
+      "data49_total_current_liabilities": 84.947,
+      "short_term_debt": 84.947,
+      "data51_long_term_debt": 11.959,
+      "default_point": 90.9265,
+      "total_assets": 498.18
+    },
+    "KZMYY-USA_balance_sheet": {
+      "period": "DEC '20",
+      "data45_st_debt_curr_portion_lt_debt": 528.0,
+      "data49_total_current_liabilities": 858.0,
+      "short_term_debt": 858.0,
+      "data51_long_term_debt": 3372.0,
+      "default_point": 2544.0,
+      "total_assets": 6889.0
+    },
+    "MIMOQ-USA_balance_sheet": {
+      "period": "DEC '23",
+      "data45_st_debt_curr_portion_lt_debt": 152448.0,
+      "data49_total_current_liabilities": 194322.0,
+      "short_term_debt": 194322.0,
+      "data51_long_term_debt": 547.0,
+      "default_point": 194595.5,
+      "total_assets": 47272.0
+    },
+    "MRWSY-USA_balance_sheet": {
+      "period": "OCT '21",
+      "data45_st_debt_curr_portion_lt_debt": 1252.8655,
+      "data49_total_current_liabilities": 5625.558,
+      "short_term_debt": 5625.558,
+      "data51_long_term_debt": 3277.46325,
+      "default_point": 7264.289624999999,
+      "total_assets": 15777.3325
+    },
+    "MYLNP-USA_balance_sheet": {
+      "period": "DEC '25",
+      "data45_st_debt_curr_portion_lt_debt": 2042.7,
+      "data49_total_current_liabilities": 7094.3,
+      "short_term_debt": 7094.3,
+      "data51_long_term_debt": 12658.7,
+      "default_point": 13423.650000000001,
+      "total_assets": 37193.1
+    },
+    "N74108106_balance_sheet": {
+      "period": "DEC '20",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 478.0,
+      "short_term_debt": 478.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 478.0,
+      "total_assets": 17239.0
+    },
+    "NEYYF-USA_balance_sheet": {
+      "period": "DEC '11",
+      "data45_st_debt_curr_portion_lt_debt": 4050.0,
+      "data49_total_current_liabilities": 10032.444,
+      "short_term_debt": 10032.444,
+      "data51_long_term_debt": 31950.0,
+      "default_point": 26007.444,
+      "total_assets": 90519.375
+    },
+    "PTSXQ-USA_balance_sheet": {
+      "period": "JUN '16",
+      "data45_st_debt_curr_portion_lt_debt": 5244.0,
+      "data49_total_current_liabilities": 8714.0,
+      "short_term_debt": 8714.0,
+      "data51_long_term_debt": 5947.0,
+      "default_point": 11687.5,
+      "total_assets": 20542.0
+    },
+    "SZSAY-USA_balance_sheet": {
+      "period": "DEC '21",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 105418.44,
+      "short_term_debt": 105418.44,
+      "data51_long_term_debt": 0.0,
+      "default_point": 105418.44,
+      "total_assets": 52766.08
+    },
+    "TRMPQ-USA_balance_sheet": {
+      "period": "DEC '11",
+      "data45_st_debt_curr_portion_lt_debt": 3.967,
+      "data49_total_current_liabilities": 80.412,
+      "short_term_debt": 80.412,
+      "data51_long_term_debt": 299.676,
+      "default_point": 230.25,
+      "total_assets": 581.866
+    },
+    "V10064109_balance_sheet": {
+      "period": "DEC '10",
+      "data45_st_debt_curr_portion_lt_debt": 23.727286,
+      "data49_total_current_liabilities": 33.590035,
+      "short_term_debt": 33.590035,
+      "data51_long_term_debt": 49.777585,
+      "default_point": 58.4788275,
+      "total_assets": 164.389583
+    },
+    "WSMXF-USA_balance_sheet": {
+      "period": "APR '12",
+      "data45_st_debt_curr_portion_lt_debt": 0.0,
+      "data49_total_current_liabilities": 6299.0,
+      "short_term_debt": 6299.0,
+      "data51_long_term_debt": 0.0,
+      "default_point": 6299.0,
+      "total_assets": 36782.0
+    },
+    "XRGYQ-USA_balance_sheet": {
+      "period": "DEC '13",
+      "data45_st_debt_curr_portion_lt_debt": 0.329526,
+      "data49_total_current_liabilities": 9.965599,
+      "short_term_debt": 9.965599,
+      "data51_long_term_debt": 215.586111,
+      "default_point": 117.75865449999999,
+      "total_assets": 139.371649
+    }
+  }
+}

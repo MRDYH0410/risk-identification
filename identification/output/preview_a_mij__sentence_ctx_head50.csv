@@ -1,0 +1,51 @@
+company_id,role,risk_bucket,sum_prob,N_sent,a_mij,source_type
+ACE Aviation Holdings,Analyst,risk_uncertainty,9.547775268554688,38,0.2512601613998413,Type_3
+ACE Aviation Holdings,Analyst,risk_legal,12.357009887695312,38,0.3251882493495941,Type_3
+ACE Aviation Holdings,Analyst,risk_constraint,9.737899780273438,38,0.2562634944915771,Type_3
+ACE Aviation Holdings,Analyst,risk_external,6.35687255859375,38,0.167288064956665,Type_3
+ACE Aviation Holdings,Operator,risk_uncertainty,57.13916015625,260,0.219765156507492,Type_3
+ACE Aviation Holdings,Operator,risk_legal,64.13606262207031,260,0.2466762065887451,Type_3
+ACE Aviation Holdings,Operator,risk_constraint,55.07820892333984,260,0.2118384391069412,Type_3
+ACE Aviation Holdings,Operator,risk_external,83.6475830078125,260,0.3217202126979828,Type_3
+AG&E Holdings,Analyst,risk_uncertainty,24.424354553222656,102,0.2394524216651916,Type_2
+AG&E Holdings,Analyst,risk_legal,24.48194122314453,102,0.2400169819593429,Type_2
+AG&E Holdings,Analyst,risk_constraint,23.343021392822266,102,0.2288511991500854,Type_2
+AG&E Holdings,Analyst,risk_external,29.75155639648437,102,0.2916794419288635,Type_2
+AG&E Holdings,CEO,risk_uncertainty,15.617355346679688,66,0.2366205751895904,Type_2
+AG&E Holdings,CEO,risk_legal,15.0196533203125,66,0.2275647222995758,Type_2
+AG&E Holdings,CEO,risk_constraint,15.457534790039062,66,0.234199121594429,Type_2
+AG&E Holdings,CEO,risk_external,19.907135009765625,66,0.3016155958175659,Type_2
+AG&E Holdings,CFO,risk_uncertainty,204.14459228515625,789,0.2587382197380066,Type_2
+AG&E Holdings,CFO,risk_legal,199.15286254882807,789,0.2524115741252899,Type_2
+AG&E Holdings,CFO,risk_constraint,194.00054931640625,789,0.2458813935518264,Type_2
+AG&E Holdings,CFO,risk_external,191.70257568359372,789,0.2429688721895218,Type_2
+AG&E Holdings,IR,risk_uncertainty,11.1119384765625,42,0.2645747661590576,Type_2
+AG&E Holdings,IR,risk_legal,11.47210693359375,42,0.2731503546237945,Type_2
+AG&E Holdings,IR,risk_constraint,11.565216064453123,42,0.2753672897815704,Type_2
+AG&E Holdings,IR,risk_external,7.8499755859375,42,0.1869075745344162,Type_2
+AG&E Holdings,Operator,risk_uncertainty,7.88323974609375,38,0.2074491828680038,Type_2
+AG&E Holdings,Operator,risk_legal,8.670379638671875,38,0.228162944316864,Type_2
+AG&E Holdings,Operator,risk_constraint,8.11297607421875,38,0.2134947478771209,Type_2
+AG&E Holdings,Operator,risk_external,13.334228515625,38,0.3508931398391723,Type_2
+AG&E Holdings,President,risk_uncertainty,3.2689208984375,13,0.2514489591121673,Type_2
+AG&E Holdings,President,risk_legal,3.552398681640625,13,0.27325439453125,Type_2
+AG&E Holdings,President,risk_constraint,3.53125,13,0.2716276049613952,Type_2
+AG&E Holdings,President,risk_external,2.64776611328125,13,0.2036690562963485,Type_2
+Acorda Therapeutics,Analyst,risk_uncertainty,1120.284423828125,5342,0.2097126245498657,Type_2
+Acorda Therapeutics,Analyst,risk_legal,1174.331298828125,5342,0.2198299765586853,Type_2
+Acorda Therapeutics,Analyst,risk_constraint,1074.421630859375,5342,0.201127290725708,Type_2
+Acorda Therapeutics,Analyst,risk_external,1972.9605712890625,5342,0.3693300783634186,Type_2
+Acorda Therapeutics,CEO,risk_uncertainty,37.49760437011719,149,0.2516636848449707,Type_2
+Acorda Therapeutics,CEO,risk_legal,39.89134216308594,149,0.2677291631698608,Type_2
+Acorda Therapeutics,CEO,risk_constraint,35.34149169921875,149,0.2371930181980133,Type_2
+Acorda Therapeutics,CEO,risk_external,36.2684326171875,149,0.2434141486883163,Type_2
+Acorda Therapeutics,CFO,risk_uncertainty,124.6540069580078,553,0.2254131287336349,Type_2
+Acorda Therapeutics,CFO,risk_legal,135.26541137695312,553,0.2446018308401107,Type_2
+Acorda Therapeutics,CFO,risk_constraint,120.6528091430664,553,0.2181777209043502,Type_2
+Acorda Therapeutics,CFO,risk_external,172.43020629882812,553,0.3118073046207428,Type_2
+Acorda Therapeutics,CTO,risk_uncertainty,65.82301330566406,319,0.2063415795564651,Type_2
+Acorda Therapeutics,CTO,risk_legal,68.10175323486328,319,0.2134849578142166,Type_2
+Acorda Therapeutics,CTO,risk_constraint,62.59699249267578,319,0.1962286680936813,Type_2
+Acorda Therapeutics,CTO,risk_external,122.47848510742188,319,0.3839448094367981,Type_2
+Acorda Therapeutics,Operator,risk_uncertainty,12.235321044921877,62,0.1973452419042587,Type_2
+Acorda Therapeutics,Operator,risk_legal,13.250946044921877,62,0.2137264162302017,Type_2

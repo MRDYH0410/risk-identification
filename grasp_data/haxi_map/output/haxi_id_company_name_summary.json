@@ -1,0 +1,12 @@
+{
+  "input_file": "C:\\D\\algorithm\\pythonProject\\grasp_data\\haxi_map\\haxi_map.xlsx",
+  "output_mapping_csv": "C:\\D\\algorithm\\pythonProject\\grasp_data\\haxi_map\\output\\haxi_id_company_name_mapping.csv",
+  "output_failed_csv": "C:\\D\\algorithm\\pythonProject\\grasp_data\\haxi_map\\output\\haxi_id_company_name_failed.csv",
+  "total_unique_ids": 705,
+  "success_this_run": 530,
+  "failed_this_run": 175,
+  "skipped_this_run": 0,
+  "skip_success_existing": true,
+  "resume_from_index": 1,
+  "finished_at": "2026-05-22 01:47:35"
+}

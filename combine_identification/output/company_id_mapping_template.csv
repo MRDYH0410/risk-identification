@@ -1,0 +1,193 @@
+﻿text_company_id,source_type,outcome_z,outcome_name,finance_company_id,notes,example_finance_ids_same_outcome
+Activision Blizzard,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Allkem Ltd.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Argo Group International Holdings,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Avid Technology,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+BSQUARE Corp.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+CIRCOR International,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+CWC Energy Services Corp.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Callon Petroleum Co.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Cambridge Bancorp,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Carrols Restaurant Group,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Centamin Plc,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Computer Task Group,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Consolidated Communications Holdings,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Crestwood Equity Partners LP,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Denbury,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Diamond Offshore Drilling,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Eagle Bulk Shipping,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Encore Wire Corp. (Delaware),Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Essential Energy Services Ltd.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+FLYHT Aerospace Solutions Ltd.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+GSE Systems,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Greenhill & Co.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Hamilton Thorne Ltd.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Hawaiian Holdings,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Haynes International,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Heritage-Crystal Clean,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Hersha Hospitality Trust,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Hibbett,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Holly Energy Partners LP,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+HollySys Automation Technologies Ltd.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Home Capital Group,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+ImmunoGen,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Indigo Books & Music,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Iteris,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Kaman Corp.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Lakeland Bancorp,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Liminal BioSciences,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Logistec Corp.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+M.D.C. Holdings,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Macatawa Bank Corp.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Mace Security International,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Magellan Midstream Partners LP,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Marathon Oil Corp.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Masonite International Corp.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+MediaValet,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Mirati Therapeutics,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+National Instruments Corp.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Navios Maritime Holdings,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Newcrest Mining Ltd.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+NextGen Healthcare,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+NuStar Energy LP,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+NuVasive,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+OneSoft Solutions,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+OpSens,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Overseas Shipholding Group,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+P&F Industries,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+PCTEL,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+PDC Energy,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+PFSweb,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+PGS ASA,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+PGT Innovations,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Park Lawn Corp.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Perficient,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+R1 RCM,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+RPT Realty,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+SP Plus Corp.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Sculptor Capital Management,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Seagen,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+SilverBow Resources,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Six Flags,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Southwestern Energy Co.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Sovra,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Spectrum Pharmaceuticals,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Stericycle,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Tricon Residential,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+TrueContext Corp.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Uni-S (R)lect,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Vector Group Ltd.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+WestRock Co.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+Wireless Telecom Group,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+eMagin Corp.,Type_1,1,acquisition_merger,,fill finance_company_id from finance_identification/output/model_a_features.csv,00507V109; 05367P100; 11776U300; 13123X508; 14574X104
+AG&E Holdings,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Acorda Therapeutics,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Airspan Networks Holdings,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+AmericanWest Bancorporation,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Audacy,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Axion International Holdings,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Basic Energy Services,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Boardriders,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+BowFlex,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+CDC Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+CalAmp Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Cano Petroleum,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Cineworld Group Plc,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Cloud Peak Energy,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Cobalt International Energy,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Coldwater Creek,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Constar International,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Corinthian Colleges,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Dex Liquidating Co.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Dune Energy,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Ebix,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Education Holdings 1,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Electroglas,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Energy Conversion Devices,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Exide Technologies LLC,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Fleetwood Enterprises,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Foundation HealthCare,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Fraser Papers,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Frozen Food Express Industries,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+GeoPharma,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Geokinetics,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Guaranty Financial Group,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+HNI HoldCo,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Hipcricket,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Hooper Holmes,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+ION Geophysical Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Icpw Liquidation Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Internap Holding LLC,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Invacare Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Jackson Hewitt Tax Service,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+James River Coal Co.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+LL Flooring Holdings,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Lannett Co.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+MF Global Holdings Ltd.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Midway Games,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Midwest Banc Holdings,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Minerva Bunkering,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Movie Gallery,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+NXXI,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+National RV Holdings,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+OPP Liquidating Co.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Old ANR LLC,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Old API Wind-down Ltd.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Orbital Infrastructure Group,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+PFF Bancorp,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+PHH Liquidation Trust,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Pareteum Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Particle Drilling Technologies,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Pennsylvania Real Estate Investment Trust,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Pernix Therapeutics Holdings,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+PetroQuest Energy,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Piksel,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Pinnacle Airlines Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Point.360,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Quadrant 4 Systems Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Quicksilver Resources,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+R.H. Donnelley Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+RAIT Financial Trust,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Rand Logistics,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Rentech,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Revenir Energy,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Revlon Group Holdings LLC,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Rite Aid Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Roust Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+SONIFI Solutions,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+SRC Liquidation LLC,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Sears Holdings Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+SunPower Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Surgalign Holdings,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Synergy Pharmaceuticals LLC,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+TBS International Plc,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+TMST,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+TOUSA,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Tandy Brands Accessories,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+The Great Atlantic & Pacific Tea Co.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+The Parent Co.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+The Penn Traffic Co.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Trailer Bridge,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Triangle Petroleum Corp.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Trico Marine Services,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+UniTek Global Services,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+VIVUS,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Verso Technologies,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Waterman Logistics,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+Xinergy Ltd.,Type_2,2,bankruptcy,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00484M700; 02076X102; 02860R204; 05070N202
+ACE Aviation Holdings,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+DynaVox,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+Empresas ICA SAB de CV,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+GTT Communications,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+Hill International,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+Imperial Logistics Ltd.,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+Interphase Corp.,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+KAZ Minerals Ltd.,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+Luby's,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+Sequential Brands Group,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+Sycamore Networks,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+Town Sports International Holdings,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+VJGJ,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+Vigie SA,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+Winthrop Realty Trust,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204
+Wm Morrison Supermarkets Ltd.,Type_3,3,liquidation,,fill finance_company_id from finance_identification/output/model_a_features.csv,00108M102; 00210S104; 00484M700; 02076X102; 02860R204

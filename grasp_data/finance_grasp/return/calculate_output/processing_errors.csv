@@ -1,0 +1,32 @@
+﻿type,company_id,source_file,error,traceback
+type_1,TXTUF-USA,C:\MRDYH\paper\digital asset\risk-identification\finance_grasp\return\output\type_1\TXTUF-USA.xlsx,清洗后没有有效的 Date/Price 数据。,"Traceback (most recent call last):
+  File ""C:\MRDYH\paper\digital asset\risk-identification\finance_grasp\return\calculate_indicator.py"", line 210, in main
+    _, latest_value = process_one_file(excel_path, out_csv_path)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\MRDYH\paper\digital asset\risk-identification\finance_grasp\return\calculate_indicator.py"", line 136, in process_one_file
+    raw = load_price_table(excel_path)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\MRDYH\paper\digital asset\risk-identification\finance_grasp\return\calculate_indicator.py"", line 70, in load_price_table
+    raise ValueError(""清洗后没有有效的 Date/Price 数据。"")
+ValueError: 清洗后没有有效的 Date/Price 数据。
+"
+type_1,~$00507V109,C:\MRDYH\paper\digital asset\risk-identification\finance_grasp\return\output\type_1\~$00507V109.xlsx,"Excel file format cannot be determined, you must specify an engine manually.","Traceback (most recent call last):
+  File ""C:\MRDYH\paper\digital asset\risk-identification\finance_grasp\return\calculate_indicator.py"", line 210, in main
+    _, latest_value = process_one_file(excel_path, out_csv_path)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\MRDYH\paper\digital asset\risk-identification\finance_grasp\return\calculate_indicator.py"", line 136, in process_one_file
+    raw = load_price_table(excel_path)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\MRDYH\paper\digital asset\risk-identification\finance_grasp\return\calculate_indicator.py"", line 52, in load_price_table
+    header_row = detect_header_row(excel_path)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\MRDYH\paper\digital asset\risk-identification\finance_grasp\return\calculate_indicator.py"", line 43, in detect_header_row
+    preview = pd.read_excel(excel_path, sheet_name=0, header=None, nrows=max_scan_rows)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Owner\anaconda3\Lib\site-packages\pandas\io\excel\_base.py"", line 495, in read_excel
+    io = ExcelFile(
+         ^^^^^^^^^^
+  File ""C:\Users\Owner\anaconda3\Lib\site-packages\pandas\io\excel\_base.py"", line 1554, in __init__
+    raise ValueError(
+ValueError: Excel file format cannot be determined, you must specify an engine manually.
+"

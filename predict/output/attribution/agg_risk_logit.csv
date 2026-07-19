@@ -1,0 +1,2305 @@
+company_id,risk_bucket,z_label,C_logit
+ACE Aviation Holdings,risk_constraint,1,0.18321396796634778
+ACE Aviation Holdings,risk_constraint,2,-0.11363578041117542
+ACE Aviation Holdings,risk_constraint,3,-0.06957818755516865
+ACE Aviation Holdings,risk_external,1,0.20111688151587115
+ACE Aviation Holdings,risk_external,2,-0.15611700113859425
+ACE Aviation Holdings,risk_external,3,-0.04499988037727193
+ACE Aviation Holdings,risk_legal,1,0.15942602264281786
+ACE Aviation Holdings,risk_legal,2,-0.1298220081104499
+ACE Aviation Holdings,risk_legal,3,-0.0296040145323634
+ACE Aviation Holdings,risk_uncertainty,1,0.21212966077319023
+ACE Aviation Holdings,risk_uncertainty,2,-0.12454277082632462
+ACE Aviation Holdings,risk_uncertainty,3,-0.0875868899468617
+AG&E Holdings,risk_constraint,1,0.8846658041188356
+AG&E Holdings,risk_constraint,2,-0.8509586786544772
+AG&E Holdings,risk_constraint,3,-0.03370712546434429
+AG&E Holdings,risk_external,1,0.4340833089620484
+AG&E Holdings,risk_external,2,-0.7099412648397196
+AG&E Holdings,risk_external,3,0.2758579558776883
+AG&E Holdings,risk_legal,1,0.8600459366813703
+AG&E Holdings,risk_legal,2,-0.8832232466195467
+AG&E Holdings,risk_legal,3,0.02317730993818856
+AG&E Holdings,risk_uncertainty,1,1.0337093733343758
+AG&E Holdings,risk_uncertainty,2,-0.8393606939540585
+AG&E Holdings,risk_uncertainty,3,-0.19434867938030345
+Acorda Therapeutics,risk_constraint,1,0.6558772754381591
+Acorda Therapeutics,risk_constraint,2,-0.6772209188288356
+Acorda Therapeutics,risk_constraint,3,0.021343643390690115
+Acorda Therapeutics,risk_external,1,0.594260034237789
+Acorda Therapeutics,risk_external,2,-0.7228879307814439
+Acorda Therapeutics,risk_external,3,0.1286278965436734
+Acorda Therapeutics,risk_legal,1,0.7081529230679187
+Acorda Therapeutics,risk_legal,2,-0.7557234419852168
+Acorda Therapeutics,risk_legal,3,0.047570518917310955
+Acorda Therapeutics,risk_uncertainty,1,0.7884013545849972
+Acorda Therapeutics,risk_uncertainty,2,-0.6983281167094477
+Acorda Therapeutics,risk_uncertainty,3,-0.09007323787553642
+Activision Blizzard,risk_constraint,1,0.18641220698082223
+Activision Blizzard,risk_constraint,2,-0.123198702925345
+Activision Blizzard,risk_constraint,3,-0.06321350405547348
+Activision Blizzard,risk_external,1,0.1878563223520001
+Activision Blizzard,risk_external,2,-0.1339418295011096
+Activision Blizzard,risk_external,3,-0.053914492850885225
+Activision Blizzard,risk_legal,1,0.16822538292979322
+Activision Blizzard,risk_legal,2,-0.16529157038578896
+Activision Blizzard,risk_legal,3,-0.0029338125439995894
+Activision Blizzard,risk_uncertainty,1,0.18814723627940366
+Activision Blizzard,risk_uncertainty,2,-0.1021028977131688
+Activision Blizzard,risk_uncertainty,3,-0.08604433856623146
+Airspan Networks Holdings,risk_constraint,1,0.4736637045206631
+Airspan Networks Holdings,risk_constraint,2,-0.36105661733968486
+Airspan Networks Holdings,risk_constraint,3,-0.11260708718097319
+Airspan Networks Holdings,risk_external,1,0.5300673584267985
+Airspan Networks Holdings,risk_external,2,-0.5818552348837263
+Airspan Networks Holdings,risk_external,3,0.05178787645693388
+Airspan Networks Holdings,risk_legal,1,0.4212082587205366
+Airspan Networks Holdings,risk_legal,2,-0.3383064780552595
+Airspan Networks Holdings,risk_legal,3,-0.08290178066527226
+Airspan Networks Holdings,risk_uncertainty,1,0.5462092488099377
+Airspan Networks Holdings,risk_uncertainty,2,-0.383494082489771
+Airspan Networks Holdings,risk_uncertainty,3,-0.16271516632016128
+Allkem Ltd.,risk_constraint,1,0.5442282796243543
+Allkem Ltd.,risk_constraint,2,-0.39708259567593185
+Allkem Ltd.,risk_constraint,3,-0.14714568394841693
+Allkem Ltd.,risk_external,1,0.409831270715409
+Allkem Ltd.,risk_external,2,-0.4359004420983228
+Allkem Ltd.,risk_external,3,0.02606917138291831
+Allkem Ltd.,risk_legal,1,0.5749446116155715
+Allkem Ltd.,risk_legal,2,-0.4294820695300353
+Allkem Ltd.,risk_legal,3,-0.14546254208553006
+Allkem Ltd.,risk_uncertainty,1,0.5792551554437584
+Allkem Ltd.,risk_uncertainty,2,-0.37925598856914866
+Allkem Ltd.,risk_uncertainty,3,-0.19999916687460403
+AmericanWest Bancorporation,risk_constraint,1,0.16262557117580817
+AmericanWest Bancorporation,risk_constraint,2,-0.07803294547610784
+AmericanWest Bancorporation,risk_constraint,3,-0.084592625699697
+AmericanWest Bancorporation,risk_external,1,0.3264374407745863
+AmericanWest Bancorporation,risk_external,2,-0.29494690307027727
+AmericanWest Bancorporation,risk_external,3,-0.031490537704303274
+AmericanWest Bancorporation,risk_legal,1,0.13886384659975048
+AmericanWest Bancorporation,risk_legal,2,-0.08366891780914476
+AmericanWest Bancorporation,risk_legal,3,-0.05519492879060167
+AmericanWest Bancorporation,risk_uncertainty,1,0.19751045434223452
+AmericanWest Bancorporation,risk_uncertainty,2,-0.08939610546121213
+AmericanWest Bancorporation,risk_uncertainty,3,-0.10811434888101863
+Argo Group International Holdings,risk_constraint,1,0.6454578694621201
+Argo Group International Holdings,risk_constraint,2,-0.6980717833045742
+Argo Group International Holdings,risk_constraint,3,0.052613913842466734
+Argo Group International Holdings,risk_external,1,0.13055831783477317
+Argo Group International Holdings,risk_external,2,-0.7615098141483998
+Argo Group International Holdings,risk_external,3,0.6309514963136477
+Argo Group International Holdings,risk_legal,1,0.6617786416788239
+Argo Group International Holdings,risk_legal,2,-0.7749829610585188
+Argo Group International Holdings,risk_legal,3,0.11320431937970643
+Argo Group International Holdings,risk_uncertainty,1,0.838095831099966
+Argo Group International Holdings,risk_uncertainty,2,-0.7422723867923824
+Argo Group International Holdings,risk_uncertainty,3,-0.09582344430757073
+Audacy,risk_constraint,1,0.6652280244651305
+Audacy,risk_constraint,2,-0.37731020538212584
+Audacy,risk_constraint,3,-0.2879178190829965
+Audacy,risk_external,1,0.6277714492814023
+Audacy,risk_external,2,-0.5833984833180669
+Audacy,risk_external,3,-0.04437296596331988
+Audacy,risk_legal,1,0.6516472568298259
+Audacy,risk_legal,2,-0.39495311344403683
+Audacy,risk_legal,3,-0.2566941433857816
+Audacy,risk_uncertainty,1,0.7636717702256497
+Audacy,risk_uncertainty,2,-0.37065958293244144
+Audacy,risk_uncertainty,3,-0.39301218729320003
+Avid Technology,risk_constraint,1,0.8124254225494046
+Avid Technology,risk_constraint,2,-0.8868569809366016
+Avid Technology,risk_constraint,3,0.07443155838721338
+Avid Technology,risk_external,1,0.3441670372824811
+Avid Technology,risk_external,2,-0.7726008847828496
+Avid Technology,risk_external,3,0.42843384750038654
+Avid Technology,risk_legal,1,0.8119759876010355
+Avid Technology,risk_legal,2,-0.9530155858795517
+Avid Technology,risk_legal,3,0.1410395982785313
+Avid Technology,risk_uncertainty,1,1.0476522927264134
+Avid Technology,risk_uncertainty,2,-0.9666146292684392
+Avid Technology,risk_uncertainty,3,-0.08103766345795743
+Axion International Holdings,risk_constraint,1,0.8952239609769086
+Axion International Holdings,risk_constraint,2,-0.6404362731260279
+Axion International Holdings,risk_constraint,3,-0.25478768785086886
+Axion International Holdings,risk_external,1,0.37892114838760305
+Axion International Holdings,risk_external,2,-0.5757207507645594
+Axion International Holdings,risk_external,3,0.19679960237696778
+Axion International Holdings,risk_legal,1,0.8952450612175521
+Axion International Holdings,risk_legal,2,-0.6874341132312899
+Axion International Holdings,risk_legal,3,-0.20781094798625166
+Axion International Holdings,risk_uncertainty,1,1.0287082008586068
+Axion International Holdings,risk_uncertainty,2,-0.6165969353870859
+Axion International Holdings,risk_uncertainty,3,-0.41211126547150884
+BSQUARE Corp.,risk_constraint,1,0.6550569614734041
+BSQUARE Corp.,risk_constraint,2,-0.6742203053903779
+BSQUARE Corp.,risk_constraint,3,0.019163343916989373
+BSQUARE Corp.,risk_external,1,0.3452600127079356
+BSQUARE Corp.,risk_external,2,-0.7888971757841686
+BSQUARE Corp.,risk_external,3,0.443637163076251
+BSQUARE Corp.,risk_legal,1,0.6820506033092567
+BSQUARE Corp.,risk_legal,2,-0.7505787397036363
+BSQUARE Corp.,risk_legal,3,0.0685281363943942
+BSQUARE Corp.,risk_uncertainty,1,0.8076694882594874
+BSQUARE Corp.,risk_uncertainty,2,-0.7402467847898411
+BSQUARE Corp.,risk_uncertainty,3,-0.06742270346963021
+Basic Energy Services,risk_constraint,1,0.6368184353342617
+Basic Energy Services,risk_constraint,2,-0.35207490648139844
+Basic Energy Services,risk_constraint,3,-0.28474352885285514
+Basic Energy Services,risk_external,1,0.6565921016803009
+Basic Energy Services,risk_external,2,-0.6445511789585254
+Basic Energy Services,risk_external,3,-0.012040922721760362
+Basic Energy Services,risk_legal,1,0.6066851615218807
+Basic Energy Services,risk_legal,2,-0.36107922300074324
+Basic Energy Services,risk_legal,3,-0.24560593852112994
+Basic Energy Services,risk_uncertainty,1,0.7070977766934038
+Basic Energy Services,risk_uncertainty,2,-0.3345477557571195
+Basic Energy Services,risk_uncertainty,3,-0.3725500209362763
+Boardriders,risk_constraint,1,0.19408845084843995
+Boardriders,risk_constraint,2,-0.10859554130342
+Boardriders,risk_constraint,3,-0.08549290954501594
+Boardriders,risk_external,1,0.1692172157571053
+Boardriders,risk_external,2,-0.1348405057565641
+Boardriders,risk_external,3,-0.03437671000053727
+Boardriders,risk_legal,1,0.17163434155472942
+Boardriders,risk_legal,2,-0.14580976182203137
+Boardriders,risk_legal,3,-0.02582457973269313
+Boardriders,risk_uncertainty,1,0.20760378751626174
+Boardriders,risk_uncertainty,2,-0.09887967922119097
+Boardriders,risk_uncertainty,3,-0.10872410829506685
+BowFlex,risk_constraint,1,0.5588758395895951
+BowFlex,risk_constraint,2,-0.8362219067058231
+BowFlex,risk_constraint,3,0.27734606711624227
+BowFlex,risk_external,1,-0.014332662141583713
+BowFlex,risk_external,2,-0.6900541720902044
+BowFlex,risk_external,3,0.7043868342318048
+BowFlex,risk_legal,1,0.5701493968239008
+BowFlex,risk_legal,2,-0.9165144867078375
+BowFlex,risk_legal,3,0.34636508988394976
+BowFlex,risk_uncertainty,1,0.7656266248805443
+BowFlex,risk_uncertainty,2,-0.894680474829477
+BowFlex,risk_uncertainty,3,0.1290538499489475
+CDC Corp.,risk_constraint,1,0.9070879813880558
+CDC Corp.,risk_constraint,2,-0.6435121104616115
+CDC Corp.,risk_constraint,3,-0.26357587092643264
+CDC Corp.,risk_external,1,0.28977016445801923
+CDC Corp.,risk_external,2,-0.5829405495030149
+CDC Corp.,risk_external,3,0.2931703850450075
+CDC Corp.,risk_legal,1,0.9434001669995052
+CDC Corp.,risk_legal,2,-0.7022062517872112
+CDC Corp.,risk_legal,3,-0.24119391521228317
+CDC Corp.,risk_uncertainty,1,1.0599848232863252
+CDC Corp.,risk_uncertainty,2,-0.6380695076438763
+CDC Corp.,risk_uncertainty,3,-0.4219153156424372
+CIRCOR International,risk_constraint,1,0.5683085440010957
+CIRCOR International,risk_constraint,2,-0.3183144712483914
+CIRCOR International,risk_constraint,3,-0.24999407275269747
+CIRCOR International,risk_external,1,0.4226430737840505
+CIRCOR International,risk_external,2,-0.40852608772189264
+CIRCOR International,risk_external,3,-0.014116986062150533
+CIRCOR International,risk_legal,1,0.5867496197078175
+CIRCOR International,risk_legal,2,-0.3459945823540578
+CIRCOR International,risk_legal,3,-0.24075503735375228
+CIRCOR International,risk_uncertainty,1,0.6399096849735684
+CIRCOR International,risk_uncertainty,2,-0.3092632470934987
+CIRCOR International,risk_uncertainty,3,-0.3306464378800621
+CWC Energy Services Corp.,risk_constraint,1,0.45761404004777484
+CWC Energy Services Corp.,risk_constraint,2,-0.34936867621672296
+CWC Energy Services Corp.,risk_constraint,3,-0.10824536383104699
+CWC Energy Services Corp.,risk_external,1,0.5585411590360359
+CWC Energy Services Corp.,risk_external,2,-0.6115736324469521
+CWC Energy Services Corp.,risk_external,3,0.053032473410922654
+CWC Energy Services Corp.,risk_legal,1,0.4604089419715489
+CWC Energy Services Corp.,risk_legal,2,-0.36304380862875935
+CWC Energy Services Corp.,risk_legal,3,-0.09736513334278438
+CWC Energy Services Corp.,risk_uncertainty,1,0.5005505269407168
+CWC Energy Services Corp.,risk_uncertainty,2,-0.34741603074290717
+CWC Energy Services Corp.,risk_uncertainty,3,-0.15313449619780461
+CalAmp Corp.,risk_constraint,1,0.8039918791183827
+CalAmp Corp.,risk_constraint,2,-0.8638333847500437
+CalAmp Corp.,risk_constraint,3,0.05984150563167684
+CalAmp Corp.,risk_external,1,0.3419421878215396
+CalAmp Corp.,risk_external,2,-0.8123303434276012
+CalAmp Corp.,risk_external,3,0.4703881556060814
+CalAmp Corp.,risk_legal,1,0.800762911986116
+CalAmp Corp.,risk_legal,2,-0.9097836595027979
+CalAmp Corp.,risk_legal,3,0.10902074751669599
+CalAmp Corp.,risk_uncertainty,1,1.0210562656109419
+CalAmp Corp.,risk_uncertainty,2,-0.938028242491818
+CalAmp Corp.,risk_uncertainty,3,-0.0830280231191072
+Callon Petroleum Co.,risk_constraint,1,0.8233903570001868
+Callon Petroleum Co.,risk_constraint,2,-0.9149880883591619
+Callon Petroleum Co.,risk_constraint,3,0.09159773135899171
+Callon Petroleum Co.,risk_external,1,0.33576678612265787
+Callon Petroleum Co.,risk_external,2,-0.7787117325971715
+Callon Petroleum Co.,risk_external,3,0.4429449464745331
+Callon Petroleum Co.,risk_legal,1,0.8473130292024322
+Callon Petroleum Co.,risk_legal,2,-0.9863321429273413
+Callon Petroleum Co.,risk_legal,3,0.13901911372492418
+Callon Petroleum Co.,risk_uncertainty,1,0.9522380377759943
+Callon Petroleum Co.,risk_uncertainty,2,-0.8998307003268438
+Callon Petroleum Co.,risk_uncertainty,3,-0.052407337449135005
+Cambridge Bancorp,risk_constraint,1,0.527312643896799
+Cambridge Bancorp,risk_constraint,2,-0.390294094919293
+Cambridge Bancorp,risk_constraint,3,-0.13701854897750054
+Cambridge Bancorp,risk_external,1,0.3648701645146813
+Cambridge Bancorp,risk_external,2,-0.389846315643347
+Cambridge Bancorp,risk_external,3,0.024976151128669587
+Cambridge Bancorp,risk_legal,1,0.5536037096475329
+Cambridge Bancorp,risk_legal,2,-0.42173831363445796
+Cambridge Bancorp,risk_legal,3,-0.13186539601306896
+Cambridge Bancorp,risk_uncertainty,1,0.6425498285240517
+Cambridge Bancorp,risk_uncertainty,2,-0.42703056895770614
+Cambridge Bancorp,risk_uncertainty,3,-0.21551925956633933
+Cano Petroleum,risk_constraint,1,0.18918448968736856
+Cano Petroleum,risk_constraint,2,-0.09054910123669614
+Cano Petroleum,risk_constraint,3,-0.09863538845066849
+Cano Petroleum,risk_external,1,0.2291031731243694
+Cano Petroleum,risk_external,2,-0.20798741689733466
+Cano Petroleum,risk_external,3,-0.02111575622703081
+Cano Petroleum,risk_legal,1,0.15380684105315534
+Cano Petroleum,risk_legal,2,-0.09289295082374403
+Cano Petroleum,risk_legal,3,-0.06091389022940687
+Cano Petroleum,risk_uncertainty,1,0.22070872451082926
+Cano Petroleum,risk_uncertainty,2,-0.10516659186549776
+Cano Petroleum,risk_uncertainty,3,-0.11554213264532727
+Carrols Restaurant Group,risk_constraint,1,0.5309027719597867
+Carrols Restaurant Group,risk_constraint,2,-0.30348003825027736
+Carrols Restaurant Group,risk_constraint,3,-0.227422733709503
+Carrols Restaurant Group,risk_external,1,0.5078726747374299
+Carrols Restaurant Group,risk_external,2,-0.49762079699635475
+Carrols Restaurant Group,risk_external,3,-0.010251877741066132
+Carrols Restaurant Group,risk_legal,1,0.514221507554371
+Carrols Restaurant Group,risk_legal,2,-0.3129659171869842
+Carrols Restaurant Group,risk_legal,3,-0.20125559036737986
+Carrols Restaurant Group,risk_uncertainty,1,0.5907176943290087
+Carrols Restaurant Group,risk_uncertainty,2,-0.30362149681315076
+Carrols Restaurant Group,risk_uncertainty,3,-0.2870961975158508
+Centamin Plc,risk_constraint,1,0.424711480470216
+Centamin Plc,risk_constraint,2,-0.6852725215098405
+Centamin Plc,risk_constraint,3,0.2605610410396397
+Centamin Plc,risk_external,1,0.04191597212044846
+Centamin Plc,risk_external,2,-0.7234893038866264
+Centamin Plc,risk_external,3,0.6815733317661941
+Centamin Plc,risk_legal,1,0.47344170012363884
+Centamin Plc,risk_legal,2,-0.7974905138104402
+Centamin Plc,risk_legal,3,0.3240488136868156
+Centamin Plc,risk_uncertainty,1,0.4587293643506955
+Centamin Plc,risk_uncertainty,2,-0.608418232462335
+Centamin Plc,risk_uncertainty,3,0.14968886811165188
+Cineworld Group Plc,risk_constraint,1,0.44935391979639827
+Cineworld Group Plc,risk_constraint,2,-0.4813502011304806
+Cineworld Group Plc,risk_constraint,3,0.0319962813340903
+Cineworld Group Plc,risk_external,1,0.3953745739345726
+Cineworld Group Plc,risk_external,2,-0.49921932167363786
+Cineworld Group Plc,risk_external,3,0.10384474773907137
+Cineworld Group Plc,risk_legal,1,0.45667606933058874
+Cineworld Group Plc,risk_legal,2,-0.5249227812689085
+Cineworld Group Plc,risk_legal,3,0.06824671193832849
+Cineworld Group Plc,risk_uncertainty,1,0.4933622255086969
+Cineworld Group Plc,risk_uncertainty,2,-0.4905824943991966
+Cineworld Group Plc,risk_uncertainty,3,-0.0027797311094926724
+Cloud Peak Energy,risk_constraint,1,0.7666294325102169
+Cloud Peak Energy,risk_constraint,2,-0.7506395815585483
+Cloud Peak Energy,risk_constraint,3,-0.01598985095165567
+Cloud Peak Energy,risk_external,1,0.5367409618793807
+Cloud Peak Energy,risk_external,2,-0.93042408922939
+Cloud Peak Energy,risk_external,3,0.39368312735003
+Cloud Peak Energy,risk_legal,1,0.7917549258878853
+Cloud Peak Energy,risk_legal,2,-0.8398897714532778
+Cloud Peak Energy,risk_legal,3,0.048134845565404344
+Cloud Peak Energy,risk_uncertainty,1,0.8333613220317169
+Cloud Peak Energy,risk_uncertainty,2,-0.6892844505493876
+Cloud Peak Energy,risk_uncertainty,3,-0.14407687148231754
+Cobalt International Energy,risk_constraint,1,0.6788111745079672
+Cobalt International Energy,risk_constraint,2,-0.3811355364984741
+Cobalt International Energy,risk_constraint,3,-0.2976756380094851
+Cobalt International Energy,risk_external,1,0.5996267070373723
+Cobalt International Energy,risk_external,2,-0.522668824135488
+Cobalt International Energy,risk_external,3,-0.07695788290186714
+Cobalt International Energy,risk_legal,1,0.6804324721339988
+Cobalt International Energy,risk_legal,2,-0.4071054290396979
+Cobalt International Energy,risk_legal,3,-0.2733270430942933
+Cobalt International Energy,risk_uncertainty,1,0.6499077682608827
+Cobalt International Energy,risk_uncertainty,2,-0.31750030950634306
+Cobalt International Energy,risk_uncertainty,3,-0.3324074587545326
+Coldwater Creek,risk_constraint,1,0.4997610245250409
+Coldwater Creek,risk_constraint,2,-0.2744661373335491
+Coldwater Creek,risk_constraint,3,-0.22529488719148555
+Coldwater Creek,risk_external,1,0.5096252419218562
+Coldwater Creek,risk_external,2,-0.5184036907206231
+Coldwater Creek,risk_external,3,0.008778448798775054
+Coldwater Creek,risk_legal,1,0.5096690484984581
+Coldwater Creek,risk_legal,2,-0.29715546541140275
+Coldwater Creek,risk_legal,3,-0.21251358308704837
+Coldwater Creek,risk_uncertainty,1,0.6176605297363158
+Coldwater Creek,risk_uncertainty,2,-0.2963782135136965
+Coldwater Creek,risk_uncertainty,3,-0.32128231622261183
+Computer Task Group,risk_constraint,1,0.34106063321754426
+Computer Task Group,risk_constraint,2,-0.780007981226881
+Computer Task Group,risk_constraint,3,0.4389473480093552
+Computer Task Group,risk_external,1,-0.14937061866971613
+Computer Task Group,risk_external,2,-0.8266853865278905
+Computer Task Group,risk_external,3,0.976056005197629
+Computer Task Group,risk_legal,1,0.357109301322754
+Computer Task Group,risk_legal,2,-0.8717921573920951
+Computer Task Group,risk_legal,3,0.5146828560693582
+Computer Task Group,risk_uncertainty,1,0.44862882107408114
+Computer Task Group,risk_uncertainty,2,-0.8256689022928789
+Computer Task Group,risk_uncertainty,3,0.37704008121881605
+Consolidated Communications Holdings,risk_constraint,1,0.6964846340009632
+Consolidated Communications Holdings,risk_constraint,2,-0.8291218807857093
+Consolidated Communications Holdings,risk_constraint,3,0.1326372467847593
+Consolidated Communications Holdings,risk_external,1,0.22579135203840944
+Consolidated Communications Holdings,risk_external,2,-0.9440577827969454
+Consolidated Communications Holdings,risk_external,3,0.7182664307585567
+Consolidated Communications Holdings,risk_legal,1,0.6829742613773596
+Consolidated Communications Holdings,risk_legal,2,-0.8728667647902828
+Consolidated Communications Holdings,risk_legal,3,0.1898925034129349
+Consolidated Communications Holdings,risk_uncertainty,1,0.840355503339153
+Consolidated Communications Holdings,risk_uncertainty,2,-0.8675083869682578
+Consolidated Communications Holdings,risk_uncertainty,3,0.027152883629118413
+Constar International,risk_constraint,1,0.7380253509743616
+Constar International,risk_constraint,2,-0.5578519968102438
+Constar International,risk_constraint,3,-0.1801733541641083
+Constar International,risk_external,1,0.5113547284042371
+Constar International,risk_external,2,-0.7661416631868069
+Constar International,risk_external,3,0.25478693478258835
+Constar International,risk_legal,1,0.776502677348431
+Constar International,risk_legal,2,-0.6378587412723832
+Constar International,risk_legal,3,-0.13864393607603862
+Constar International,risk_uncertainty,1,0.8786396116453373
+Constar International,risk_uncertainty,2,-0.5642518323078909
+Constar International,risk_uncertainty,3,-0.31438777933743667
+Corinthian Colleges,risk_constraint,1,0.17708607156764292
+Corinthian Colleges,risk_constraint,2,-0.1229219657025699
+Corinthian Colleges,risk_constraint,3,-0.054164105865069485
+Corinthian Colleges,risk_external,1,0.22704871473400512
+Corinthian Colleges,risk_external,2,-0.16734942258989347
+Corinthian Colleges,risk_external,3,-0.059699292144105624
+Corinthian Colleges,risk_legal,1,0.15040000596456005
+Corinthian Colleges,risk_legal,2,-0.14570813610892777
+Corinthian Colleges,risk_legal,3,-0.004691869855628014
+Corinthian Colleges,risk_uncertainty,1,0.19783723964490674
+Corinthian Colleges,risk_uncertainty,2,-0.1174122291340619
+Corinthian Colleges,risk_uncertainty,3,-0.08042501051084125
+Crestwood Equity Partners LP,risk_constraint,1,0.8007334518130879
+Crestwood Equity Partners LP,risk_constraint,2,-0.4418843657230247
+Crestwood Equity Partners LP,risk_constraint,3,-0.35884908609005345
+Crestwood Equity Partners LP,risk_external,1,0.4789612495146928
+Crestwood Equity Partners LP,risk_external,2,-0.45475013506654366
+Crestwood Equity Partners LP,risk_external,3,-0.024211114448138987
+Crestwood Equity Partners LP,risk_legal,1,0.7719309591474143
+Crestwood Equity Partners LP,risk_legal,2,-0.4466048062911413
+Crestwood Equity Partners LP,risk_legal,3,-0.32532615285626443
+Crestwood Equity Partners LP,risk_uncertainty,1,0.9316511886053069
+Crestwood Equity Partners LP,risk_uncertainty,2,-0.4262865570241421
+Crestwood Equity Partners LP,risk_uncertainty,3,-0.5053646315811549
+Denbury,risk_constraint,1,0.7855553777345627
+Denbury,risk_constraint,2,-0.4294682816797482
+Denbury,risk_constraint,3,-0.3560870960548052
+Denbury,risk_external,1,0.47099590342616154
+Denbury,risk_external,2,-0.4221923097646073
+Denbury,risk_external,3,-0.04880359366154233
+Denbury,risk_legal,1,0.7745766531365019
+Denbury,risk_legal,2,-0.44273355088424016
+Denbury,risk_legal,3,-0.3318431022522531
+Denbury,risk_uncertainty,1,0.858189743618936
+Denbury,risk_uncertainty,2,-0.39187955276709363
+Denbury,risk_uncertainty,3,-0.4663101908518332
+Dex Liquidating Co.,risk_constraint,1,0.9296452346618319
+Dex Liquidating Co.,risk_constraint,2,-0.8530692442883894
+Dex Liquidating Co.,risk_constraint,3,-0.0765759903734281
+Dex Liquidating Co.,risk_external,1,0.3465522254996666
+Dex Liquidating Co.,risk_external,2,-0.669696183984547
+Dex Liquidating Co.,risk_external,3,0.32314395848489597
+Dex Liquidating Co.,risk_legal,1,0.910924991913707
+Dex Liquidating Co.,risk_legal,2,-0.8889131810072581
+Dex Liquidating Co.,risk_legal,3,-0.022011810906436474
+Dex Liquidating Co.,risk_uncertainty,1,1.129465065125945
+Dex Liquidating Co.,risk_uncertainty,2,-0.8858561097444655
+Dex Liquidating Co.,risk_uncertainty,3,-0.24360895538146476
+Diamond Offshore Drilling,risk_constraint,1,0.7667292541042562
+Diamond Offshore Drilling,risk_constraint,2,-0.430681579603683
+Diamond Offshore Drilling,risk_constraint,3,-0.3360476745005643
+Diamond Offshore Drilling,risk_external,1,0.4905422610990918
+Diamond Offshore Drilling,risk_external,2,-0.4091397930351955
+Diamond Offshore Drilling,risk_external,3,-0.08140246806388249
+Diamond Offshore Drilling,risk_legal,1,0.7576413282863415
+Diamond Offshore Drilling,risk_legal,2,-0.44471720151779914
+Diamond Offshore Drilling,risk_legal,3,-0.312924126768534
+Diamond Offshore Drilling,risk_uncertainty,1,0.8315867481564846
+Diamond Offshore Drilling,risk_uncertainty,2,-0.39313298653729284
+Diamond Offshore Drilling,risk_uncertainty,3,-0.43845376161918304
+Dune Energy,risk_constraint,1,0.19874539424409332
+Dune Energy,risk_constraint,2,-0.10066651221056494
+Dune Energy,risk_constraint,3,-0.0980788820335246
+Dune Energy,risk_external,1,1.1118389186337905
+Dune Energy,risk_external,2,-1.212773278605895
+Dune Energy,risk_external,3,0.10093435997212093
+Dune Energy,risk_legal,1,0.17253677819387786
+Dune Energy,risk_legal,2,-0.10563414473125567
+Dune Energy,risk_legal,3,-0.06690263346261788
+Dune Energy,risk_uncertainty,1,0.21572703651660158
+Dune Energy,risk_uncertainty,2,-0.09963012508419095
+Dune Energy,risk_uncertainty,3,-0.11609691143240686
+DynaVox,risk_constraint,1,0.34833844166752603
+DynaVox,risk_constraint,2,-0.3222871458972456
+DynaVox,risk_constraint,3,-0.02605129577027296
+DynaVox,risk_external,1,0.7439642739358203
+DynaVox,risk_external,2,-0.8425704762856987
+DynaVox,risk_external,3,0.09860620234989298
+DynaVox,risk_legal,1,0.3269294422864058
+DynaVox,risk_legal,2,-0.3296118571320282
+DynaVox,risk_legal,3,0.0026824148456303792
+DynaVox,risk_uncertainty,1,0.41298543804523236
+DynaVox,risk_uncertainty,2,-0.355397646883748
+DynaVox,risk_uncertainty,3,-0.05758779116147612
+Eagle Bulk Shipping,risk_constraint,1,0.7828526265902639
+Eagle Bulk Shipping,risk_constraint,2,-0.5878612138551302
+Eagle Bulk Shipping,risk_constraint,3,-0.19499141273512335
+Eagle Bulk Shipping,risk_external,1,0.4811958518825936
+Eagle Bulk Shipping,risk_external,2,-0.6566040070111906
+Eagle Bulk Shipping,risk_external,3,0.17540815512861313
+Eagle Bulk Shipping,risk_legal,1,0.9168084254320984
+Eagle Bulk Shipping,risk_legal,2,-0.7172676944443033
+Eagle Bulk Shipping,risk_legal,3,-0.19954073098778435
+Eagle Bulk Shipping,risk_uncertainty,1,0.8773657377221884
+Eagle Bulk Shipping,risk_uncertainty,2,-0.579232748230849
+Eagle Bulk Shipping,risk_uncertainty,3,-0.29813298949132944
+Ebix,risk_constraint,1,0.8540030247469959
+Ebix,risk_constraint,2,-0.7611832238153964
+Ebix,risk_constraint,3,-0.09281980093158601
+Ebix,risk_external,1,0.3421040101428827
+Ebix,risk_external,2,-0.7858279580304626
+Ebix,risk_external,3,0.4437239478875981
+Ebix,risk_legal,1,0.847716679846229
+Ebix,risk_legal,2,-0.8027543981965656
+Ebix,risk_legal,3,-0.04496228164965141
+Ebix,risk_uncertainty,1,1.0064458834474657
+Ebix,risk_uncertainty,2,-0.776544577652163
+Ebix,risk_uncertainty,3,-0.22990130579528892
+Education Holdings 1,risk_constraint,1,0.1810897867716878
+Education Holdings 1,risk_constraint,2,-0.10901436087921659
+Education Holdings 1,risk_constraint,3,-0.0720754258924675
+Education Holdings 1,risk_external,1,0.22981298096766026
+Education Holdings 1,risk_external,2,-0.185627895372651
+Education Holdings 1,risk_external,3,-0.04418508559500402
+Education Holdings 1,risk_legal,1,0.156933289301328
+Education Holdings 1,risk_legal,2,-0.13629743409912273
+Education Holdings 1,risk_legal,3,-0.020635855202200806
+Education Holdings 1,risk_uncertainty,1,0.195309298831539
+Education Holdings 1,risk_uncertainty,2,-0.09518530296931448
+Education Holdings 1,risk_uncertainty,3,-0.10012399586222087
+Electroglas,risk_constraint,1,0.18185192339562703
+Electroglas,risk_constraint,2,-0.10342990665286529
+Electroglas,risk_constraint,3,-0.07842201674275802
+Electroglas,risk_external,1,0.24628416080010415
+Electroglas,risk_external,2,-0.20640473843074997
+Electroglas,risk_external,3,-0.039879422369348994
+Electroglas,risk_legal,1,0.1468807233500377
+Electroglas,risk_legal,2,-0.11556110031810082
+Electroglas,risk_legal,3,-0.031319623031932656
+Electroglas,risk_uncertainty,1,0.20642235642247858
+Electroglas,risk_uncertainty,2,-0.10427101210728255
+Electroglas,risk_uncertainty,3,-0.10215134431519218
+Empresas ICA SAB de CV,risk_constraint,1,0.5557844135583752
+Empresas ICA SAB de CV,risk_constraint,2,-0.7728531327823722
+Empresas ICA SAB de CV,risk_constraint,3,0.21706871922401155
+Empresas ICA SAB de CV,risk_external,1,-0.05358211645925774
+Empresas ICA SAB de CV,risk_external,2,-0.6986492266131992
+Empresas ICA SAB de CV,risk_external,3,0.7522313430724732
+Empresas ICA SAB de CV,risk_legal,1,0.5536194653338994
+Empresas ICA SAB de CV,risk_legal,2,-0.8429470632045742
+Empresas ICA SAB de CV,risk_legal,3,0.2893275978706883
+Empresas ICA SAB de CV,risk_uncertainty,1,0.6102920539193253
+Empresas ICA SAB de CV,risk_uncertainty,2,-0.7074129320775228
+Empresas ICA SAB de CV,risk_uncertainty,3,0.09712087815821019
+Encore Wire Corp. (Delaware),risk_constraint,1,1.8370788447440063
+Encore Wire Corp. (Delaware),risk_constraint,2,-1.1670968127840577
+Encore Wire Corp. (Delaware),risk_constraint,3,-0.6699820319599347
+Encore Wire Corp. (Delaware),risk_external,1,1.4223360586871767
+Encore Wire Corp. (Delaware),risk_external,2,-1.0505302340285214
+Encore Wire Corp. (Delaware),risk_external,3,-0.37180582465863987
+Encore Wire Corp. (Delaware),risk_legal,1,1.8783971926992016
+Encore Wire Corp. (Delaware),risk_legal,2,-1.2438879744946951
+Encore Wire Corp. (Delaware),risk_legal,3,-0.6345092182044936
+Encore Wire Corp. (Delaware),risk_uncertainty,1,2.078932337182518
+Encore Wire Corp. (Delaware),risk_uncertainty,2,-1.206633836774869
+Encore Wire Corp. (Delaware),risk_uncertainty,3,-0.8722985004076342
+Energy Conversion Devices,risk_constraint,1,0.86123417885613
+Energy Conversion Devices,risk_constraint,2,-0.6321845428618231
+Energy Conversion Devices,risk_constraint,3,-0.22904963599429556
+Energy Conversion Devices,risk_external,1,0.4085565441977689
+Energy Conversion Devices,risk_external,2,-0.5948798102419955
+Energy Conversion Devices,risk_external,3,0.1863232660442399
+Energy Conversion Devices,risk_legal,1,0.9024859303929333
+Energy Conversion Devices,risk_legal,2,-0.6920615787426282
+Energy Conversion Devices,risk_legal,3,-0.2104243516502946
+Energy Conversion Devices,risk_uncertainty,1,1.012280594767844
+Energy Conversion Devices,risk_uncertainty,2,-0.6285530985217347
+Energy Conversion Devices,risk_uncertainty,3,-0.3837274962460978
+Essential Energy Services Ltd.,risk_constraint,1,0.5745153420531077
+Essential Energy Services Ltd.,risk_constraint,2,-1.0225965233156953
+Essential Energy Services Ltd.,risk_constraint,3,0.44808118126260266
+Essential Energy Services Ltd.,risk_external,1,0.2680501131074705
+Essential Energy Services Ltd.,risk_external,2,-1.04013751550143
+Essential Energy Services Ltd.,risk_external,3,0.7720874023939777
+Essential Energy Services Ltd.,risk_legal,1,0.5768315817141296
+Essential Energy Services Ltd.,risk_legal,2,-1.0872365332817284
+Essential Energy Services Ltd.,risk_legal,3,0.5104049515676123
+Essential Energy Services Ltd.,risk_uncertainty,1,0.6872331041819036
+Essential Energy Services Ltd.,risk_uncertainty,2,-1.0643445966418024
+Essential Energy Services Ltd.,risk_uncertainty,3,0.37711149245991255
+Exide Technologies LLC,risk_constraint,1,0.18383708875433197
+Exide Technologies LLC,risk_constraint,2,-0.12690751535313655
+Exide Technologies LLC,risk_constraint,3,-0.056929573401191806
+Exide Technologies LLC,risk_external,1,0.22955420499844958
+Exide Technologies LLC,risk_external,2,-0.1717626847190344
+Exide Technologies LLC,risk_external,3,-0.05779152027940921
+Exide Technologies LLC,risk_legal,1,0.15286484531148106
+Exide Technologies LLC,risk_legal,2,-0.14559124420282638
+Exide Technologies LLC,risk_legal,3,-0.007273601108650343
+Exide Technologies LLC,risk_uncertainty,1,0.1856123947199685
+Exide Technologies LLC,risk_uncertainty,2,-0.10472026706097576
+Exide Technologies LLC,risk_uncertainty,3,-0.0808921276589893
+FLYHT Aerospace Solutions Ltd.,risk_constraint,1,0.8139724895742333
+FLYHT Aerospace Solutions Ltd.,risk_constraint,2,-0.7213899418633307
+FLYHT Aerospace Solutions Ltd.,risk_constraint,3,-0.09258254771088975
+FLYHT Aerospace Solutions Ltd.,risk_external,1,0.3437568930244438
+FLYHT Aerospace Solutions Ltd.,risk_external,2,-0.8238008624729857
+FLYHT Aerospace Solutions Ltd.,risk_external,3,0.4800439694485614
+FLYHT Aerospace Solutions Ltd.,risk_legal,1,0.8431393054241418
+FLYHT Aerospace Solutions Ltd.,risk_legal,2,-0.7979475301108874
+FLYHT Aerospace Solutions Ltd.,risk_legal,3,-0.04519177531324256
+FLYHT Aerospace Solutions Ltd.,risk_uncertainty,1,0.978939998176743
+FLYHT Aerospace Solutions Ltd.,risk_uncertainty,2,-0.7423149644415489
+FLYHT Aerospace Solutions Ltd.,risk_uncertainty,3,-0.23662503373518087
+Fleetwood Enterprises,risk_constraint,1,0.17243464091511945
+Fleetwood Enterprises,risk_constraint,2,-0.11133580333218457
+Fleetwood Enterprises,risk_constraint,3,-0.06109883758293138
+Fleetwood Enterprises,risk_external,1,0.27831997288019455
+Fleetwood Enterprises,risk_external,2,-0.22232474687655915
+Fleetwood Enterprises,risk_external,3,-0.05599522600362889
+Fleetwood Enterprises,risk_legal,1,0.14788288463332971
+Fleetwood Enterprises,risk_legal,2,-0.13520637382741907
+Fleetwood Enterprises,risk_legal,3,-0.012676510805906427
+Fleetwood Enterprises,risk_uncertainty,1,0.1753141849158058
+Fleetwood Enterprises,risk_uncertainty,2,-0.09386727298944297
+Fleetwood Enterprises,risk_uncertainty,3,-0.08144691192635961
+Foundation HealthCare,risk_constraint,1,0.8398044996452744
+Foundation HealthCare,risk_constraint,2,-0.9070389686068676
+Foundation HealthCare,risk_constraint,3,0.0672344689616103
+Foundation HealthCare,risk_external,1,0.31480170738013835
+Foundation HealthCare,risk_external,2,-0.7154727915471
+Foundation HealthCare,risk_external,3,0.4006710841669773
+Foundation HealthCare,risk_legal,1,0.8387590112039417
+Foundation HealthCare,risk_legal,2,-0.9609039715011178
+Foundation HealthCare,risk_legal,3,0.12214496029719192
+Foundation HealthCare,risk_uncertainty,1,1.0725910377689265
+Foundation HealthCare,risk_uncertainty,2,-0.9652953010635599
+Foundation HealthCare,risk_uncertainty,3,-0.10729573670534939
+Fraser Papers,risk_constraint,1,0.16549330647674904
+Fraser Papers,risk_constraint,2,-0.08701344609606121
+Fraser Papers,risk_constraint,3,-0.0784798603806844
+Fraser Papers,risk_external,1,0.3424817461312864
+Fraser Papers,risk_external,2,-0.30298334889166406
+Fraser Papers,risk_external,3,-0.03949839723961598
+Fraser Papers,risk_legal,1,0.13279900682534893
+Fraser Papers,risk_legal,2,-0.0931106011522356
+Fraser Papers,risk_legal,3,-0.03968840567310951
+Fraser Papers,risk_uncertainty,1,0.18235126850116723
+Fraser Papers,risk_uncertainty,2,-0.07818514011762477
+Fraser Papers,risk_uncertainty,3,-0.10416612838353896
+Frozen Food Express Industries,risk_constraint,1,0.8506005142810338
+Frozen Food Express Industries,risk_constraint,2,-0.5955134386282455
+Frozen Food Express Industries,risk_constraint,3,-0.25508707565277744
+Frozen Food Express Industries,risk_external,1,0.2352835480807088
+Frozen Food Express Industries,risk_external,2,-0.48135596902724037
+Frozen Food Express Industries,risk_external,3,0.24607242094654425
+Frozen Food Express Industries,risk_legal,1,0.9543768388504342
+Frozen Food Express Industries,risk_legal,2,-0.7081888144654391
+Frozen Food Express Industries,risk_legal,3,-0.24618802438498383
+Frozen Food Express Industries,risk_uncertainty,1,1.034544144494295
+Frozen Food Express Industries,risk_uncertainty,2,-0.6303658348237825
+Frozen Food Express Industries,risk_uncertainty,3,-0.40417830967050095
+GSE Systems,risk_constraint,1,0.7637326116713875
+GSE Systems,risk_constraint,2,-0.8391657653254794
+GSE Systems,risk_constraint,3,0.0754331536541073
+GSE Systems,risk_external,1,0.3891612003888046
+GSE Systems,risk_external,2,-0.9479754565004246
+GSE Systems,risk_external,3,0.5588142561116427
+GSE Systems,risk_legal,1,0.7498813240601812
+GSE Systems,risk_legal,2,-0.8749704971071239
+GSE Systems,risk_legal,3,0.12508917304695677
+GSE Systems,risk_uncertainty,1,0.9007770661252475
+GSE Systems,risk_uncertainty,2,-0.8505953377116453
+GSE Systems,risk_uncertainty,3,-0.05018172841358731
+GTT Communications,risk_constraint,1,0.7073719313124412
+GTT Communications,risk_constraint,2,-0.8966477829937448
+GTT Communications,risk_constraint,3,0.18927585168132172
+GTT Communications,risk_external,1,0.21419976527543497
+GTT Communications,risk_external,2,-0.8292495258909792
+GTT Communications,risk_external,3,0.6150497606155676
+GTT Communications,risk_legal,1,0.7244306098000829
+GTT Communications,risk_legal,2,-0.9700094691107476
+GTT Communications,risk_legal,3,0.24557885931068127
+GTT Communications,risk_uncertainty,1,0.8272320559387951
+GTT Communications,risk_uncertainty,2,-0.9477378541650765
+GTT Communications,risk_uncertainty,3,0.12050579822629896
+GeoPharma,risk_constraint,1,0.18618095951565306
+GeoPharma,risk_constraint,2,-0.11059646487420757
+GeoPharma,risk_constraint,3,-0.07558449464144171
+GeoPharma,risk_external,1,0.21445961066995148
+GeoPharma,risk_external,2,-0.17135827457837188
+GeoPharma,risk_external,3,-0.04310133609157462
+GeoPharma,risk_legal,1,0.15170499527420048
+GeoPharma,risk_legal,2,-0.12401060511455997
+GeoPharma,risk_legal,3,-0.02769439015963611
+GeoPharma,risk_uncertainty,1,0.21319660511607083
+GeoPharma,risk_uncertainty,2,-0.11956581787155852
+GeoPharma,risk_uncertainty,3,-0.0936307872445084
+Geokinetics,risk_constraint,1,0.20916015833996207
+Geokinetics,risk_constraint,2,-0.29378777549268026
+Geokinetics,risk_constraint,3,0.08462761715272454
+Geokinetics,risk_external,1,0.18255979405976458
+Geokinetics,risk_external,2,-0.3310376906604225
+Geokinetics,risk_external,3,0.14847789660066732
+Geokinetics,risk_legal,1,0.15609215905082938
+Geokinetics,risk_legal,2,-0.3087146776518146
+Geokinetics,risk_legal,3,0.1526225186009914
+Geokinetics,risk_uncertainty,1,0.2442535097814227
+Geokinetics,risk_uncertainty,2,-0.30170775739077016
+Geokinetics,risk_uncertainty,3,0.057454247609353484
+Greenhill & Co.,risk_constraint,1,0.48699489435309923
+Greenhill & Co.,risk_constraint,2,-0.45986784224436
+Greenhill & Co.,risk_constraint,3,-0.02712705210873184
+Greenhill & Co.,risk_external,1,0.4701079618168399
+Greenhill & Co.,risk_external,2,-0.6165677923206188
+Greenhill & Co.,risk_external,3,0.14645983050378653
+Greenhill & Co.,risk_legal,1,0.46463206245665656
+Greenhill & Co.,risk_legal,2,-0.466756019914115
+Greenhill & Co.,risk_legal,3,0.0021239574574661024
+Greenhill & Co.,risk_uncertainty,1,0.5564431891615785
+Greenhill & Co.,risk_uncertainty,2,-0.47374981424092416
+Greenhill & Co.,risk_uncertainty,3,-0.08269337492064685
+Guaranty Financial Group,risk_constraint,1,0.1888170288172882
+Guaranty Financial Group,risk_constraint,2,-0.1279616115508028
+Guaranty Financial Group,risk_constraint,3,-0.06085541726648162
+Guaranty Financial Group,risk_external,1,0.20513083735385135
+Guaranty Financial Group,risk_external,2,-0.14967251992129843
+Guaranty Financial Group,risk_external,3,-0.05545831743254737
+Guaranty Financial Group,risk_legal,1,0.163913811567487
+Guaranty Financial Group,risk_legal,2,-0.16057730938643502
+Guaranty Financial Group,risk_legal,3,-0.003336502181047335
+Guaranty Financial Group,risk_uncertainty,1,0.17882441266749743
+Guaranty Financial Group,risk_uncertainty,2,-0.09422266150161845
+Guaranty Financial Group,risk_uncertainty,3,-0.08460175116587562
+HNI HoldCo,risk_constraint,1,0.7035780610569075
+HNI HoldCo,risk_constraint,2,-0.482266945358835
+HNI HoldCo,risk_constraint,3,-0.22131111569806314
+HNI HoldCo,risk_external,1,0.45503175220231407
+HNI HoldCo,risk_external,2,-0.9504468875970574
+HNI HoldCo,risk_external,3,0.4954151353947617
+HNI HoldCo,risk_legal,1,0.7309772996979008
+HNI HoldCo,risk_legal,2,-0.5421979894303952
+HNI HoldCo,risk_legal,3,-0.18877931026749678
+HNI HoldCo,risk_uncertainty,1,0.8544532282936241
+HNI HoldCo,risk_uncertainty,2,-0.5147725081301605
+HNI HoldCo,risk_uncertainty,3,-0.3396807201634539
+Hamilton Thorne Ltd.,risk_constraint,1,0.7709827841932573
+Hamilton Thorne Ltd.,risk_constraint,2,-0.6740465326674321
+Hamilton Thorne Ltd.,risk_constraint,3,-0.09693625152581573
+Hamilton Thorne Ltd.,risk_external,1,0.4199192647305515
+Hamilton Thorne Ltd.,risk_external,2,-0.6548349201943943
+Hamilton Thorne Ltd.,risk_external,3,0.23491565546385434
+Hamilton Thorne Ltd.,risk_legal,1,0.8024547032324016
+Hamilton Thorne Ltd.,risk_legal,2,-0.7259740307305298
+Hamilton Thorne Ltd.,risk_legal,3,-0.07648067250186334
+Hamilton Thorne Ltd.,risk_uncertainty,1,0.9514979522500937
+Hamilton Thorne Ltd.,risk_uncertainty,2,-0.727265640602444
+Hamilton Thorne Ltd.,risk_uncertainty,3,-0.22423231164764001
+Hawaiian Holdings,risk_constraint,1,0.7509296206577709
+Hawaiian Holdings,risk_constraint,2,-0.8421364637312458
+Hawaiian Holdings,risk_constraint,3,0.09120684307349015
+Hawaiian Holdings,risk_external,1,0.4997503469776334
+Hawaiian Holdings,risk_external,2,-0.9378133207928692
+Hawaiian Holdings,risk_external,3,0.4380629738152575
+Hawaiian Holdings,risk_legal,1,0.8107637530156934
+Hawaiian Holdings,risk_legal,2,-0.967586566688303
+Hawaiian Holdings,risk_legal,3,0.15682281367262446
+Hawaiian Holdings,risk_uncertainty,1,0.8950755321498188
+Hawaiian Holdings,risk_uncertainty,2,-0.8554125586672007
+Hawaiian Holdings,risk_uncertainty,3,-0.03966297348260342
+Haynes International,risk_constraint,1,0.8942333442804147
+Haynes International,risk_constraint,2,-0.8157398419725932
+Haynes International,risk_constraint,3,-0.07849350230780755
+Haynes International,risk_external,1,0.2965652895433838
+Haynes International,risk_external,2,-0.6712809325955507
+Haynes International,risk_external,3,0.3747156430521841
+Haynes International,risk_legal,1,0.9131661115442112
+Haynes International,risk_legal,2,-0.8926533428645366
+Haynes International,risk_legal,3,-0.020512768679662036
+Haynes International,risk_uncertainty,1,1.0544773351401995
+Haynes International,risk_uncertainty,2,-0.8413805147738005
+Haynes International,risk_uncertainty,3,-0.2130968203663849
+Heritage-Crystal Clean,risk_constraint,1,0.7179637338183283
+Heritage-Crystal Clean,risk_constraint,2,-0.9417161214973081
+Heritage-Crystal Clean,risk_constraint,3,0.22375238767899408
+Heritage-Crystal Clean,risk_external,1,0.2438497573313664
+Heritage-Crystal Clean,risk_external,2,-0.7087540129339772
+Heritage-Crystal Clean,risk_external,3,0.4649042556026291
+Heritage-Crystal Clean,risk_legal,1,0.7217573290459166
+Heritage-Crystal Clean,risk_legal,2,-1.0207785619962073
+Heritage-Crystal Clean,risk_legal,3,0.2990212329503033
+Heritage-Crystal Clean,risk_uncertainty,1,0.8764478325746736
+Heritage-Crystal Clean,risk_uncertainty,2,-0.9685310309533556
+Heritage-Crystal Clean,risk_uncertainty,3,0.09208319837869589
+Hersha Hospitality Trust,risk_constraint,1,0.5707980085053588
+Hersha Hospitality Trust,risk_constraint,2,-0.7381672816947839
+Hersha Hospitality Trust,risk_constraint,3,0.16736927318943778
+Hersha Hospitality Trust,risk_external,1,0.38115729134904286
+Hersha Hospitality Trust,risk_external,2,-0.9354764459103255
+Hersha Hospitality Trust,risk_external,3,0.5543191545613027
+Hersha Hospitality Trust,risk_legal,1,0.6260505621535057
+Hersha Hospitality Trust,risk_legal,2,-0.8495654458350783
+Hersha Hospitality Trust,risk_legal,3,0.2235148836815853
+Hersha Hospitality Trust,risk_uncertainty,1,0.6654908703273805
+Hersha Hospitality Trust,risk_uncertainty,2,-0.7506662933837467
+Hersha Hospitality Trust,risk_uncertainty,3,0.08517542305637825
+Hibbett,risk_constraint,1,0.23897774032394287
+Hibbett,risk_constraint,2,-0.11857198204403824
+Hibbett,risk_constraint,3,-0.12040575827990035
+Hibbett,risk_external,1,0.9922205678757586
+Hibbett,risk_external,2,-1.1008758278979747
+Hibbett,risk_external,3,0.10865526002223028
+Hibbett,risk_legal,1,0.20151335369194445
+Hibbett,risk_legal,2,-0.10867673549086157
+Hibbett,risk_legal,3,-0.09283661820107823
+Hibbett,risk_uncertainty,1,0.28750271453626663
+Hibbett,risk_uncertainty,2,-0.1352325000076079
+Hibbett,risk_uncertainty,3,-0.15227021452865394
+Hill International,risk_constraint,1,0.6249702393649006
+Hill International,risk_constraint,2,-0.9406055763794225
+Hill International,risk_constraint,3,0.31563533701453816
+Hill International,risk_external,1,0.24534705298164539
+Hill International,risk_external,2,-1.0103796893957284
+Hill International,risk_external,3,0.7650326364141041
+Hill International,risk_legal,1,0.6198635423399267
+Hill International,risk_legal,2,-1.0008693543442675
+Hill International,risk_legal,3,0.38100581200435574
+Hill International,risk_uncertainty,1,0.7431833828561698
+Hill International,risk_uncertainty,2,-0.9606732181721809
+Hill International,risk_uncertainty,3,0.2174898353160264
+Hipcricket,risk_constraint,1,0.707655602238958
+Hipcricket,risk_constraint,2,-0.508825794177949
+Hipcricket,risk_constraint,3,-0.19882980806099998
+Hipcricket,risk_external,1,0.17884500478177576
+Hipcricket,risk_external,2,-0.5106985308104073
+Hipcricket,risk_external,3,0.33185352602864104
+Hipcricket,risk_legal,1,0.6643902824377035
+Hipcricket,risk_legal,2,-0.518875123340172
+Hipcricket,risk_legal,3,-0.1455151590975226
+Hipcricket,risk_uncertainty,1,0.8647126408043115
+Hipcricket,risk_uncertainty,2,-0.5298852434803223
+Hipcricket,risk_uncertainty,3,-0.33482739732397887
+Holly Energy Partners LP,risk_constraint,1,0.8684390297259307
+Holly Energy Partners LP,risk_constraint,2,-0.6395405659892863
+Holly Energy Partners LP,risk_constraint,3,-0.22889846373663308
+Holly Energy Partners LP,risk_external,1,0.41445419351394197
+Holly Energy Partners LP,risk_external,2,-0.5686071034429652
+Holly Energy Partners LP,risk_external,3,0.1541529099290367
+Holly Energy Partners LP,risk_legal,1,0.8769593474418172
+Holly Energy Partners LP,risk_legal,2,-0.6797109231864317
+Holly Energy Partners LP,risk_legal,3,-0.19724842425537514
+Holly Energy Partners LP,risk_uncertainty,1,1.0045175444562218
+Holly Energy Partners LP,risk_uncertainty,2,-0.6369060547103731
+Holly Energy Partners LP,risk_uncertainty,3,-0.3676114897458371
+HollySys Automation Technologies Ltd.,risk_constraint,1,0.7847624600779648
+HollySys Automation Technologies Ltd.,risk_constraint,2,-0.5703995862675992
+HollySys Automation Technologies Ltd.,risk_constraint,3,-0.21436287381035496
+HollySys Automation Technologies Ltd.,risk_external,1,0.41439256792861934
+HollySys Automation Technologies Ltd.,risk_external,2,-0.7092027429446228
+HollySys Automation Technologies Ltd.,risk_external,3,0.2948101750160202
+HollySys Automation Technologies Ltd.,risk_legal,1,0.8125584750295293
+HollySys Automation Technologies Ltd.,risk_legal,2,-0.6341234326569289
+HollySys Automation Technologies Ltd.,risk_legal,3,-0.17843504237259056
+HollySys Automation Technologies Ltd.,risk_uncertainty,1,0.8736919784522148
+HollySys Automation Technologies Ltd.,risk_uncertainty,2,-0.567941062142353
+HollySys Automation Technologies Ltd.,risk_uncertainty,3,-0.3057509163098519
+Home Capital Group,risk_constraint,1,0.13061362054204673
+Home Capital Group,risk_constraint,2,-0.7335975414712143
+Home Capital Group,risk_constraint,3,0.6029839209291852
+Home Capital Group,risk_external,1,0.132649783689489
+Home Capital Group,risk_external,2,-0.9053785121094602
+Home Capital Group,risk_external,3,0.7727287284199962
+Home Capital Group,risk_legal,1,0.148609553341709
+Home Capital Group,risk_legal,2,-0.8703706221085845
+Home Capital Group,risk_legal,3,0.7217610687668928
+Home Capital Group,risk_uncertainty,1,0.2579454262290268
+Home Capital Group,risk_uncertainty,2,-0.7688581587441912
+Home Capital Group,risk_uncertainty,3,0.5109127325151812
+Hooper Holmes,risk_constraint,1,0.7564069182589134
+Hooper Holmes,risk_constraint,2,-0.8277169931575074
+Hooper Holmes,risk_constraint,3,0.07131007489860908
+Hooper Holmes,risk_external,1,0.34357345416116
+Hooper Holmes,risk_external,2,-0.8890486527110448
+Hooper Holmes,risk_external,3,0.5454751985499067
+Hooper Holmes,risk_legal,1,0.7634353844664418
+Hooper Holmes,risk_legal,2,-0.8938532471572413
+Hooper Holmes,risk_legal,3,0.13041786269081362
+Hooper Holmes,risk_uncertainty,1,0.9572185432882219
+Hooper Holmes,risk_uncertainty,2,-0.895824731292247
+Hooper Holmes,risk_uncertainty,3,-0.06139381199595911
+ION Geophysical Corp.,risk_constraint,1,0.5948418144576071
+ION Geophysical Corp.,risk_constraint,2,-0.7489103360771465
+ION Geophysical Corp.,risk_constraint,3,0.1540685216195543
+ION Geophysical Corp.,risk_external,1,0.08888256354953321
+ION Geophysical Corp.,risk_external,2,-0.9191637382072211
+ION Geophysical Corp.,risk_external,3,0.8302811746577126
+ION Geophysical Corp.,risk_legal,1,0.5630404582202168
+ION Geophysical Corp.,risk_legal,2,-0.7723054420822064
+ION Geophysical Corp.,risk_legal,3,0.2092649838620027
+ION Geophysical Corp.,risk_uncertainty,1,0.7742494276722798
+ION Geophysical Corp.,risk_uncertainty,2,-0.7899698724980764
+ION Geophysical Corp.,risk_uncertainty,3,0.015720444825811142
+Icpw Liquidation Corp.,risk_constraint,1,0.4736080182631775
+Icpw Liquidation Corp.,risk_constraint,2,-0.3866905278310446
+Icpw Liquidation Corp.,risk_constraint,3,-0.08691749043212378
+Icpw Liquidation Corp.,risk_external,1,0.4255769052637949
+Icpw Liquidation Corp.,risk_external,2,-0.5065060906708664
+Icpw Liquidation Corp.,risk_external,3,0.08092918540708043
+Icpw Liquidation Corp.,risk_legal,1,0.49406623543605227
+Icpw Liquidation Corp.,risk_legal,2,-0.4536618226443065
+Icpw Liquidation Corp.,risk_legal,3,-0.040404412791735095
+Icpw Liquidation Corp.,risk_uncertainty,1,0.5176584846083084
+Icpw Liquidation Corp.,risk_uncertainty,2,-0.3650910929030787
+Icpw Liquidation Corp.,risk_uncertainty,3,-0.15256739170522068
+ImmunoGen,risk_constraint,1,0.5016219285749506
+ImmunoGen,risk_constraint,2,-0.5577781855077171
+ImmunoGen,risk_constraint,3,0.05615625693277776
+ImmunoGen,risk_external,1,-0.2425187522056283
+ImmunoGen,risk_external,2,-0.8534528044237193
+ImmunoGen,risk_external,3,1.0959715566293737
+ImmunoGen,risk_legal,1,0.535772763568141
+ImmunoGen,risk_legal,2,-0.6536996939446911
+ImmunoGen,risk_legal,3,0.11792693037656118
+ImmunoGen,risk_uncertainty,1,0.6097364739551181
+ImmunoGen,risk_uncertainty,2,-0.5589524126487868
+ImmunoGen,risk_uncertainty,3,-0.05078406130631974
+Imperial Logistics Ltd.,risk_constraint,1,0.6237932367758874
+Imperial Logistics Ltd.,risk_constraint,2,-0.7841553644112991
+Imperial Logistics Ltd.,risk_constraint,3,0.16036212763542385
+Imperial Logistics Ltd.,risk_external,1,0.07080542299060959
+Imperial Logistics Ltd.,risk_external,2,-0.7625514295211188
+Imperial Logistics Ltd.,risk_external,3,0.6917460065305254
+Imperial Logistics Ltd.,risk_legal,1,0.6416852250429015
+Imperial Logistics Ltd.,risk_legal,2,-0.8549296530068072
+Imperial Logistics Ltd.,risk_legal,3,0.21324442796391618
+Imperial Logistics Ltd.,risk_uncertainty,1,0.7682839725257941
+Imperial Logistics Ltd.,risk_uncertainty,2,-0.7964594070005355
+Imperial Logistics Ltd.,risk_uncertainty,3,0.02817543447475261
+Indigo Books & Music,risk_constraint,1,0.6565860060853063
+Indigo Books & Music,risk_constraint,2,-0.56168355727318
+Indigo Books & Music,risk_constraint,3,-0.09490244881211486
+Indigo Books & Music,risk_external,1,0.22932939034433378
+Indigo Books & Music,risk_external,2,-0.5478784105737414
+Indigo Books & Music,risk_external,3,0.31854902022942133
+Indigo Books & Music,risk_legal,1,0.6865033118082895
+Indigo Books & Music,risk_legal,2,-0.6215190152308943
+Indigo Books & Music,risk_legal,3,-0.06498429657738469
+Indigo Books & Music,risk_uncertainty,1,0.832354665759618
+Indigo Books & Music,risk_uncertainty,2,-0.5884308708289387
+Indigo Books & Music,risk_uncertainty,3,-0.24392379493066807
+Internap Holding LLC,risk_constraint,1,0.5249241144926834
+Internap Holding LLC,risk_constraint,2,-0.2989034967355684
+Internap Holding LLC,risk_constraint,3,-0.22602061775710872
+Internap Holding LLC,risk_external,1,0.5252574829701562
+Internap Holding LLC,risk_external,2,-0.5167043955463547
+Internap Holding LLC,risk_external,3,-0.008553087423792266
+Internap Holding LLC,risk_legal,1,0.4962244847337749
+Internap Holding LLC,risk_legal,2,-0.2988583226072095
+Internap Holding LLC,risk_legal,3,-0.1973661621265589
+Internap Holding LLC,risk_uncertainty,1,0.6151994216678753
+Internap Holding LLC,risk_uncertainty,2,-0.3030673814789445
+Internap Holding LLC,risk_uncertainty,3,-0.3121320401889235
+Interphase Corp.,risk_constraint,1,0.9256149160663947
+Interphase Corp.,risk_constraint,2,-0.808653718863236
+Interphase Corp.,risk_constraint,3,-0.11696119720314438
+Interphase Corp.,risk_external,1,0.24679154990295737
+Interphase Corp.,risk_external,2,-0.680995505647249
+Interphase Corp.,risk_external,3,0.4342039557443056
+Interphase Corp.,risk_legal,1,0.9121733433758978
+Interphase Corp.,risk_legal,2,-0.8526860294660958
+Interphase Corp.,risk_legal,3,-0.05948731390978956
+Interphase Corp.,risk_uncertainty,1,1.21522499937193
+Interphase Corp.,risk_uncertainty,2,-0.895164597378981
+Interphase Corp.,risk_uncertainty,3,-0.32006040199293295
+Invacare Corp.,risk_constraint,1,0.7207512183755612
+Invacare Corp.,risk_constraint,2,-0.6400036795636371
+Invacare Corp.,risk_constraint,3,-0.08074753881191174
+Invacare Corp.,risk_external,1,0.4564811479403455
+Invacare Corp.,risk_external,2,-0.8170156411782489
+Invacare Corp.,risk_external,3,0.3605344932379224
+Invacare Corp.,risk_legal,1,0.7236884288406643
+Invacare Corp.,risk_legal,2,-0.6835589615409567
+Invacare Corp.,risk_legal,3,-0.04012946729969587
+Invacare Corp.,risk_uncertainty,1,0.8593378598604938
+Invacare Corp.,risk_uncertainty,2,-0.6518446518004958
+Invacare Corp.,risk_uncertainty,3,-0.20749320805998542
+Iteris,risk_constraint,1,0.8500722399162255
+Iteris,risk_constraint,2,-0.7700175165618597
+Iteris,risk_constraint,3,-0.08005472335435254
+Iteris,risk_external,1,0.40213896063876736
+Iteris,risk_external,2,-0.8271143431911012
+Iteris,risk_external,3,0.4249753825523531
+Iteris,risk_legal,1,0.8004880838539341
+Iteris,risk_legal,2,-0.7726427703834513
+Iteris,risk_legal,3,-0.027845313470471755
+Iteris,risk_uncertainty,1,1.0663993007680581
+Iteris,risk_uncertainty,2,-0.8291462691337688
+Iteris,risk_uncertainty,3,-0.2372530316342753
+Jackson Hewitt Tax Service,risk_constraint,1,0.18214980402518444
+Jackson Hewitt Tax Service,risk_constraint,2,-0.10721862150379947
+Jackson Hewitt Tax Service,risk_constraint,3,-0.07493118252138121
+Jackson Hewitt Tax Service,risk_external,1,0.22391444875848804
+Jackson Hewitt Tax Service,risk_external,2,-0.18259952864945608
+Jackson Hewitt Tax Service,risk_external,3,-0.04131492010902696
+Jackson Hewitt Tax Service,risk_legal,1,0.1563107644563608
+Jackson Hewitt Tax Service,risk_legal,2,-0.13000731890651163
+Jackson Hewitt Tax Service,risk_legal,3,-0.026303445549844706
+Jackson Hewitt Tax Service,risk_uncertainty,1,0.2033111006956724
+Jackson Hewitt Tax Service,risk_uncertainty,2,-0.1016761888133216
+Jackson Hewitt Tax Service,risk_uncertainty,3,-0.101634911882347
+James River Coal Co.,risk_constraint,1,0.20009519773169634
+James River Coal Co.,risk_constraint,2,-0.12367401519895374
+James River Coal Co.,risk_constraint,3,-0.07642118253273855
+James River Coal Co.,risk_external,1,0.17259021097021193
+James River Coal Co.,risk_external,2,-0.12852155561172895
+James River Coal Co.,risk_external,3,-0.044068655358478405
+James River Coal Co.,risk_legal,1,0.1681096118377551
+James River Coal Co.,risk_legal,2,-0.14775994540887663
+James River Coal Co.,risk_legal,3,-0.020349666428873675
+James River Coal Co.,risk_uncertainty,1,0.1958377407087286
+James River Coal Co.,risk_uncertainty,2,-0.10690941298963054
+James River Coal Co.,risk_uncertainty,3,-0.08892832771909442
+KAZ Minerals Ltd.,risk_constraint,1,0.5483248924893194
+KAZ Minerals Ltd.,risk_constraint,2,-0.5728321615811651
+KAZ Minerals Ltd.,risk_constraint,3,0.02450726909185394
+KAZ Minerals Ltd.,risk_external,1,0.404062272410064
+KAZ Minerals Ltd.,risk_external,2,-0.6266097702856087
+KAZ Minerals Ltd.,risk_external,3,0.22254749787555334
+KAZ Minerals Ltd.,risk_legal,1,0.5218741143769339
+KAZ Minerals Ltd.,risk_legal,2,-0.5945532808501517
+KAZ Minerals Ltd.,risk_legal,3,0.07267916647322561
+KAZ Minerals Ltd.,risk_uncertainty,1,0.5920973479496773
+KAZ Minerals Ltd.,risk_uncertainty,2,-0.547550603456809
+KAZ Minerals Ltd.,risk_uncertainty,3,-0.044546744492860585
+Kaman Corp.,risk_constraint,1,0.8779613046534597
+Kaman Corp.,risk_constraint,2,-0.8373663622358002
+Kaman Corp.,risk_constraint,3,-0.040594942417645385
+Kaman Corp.,risk_external,1,0.3525348912992534
+Kaman Corp.,risk_external,2,-0.6455474523687873
+Kaman Corp.,risk_external,3,0.29301256106955054
+Kaman Corp.,risk_legal,1,0.8774491887307109
+Kaman Corp.,risk_legal,2,-0.8874479546728568
+Kaman Corp.,risk_legal,3,0.00999876594215815
+Kaman Corp.,risk_uncertainty,1,1.0796568916661764
+Kaman Corp.,risk_uncertainty,2,-0.8769817998334194
+Kaman Corp.,risk_uncertainty,3,-0.2026750918327426
+LL Flooring Holdings,risk_constraint,1,0.5296232134934364
+LL Flooring Holdings,risk_constraint,2,-0.3024124100204144
+LL Flooring Holdings,risk_constraint,3,-0.2272108034730156
+LL Flooring Holdings,risk_external,1,0.5308492529029654
+LL Flooring Holdings,risk_external,2,-0.4103627489955277
+LL Flooring Holdings,risk_external,3,-0.1204865039074161
+LL Flooring Holdings,risk_legal,1,0.5078175795704979
+LL Flooring Holdings,risk_legal,2,-0.3120152779078149
+LL Flooring Holdings,risk_legal,3,-0.19580230166267643
+LL Flooring Holdings,risk_uncertainty,1,0.600676030918435
+LL Flooring Holdings,risk_uncertainty,2,-0.30824716248269873
+LL Flooring Holdings,risk_uncertainty,3,-0.29242886843572924
+Lakeland Bancorp,risk_constraint,1,0.5426977475066092
+Lakeland Bancorp,risk_constraint,2,-0.4021578948533331
+Lakeland Bancorp,risk_constraint,3,-0.14053985265327046
+Lakeland Bancorp,risk_external,1,0.34714328244520437
+Lakeland Bancorp,risk_external,2,-0.37260321183674433
+Lakeland Bancorp,risk_external,3,0.02545992939154383
+Lakeland Bancorp,risk_legal,1,0.5689457721202809
+Lakeland Bancorp,risk_legal,2,-0.4347617184657706
+Lakeland Bancorp,risk_legal,3,-0.1341840536545041
+Lakeland Bancorp,risk_uncertainty,1,0.6095405608677528
+Lakeland Bancorp,risk_uncertainty,2,-0.4173891753811162
+Lakeland Bancorp,risk_uncertainty,3,-0.19215138548663052
+Lannett Co.,risk_constraint,1,0.5880174918932347
+Lannett Co.,risk_constraint,2,-0.8487199031955275
+Lannett Co.,risk_constraint,3,0.26070241130230953
+Lannett Co.,risk_external,1,0.24938661880233626
+Lannett Co.,risk_external,2,-0.706727674203091
+Lannett Co.,risk_external,3,0.45734105540077297
+Lannett Co.,risk_legal,1,0.5862588399683226
+Lannett Co.,risk_legal,2,-0.9321766173871634
+Lannett Co.,risk_legal,3,0.3459177774188563
+Lannett Co.,risk_uncertainty,1,0.7715938649855121
+Lannett Co.,risk_uncertainty,2,-0.8566362673018764
+Lannett Co.,risk_uncertainty,3,0.08504240231638029
+Liminal BioSciences,risk_constraint,1,0.8294656450846639
+Liminal BioSciences,risk_constraint,2,-0.7226850260316263
+Liminal BioSciences,risk_constraint,3,-0.10678061905302463
+Liminal BioSciences,risk_external,1,0.3113290254080237
+Liminal BioSciences,risk_external,2,-0.8102716791582355
+Liminal BioSciences,risk_external,3,0.49894265375023183
+Liminal BioSciences,risk_legal,1,0.8669931633625008
+Liminal BioSciences,risk_legal,2,-0.8082543237301978
+Liminal BioSciences,risk_legal,3,-0.0587388396322909
+Liminal BioSciences,risk_uncertainty,1,0.9527512089956554
+Liminal BioSciences,risk_uncertainty,2,-0.7180893136861445
+Liminal BioSciences,risk_uncertainty,3,-0.23466189530949833
+Logistec Corp.,risk_constraint,1,0.40024749247593117
+Logistec Corp.,risk_constraint,2,-0.31725343438616893
+Logistec Corp.,risk_constraint,3,-0.08299405808975781
+Logistec Corp.,risk_external,1,0.680021991905863
+Logistec Corp.,risk_external,2,-0.7536183470584878
+Logistec Corp.,risk_external,3,0.07359635515263294
+Logistec Corp.,risk_legal,1,0.37792299333655444
+Logistec Corp.,risk_legal,2,-0.3117927222105319
+Logistec Corp.,risk_legal,3,-0.06613027112601812
+Logistec Corp.,risk_uncertainty,1,0.425825294995451
+Logistec Corp.,risk_uncertainty,2,-0.3158134556708391
+Logistec Corp.,risk_uncertainty,3,-0.11001183932460751
+Luby's,risk_constraint,1,0.35517413665271746
+Luby's,risk_constraint,2,-0.8130269375795192
+Luby's,risk_constraint,3,0.45785280092681657
+Luby's,risk_external,1,-0.15032841379152517
+Luby's,risk_external,2,-0.6394363713898453
+Luby's,risk_external,3,0.7897647851813864
+Luby's,risk_legal,1,0.3422729982389176
+Luby's,risk_legal,2,-0.9006742418383769
+Luby's,risk_legal,3,0.558401243599473
+Luby's,risk_uncertainty,1,0.48062418163880066
+Luby's,risk_uncertainty,2,-0.8755239747288002
+Luby's,risk_uncertainty,3,0.39489979309001466
+M.D.C. Holdings,risk_constraint,1,0.545623591062475
+M.D.C. Holdings,risk_constraint,2,-0.2980661641556228
+M.D.C. Holdings,risk_constraint,3,-0.2475574269068458
+M.D.C. Holdings,risk_external,1,0.49559678033181775
+M.D.C. Holdings,risk_external,2,-0.48335331420070987
+M.D.C. Holdings,risk_external,3,-0.012243466131099681
+M.D.C. Holdings,risk_legal,1,0.5452384870283757
+M.D.C. Holdings,risk_legal,2,-0.3129570300334897
+M.D.C. Holdings,risk_legal,3,-0.23228145699487895
+M.D.C. Holdings,risk_uncertainty,1,0.6510894734531009
+M.D.C. Holdings,risk_uncertainty,2,-0.30793081925039956
+M.D.C. Holdings,risk_uncertainty,3,-0.34315865420269376
+MF Global Holdings Ltd.,risk_constraint,1,0.18716923629505067
+MF Global Holdings Ltd.,risk_constraint,2,-0.12549739007324914
+MF Global Holdings Ltd.,risk_constraint,3,-0.06167184622179779
+MF Global Holdings Ltd.,risk_external,1,0.20253874739592276
+MF Global Holdings Ltd.,risk_external,2,-0.1463475806703176
+MF Global Holdings Ltd.,risk_external,3,-0.05619116672559958
+MF Global Holdings Ltd.,risk_legal,1,0.16645945197342893
+MF Global Holdings Ltd.,risk_legal,2,-0.16825880846163382
+MF Global Holdings Ltd.,risk_legal,3,0.001799356488209572
+MF Global Holdings Ltd.,risk_uncertainty,1,0.17633563564627325
+MF Global Holdings Ltd.,risk_uncertainty,2,-0.09079275178850447
+MF Global Holdings Ltd.,risk_uncertainty,3,-0.0855428838577655
+Macatawa Bank Corp.,risk_constraint,1,0.1753810341977236
+Macatawa Bank Corp.,risk_constraint,2,-0.09245856560996518
+Macatawa Bank Corp.,risk_constraint,3,-0.08292246858775482
+Macatawa Bank Corp.,risk_external,1,0.27371104001772717
+Macatawa Bank Corp.,risk_external,2,-0.23995777902068316
+Macatawa Bank Corp.,risk_external,3,-0.033753260997038785
+Macatawa Bank Corp.,risk_legal,1,0.1486875326369451
+Macatawa Bank Corp.,risk_legal,2,-0.10702880341644912
+Macatawa Bank Corp.,risk_legal,3,-0.041658729220491686
+Macatawa Bank Corp.,risk_uncertainty,1,0.19799451264821488
+Macatawa Bank Corp.,risk_uncertainty,2,-0.08799470593098392
+Macatawa Bank Corp.,risk_uncertainty,3,-0.10999980671722713
+Mace Security International,risk_constraint,1,0.7942221703975411
+Mace Security International,risk_constraint,2,-0.8635446241501816
+Mace Security International,risk_constraint,3,0.06932245375265642
+Mace Security International,risk_external,1,0.3291378589248922
+Mace Security International,risk_external,2,-0.8234519693083495
+Mace Security International,risk_external,3,0.4943141103834769
+Mace Security International,risk_legal,1,0.8028170795027693
+Mace Security International,risk_legal,2,-0.9408258708938746
+Mace Security International,risk_legal,3,0.13800879139112016
+Mace Security International,risk_uncertainty,1,0.9811028060059335
+Mace Security International,risk_uncertainty,2,-0.9225827108689312
+Mace Security International,risk_uncertainty,3,-0.05852009513698617
+Magellan Midstream Partners LP,risk_constraint,1,0.8892252661701964
+Magellan Midstream Partners LP,risk_constraint,2,-0.645930420519172
+Magellan Midstream Partners LP,risk_constraint,3,-0.243294845651013
+Magellan Midstream Partners LP,risk_external,1,0.3750297954704743
+Magellan Midstream Partners LP,risk_external,2,-0.5268868218661438
+Magellan Midstream Partners LP,risk_external,3,0.15185702639568113
+Magellan Midstream Partners LP,risk_legal,1,0.9531559633171488
+Magellan Midstream Partners LP,risk_legal,2,-0.7208995761722488
+Magellan Midstream Partners LP,risk_legal,3,-0.2322563871448891
+Magellan Midstream Partners LP,risk_uncertainty,1,1.0976837543549083
+Magellan Midstream Partners LP,risk_uncertainty,2,-0.6815412796739139
+Magellan Midstream Partners LP,risk_uncertainty,3,-0.4161424746809821
+Marathon Oil Corp.,risk_constraint,1,0.5059603223329987
+Marathon Oil Corp.,risk_constraint,2,-0.27128591972643934
+Marathon Oil Corp.,risk_constraint,3,-0.2346744026065531
+Marathon Oil Corp.,risk_external,1,0.5812819778029298
+Marathon Oil Corp.,risk_external,2,-0.6026338015017543
+Marathon Oil Corp.,risk_external,3,0.021351823698833323
+Marathon Oil Corp.,risk_legal,1,0.4924160761899432
+Marathon Oil Corp.,risk_legal,2,-0.2734996580466653
+Marathon Oil Corp.,risk_legal,3,-0.2189164181432711
+Marathon Oil Corp.,risk_uncertainty,1,0.5491838977629204
+Marathon Oil Corp.,risk_uncertainty,2,-0.2457992307232993
+Marathon Oil Corp.,risk_uncertainty,3,-0.30338466703961436
+Masonite International Corp.,risk_constraint,1,0.5352391661979382
+Masonite International Corp.,risk_constraint,2,-0.5651320948375946
+Masonite International Corp.,risk_constraint,3,0.029892928639667776
+Masonite International Corp.,risk_external,1,0.41378519058322377
+Masonite International Corp.,risk_external,2,-0.683296264883823
+Masonite International Corp.,risk_external,3,0.2695110743006137
+Masonite International Corp.,risk_legal,1,0.5525394596621036
+Masonite International Corp.,risk_legal,2,-0.6156410985749371
+Masonite International Corp.,risk_legal,3,0.06310163891284531
+Masonite International Corp.,risk_uncertainty,1,0.6226121210553069
+Masonite International Corp.,risk_uncertainty,2,-0.6066542934289394
+Masonite International Corp.,risk_uncertainty,3,-0.015957827626355753
+MediaValet,risk_constraint,1,0.5221073207744125
+MediaValet,risk_constraint,2,-0.3946293621053326
+MediaValet,risk_constraint,3,-0.12747795866907435
+MediaValet,risk_external,1,0.3769051674067467
+MediaValet,risk_external,2,-0.4086543378724994
+MediaValet,risk_external,3,0.03174917046575692
+MediaValet,risk_legal,1,0.48366062727857706
+MediaValet,risk_legal,2,-0.3811179638913029
+MediaValet,risk_legal,3,-0.10254266338726867
+MediaValet,risk_uncertainty,1,0.6553750229261026
+MediaValet,risk_uncertainty,2,-0.4435996380525563
+MediaValet,risk_uncertainty,3,-0.21177538487353986
+Midway Games,risk_constraint,1,0.18502851525038366
+Midway Games,risk_constraint,2,-0.09948626467333446
+Midway Games,risk_constraint,3,-0.08554225057704537
+Midway Games,risk_external,1,0.2531550418047653
+Midway Games,risk_external,2,-0.22184547001288224
+Midway Games,risk_external,3,-0.03130957179187824
+Midway Games,risk_legal,1,0.14765446483437422
+Midway Games,risk_legal,2,-0.101722160443406
+Midway Games,risk_legal,3,-0.04593230439096398
+Midway Games,risk_uncertainty,1,0.20637049305622102
+Midway Games,risk_uncertainty,2,-0.09540269529700018
+Midway Games,risk_uncertainty,3,-0.11096779775921695
+Midwest Banc Holdings,risk_constraint,1,0.17837995797117
+Midwest Banc Holdings,risk_constraint,2,-0.11323170086203044
+Midwest Banc Holdings,risk_constraint,3,-0.06514825710913598
+Midwest Banc Holdings,risk_external,1,0.2558059211626853
+Midwest Banc Holdings,risk_external,2,-0.20508277943142023
+Midwest Banc Holdings,risk_external,3,-0.050723141731259164
+Midwest Banc Holdings,risk_legal,1,0.14984903568568214
+Midwest Banc Holdings,risk_legal,2,-0.12926615326949312
+Midwest Banc Holdings,risk_legal,3,-0.020582882416184764
+Midwest Banc Holdings,risk_uncertainty,1,0.1873237305548126
+Midwest Banc Holdings,risk_uncertainty,2,-0.10073767652028054
+Midwest Banc Holdings,risk_uncertainty,3,-0.0865860540345286
+Minerva Bunkering,risk_constraint,1,0.6011841218202791
+Minerva Bunkering,risk_constraint,2,-0.43601797490333116
+Minerva Bunkering,risk_constraint,3,-0.16516614691693746
+Minerva Bunkering,risk_external,1,0.5409594252299632
+Minerva Bunkering,risk_external,2,-0.5929020117980763
+Minerva Bunkering,risk_external,3,0.05194258656812977
+Minerva Bunkering,risk_legal,1,0.6871823605503583
+Minerva Bunkering,risk_legal,2,-0.5215003554341247
+Minerva Bunkering,risk_legal,3,-0.1656820051162223
+Minerva Bunkering,risk_uncertainty,1,0.6188478853476382
+Minerva Bunkering,risk_uncertainty,2,-0.402682780173596
+Minerva Bunkering,risk_uncertainty,3,-0.2161651051740327
+Mirati Therapeutics,risk_constraint,1,0.7204049584327062
+Mirati Therapeutics,risk_constraint,2,-0.49184568421146646
+Mirati Therapeutics,risk_constraint,3,-0.22855927422123207
+Mirati Therapeutics,risk_external,1,0.45317373049752796
+Mirati Therapeutics,risk_external,2,-0.4507758944769593
+Mirati Therapeutics,risk_external,3,-0.0023978360205597904
+Mirati Therapeutics,risk_legal,1,0.760461254628749
+Mirati Therapeutics,risk_legal,2,-0.5384726667144686
+Mirati Therapeutics,risk_legal,3,-0.22198858791427323
+Mirati Therapeutics,risk_uncertainty,1,0.8057601082263468
+Mirati Therapeutics,risk_uncertainty,2,-0.48824930749195466
+Mirati Therapeutics,risk_uncertainty,3,-0.3175108007343847
+Movie Gallery,risk_constraint,1,0.5279386765162126
+Movie Gallery,risk_constraint,2,-0.30363398167607547
+Movie Gallery,risk_constraint,3,-0.2243046948401306
+Movie Gallery,risk_external,1,0.41585861964553056
+Movie Gallery,risk_external,2,-0.4150289477614074
+Movie Gallery,risk_external,3,-0.0008296718841156597
+Movie Gallery,risk_legal,1,0.5137809147940811
+Movie Gallery,risk_legal,2,-0.31546696038082894
+Movie Gallery,risk_legal,3,-0.19831395441324495
+Movie Gallery,risk_uncertainty,1,0.6547900505829083
+Movie Gallery,risk_uncertainty,2,-0.3337299156575876
+Movie Gallery,risk_uncertainty,3,-0.3210601349253128
+NXXI,risk_constraint,1,0.19575352892081316
+NXXI,risk_constraint,2,-0.12045583191733775
+NXXI,risk_constraint,3,-0.07529769700347144
+NXXI,risk_external,1,0.15291932515819764
+NXXI,risk_external,2,-0.11227728156373158
+NXXI,risk_external,3,-0.04064204359446197
+NXXI,risk_legal,1,0.1764655015332341
+NXXI,risk_legal,2,-0.15316275023997472
+NXXI,risk_legal,3,-0.023302751293254348
+NXXI,risk_uncertainty,1,0.2037800472195342
+NXXI,risk_uncertainty,2,-0.10750463743218223
+NXXI,risk_uncertainty,3,-0.09627540978734812
+National Instruments Corp.,risk_constraint,1,0.5762395245441617
+National Instruments Corp.,risk_constraint,2,-0.6412122264754316
+National Instruments Corp.,risk_constraint,3,0.06497270193128142
+National Instruments Corp.,risk_external,1,-0.00797486412923435
+National Instruments Corp.,risk_external,2,-0.7452452317359923
+National Instruments Corp.,risk_external,3,0.7532200958652411
+National Instruments Corp.,risk_legal,1,0.6110393633848761
+National Instruments Corp.,risk_legal,2,-0.6935777383864554
+National Instruments Corp.,risk_legal,3,0.08253837500158977
+National Instruments Corp.,risk_uncertainty,1,0.7731736058493686
+National Instruments Corp.,risk_uncertainty,2,-0.6710588417387893
+National Instruments Corp.,risk_uncertainty,3,-0.10211476411056736
+National RV Holdings,risk_constraint,1,0.2006798187638227
+National RV Holdings,risk_constraint,2,-0.12882647759260918
+National RV Holdings,risk_constraint,3,-0.07185334117120949
+National RV Holdings,risk_external,1,0.14335241047030187
+National RV Holdings,risk_external,2,-0.10085944137753364
+National RV Holdings,risk_external,3,-0.042492969092764114
+National RV Holdings,risk_legal,1,0.15348667979422792
+National RV Holdings,risk_legal,2,-0.12217247939942956
+National RV Holdings,risk_legal,3,-0.03131420039479399
+National RV Holdings,risk_uncertainty,1,0.24633750335574148
+National RV Holdings,risk_uncertainty,2,-0.1544126511370444
+National RV Holdings,risk_uncertainty,3,-0.09192485221869268
+Navios Maritime Holdings,risk_constraint,1,0.627098193765917
+Navios Maritime Holdings,risk_constraint,2,-0.6043070779196331
+Navios Maritime Holdings,risk_constraint,3,-0.022791115846269944
+Navios Maritime Holdings,risk_external,1,0.4166025008232025
+Navios Maritime Holdings,risk_external,2,-0.6591773893292662
+Navios Maritime Holdings,risk_external,3,0.2425748885060811
+Navios Maritime Holdings,risk_legal,1,0.7240977850651705
+Navios Maritime Holdings,risk_legal,2,-0.7667746886615567
+Navios Maritime Holdings,risk_legal,3,0.042676903596400334
+Navios Maritime Holdings,risk_uncertainty,1,0.683152351998656
+Navios Maritime Holdings,risk_uncertainty,2,-0.5885403328787925
+Navios Maritime Holdings,risk_uncertainty,3,-0.09461201911985101
+Newcrest Mining Ltd.,risk_constraint,1,0.9071665380727268
+Newcrest Mining Ltd.,risk_constraint,2,-0.6366923552037544
+Newcrest Mining Ltd.,risk_constraint,3,-0.27047418286896074
+Newcrest Mining Ltd.,risk_external,1,0.3258408540480345
+Newcrest Mining Ltd.,risk_external,2,-0.5368682086424701
+Newcrest Mining Ltd.,risk_external,3,0.21102735459444902
+Newcrest Mining Ltd.,risk_legal,1,0.951627406418319
+Newcrest Mining Ltd.,risk_legal,2,-0.6998678966959229
+Newcrest Mining Ltd.,risk_legal,3,-0.25175950972238503
+Newcrest Mining Ltd.,risk_uncertainty,1,0.924836303567757
+Newcrest Mining Ltd.,risk_uncertainty,2,-0.5636954291290723
+Newcrest Mining Ltd.,risk_uncertainty,3,-0.3611408744386741
+NextGen Healthcare,risk_constraint,1,0.8318880291885886
+NextGen Healthcare,risk_constraint,2,-0.5921636099378219
+NextGen Healthcare,risk_constraint,3,-0.239724419250756
+NextGen Healthcare,risk_external,1,0.3339446815940758
+NextGen Healthcare,risk_external,2,-0.6120706422101594
+NextGen Healthcare,risk_external,3,0.2781259606160982
+NextGen Healthcare,risk_legal,1,0.8470596781178623
+NextGen Healthcare,risk_legal,2,-0.6382099451904112
+NextGen Healthcare,risk_legal,3,-0.20884973292744113
+NextGen Healthcare,risk_uncertainty,1,1.0213882838300066
+NextGen Healthcare,risk_uncertainty,2,-0.6170643356776764
+NextGen Healthcare,risk_uncertainty,3,-0.40432394815231854
+NuStar Energy LP,risk_constraint,1,0.8760374674210976
+NuStar Energy LP,risk_constraint,2,-0.6097651951010294
+NuStar Energy LP,risk_constraint,3,-0.26627227232005685
+NuStar Energy LP,risk_external,1,0.34281049916878614
+NuStar Energy LP,risk_external,2,-0.6182496867992425
+NuStar Energy LP,risk_external,3,0.2754391876304687
+NuStar Energy LP,risk_legal,1,0.939705697449038
+NuStar Energy LP,risk_legal,2,-0.6906119755832523
+NuStar Energy LP,risk_legal,3,-0.2490937218657749
+NuStar Energy LP,risk_uncertainty,1,1.0386155702328561
+NuStar Energy LP,risk_uncertainty,2,-0.6236639982073713
+NuStar Energy LP,risk_uncertainty,3,-0.4149515720254733
+NuVasive,risk_constraint,1,0.7253150884660075
+NuVasive,risk_constraint,2,-0.8654636210026839
+NuVasive,risk_constraint,3,0.14014853253669035
+NuVasive,risk_external,1,0.24138047691854994
+NuVasive,risk_external,2,-0.883934506311159
+NuVasive,risk_external,3,0.6425540293926262
+NuVasive,risk_legal,1,0.7089976104716451
+NuVasive,risk_legal,2,-0.9237423636295534
+NuVasive,risk_legal,3,0.21474475315792058
+NuVasive,risk_uncertainty,1,0.9706836628371706
+NuVasive,risk_uncertainty,2,-0.9746484991734353
+NuVasive,risk_uncertainty,3,0.00396483633627992
+OPP Liquidating Co.,risk_constraint,1,0.7806226170612179
+OPP Liquidating Co.,risk_constraint,2,-0.9523422063336333
+OPP Liquidating Co.,risk_constraint,3,0.1717195892724348
+OPP Liquidating Co.,risk_external,1,0.19328074665556627
+OPP Liquidating Co.,risk_external,2,-0.715670296084277
+OPP Liquidating Co.,risk_external,3,0.5223895494287273
+OPP Liquidating Co.,risk_legal,1,0.8364607296372167
+OPP Liquidating Co.,risk_legal,2,-1.0726493685579386
+OPP Liquidating Co.,risk_legal,3,0.2361886389207402
+OPP Liquidating Co.,risk_uncertainty,1,0.9841419772368905
+OPP Liquidating Co.,risk_uncertainty,2,-1.0613377154679298
+OPP Liquidating Co.,risk_uncertainty,3,0.07719573823105924
+Old ANR LLC,risk_constraint,1,0.1727067695725245
+Old ANR LLC,risk_constraint,2,-0.10157633290272278
+Old ANR LLC,risk_constraint,3,-0.07113043666979818
+Old ANR LLC,risk_external,1,0.2887243493653937
+Old ANR LLC,risk_external,2,-0.2389599962060432
+Old ANR LLC,risk_external,3,-0.04976435315934423
+Old ANR LLC,risk_legal,1,0.1408503151695069
+Old ANR LLC,risk_legal,2,-0.11486106638789761
+Old ANR LLC,risk_legal,3,-0.025989248781605315
+Old ANR LLC,risk_uncertainty,1,0.18872678487812738
+Old ANR LLC,risk_uncertainty,2,-0.10624239098997167
+Old ANR LLC,risk_uncertainty,3,-0.08248439388815221
+Old API Wind-down Ltd.,risk_constraint,1,0.5274099443798729
+Old API Wind-down Ltd.,risk_constraint,2,-0.38640226060763877
+Old API Wind-down Ltd.,risk_constraint,3,-0.14100768377222864
+Old API Wind-down Ltd.,risk_external,1,0.4379571268051841
+Old API Wind-down Ltd.,risk_external,2,-0.4702230532294944
+Old API Wind-down Ltd.,risk_external,3,0.03226592642431509
+Old API Wind-down Ltd.,risk_legal,1,0.5151466996154572
+Old API Wind-down Ltd.,risk_legal,2,-0.39292011954264805
+Old API Wind-down Ltd.,risk_legal,3,-0.12222658007280357
+Old API Wind-down Ltd.,risk_uncertainty,1,0.5962018826675508
+Old API Wind-down Ltd.,risk_uncertainty,2,-0.3971807832387221
+Old API Wind-down Ltd.,risk_uncertainty,3,-0.19902109942882296
+OneSoft Solutions,risk_constraint,1,0.6104712214779249
+OneSoft Solutions,risk_constraint,2,-0.5049300238794199
+OneSoft Solutions,risk_constraint,3,-0.10554119759849662
+OneSoft Solutions,risk_external,1,0.1954737725944724
+OneSoft Solutions,risk_external,2,-0.43071837923307404
+OneSoft Solutions,risk_external,3,0.23524460663861002
+OneSoft Solutions,risk_legal,1,0.6617157208806702
+OneSoft Solutions,risk_legal,2,-0.5568352937683214
+OneSoft Solutions,risk_legal,3,-0.1048804271123421
+OneSoft Solutions,risk_uncertainty,1,0.7391490616042915
+OneSoft Solutions,risk_uncertainty,2,-0.5161681844369492
+OneSoft Solutions,risk_uncertainty,3,-0.2229808771673341
+OpSens,risk_constraint,1,0.8416908106280787
+OpSens,risk_constraint,2,-0.5763427399020598
+OpSens,risk_constraint,3,-0.26534807072600797
+OpSens,risk_external,1,0.45733898878972407
+OpSens,risk_external,2,-0.7299951115637248
+OpSens,risk_external,3,0.27265612277401313
+OpSens,risk_legal,1,0.8510880216286115
+OpSens,risk_legal,2,-0.5947746423383602
+OpSens,risk_legal,3,-0.25631337929024084
+OpSens,risk_uncertainty,1,1.0104890069822245
+OpSens,risk_uncertainty,2,-0.621466416796279
+OpSens,risk_uncertainty,3,-0.38902259018593405
+Orbital Infrastructure Group,risk_constraint,1,0.6974756568508721
+Orbital Infrastructure Group,risk_constraint,2,-0.8929668451782795
+Orbital Infrastructure Group,risk_constraint,3,0.19549118832742632
+Orbital Infrastructure Group,risk_external,1,0.25225364614844425
+Orbital Infrastructure Group,risk_external,2,-0.850934791029602
+Orbital Infrastructure Group,risk_external,3,0.5986811448811779
+Orbital Infrastructure Group,risk_legal,1,0.7339895087333942
+Orbital Infrastructure Group,risk_legal,2,-0.9727969076316764
+Orbital Infrastructure Group,risk_legal,3,0.23880739889829983
+Orbital Infrastructure Group,risk_uncertainty,1,0.8296664952567704
+Orbital Infrastructure Group,risk_uncertainty,2,-0.9201069348579043
+Orbital Infrastructure Group,risk_uncertainty,3,0.09044043960115204
+Overseas Shipholding Group,risk_constraint,1,1.1219707580617175
+Overseas Shipholding Group,risk_constraint,2,-0.9526860900452461
+Overseas Shipholding Group,risk_constraint,3,-0.16928466801645667
+Overseas Shipholding Group,risk_external,1,1.0322602630242637
+Overseas Shipholding Group,risk_external,2,-1.201482671112044
+Overseas Shipholding Group,risk_external,3,0.16922240808780264
+Overseas Shipholding Group,risk_legal,1,1.3384871852420828
+Overseas Shipholding Group,risk_legal,2,-1.1413615773033623
+Overseas Shipholding Group,risk_legal,3,-0.1971256079387049
+Overseas Shipholding Group,risk_uncertainty,1,1.2816527847097765
+Overseas Shipholding Group,risk_uncertainty,2,-0.9381810981625422
+Overseas Shipholding Group,risk_uncertainty,3,-0.34347168654722027
+P&F Industries,risk_constraint,1,0.98083396779457
+P&F Industries,risk_constraint,2,-0.8318693508796063
+P&F Industries,risk_constraint,3,-0.148964616914949
+P&F Industries,risk_external,1,0.1658785611819415
+P&F Industries,risk_external,2,-0.632378103398507
+P&F Industries,risk_external,3,0.4664995422165795
+P&F Industries,risk_legal,1,1.0016680042195534
+P&F Industries,risk_legal,2,-0.9090853756500918
+P&F Industries,risk_legal,3,-0.09258262856944827
+P&F Industries,risk_uncertainty,1,1.1211778445936667
+P&F Industries,risk_uncertainty,2,-0.8336007355204762
+P&F Industries,risk_uncertainty,3,-0.28757710907317585
+PCTEL,risk_constraint,1,0.8988181625264223
+PCTEL,risk_constraint,2,-0.8163041484699004
+PCTEL,risk_constraint,3,-0.0825140140565078
+PCTEL,risk_external,1,0.3372601650575454
+PCTEL,risk_external,2,-0.690736937988464
+PCTEL,risk_external,3,0.35347677293093405
+PCTEL,risk_legal,1,0.8768753696064375
+PCTEL,risk_legal,2,-0.8462745423025027
+PCTEL,risk_legal,3,-0.030600827303922606
+PCTEL,risk_uncertainty,1,1.1473479752836884
+PCTEL,risk_uncertainty,2,-0.8877021721676036
+PCTEL,risk_uncertainty,3,-0.25964580311606944
+PDC Energy,risk_constraint,1,0.5163330419734293
+PDC Energy,risk_constraint,2,-0.3892803575619352
+PDC Energy,risk_constraint,3,-0.1270526844114852
+PDC Energy,risk_external,1,0.4685368407341128
+PDC Energy,risk_external,2,-0.5645702707960771
+PDC Energy,risk_external,3,0.0960334300619745
+PDC Energy,risk_legal,1,0.4837714657148194
+PDC Energy,risk_legal,2,-0.4046535081274886
+PDC Energy,risk_legal,3,-0.07911795758732106
+PDC Energy,risk_uncertainty,1,0.5875120059751606
+PDC Energy,risk_uncertainty,2,-0.38851333712167213
+PDC Energy,risk_uncertainty,3,-0.1989986688534793
+PFF Bancorp,risk_constraint,1,0.17079393368206122
+PFF Bancorp,risk_constraint,2,-0.08043902636124817
+PFF Bancorp,risk_constraint,3,-0.09035490732080947
+PFF Bancorp,risk_external,1,0.3062503497163819
+PFF Bancorp,risk_external,2,-0.27900923902778774
+PFF Bancorp,risk_external,3,-0.027241110688588942
+PFF Bancorp,risk_legal,1,0.14718382316571468
+PFF Bancorp,risk_legal,2,-0.09476394600539158
+PFF Bancorp,risk_legal,3,-0.052419877160318845
+PFF Bancorp,risk_uncertainty,1,0.19001317993701794
+PFF Bancorp,risk_uncertainty,2,-0.07303711108109519
+PFF Bancorp,risk_uncertainty,3,-0.11697606885591905
+PFSweb,risk_constraint,1,1.6587314236535688
+PFSweb,risk_constraint,2,-1.2825884908745961
+PFSweb,risk_constraint,3,-0.3761429327789576
+PFSweb,risk_external,1,2.322056087969571
+PFSweb,risk_external,2,-1.8870592264377115
+PFSweb,risk_external,3,-0.43499686153183487
+PFSweb,risk_legal,1,1.7353158026455995
+PFSweb,risk_legal,2,-1.3619711475821086
+PFSweb,risk_legal,3,-0.373344655063477
+PFSweb,risk_uncertainty,1,1.9072559344122864
+PFSweb,risk_uncertainty,2,-1.3679183119608274
+PFSweb,risk_uncertainty,3,-0.5393376224514439
+PGS ASA,risk_constraint,1,0.7893588664322497
+PGS ASA,risk_constraint,2,-0.7250454724372768
+PGS ASA,risk_constraint,3,-0.06431339399496022
+PGS ASA,risk_external,1,0.4383962648566288
+PGS ASA,risk_external,2,-0.8661054776888464
+PGS ASA,risk_external,3,0.4277092128322385
+PGS ASA,risk_legal,1,0.8405883303443458
+PGS ASA,risk_legal,2,-0.8125104056111786
+PGS ASA,risk_legal,3,-0.02807792473315529
+PGS ASA,risk_uncertainty,1,0.9194254150192995
+PGS ASA,risk_uncertainty,2,-0.7465093289624453
+PGS ASA,risk_uncertainty,3,-0.17291608605684156
+PGT Innovations,risk_constraint,1,0.6442291082204926
+PGT Innovations,risk_constraint,2,-0.6916755400970053
+PGT Innovations,risk_constraint,3,0.0474464318765266
+PGT Innovations,risk_external,1,0.19397756766201002
+PGT Innovations,risk_external,2,-0.562103887898763
+PGT Innovations,risk_external,3,0.3681263202367672
+PGT Innovations,risk_legal,1,0.6446433383468071
+PGT Innovations,risk_legal,2,-0.7421862862035633
+PGT Innovations,risk_legal,3,0.09754294785676915
+PGT Innovations,risk_uncertainty,1,0.829997372160488
+PGT Innovations,risk_uncertainty,2,-0.7527799463511236
+PGT Innovations,risk_uncertainty,3,-0.07721742580935011
+PHH Liquidation Trust,risk_constraint,1,0.5232406415900018
+PHH Liquidation Trust,risk_constraint,2,-0.2778588137868166
+PHH Liquidation Trust,risk_constraint,3,-0.24538182780317877
+PHH Liquidation Trust,risk_external,1,0.48346502654191625
+PHH Liquidation Trust,risk_external,2,-0.494573799009656
+PHH Liquidation Trust,risk_external,3,0.01110877246774706
+PHH Liquidation Trust,risk_legal,1,0.5786084264398926
+PHH Liquidation Trust,risk_legal,2,-0.33398711349406623
+PHH Liquidation Trust,risk_legal,3,-0.24462131294581882
+PHH Liquidation Trust,risk_uncertainty,1,0.5875293544269287
+PHH Liquidation Trust,risk_uncertainty,2,-0.2616582387803924
+PHH Liquidation Trust,risk_uncertainty,3,-0.3258711156465289
+Pareteum Corp.,risk_constraint,1,0.7478815100138504
+Pareteum Corp.,risk_constraint,2,-0.6445676182333338
+Pareteum Corp.,risk_constraint,3,-0.10331389178050279
+Pareteum Corp.,risk_external,1,0.39161143861422537
+Pareteum Corp.,risk_external,2,-0.7007144153006304
+Pareteum Corp.,risk_external,3,0.30910297668642245
+Pareteum Corp.,risk_legal,1,0.7458555038888575
+Pareteum Corp.,risk_legal,2,-0.6701498992923676
+Pareteum Corp.,risk_legal,3,-0.07570560459647685
+Pareteum Corp.,risk_uncertainty,1,0.8622654844818183
+Pareteum Corp.,risk_uncertainty,2,-0.6471796036261975
+Pareteum Corp.,risk_uncertainty,3,-0.21508588085560698
+Park Lawn Corp.,risk_constraint,1,0.39929553220601394
+Park Lawn Corp.,risk_constraint,2,-0.31680935644853364
+Park Lawn Corp.,risk_constraint,3,-0.08248617575747587
+Park Lawn Corp.,risk_external,1,0.6409935260043947
+Park Lawn Corp.,risk_external,2,-0.711119621689928
+Park Lawn Corp.,risk_external,3,0.07012609568554105
+Park Lawn Corp.,risk_legal,1,0.36358055922520444
+Park Lawn Corp.,risk_legal,2,-0.3065899216774497
+Park Lawn Corp.,risk_legal,3,-0.05699063754775041
+Park Lawn Corp.,risk_uncertainty,1,0.4841536542308734
+Park Lawn Corp.,risk_uncertainty,2,-0.3523895703749317
+Park Lawn Corp.,risk_uncertainty,3,-0.13176408385593685
+Particle Drilling Technologies,risk_constraint,1,0.19344197657613188
+Particle Drilling Technologies,risk_constraint,2,-0.13778618833306172
+Particle Drilling Technologies,risk_constraint,3,-0.05565578824306629
+Particle Drilling Technologies,risk_external,1,0.18382697445863383
+Particle Drilling Technologies,risk_external,2,-0.12046671457440933
+Particle Drilling Technologies,risk_external,3,-0.06336025988421876
+Particle Drilling Technologies,risk_legal,1,0.15530064788681608
+Particle Drilling Technologies,risk_legal,2,-0.15570149387299176
+Particle Drilling Technologies,risk_legal,3,0.0004008459861800512
+Particle Drilling Technologies,risk_uncertainty,1,0.19817473301428318
+Particle Drilling Technologies,risk_uncertainty,2,-0.13199827821556584
+Particle Drilling Technologies,risk_uncertainty,3,-0.06617645479871385
+Pennsylvania Real Estate Investment Trust,risk_constraint,1,0.6766243425471237
+Pennsylvania Real Estate Investment Trust,risk_constraint,2,-0.3768550358017765
+Pennsylvania Real Estate Investment Trust,risk_constraint,3,-0.2997693067453388
+Pennsylvania Real Estate Investment Trust,risk_external,1,0.5918277860351238
+Pennsylvania Real Estate Investment Trust,risk_external,2,-0.5643355033490757
+Pennsylvania Real Estate Investment Trust,risk_external,3,-0.027492282686034458
+Pennsylvania Real Estate Investment Trust,risk_legal,1,0.7038676231234997
+Pennsylvania Real Estate Investment Trust,risk_legal,2,-0.41942697313031885
+Pennsylvania Real Estate Investment Trust,risk_legal,3,-0.28444064999317287
+Pennsylvania Real Estate Investment Trust,risk_uncertainty,1,0.7939865823714674
+Pennsylvania Real Estate Investment Trust,risk_uncertainty,2,-0.3798985444570006
+Pennsylvania Real Estate Investment Trust,risk_uncertainty,3,-0.41408803791445814
+Perficient,risk_constraint,1,0.7028575095362131
+Perficient,risk_constraint,2,-0.5161943973588471
+Perficient,risk_constraint,3,-0.186663112177354
+Perficient,risk_external,1,0.4510614969698662
+Perficient,risk_external,2,-0.49457520467653304
+Perficient,risk_external,3,0.04351370770667806
+Perficient,risk_legal,1,0.7124513949166226
+Perficient,risk_legal,2,-0.5550823776657097
+Perficient,risk_legal,3,-0.15736901725090124
+Perficient,risk_uncertainty,1,0.8246213719610167
+Perficient,risk_uncertainty,2,-0.5397537302182163
+Perficient,risk_uncertainty,3,-0.28486764174278834
+Pernix Therapeutics Holdings,risk_constraint,1,0.6331355043040304
+Pernix Therapeutics Holdings,risk_constraint,2,-0.7986551722473019
+Pernix Therapeutics Holdings,risk_constraint,3,0.16551966794328704
+Pernix Therapeutics Holdings,risk_external,1,0.08366294531202427
+Pernix Therapeutics Holdings,risk_external,2,-0.7753412116843893
+Pernix Therapeutics Holdings,risk_external,3,0.6916782663723862
+Pernix Therapeutics Holdings,risk_legal,1,0.6621455334233812
+Pernix Therapeutics Holdings,risk_legal,2,-0.9006843194744556
+Pernix Therapeutics Holdings,risk_legal,3,0.23853878605108914
+Pernix Therapeutics Holdings,risk_uncertainty,1,0.792910311203265
+Pernix Therapeutics Holdings,risk_uncertainty,2,-0.8336868184569411
+Pernix Therapeutics Holdings,risk_uncertainty,3,0.040776507253691266
+PetroQuest Energy,risk_constraint,1,0.5875567702762551
+PetroQuest Energy,risk_constraint,2,-0.31452017036104
+PetroQuest Energy,risk_constraint,3,-0.2730365999152081
+PetroQuest Energy,risk_external,1,0.4757335014149836
+PetroQuest Energy,risk_external,2,-0.4640811239385446
+PetroQuest Energy,risk_external,3,-0.011652377476431303
+PetroQuest Energy,risk_legal,1,0.553692460108278
+PetroQuest Energy,risk_legal,2,-0.3145543490640851
+PetroQuest Energy,risk_legal,3,-0.23913811104418575
+PetroQuest Energy,risk_uncertainty,1,0.6471243756479033
+PetroQuest Energy,risk_uncertainty,2,-0.2942345478477592
+PetroQuest Energy,risk_uncertainty,3,-0.35288982780013667
+Piksel,risk_constraint,1,0.8421166048239692
+Piksel,risk_constraint,2,-0.5929035181224904
+Piksel,risk_constraint,3,-0.24921308670146786
+Piksel,risk_external,1,0.3770301935590432
+Piksel,risk_external,2,-0.6559677275715938
+Piksel,risk_external,3,0.278937534012565
+Piksel,risk_legal,1,0.8719228463553923
+Piksel,risk_legal,2,-0.6447653863989659
+Piksel,risk_legal,3,-0.2271574599564163
+Piksel,risk_uncertainty,1,1.004784471526454
+Piksel,risk_uncertainty,2,-0.6142178878061364
+Piksel,risk_uncertainty,3,-0.3905665837203063
+Pinnacle Airlines Corp.,risk_constraint,1,0.5591468888483538
+Pinnacle Airlines Corp.,risk_constraint,2,-0.31774304543982845
+Pinnacle Airlines Corp.,risk_constraint,3,-0.24140384340851886
+Pinnacle Airlines Corp.,risk_external,1,0.47521950647019595
+Pinnacle Airlines Corp.,risk_external,2,-0.4522507163408863
+Pinnacle Airlines Corp.,risk_external,3,-0.02296879012930124
+Pinnacle Airlines Corp.,risk_legal,1,0.5997046740892705
+Pinnacle Airlines Corp.,risk_legal,2,-0.3522549906601144
+Pinnacle Airlines Corp.,risk_legal,3,-0.24744968342914858
+Pinnacle Airlines Corp.,risk_uncertainty,1,0.5992284302436455
+Pinnacle Airlines Corp.,risk_uncertainty,2,-0.29395570769021157
+Pinnacle Airlines Corp.,risk_uncertainty,3,-0.30527272255342686
+Point.360,risk_constraint,1,0.7203304834747059
+Point.360,risk_constraint,2,-0.4015860717252
+Point.360,risk_constraint,3,-0.31874441174949675
+Point.360,risk_external,1,0.44229247809763184
+Point.360,risk_external,2,-0.42373182056021436
+Point.360,risk_external,3,-0.018560657537406704
+Point.360,risk_legal,1,0.7245315970780571
+Point.360,risk_legal,2,-0.4430244775600708
+Point.360,risk_legal,3,-0.2815071195179776
+Point.360,risk_uncertainty,1,0.8798458858981631
+Point.360,risk_uncertainty,2,-0.40959519444951087
+Point.360,risk_uncertainty,3,-0.47025069144864284
+Quadrant 4 Systems Corp.,risk_constraint,1,0.3001406502530245
+Quadrant 4 Systems Corp.,risk_constraint,2,-0.36269605765971524
+Quadrant 4 Systems Corp.,risk_constraint,3,0.06255540740669853
+Quadrant 4 Systems Corp.,risk_external,1,0.5357235701632626
+Quadrant 4 Systems Corp.,risk_external,2,-0.6531616831007544
+Quadrant 4 Systems Corp.,risk_external,3,0.11743811293749974
+Quadrant 4 Systems Corp.,risk_legal,1,0.3185614751107034
+Quadrant 4 Systems Corp.,risk_legal,2,-0.40145854559619665
+Quadrant 4 Systems Corp.,risk_legal,3,0.08289707048550093
+Quadrant 4 Systems Corp.,risk_uncertainty,1,0.38878736535037156
+Quadrant 4 Systems Corp.,risk_uncertainty,2,-0.3960461856364451
+Quadrant 4 Systems Corp.,risk_uncertainty,3,0.007258820286081047
+Quicksilver Resources,risk_constraint,1,0.5578422101004303
+Quicksilver Resources,risk_constraint,2,-0.2966736047517983
+Quicksilver Resources,risk_constraint,3,-0.2611686053486254
+Quicksilver Resources,risk_external,1,0.5016457411219707
+Quicksilver Resources,risk_external,2,-0.4872254273616977
+Quicksilver Resources,risk_external,3,-0.014420313760264938
+Quicksilver Resources,risk_legal,1,0.571916508995802
+Quicksilver Resources,risk_legal,2,-0.3239473742550553
+Quicksilver Resources,risk_legal,3,-0.24796913474073956
+Quicksilver Resources,risk_uncertainty,1,0.6517351229144992
+Quicksilver Resources,risk_uncertainty,2,-0.2913872620380274
+Quicksilver Resources,risk_uncertainty,3,-0.3603478608764643
+R.H. Donnelley Corp.,risk_constraint,1,0.1905588547938391
+R.H. Donnelley Corp.,risk_constraint,2,-0.12050330035301683
+R.H. Donnelley Corp.,risk_constraint,3,-0.07005555444081846
+R.H. Donnelley Corp.,risk_external,1,0.18364895231236036
+R.H. Donnelley Corp.,risk_external,2,-0.13803040401378644
+R.H. Donnelley Corp.,risk_external,3,-0.04561854829856917
+R.H. Donnelley Corp.,risk_legal,1,0.1614970858259781
+R.H. Donnelley Corp.,risk_legal,2,-0.14619658136381186
+R.H. Donnelley Corp.,risk_legal,3,-0.015300504462161621
+R.H. Donnelley Corp.,risk_uncertainty,1,0.20731787386151349
+R.H. Donnelley Corp.,risk_uncertainty,2,-0.10852295362938291
+R.H. Donnelley Corp.,risk_uncertainty,3,-0.09879492023212676
+R1 RCM,risk_constraint,1,1.341983640305328
+R1 RCM,risk_constraint,2,-1.0762403230249433
+R1 RCM,risk_constraint,3,-0.2657433172803719
+R1 RCM,risk_external,1,0.8788942938121042
+R1 RCM,risk_external,2,-1.2196538090588065
+R1 RCM,risk_external,3,0.34075951524672454
+R1 RCM,risk_legal,1,1.3593226878042914
+R1 RCM,risk_legal,2,-1.1314036974222588
+R1 RCM,risk_legal,3,-0.2279189903820214
+R1 RCM,risk_uncertainty,1,1.612441665475833
+R1 RCM,risk_uncertainty,2,-1.1678596402108377
+R1 RCM,risk_uncertainty,3,-0.4445820252649818
+RAIT Financial Trust,risk_constraint,1,0.6995984731710406
+RAIT Financial Trust,risk_constraint,2,-0.8127678084020213
+RAIT Financial Trust,risk_constraint,3,0.11316933523099479
+RAIT Financial Trust,risk_external,1,0.17045016222289938
+RAIT Financial Trust,risk_external,2,-0.745502215302594
+RAIT Financial Trust,risk_external,3,0.5750520530797102
+RAIT Financial Trust,risk_legal,1,0.7498461288018458
+RAIT Financial Trust,risk_legal,2,-0.9147972328840708
+RAIT Financial Trust,risk_legal,3,0.16495110408223912
+RAIT Financial Trust,risk_uncertainty,1,0.7915145703773745
+RAIT Financial Trust,risk_uncertainty,2,-0.836290053340162
+RAIT Financial Trust,risk_uncertainty,3,0.04477548296280086
+RPT Realty,risk_constraint,1,0.7476466499747615
+RPT Realty,risk_constraint,2,-0.8773071539063295
+RPT Realty,risk_constraint,3,0.1296605039315837
+RPT Realty,risk_external,1,0.5259509722111761
+RPT Realty,risk_external,2,-0.8983967296238827
+RPT Realty,risk_external,3,0.3724457574127268
+RPT Realty,risk_legal,1,0.7932611745306815
+RPT Realty,risk_legal,2,-0.9918859597069438
+RPT Realty,risk_legal,3,0.19862478517627727
+RPT Realty,risk_uncertainty,1,0.8914359452480846
+RPT Realty,risk_uncertainty,2,-0.9122059216910101
+RPT Realty,risk_uncertainty,3,0.020769976442941013
+Rand Logistics,risk_constraint,1,0.46374644864784365
+Rand Logistics,risk_constraint,2,-0.7797445392440613
+Rand Logistics,risk_constraint,3,0.31599809059623446
+Rand Logistics,risk_external,1,0.13784348696992213
+Rand Logistics,risk_external,2,-0.9835818103208366
+Rand Logistics,risk_external,3,0.8457383233509413
+Rand Logistics,risk_legal,1,0.5355195585932472
+Rand Logistics,risk_legal,2,-0.9332150155369986
+Rand Logistics,risk_legal,3,0.39769545694376784
+Rand Logistics,risk_uncertainty,1,0.6113881323045061
+Rand Logistics,risk_uncertainty,2,-0.8078030031825757
+Rand Logistics,risk_uncertainty,3,0.19641487087808535
+Rentech,risk_constraint,1,0.8368911841140295
+Rentech,risk_constraint,2,-0.7679379114592821
+Rentech,risk_constraint,3,-0.06895327265473433
+Rentech,risk_external,1,0.4025136839275324
+Rentech,risk_external,2,-0.8393052887874162
+Rentech,risk_external,3,0.4367916048599044
+Rentech,risk_legal,1,0.8518883806658973
+Rentech,risk_legal,2,-0.8362616612694223
+Rentech,risk_legal,3,-0.01562671939646343
+Rentech,risk_uncertainty,1,0.9559504354713073
+Rentech,risk_uncertainty,2,-0.7601431253697745
+Rentech,risk_uncertainty,3,-0.1958073101015202
+Revenir Energy,risk_constraint,1,0.5438085910883105
+Revenir Energy,risk_constraint,2,-0.4061624192479335
+Revenir Energy,risk_constraint,3,-0.1376461718403713
+Revenir Energy,risk_external,1,0.36764152463480787
+Revenir Energy,risk_external,2,-0.39366927362906984
+Revenir Energy,risk_external,3,0.026027748994266006
+Revenir Energy,risk_legal,1,0.5504786341305237
+Revenir Energy,risk_legal,2,-0.41674202628826873
+Revenir Energy,risk_legal,3,-0.13373660784224906
+Revenir Energy,risk_uncertainty,1,0.6188266526644701
+Revenir Energy,risk_uncertainty,2,-0.4139691596268884
+Revenir Energy,risk_uncertainty,3,-0.20485749303757564
+Revlon Group Holdings LLC,risk_constraint,1,0.859577565409076
+Revlon Group Holdings LLC,risk_constraint,2,-0.807126955696202
+Revlon Group Holdings LLC,risk_constraint,3,-0.05245060971286036
+Revlon Group Holdings LLC,risk_external,1,0.3007215569279496
+Revlon Group Holdings LLC,risk_external,2,-0.6446124891025298
+Revlon Group Holdings LLC,risk_external,3,0.34389093217459754
+Revlon Group Holdings LLC,risk_legal,1,0.8714513855185374
+Revlon Group Holdings LLC,risk_legal,2,-0.8776170525813485
+Revlon Group Holdings LLC,risk_legal,3,0.006165667062823621
+Revlon Group Holdings LLC,risk_uncertainty,1,1.0592383321294099
+Revlon Group Holdings LLC,risk_uncertainty,2,-0.8410608433347675
+Revlon Group Holdings LLC,risk_uncertainty,3,-0.21817748879462842
+Rite Aid Corp.,risk_constraint,1,0.5745180710475369
+Rite Aid Corp.,risk_constraint,2,-0.3166807175260442
+Rite Aid Corp.,risk_constraint,3,-0.2578373535214861
+Rite Aid Corp.,risk_external,1,0.4643573434987178
+Rite Aid Corp.,risk_external,2,-0.4451067641558332
+Rite Aid Corp.,risk_external,3,-0.019250579342876717
+Rite Aid Corp.,risk_legal,1,0.5861891557682508
+Rite Aid Corp.,risk_legal,2,-0.338556965546128
+Rite Aid Corp.,risk_legal,3,-0.2476321902221154
+Rite Aid Corp.,risk_uncertainty,1,0.6390431948319455
+Rite Aid Corp.,risk_uncertainty,2,-0.29899170648553863
+Rite Aid Corp.,risk_uncertainty,3,-0.3400514883463994
+Roust Corp.,risk_constraint,1,0.8349862871006746
+Roust Corp.,risk_constraint,2,-0.5963525003391398
+Roust Corp.,risk_constraint,3,-0.23863378676152414
+Roust Corp.,risk_external,1,0.2939021454692055
+Roust Corp.,risk_external,2,-0.6055155502451561
+Roust Corp.,risk_external,3,0.31161340477596555
+Roust Corp.,risk_legal,1,0.8947422963589848
+Roust Corp.,risk_legal,2,-0.6879355992178577
+Roust Corp.,risk_legal,3,-0.20680669714111657
+Roust Corp.,risk_uncertainty,1,0.9030925480836849
+Roust Corp.,risk_uncertainty,2,-0.56150053858881
+Roust Corp.,risk_uncertainty,3,-0.34159200949486473
+SONIFI Solutions,risk_constraint,1,0.18621464018657286
+SONIFI Solutions,risk_constraint,2,-0.0983663862154482
+SONIFI Solutions,risk_constraint,3,-0.08784825397112084
+SONIFI Solutions,risk_external,1,0.21473957523918616
+SONIFI Solutions,risk_external,2,-0.18837595465496385
+SONIFI Solutions,risk_external,3,-0.026363620584218254
+SONIFI Solutions,risk_legal,1,0.1575885166180913
+SONIFI Solutions,risk_legal,2,-0.11020770266729345
+SONIFI Solutions,risk_legal,3,-0.04738081395079331
+SONIFI Solutions,risk_uncertainty,1,0.21951996725822828
+SONIFI Solutions,risk_uncertainty,2,-0.0990834098957136
+SONIFI Solutions,risk_uncertainty,3,-0.12043655736251045
+SP Plus Corp.,risk_constraint,1,0.7568051448665252
+SP Plus Corp.,risk_constraint,2,-0.5614445532054342
+SP Plus Corp.,risk_constraint,3,-0.19536059166108105
+SP Plus Corp.,risk_external,1,0.5002112247194788
+SP Plus Corp.,risk_external,2,-0.7341105112574474
+SP Plus Corp.,risk_external,3,0.23389928653798653
+SP Plus Corp.,risk_legal,1,0.781673056550432
+SP Plus Corp.,risk_legal,2,-0.6103833485596593
+SP Plus Corp.,risk_legal,3,-0.17128970799076337
+SP Plus Corp.,risk_uncertainty,1,0.9025264020959742
+SP Plus Corp.,risk_uncertainty,2,-0.5728917384530278
+SP Plus Corp.,risk_uncertainty,3,-0.32963466364293603
+SRC Liquidation LLC,risk_constraint,1,0.4334621152736646
+SRC Liquidation LLC,risk_constraint,2,-0.7650845124295209
+SRC Liquidation LLC,risk_constraint,3,0.33162239715587183
+SRC Liquidation LLC,risk_external,1,-0.10447756480920495
+SRC Liquidation LLC,risk_external,2,-0.7139795873698238
+SRC Liquidation LLC,risk_external,3,0.8184571521790504
+SRC Liquidation LLC,risk_legal,1,0.42146219477973695
+SRC Liquidation LLC,risk_legal,2,-0.8347341353668369
+SRC Liquidation LLC,risk_legal,3,0.41327194058711425
+SRC Liquidation LLC,risk_uncertainty,1,0.5849263500820103
+SRC Liquidation LLC,risk_uncertainty,2,-0.8216593530287194
+SRC Liquidation LLC,risk_uncertainty,3,0.23673300294672495
+Sculptor Capital Management,risk_constraint,1,0.4462130556749994
+Sculptor Capital Management,risk_constraint,2,-0.36533195275842
+Sculptor Capital Management,risk_constraint,3,-0.08088110291657105
+Sculptor Capital Management,risk_external,1,0.6219709810164427
+Sculptor Capital Management,risk_external,2,-0.7007898595367386
+Sculptor Capital Management,risk_external,3,0.07881887852030861
+Sculptor Capital Management,risk_legal,1,0.46104176720900275
+Sculptor Capital Management,risk_legal,2,-0.3969043273525586
+Sculptor Capital Management,risk_legal,3,-0.06413743985643515
+Sculptor Capital Management,risk_uncertainty,1,0.4635864828649775
+Sculptor Capital Management,risk_uncertainty,2,-0.3634309428253465
+Sculptor Capital Management,risk_uncertainty,3,-0.10015554003962292
+Seagen,risk_constraint,1,0.5453818283876853
+Seagen,risk_constraint,2,-0.3048317131570739
+Seagen,risk_constraint,3,-0.24055011523060518
+Seagen,risk_external,1,0.5126693663641232
+Seagen,risk_external,2,-0.48218348113982534
+Seagen,risk_external,3,-0.030485885224288776
+Seagen,risk_legal,1,0.5759850772155365
+Seagen,risk_legal,2,-0.3381071422352622
+Seagen,risk_legal,3,-0.23787793498026713
+Seagen,risk_uncertainty,1,0.6428097915386698
+Seagen,risk_uncertainty,2,-0.30813633997705636
+Seagen,risk_uncertainty,3,-0.3346734515616061
+Sears Holdings Corp.,risk_constraint,1,0.48531522884564954
+Sears Holdings Corp.,risk_constraint,2,-0.4337346408759663
+Sears Holdings Corp.,risk_constraint,3,-0.05158058796967613
+Sears Holdings Corp.,risk_external,1,0.2535656738182118
+Sears Holdings Corp.,risk_external,2,-0.48842695752856813
+Sears Holdings Corp.,risk_external,3,0.2348612837103696
+Sears Holdings Corp.,risk_legal,1,0.5247692900103236
+Sears Holdings Corp.,risk_legal,2,-0.47342816753302885
+Sears Holdings Corp.,risk_legal,3,-0.05134112247728906
+Sears Holdings Corp.,risk_uncertainty,1,0.5860535819826872
+Sears Holdings Corp.,risk_uncertainty,2,-0.4256767291629793
+Sears Holdings Corp.,risk_uncertainty,3,-0.16037685281970115
+Sequential Brands Group,risk_constraint,1,0.7663953282953275
+Sequential Brands Group,risk_constraint,2,-0.9454874525304865
+Sequential Brands Group,risk_constraint,3,0.17909212423517454
+Sequential Brands Group,risk_external,1,0.15164304385417365
+Sequential Brands Group,risk_external,2,-0.6245728681271255
+Sequential Brands Group,risk_external,3,0.4729298242729658
+Sequential Brands Group,risk_legal,1,0.8168311178440237
+Sequential Brands Group,risk_legal,2,-1.0539646247208156
+Sequential Brands Group,risk_legal,3,0.23713350687680584
+Sequential Brands Group,risk_uncertainty,1,0.8932156724685424
+Sequential Brands Group,risk_uncertainty,2,-0.9739128968264594
+Sequential Brands Group,risk_uncertainty,3,0.08069722435793211
+SilverBow Resources,risk_constraint,1,0.5337729178865914
+SilverBow Resources,risk_constraint,2,-0.30348880291573593
+SilverBow Resources,risk_constraint,3,-0.2302841149708489
+SilverBow Resources,risk_external,1,0.5439690596599613
+SilverBow Resources,risk_external,2,-0.5370188152108477
+SilverBow Resources,risk_external,3,-0.006950244449104283
+SilverBow Resources,risk_legal,1,0.4860413545246247
+SilverBow Resources,risk_legal,2,-0.29219962605433136
+SilverBow Resources,risk_legal,3,-0.19384172847028672
+SilverBow Resources,risk_uncertainty,1,0.5803656545596787
+SilverBow Resources,risk_uncertainty,2,-0.29065547447409856
+SilverBow Resources,risk_uncertainty,3,-0.2897101800855735
+Six Flags,risk_constraint,1,0.1900933134864255
+Six Flags,risk_constraint,2,-0.12741499760447045
+Six Flags,risk_constraint,3,-0.06267831588195122
+Six Flags,risk_external,1,0.15665532525519998
+Six Flags,risk_external,2,-0.10474060820339211
+Six Flags,risk_external,3,-0.05191471705180309
+Six Flags,risk_legal,1,0.163739323030824
+Six Flags,risk_legal,2,-0.14687716719200505
+Six Flags,risk_legal,3,-0.016862155838814313
+Six Flags,risk_uncertainty,1,0.220498814627677
+Six Flags,risk_uncertainty,2,-0.14145920252173969
+Six Flags,risk_uncertainty,3,-0.07903961210593338
+Southwestern Energy Co.,risk_constraint,1,0.19246114704859293
+Southwestern Energy Co.,risk_constraint,2,-0.10343308769630731
+Southwestern Energy Co.,risk_constraint,3,-0.08902805935228172
+Southwestern Energy Co.,risk_external,1,0.24844739800967883
+Southwestern Energy Co.,risk_external,2,-0.21435018503639613
+Southwestern Energy Co.,risk_external,3,-0.03409721297327782
+Southwestern Energy Co.,risk_legal,1,0.1423763875983871
+Southwestern Energy Co.,risk_legal,2,-0.0988758386580082
+Southwestern Energy Co.,risk_legal,3,-0.04350054894037478
+Southwestern Energy Co.,risk_uncertainty,1,0.20834221854710647
+Southwestern Energy Co.,risk_uncertainty,2,-0.10778866119974642
+Southwestern Energy Co.,risk_uncertainty,3,-0.10055355734735623
+Sovra,risk_constraint,1,0.4742566565648245
+Sovra,risk_constraint,2,-0.5186650029059536
+Sovra,risk_constraint,3,0.0444083463411364
+Sovra,risk_external,1,0.4904128666184682
+Sovra,risk_external,2,-0.756159380394613
+Sovra,risk_external,3,0.2657465137761551
+Sovra,risk_legal,1,0.442383468654006
+Sovra,risk_legal,2,-0.5218328186315714
+Sovra,risk_legal,3,0.07944934997757225
+Sovra,risk_uncertainty,1,0.5528345330916711
+Sovra,risk_uncertainty,2,-0.5607816207926352
+Sovra,risk_uncertainty,3,0.007947087700971661
+Spectrum Pharmaceuticals,risk_constraint,1,0.8122727949085717
+Spectrum Pharmaceuticals,risk_constraint,2,-0.8471856611112045
+Spectrum Pharmaceuticals,risk_constraint,3,0.03491286620264836
+Spectrum Pharmaceuticals,risk_external,1,0.3661680600128269
+Spectrum Pharmaceuticals,risk_external,2,-0.9268929299691722
+Spectrum Pharmaceuticals,risk_external,3,0.5607248699563668
+Spectrum Pharmaceuticals,risk_legal,1,0.8344776162130486
+Spectrum Pharmaceuticals,risk_legal,2,-0.9106089481663207
+Spectrum Pharmaceuticals,risk_legal,3,0.07613133195328656
+Spectrum Pharmaceuticals,risk_uncertainty,1,0.9480422577497112
+Spectrum Pharmaceuticals,risk_uncertainty,2,-0.8409577451973947
+Spectrum Pharmaceuticals,risk_uncertainty,3,-0.1070845125523014
+Stericycle,risk_constraint,1,0.5234319960090602
+Stericycle,risk_constraint,2,-0.2722216530734627
+Stericycle,risk_constraint,3,-0.2512103429355909
+Stericycle,risk_external,1,0.5095628946382549
+Stericycle,risk_external,2,-0.5332014725772148
+Stericycle,risk_external,3,0.023638577938967103
+Stericycle,risk_legal,1,0.5384615845858038
+Stericycle,risk_legal,2,-0.29390264294050816
+Stericycle,risk_legal,3,-0.24455894164528819
+Stericycle,risk_uncertainty,1,0.592876431293868
+Stericycle,risk_uncertainty,2,-0.2602502363557864
+Stericycle,risk_uncertainty,3,-0.33262619493807416
+SunPower Corp.,risk_constraint,1,0.5856645915822166
+SunPower Corp.,risk_constraint,2,-0.31854857912865536
+SunPower Corp.,risk_constraint,3,-0.2671160124535543
+SunPower Corp.,risk_external,1,0.43937776666119605
+SunPower Corp.,risk_external,2,-0.4316256231273757
+SunPower Corp.,risk_external,3,-0.007752143533813219
+SunPower Corp.,risk_legal,1,0.5776138591438537
+SunPower Corp.,risk_legal,2,-0.3345921407668285
+SunPower Corp.,risk_legal,3,-0.24302171837701755
+SunPower Corp.,risk_uncertainty,1,0.6208243612433543
+SunPower Corp.,risk_uncertainty,2,-0.2925072538998027
+SunPower Corp.,risk_uncertainty,3,-0.328317107343544
+Surgalign Holdings,risk_constraint,1,0.3253322900009399
+Surgalign Holdings,risk_constraint,2,-0.391281837676844
+Surgalign Holdings,risk_constraint,3,0.06594954767591071
+Surgalign Holdings,risk_external,1,0.652127583124466
+Surgalign Holdings,risk_external,2,-0.8113320609866861
+Surgalign Holdings,risk_external,3,0.15920447786222997
+Surgalign Holdings,risk_legal,1,0.3172526645418561
+Surgalign Holdings,risk_legal,2,-0.4000622910635946
+Surgalign Holdings,risk_legal,3,0.08280962652174537
+Surgalign Holdings,risk_uncertainty,1,0.4052538423786752
+Surgalign Holdings,risk_uncertainty,2,-0.4525405903392696
+Surgalign Holdings,risk_uncertainty,3,0.04728674796060134
+Sycamore Networks,risk_constraint,1,0.17546666437182362
+Sycamore Networks,risk_constraint,2,-0.09966318166652949
+Sycamore Networks,risk_constraint,3,-0.07580348270529051
+Sycamore Networks,risk_external,1,0.27397482426599784
+Sycamore Networks,risk_external,2,-0.23000348810849103
+Sycamore Networks,risk_external,3,-0.04397133615750108
+Sycamore Networks,risk_legal,1,0.13926059273777852
+Sycamore Networks,risk_legal,2,-0.11201392811279762
+Sycamore Networks,risk_legal,3,-0.02724666462497688
+Sycamore Networks,risk_uncertainty,1,0.2030887351142719
+Sycamore Networks,risk_uncertainty,2,-0.10508144452596356
+Sycamore Networks,risk_uncertainty,3,-0.09800729058830455
+Synergy Pharmaceuticals LLC,risk_constraint,1,0.3756780636638232
+Synergy Pharmaceuticals LLC,risk_constraint,2,-0.2911567343066145
+Synergy Pharmaceuticals LLC,risk_constraint,3,-0.08452132935720473
+Synergy Pharmaceuticals LLC,risk_external,1,0.7351872792278571
+Synergy Pharmaceuticals LLC,risk_external,2,-0.8099655690779163
+Synergy Pharmaceuticals LLC,risk_external,3,0.07477828985006782
+Synergy Pharmaceuticals LLC,risk_legal,1,0.37037166070666644
+Synergy Pharmaceuticals LLC,risk_legal,2,-0.30026021933600966
+Synergy Pharmaceuticals LLC,risk_legal,3,-0.07011144137065248
+Synergy Pharmaceuticals LLC,risk_uncertainty,1,0.43616728105619373
+Synergy Pharmaceuticals LLC,risk_uncertainty,2,-0.3107761305697513
+Synergy Pharmaceuticals LLC,risk_uncertainty,3,-0.12539115048643812
+TBS International Plc,risk_constraint,1,0.6305551142550005
+TBS International Plc,risk_constraint,2,-0.5201622687743024
+TBS International Plc,risk_constraint,3,-0.1103928454806884
+TBS International Plc,risk_external,1,0.2738868175603098
+TBS International Plc,risk_external,2,-0.4286679990864684
+TBS International Plc,risk_external,3,0.1547811815261685
+TBS International Plc,risk_legal,1,0.6498321989271519
+TBS International Plc,risk_legal,2,-0.603790270803626
+TBS International Plc,risk_legal,3,-0.04604192812351521
+TBS International Plc,risk_uncertainty,1,0.6809435244651447
+TBS International Plc,risk_uncertainty,2,-0.5007736032804351
+TBS International Plc,risk_uncertainty,3,-0.1801699211847
+TMST,risk_constraint,1,0.18307562882488138
+TMST,risk_constraint,2,-0.10439357480833593
+TMST,risk_constraint,3,-0.07868205401654169
+TMST,risk_external,1,0.21959789427964682
+TMST,risk_external,2,-0.18398333217840362
+TMST,risk_external,3,-0.03561456210123858
+TMST,risk_legal,1,0.15447938468080313
+TMST,risk_legal,2,-0.10980782541412014
+TMST,risk_legal,3,-0.04467155926667851
+TMST,risk_uncertainty,1,0.21833562570244372
+TMST,risk_uncertainty,2,-0.11883971849170104
+TMST,risk_uncertainty,3,-0.09949590721073867
+TOUSA,risk_constraint,1,0.1912685192801709
+TOUSA,risk_constraint,2,-0.12461273337932353
+TOUSA,risk_constraint,3,-0.06665578590084353
+TOUSA,risk_external,1,0.18844693301414112
+TOUSA,risk_external,2,-0.1431128378302089
+TOUSA,risk_external,3,-0.045334095183927434
+TOUSA,risk_legal,1,0.15540696799323891
+TOUSA,risk_legal,2,-0.13295133797093558
+TOUSA,risk_legal,3,-0.022455630022298917
+TOUSA,risk_uncertainty,1,0.2155722618278789
+TOUSA,risk_uncertainty,2,-0.11737852982188215
+TOUSA,risk_uncertainty,3,-0.09819373200599277
+Tandy Brands Accessories,risk_constraint,1,0.18678776127298044
+Tandy Brands Accessories,risk_constraint,2,-0.10359367476579734
+Tandy Brands Accessories,risk_constraint,3,-0.08319408650717927
+Tandy Brands Accessories,risk_external,1,0.218838232067123
+Tandy Brands Accessories,risk_external,2,-0.18512028206971226
+Tandy Brands Accessories,risk_external,3,-0.03371794999740617
+Tandy Brands Accessories,risk_legal,1,0.14592024074184673
+Tandy Brands Accessories,risk_legal,2,-0.10053136742790661
+Tandy Brands Accessories,risk_legal,3,-0.04538887331393594
+Tandy Brands Accessories,risk_uncertainty,1,0.2311630370097975
+Tandy Brands Accessories,risk_uncertainty,2,-0.12722432087681224
+Tandy Brands Accessories,risk_uncertainty,3,-0.10393871613298097
+The Great Atlantic & Pacific Tea Co.,risk_constraint,1,0.17009171172888438
+The Great Atlantic & Pacific Tea Co.,risk_constraint,2,-0.11945841681276981
+The Great Atlantic & Pacific Tea Co.,risk_constraint,3,-0.05063329491611121
+The Great Atlantic & Pacific Tea Co.,risk_external,1,0.2674109762852529
+The Great Atlantic & Pacific Tea Co.,risk_external,2,-0.2011345242628279
+The Great Atlantic & Pacific Tea Co.,risk_external,3,-0.06627645202241805
+The Great Atlantic & Pacific Tea Co.,risk_legal,1,0.15062511403133994
+The Great Atlantic & Pacific Tea Co.,risk_legal,2,-0.154106305118902
+The Great Atlantic & Pacific Tea Co.,risk_legal,3,0.0034811910875663377
+The Great Atlantic & Pacific Tea Co.,risk_uncertainty,1,0.16932203655442896
+The Great Atlantic & Pacific Tea Co.,risk_uncertainty,2,-0.09930116405114592
+The Great Atlantic & Pacific Tea Co.,risk_uncertainty,3,-0.07002087250327993
+The Parent Co.,risk_constraint,1,0.058347099677882194
+The Parent Co.,risk_constraint,2,0.08869030141011917
+The Parent Co.,risk_constraint,3,-0.14703740108799973
+The Parent Co.,risk_external,1,0.01511732745921493
+The Parent Co.,risk_external,2,0.0029808568676406855
+The Parent Co.,risk_external,3,-0.018098184326854432
+The Parent Co.,risk_legal,1,0.06417633376967713
+The Parent Co.,risk_legal,2,0.09326585409804154
+The Parent Co.,risk_legal,3,-0.15744218786771652
+The Parent Co.,risk_uncertainty,1,0.04918827056752683
+The Parent Co.,risk_uncertainty,2,0.12116768927816558
+The Parent Co.,risk_uncertainty,3,-0.1703559598456904
+The Penn Traffic Co.,risk_constraint,1,0.18246824552765742
+The Penn Traffic Co.,risk_constraint,2,-0.1260300487060912
+The Penn Traffic Co.,risk_constraint,3,-0.05643819682156258
+The Penn Traffic Co.,risk_external,1,0.2083348356950911
+The Penn Traffic Co.,risk_external,2,-0.14659083346116558
+The Penn Traffic Co.,risk_external,3,-0.061744002233919584
+The Penn Traffic Co.,risk_legal,1,0.16491438598411357
+The Penn Traffic Co.,risk_legal,2,-0.16984801656503443
+The Penn Traffic Co.,risk_legal,3,0.0049336305809255104
+The Penn Traffic Co.,risk_uncertainty,1,0.17589543071610683
+The Penn Traffic Co.,risk_uncertainty,2,-0.10147709069196408
+The Penn Traffic Co.,risk_uncertainty,3,-0.07441834002413955
+Town Sports International Holdings,risk_constraint,1,0.8705817667142413
+Town Sports International Holdings,risk_constraint,2,-0.6370141185024373
+Town Sports International Holdings,risk_constraint,3,-0.23356764821179266
+Town Sports International Holdings,risk_external,1,0.3729154085410925
+Town Sports International Holdings,risk_external,2,-0.5082715526689833
+Town Sports International Holdings,risk_external,3,0.1353561441279032
+Town Sports International Holdings,risk_legal,1,0.929310984022446
+Town Sports International Holdings,risk_legal,2,-0.7201885659579327
+Town Sports International Holdings,risk_legal,3,-0.20912241806450252
+Town Sports International Holdings,risk_uncertainty,1,1.0222447591565391
+Town Sports International Holdings,risk_uncertainty,2,-0.6429814938312411
+Town Sports International Holdings,risk_uncertainty,3,-0.37926326532528626
+Trailer Bridge,risk_constraint,1,0.1749917541750656
+Trailer Bridge,risk_constraint,2,-0.09983543771111983
+Trailer Bridge,risk_constraint,3,-0.07515631646394222
+Trailer Bridge,risk_external,1,0.22433876399267857
+Trailer Bridge,risk_external,2,-0.18605568511878906
+Trailer Bridge,risk_external,3,-0.038283078873884664
+Trailer Bridge,risk_legal,1,0.15413497059847908
+Trailer Bridge,risk_legal,2,-0.11192810732645135
+Trailer Bridge,risk_legal,3,-0.04220686327202329
+Trailer Bridge,risk_uncertainty,1,0.22263797465683932
+Trailer Bridge,risk_uncertainty,2,-0.12622417899411265
+Trailer Bridge,risk_uncertainty,3,-0.09641379566272262
+Triangle Petroleum Corp.,risk_constraint,1,-0.03534615723120482
+Triangle Petroleum Corp.,risk_constraint,2,-0.3807172500508753
+Triangle Petroleum Corp.,risk_constraint,3,0.41606340728208613
+Triangle Petroleum Corp.,risk_external,1,-0.06169741944047619
+Triangle Petroleum Corp.,risk_external,2,-0.48635040432225773
+Triangle Petroleum Corp.,risk_external,3,0.5480478237627401
+Triangle Petroleum Corp.,risk_legal,1,-0.053375009066071843
+Triangle Petroleum Corp.,risk_legal,2,-0.3934144408011011
+Triangle Petroleum Corp.,risk_legal,3,0.4467894498671793
+Triangle Petroleum Corp.,risk_uncertainty,1,0.022606100290881392
+Triangle Petroleum Corp.,risk_uncertainty,2,-0.38959655749907235
+Triangle Petroleum Corp.,risk_uncertainty,3,0.3669904572081969
+Trico Marine Services,risk_constraint,1,0.175561739895287
+Trico Marine Services,risk_constraint,2,-0.10748825616867519
+Trico Marine Services,risk_constraint,3,-0.06807348372660824
+Trico Marine Services,risk_external,1,0.24174494069278324
+Trico Marine Services,risk_external,2,-0.19518388529734393
+Trico Marine Services,risk_external,3,-0.04656105539543383
+Trico Marine Services,risk_legal,1,0.15897287830863358
+Trico Marine Services,risk_legal,2,-0.12996698391774672
+Trico Marine Services,risk_legal,3,-0.029005894390882303
+Trico Marine Services,risk_uncertainty,1,0.1907750611880774
+Trico Marine Services,risk_uncertainty,2,-0.10465727731464582
+Trico Marine Services,risk_uncertainty,3,-0.08611778387342803
+Tricon Residential,risk_constraint,1,0.6748188380925896
+Tricon Residential,risk_constraint,2,-0.6679258466514245
+Tricon Residential,risk_constraint,3,-0.006892991441152227
+Tricon Residential,risk_external,1,0.5458714509858692
+Tricon Residential,risk_external,2,-0.7768966448295854
+Tricon Residential,risk_external,3,0.23102519384373468
+Tricon Residential,risk_legal,1,0.7058047276225802
+Tricon Residential,risk_legal,2,-0.7411457128625003
+Tricon Residential,risk_legal,3,0.03534098523993259
+Tricon Residential,risk_uncertainty,1,0.7968335813546129
+Tricon Residential,risk_uncertainty,2,-0.691847330136801
+Tricon Residential,risk_uncertainty,3,-0.10498625121779978
+TrueContext Corp.,risk_constraint,1,0.9256988888621052
+TrueContext Corp.,risk_constraint,2,-0.6777344666092711
+TrueContext Corp.,risk_constraint,3,-0.2479644222528219
+TrueContext Corp.,risk_external,1,0.3652745460986131
+TrueContext Corp.,risk_external,2,-0.48019747378655064
+TrueContext Corp.,risk_external,3,0.11492292768794798
+TrueContext Corp.,risk_legal,1,0.92979657016799
+TrueContext Corp.,risk_legal,2,-0.7251982399635968
+TrueContext Corp.,risk_legal,3,-0.2045983302043822
+TrueContext Corp.,risk_uncertainty,1,1.0964155857609967
+TrueContext Corp.,risk_uncertainty,2,-0.6861375419644913
+TrueContext Corp.,risk_uncertainty,3,-0.41027804379649285
+Uni-S (R)lect,risk_constraint,1,0.6934797275148249
+Uni-S (R)lect,risk_constraint,2,-0.9078889916602525
+Uni-S (R)lect,risk_constraint,3,0.21440926414544223
+Uni-S (R)lect,risk_external,1,0.22369685060875116
+Uni-S (R)lect,risk_external,2,-0.5929465147469376
+Uni-S (R)lect,risk_external,3,0.3692496641382014
+Uni-S (R)lect,risk_legal,1,0.6909529049603811
+Uni-S (R)lect,risk_legal,2,-1.0047276823482
+Uni-S (R)lect,risk_legal,3,0.31377477738783277
+Uni-S (R)lect,risk_uncertainty,1,0.891395422524122
+Uni-S (R)lect,risk_uncertainty,2,-0.9560522375741523
+Uni-S (R)lect,risk_uncertainty,3,0.06465681505004518
+UniTek Global Services,risk_constraint,1,0.5419853800133966
+UniTek Global Services,risk_constraint,2,-0.8834707921047704
+UniTek Global Services,risk_constraint,3,0.341485412091393
+UniTek Global Services,risk_external,1,0.001569023987090766
+UniTek Global Services,risk_external,2,-0.738910263598936
+UniTek Global Services,risk_external,3,0.737341239611866
+UniTek Global Services,risk_legal,1,0.5648072868750602
+UniTek Global Services,risk_legal,2,-0.9502686722865922
+UniTek Global Services,risk_legal,3,0.3854613854115486
+UniTek Global Services,risk_uncertainty,1,0.7409229507973393
+UniTek Global Services,risk_uncertainty,2,-0.9261361239155325
+UniTek Global Services,risk_uncertainty,3,0.1852131731182116
+VIVUS,risk_constraint,1,0.633709288814213
+VIVUS,risk_constraint,2,-0.35336480765500067
+VIVUS,risk_constraint,3,-0.2803444811592045
+VIVUS,risk_external,1,0.6599491123418034
+VIVUS,risk_external,2,-0.6210305638614596
+VIVUS,risk_external,3,-0.038918548480328045
+VIVUS,risk_legal,1,0.6625438466952556
+VIVUS,risk_legal,2,-0.39054331911793283
+VIVUS,risk_legal,3,-0.27200052757731513
+VIVUS,risk_uncertainty,1,0.7180394501016394
+VIVUS,risk_uncertainty,2,-0.34464588051870804
+VIVUS,risk_uncertainty,3,-0.37339356958292347
+VJGJ,risk_constraint,1,0.6840751004962898
+VJGJ,risk_constraint,2,-0.8152112259806913
+VJGJ,risk_constraint,3,0.1311361254844166
+VJGJ,risk_external,1,0.41324116033962977
+VJGJ,risk_external,2,-0.9403927895132685
+VJGJ,risk_external,3,0.5271516291736628
+VJGJ,risk_legal,1,0.6821847198292692
+VJGJ,risk_legal,2,-0.8684636641519976
+VJGJ,risk_legal,3,0.18627894432274228
+VJGJ,risk_uncertainty,1,0.8295498554110142
+VJGJ,risk_uncertainty,2,-0.8600884042445689
+VJGJ,risk_uncertainty,3,0.030538548833569504
+Vector Group Ltd.,risk_constraint,1,0.6205883330081912
+Vector Group Ltd.,risk_constraint,2,-0.9125784904672049
+Vector Group Ltd.,risk_constraint,3,0.29199015745902873
+Vector Group Ltd.,risk_external,1,0.2877273215598219
+Vector Group Ltd.,risk_external,2,-1.0654705624341214
+Vector Group Ltd.,risk_external,3,0.777743240874324
+Vector Group Ltd.,risk_legal,1,0.6423687665759888
+Vector Group Ltd.,risk_legal,2,-1.009748059760878
+Vector Group Ltd.,risk_legal,3,0.36737929318490326
+Vector Group Ltd.,risk_uncertainty,1,0.7432947925199881
+Vector Group Ltd.,risk_uncertainty,2,-0.9447945066722949
+Vector Group Ltd.,risk_uncertainty,3,0.20149971415232132
+Verso Technologies,risk_constraint,1,0.18858899580411773
+Verso Technologies,risk_constraint,2,-0.10883139632798272
+Verso Technologies,risk_constraint,3,-0.07975759947613112
+Verso Technologies,risk_external,1,0.2013388682684494
+Verso Technologies,risk_external,2,-0.16239238364457775
+Verso Technologies,risk_external,3,-0.03894648462386705
+Verso Technologies,risk_legal,1,0.15810481776347823
+Verso Technologies,risk_legal,2,-0.1307998955534495
+Verso Technologies,risk_legal,3,-0.02730492221002416
+Verso Technologies,risk_uncertainty,1,0.21138965213381045
+Verso Technologies,risk_uncertainty,2,-0.1089770618154102
+Verso Technologies,risk_uncertainty,3,-0.10241259031839631
+Vigie SA,risk_constraint,1,0.7040887029439765
+Vigie SA,risk_constraint,2,-0.7483939591721905
+Vigie SA,risk_constraint,3,0.044305256228228604
+Vigie SA,risk_external,1,0.438736575526217
+Vigie SA,risk_external,2,-1.157494631489962
+Vigie SA,risk_external,3,0.7187580559637695
+Vigie SA,risk_legal,1,0.7488231072820237
+Vigie SA,risk_legal,2,-0.8285405898397173
+Vigie SA,risk_legal,3,0.07971748255770776
+Vigie SA,risk_uncertainty,1,0.7349757969869815
+Vigie SA,risk_uncertainty,2,-0.7118440237973092
+Vigie SA,risk_uncertainty,3,-0.023131773189659532
+Waterman Logistics,risk_constraint,1,0.7206247104219793
+Waterman Logistics,risk_constraint,2,-0.8016030320550861
+Waterman Logistics,risk_constraint,3,0.08097832163312116
+Waterman Logistics,risk_external,1,0.4830480219440606
+Waterman Logistics,risk_external,2,-1.045447057509329
+Waterman Logistics,risk_external,3,0.5623990355652937
+Waterman Logistics,risk_legal,1,0.7802755550911854
+Waterman Logistics,risk_legal,2,-0.9213983106404782
+Waterman Logistics,risk_legal,3,0.14112275554930712
+Waterman Logistics,risk_uncertainty,1,0.8344417958696696
+Waterman Logistics,risk_uncertainty,2,-0.7902575804120979
+Waterman Logistics,risk_uncertainty,3,-0.04418421545755831
+WestRock Co.,risk_constraint,1,0.5096332848293492
+WestRock Co.,risk_constraint,2,-0.38624271784571373
+WestRock Co.,risk_constraint,3,-0.12339056698363016
+WestRock Co.,risk_external,1,0.3739479358266462
+WestRock Co.,risk_external,2,-0.40477546091852495
+WestRock Co.,risk_external,3,0.030827525091882954
+WestRock Co.,risk_legal,1,0.5489455181659699
+WestRock Co.,risk_legal,2,-0.42410796483132435
+WestRock Co.,risk_legal,3,-0.12483755333463949
+WestRock Co.,risk_uncertainty,1,0.6078324849780672
+WestRock Co.,risk_uncertainty,2,-0.4146747557419758
+WestRock Co.,risk_uncertainty,3,-0.19315772923608537
+Winthrop Realty Trust,risk_constraint,1,0.531739222491775
+Winthrop Realty Trust,risk_constraint,2,-0.6780507355541792
+Winthrop Realty Trust,risk_constraint,3,0.14631151306241608
+Winthrop Realty Trust,risk_external,1,0.49352386955253397
+Winthrop Realty Trust,risk_external,2,-1.1183424549497734
+Winthrop Realty Trust,risk_external,3,0.6248185853972601
+Winthrop Realty Trust,risk_legal,1,0.5498541165918156
+Winthrop Realty Trust,risk_legal,2,-0.7574077978892848
+Winthrop Realty Trust,risk_legal,3,0.2075536812974815
+Winthrop Realty Trust,risk_uncertainty,1,0.6365652249276854
+Winthrop Realty Trust,risk_uncertainty,2,-0.6977488128454534
+Winthrop Realty Trust,risk_uncertainty,3,0.061183587917780044
+Wireless Telecom Group,risk_constraint,1,1.6781120287560836
+Wireless Telecom Group,risk_constraint,2,-1.1330486519708054
+Wireless Telecom Group,risk_constraint,3,-0.545063376785266
+Wireless Telecom Group,risk_external,1,1.3705244080978964
+Wireless Telecom Group,risk_external,2,-1.0394601924167095
+Wireless Telecom Group,risk_external,3,-0.33106421568117406
+Wireless Telecom Group,risk_legal,1,1.6399964405582959
+Wireless Telecom Group,risk_legal,2,-1.143374530299924
+Wireless Telecom Group,risk_legal,3,-0.4966219102583611
+Wireless Telecom Group,risk_uncertainty,1,2.0750179581922197
+Wireless Telecom Group,risk_uncertainty,2,-1.2775843699643017
+Wireless Telecom Group,risk_uncertainty,3,-0.797433588227906
+Wm Morrison Supermarkets Ltd.,risk_constraint,1,0.8721166762253456
+Wm Morrison Supermarkets Ltd.,risk_constraint,2,-0.6226443013465344
+Wm Morrison Supermarkets Ltd.,risk_constraint,3,-0.2494723748788
+Wm Morrison Supermarkets Ltd.,risk_external,1,0.3112817383458848
+Wm Morrison Supermarkets Ltd.,risk_external,2,-0.5277670281386813
+Wm Morrison Supermarkets Ltd.,risk_external,3,0.21648528979280865
+Wm Morrison Supermarkets Ltd.,risk_legal,1,1.0105869071535096
+Wm Morrison Supermarkets Ltd.,risk_legal,2,-0.7468777836864826
+Wm Morrison Supermarkets Ltd.,risk_legal,3,-0.26370912346701525
+Wm Morrison Supermarkets Ltd.,risk_uncertainty,1,0.9816318094196618
+Wm Morrison Supermarkets Ltd.,risk_uncertainty,2,-0.6240982927998134
+Wm Morrison Supermarkets Ltd.,risk_uncertainty,3,-0.35753351661983734
+Xinergy Ltd.,risk_constraint,1,0.8562864947001982
+Xinergy Ltd.,risk_constraint,2,-0.8918611616769041
+Xinergy Ltd.,risk_constraint,3,0.0355746669767185
+Xinergy Ltd.,risk_external,1,0.31705576792369106
+Xinergy Ltd.,risk_external,2,-0.7477540572741642
+Xinergy Ltd.,risk_external,3,0.43069828935048804
+Xinergy Ltd.,risk_legal,1,0.8463912976481501
+Xinergy Ltd.,risk_legal,2,-0.935592071267438
+Xinergy Ltd.,risk_legal,3,0.08920077361929876
+Xinergy Ltd.,risk_uncertainty,1,0.9614801928753546
+Xinergy Ltd.,risk_uncertainty,2,-0.8724296506150134
+Xinergy Ltd.,risk_uncertainty,3,-0.08905054226032927
+eMagin Corp.,risk_constraint,1,0.7109543120879998
+eMagin Corp.,risk_constraint,2,-1.013640399259748
+eMagin Corp.,risk_constraint,3,0.30268608717176554
+eMagin Corp.,risk_external,1,0.1795629621163065
+eMagin Corp.,risk_external,2,-0.8370331969345456
+eMagin Corp.,risk_external,3,0.6574702348182568
+eMagin Corp.,risk_legal,1,0.6792337421021283
+eMagin Corp.,risk_legal,2,-1.0466009217621486
+eMagin Corp.,risk_legal,3,0.3673671796600355
+eMagin Corp.,risk_uncertainty,1,0.8709549901716005
+eMagin Corp.,risk_uncertainty,2,-1.062704099398709
+eMagin Corp.,risk_uncertainty,3,0.19174910922712543

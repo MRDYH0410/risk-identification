@@ -1,0 +1,13 @@
+{
+  "failed_input_csv": "C:\\D\\algorithm\\pythonProject\\grasp_data\\haxi_map\\output\\haxi_id_company_name_failed.csv",
+  "output_recovered_csv": "C:\\D\\algorithm\\pythonProject\\grasp_data\\haxi_map\\output\\haxi_id_company_name_recovered.csv",
+  "output_still_failed_csv": "C:\\D\\algorithm\\pythonProject\\grasp_data\\haxi_map\\output\\haxi_id_company_name_still_failed.csv",
+  "total_failed_ids_loaded": 175,
+  "success_this_run": 170,
+  "failed_this_run": 1,
+  "skipped_this_run": 4,
+  "skip_success_existing": true,
+  "resume_from_index": 1,
+  "append_recovered_to_main_mapping": false,
+  "finished_at": "2026-05-22 17:35:28"
+}

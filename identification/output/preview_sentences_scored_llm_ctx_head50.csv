@@ -1,0 +1,238 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio,doc_id,source_type,risk_distance,source_csv_path,company_id,speaker_role,llm_pred_bucket,llm_pred_prob,llm_top3,prob_risk_uncertainty,prob_risk_legal,prob_risk_constraint,prob_risk_external
+0,"raw transcript
+
+ACE Aviation Holdings, Inc.
+
+",6,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Analyst,risk_legal,0.33764648,risk_legal:0.338; risk_constraint:0.266; risk_uncertainty:0.239,0.23937988,0.33764648,0.26611328,0.15698242
+1,"Q4 2004 Earnings Call
+
+Mar. ",5,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Analyst,risk_legal,0.35913086,risk_legal:0.359; risk_constraint:0.291; risk_uncertainty:0.243,0.24291992,0.35913086,0.29101562,0.10681152
+2,"9, 2005
+
+Company
+
+
+Ticker
+
+
+Event Type
+
+
+Date
+
+
+www .",8,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Analyst,risk_legal,0.3251953,risk_legal:0.325; risk_constraint:0.234; risk_external:0.223,0.2175293,0.3251953,0.23425293,0.22302246
+3,"Ca ll St r eet . com
+
+•
+
+21 2. 9 31 . ",10,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Analyst,risk_legal,0.38256836,risk_legal:0.383; risk_constraint:0.259; risk_uncertainty:0.214,0.21350098,0.38256836,0.2590332,0.14489746
+4,"65 1 5 •
+
+C op yr i g ht © 20 0 4 C a ll S tr ee t
+
+1
+
+Operator: Good morning ladies and gentlemen, welcome to Air Canada’s Fourth Quarter and Year-
+
+End Financial Results Conference Call. ",40,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Analyst,risk_legal,0.36816406,risk_legal:0.368; risk_constraint:0.260; risk_uncertainty:0.214,0.21374512,0.36816406,0.2602539,0.15783691
+5,I would now like to turn the meeting over to Mr. ,11,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Analyst,risk_legal,0.3359375,risk_legal:0.336; risk_constraint:0.288; risk_uncertainty:0.256,0.25561523,0.3359375,0.28759766,0.120910645
+6,"Denis Biro,
+
+Director Investor Relations. ",5,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.33496094,risk_legal:0.335; risk_constraint:0.302; risk_uncertainty:0.256,0.25634766,0.33496094,0.30200195,0.10656738
+7,"Please go ahead Mr. Biro.
+
+",5,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.32983398,risk_legal:0.330; risk_constraint:0.310; risk_uncertainty:0.259,0.2590332,0.32983398,0.3095703,0.101501465
+8,"Denis Biro, Director of Investor Relations
+
+Thank you and good morning every one. ",13,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.36108398,risk_legal:0.361; risk_constraint:0.302; risk_uncertainty:0.232,0.23205566,0.36108398,0.30249023,0.10443115
+9,"We are pleased to be holding our Second Quarterly
+
+Conference Call at ACE Aviation Holdings or ACE. ",17,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.34179688,risk_legal:0.342; risk_constraint:0.308; risk_uncertainty:0.254,0.25439453,0.34179688,0.3083496,0.09539795
+10,"With me today is Robert Milton, Chairman and
+
+President and CEO of ACE Aviation Holdings; Rob Peterson, our Executive Vice President and
+
+CFO; Montie Brewer, President and CEO of Air Canada; Paul Brotto, our Executive Vice President
+
+– Planning and Cost Management. ",41,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.31689453,risk_legal:0.317; risk_constraint:0.291; risk_uncertainty:0.244,0.24389648,0.31689453,0.29125977,0.14782715
+11,"We are going to start by giving a brief review of the results and
+
+then go on to questions from the analyst community. ",23,2,0.086957,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.086957,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.9511719,risk_external:0.951; risk_constraint:0.018; risk_uncertainty:0.017,0.01689148,0.013587952,0.018112183,0.9511719
+12,"I am also going to invite you to consult our
+
+Because some of the discussion in this call will be forward-looking, I am going to read some
+
+standard Safe-Harbor text which is, ceratin statements made in this call may be forward looking
+
+and subject to important risks and uncertainties. ",49,4,0.081633,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.081633,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.9560547,risk_external:0.956; risk_constraint:0.016; risk_legal:0.015,0.012924194,0.014778137,0.016021729,0.9560547
+13,"The results predicted in these statements may
+
+differ materially from actual results for a number of reasons including the risk factors and
+
+call represent expectations of ACE Aviation Holdings as of the current date and are subject to
+
+change. ",39,3,0.076923,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.076923,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.9394531,risk_external:0.939; risk_constraint:0.021; risk_legal:0.020,0.019119263,0.02015686,0.021194458,0.9394531
+14,"ACE Aviation Holdings disclaims any intention or obligation to update or revise forward-
+
+looking statements whether as a result of new information, future events, or otherwise. ",26,1,0.038462,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.038462,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.70166016,risk_external:0.702; risk_legal:0.104; risk_constraint:0.098,0.09692383,0.10357666,0.09802246,0.70166016
+15,"Now I am
+
+going to turn it over to Robert.
+
+",10,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.34985352,risk_legal:0.350; risk_constraint:0.302; risk_uncertainty:0.246,0.24621582,0.34985352,0.30200195,0.101867676
+16,"Robert Peterson, Executive Vice President and Chief Financial Officer
+
+Thanks Denis, good morning everyone, welcome to the call. ",18,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.35742188,risk_legal:0.357; risk_constraint:0.313; risk_uncertainty:0.236,0.23571777,0.35742188,0.31274414,0.09399414
+17,"As most of you are aware, on
+
+September 30 of last year ACE became the successor and parent holding company of the
+
+reorganized Air Canada and its subsidiaries. ",28,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.2800293,risk_legal:0.280; risk_uncertainty:0.248; risk_constraint:0.246,0.24780273,0.2800293,0.24633789,0.22583008
+18,"The last quarter we presented only the balance sheet
+
+under fresh start accounting. ",13,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.27783203,risk_legal:0.278; risk_uncertainty:0.250; risk_external:0.246,0.24963379,0.27783203,0.22607422,0.24633789
+19,"This quarter all our statements have been prepared under fresh start
+
+accounting. ",12,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.33911133,risk_legal:0.339; risk_uncertainty:0.305; risk_constraint:0.259,0.3046875,0.33911133,0.2590332,0.09710693
+20,"The biggest structural change you will be seeing when we file our full statements and
+
+notes, is the new segmented report where we break down the consolidated income results into
+
+transportation, which is essentially our main line air carrier including cargo and the ground handling
+
+business as its two biggest pieces. ",51,1,0.019608,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.019608,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.6879883,risk_external:0.688; risk_legal:0.109; risk_uncertainty:0.104,0.103759766,0.10949707,0.09857178,0.6879883
+21,"Aeroplan, our frequent flier or loyalty, Jazz, our regional airline,
+
+and lastly ACTS, our maintenance business. ",16,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.40014648,risk_legal:0.400; risk_constraint:0.279; risk_uncertainty:0.216,0.21618652,0.40014648,0.27856445,0.10522461
+22,"This is one of the most extensive disclosures of any
+
+kind amongst carriers worldwide. ",14,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_uncertainty,0.30493164,risk_uncertainty:0.305; risk_legal:0.288; risk_constraint:0.270,0.30493164,0.2878418,0.2697754,0.13720703
+23,"It will profile the contribution of each major unit and provide our
+
+shareholders and the financial community with the means to more fully understand and value our
+
+business segments.
+
+",29,2,0.068966,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.068966,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.6328125,risk_external:0.633; risk_legal:0.133; risk_constraint:0.122,0.11212158,0.13317871,0.12176514,0.6328125
+24,"Before I go on, I’m going to make a comment on one important accounting change we made with
+
+respect to the category in which we record certain Aeroplan redemption revenues. ",31,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.3227539,risk_legal:0.323; risk_uncertainty:0.295; risk_constraint:0.259,0.29467773,0.3227539,0.2590332,0.123291016
+25,"We made a
+
+change in the fourth quarter in the way we treat Aeroplan redemptions for points purchased by our
+
+non air partners such as CIBC. ",26,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.33642578,risk_legal:0.336; risk_uncertainty:0.290; risk_constraint:0.257,0.29003906,0.33642578,0.25732422,0.11621094
+26,"Previously, the revenue for these redemptions was recorded in
+
+other revenue. ",11,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.33618164,risk_legal:0.336; risk_uncertainty:0.286; risk_constraint:0.279,0.28564453,0.33618164,0.27905273,0.09887695
+27,"Now, it is recorded in passenger revenue to match the associated traffic, which is
+
+always, which was always in our traffic numbers. ",22,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.31713867,risk_external:0.317; risk_legal:0.260; risk_uncertainty:0.241,0.24133301,0.25976562,0.1817627,0.31713867
+28,"So any direct and meaningful comparisons of our
+
+published revenue, yield and resin numbers can be made only by adjusting for this change, which
+
+amounted to $41 million in the quarter. ",31,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_uncertainty,0.33935547,risk_uncertainty:0.339; risk_legal:0.265; risk_constraint:0.249,0.33935547,0.26538086,0.24926758,0.1459961
+29,"I’m going to make that adjustment in my comments, so
+
+quarter-over-quarter comparisons will be accurate.
+",16,1,0.0625,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0625,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.4165039,risk_external:0.417; risk_uncertainty:0.203; risk_legal:0.199,0.20275879,0.19897461,0.1817627,0.4165039
+30,"raw transcript
+
+ACE Aviation Holdings, Inc.
+
+",6,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.33251953,risk_legal:0.333; risk_constraint:0.312; risk_uncertainty:0.269,0.2692871,0.33251953,0.31201172,0.08618164
+31,"Q4 2004 Earnings Call
+
+Mar. ",5,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.32958984,risk_legal:0.330; risk_constraint:0.305; risk_uncertainty:0.272,0.27246094,0.32958984,0.3046875,0.093444824
+32,"9, 2005
+
+Company
+
+
+Ticker
+
+
+Event Type
+
+
+Date
+
+
+www .",8,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.3083496,risk_legal:0.308; risk_external:0.253; risk_constraint:0.229,0.20898438,0.3083496,0.22937012,0.25341797
+33,"Ca ll St r eet . com
+
+•
+
+21 2. 9 31 . ",10,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.32763672,risk_legal:0.328; risk_constraint:0.234; risk_uncertainty:0.226,0.22558594,0.32763672,0.23364258,0.21313477
+34,"65 1 5 •
+
+C op yr i g ht © 20 0 4 C a ll S tr ee t
+
+2
+
+Our huge accomplishments in the quarter can be recognized in our near breakeven operating
+
+results, vesting all our major North American competitors, and beaten only by a few US low-cost
+
+carriers such as Southwest amongst large North American carriers and they have the benefit of a
+
+major fuel hedge gain.
+
+",70,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.51416016,risk_external:0.514; risk_legal:0.169; risk_constraint:0.164,0.15246582,0.16931152,0.16430664,0.51416016
+35,"We also clearly outperformed our key low cost domestic competitor as they recorded a large
+
+operating loss. ",17,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.9326172,risk_external:0.933; risk_constraint:0.024; risk_legal:0.023,0.019485474,0.023345947,0.024475098,0.9326172
+36,"At the same time, we also surpassed by $46 million our EBITDAR target of $1.",15,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.2590332,risk_external:0.259; risk_legal:0.256; risk_uncertainty:0.254,0.25390625,0.25561523,0.23144531,0.2590332
+37,"1
+
+billion as set out in our circular and proxy statement of last June. ",14,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.36328125,risk_legal:0.363; risk_constraint:0.287; risk_uncertainty:0.254,0.25439453,0.36328125,0.2866211,0.09564209
+38,"We did this in spite of an
+
+unprecedented and unanticipated increase in crude price which caused us an additional $79 million
+
+in the quarter versus our estimates in the circular and $142 million from the 2003 fourth quarter
+
+levels. ",39,1,0.025641,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.025641,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.7993164,risk_external:0.799; risk_legal:0.074; risk_constraint:0.066,0.06072998,0.07373047,0.066101074,0.7993164
+39,"We achieved this by operating our North American capacity much more efficiently than we
+
+did in ’03, by continuing to grow in high margin international markets, and by relentless cost cutting,
+
+which pushed our non-fuel unit cost down by 5% and down 19% from the same quarter two years
+
+ago. ",50,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.84375,risk_external:0.844; risk_constraint:0.058; risk_legal:0.050,0.04849243,0.0496521,0.05810547,0.84375
+40,"You can see our revenue success in our resin numbers, up an identical 9% in Canada, the
+
+Transatlantic and Pacific markets and up by 4% overall. ",26,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_uncertainty,0.3178711,risk_uncertainty:0.318; risk_legal:0.302; risk_constraint:0.279,0.3178711,0.3017578,0.27856445,0.10168457
+41,"Only the Trans-border market was soft,
+
+down 1% reflecting a truly weak pricing environment.
+
+",14,1,0.071429,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.071429,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.9042969,risk_external:0.904; risk_constraint:0.034; risk_uncertainty:0.033,0.033111572,0.028305054,0.03439331,0.9042969
+42,Our approaches to domestic and international markets were different. ,9,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_uncertainty,0.3161621,risk_uncertainty:0.316; risk_constraint:0.240; risk_legal:0.238,0.3161621,0.23803711,0.24023438,0.20568848
+43,"Within Canada, we’re
+
+operating in a somewhat weaker pricing environment that developed from a very rapid expansion of
+
+low-cost carriers. ",21,1,0.047619,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.047619,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.93652344,risk_external:0.937; risk_constraint:0.023; risk_uncertainty:0.021,0.020935059,0.019561768,0.02319336,0.93652344
+44,"However, our domestic yield was down in modest 2%, because in contrast to our
+
+LCC competitors, our product lines offer additional features that are customer’s value, and are
+
+willing to pay a bit extra for.
+
+",36,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_uncertainty,0.34448242,risk_uncertainty:0.344; risk_legal:0.294; risk_constraint:0.237,0.34448242,0.2944336,0.23742676,0.12371826
+45,"In addition about 30% of our domestic traffic is not local traffic but fee from international markets.
+
+",17,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_legal,0.3112793,risk_legal:0.311; risk_uncertainty:0.252; risk_constraint:0.243,0.25170898,0.3112793,0.24316406,0.19396973
+46,This segment is far less affected by domestic pricing activity. ,10,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_uncertainty,0.3137207,risk_uncertainty:0.314; risk_legal:0.293; risk_constraint:0.246,0.3137207,0.29296875,0.24597168,0.14733887
+47,"We cut domestic capacity by 8% on a
+
+consolidated basis which includes Jazz, our regional carrier. ",16,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_uncertainty,0.32421875,risk_uncertainty:0.324; risk_constraint:0.260; risk_legal:0.259,0.32421875,0.2590332,0.25976562,0.15698242
+48,"Despite this extensive rationalization
+
+of domestic capacity, our traffic still rose 2% leading to a record domestic quarterly load factor of
+
+77.4%, up 8.",25,1,0.04,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.04,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_external,0.88623047,risk_external:0.886; risk_constraint:0.040; risk_legal:0.038,0.036315918,0.03778076,0.039733887,0.88623047
+49,1 percentage points over last year. ,6,0,0.0,"ACE Aviation Holdings, Inc._2005-03-09_Q4 2004",Type_3,0.0,"/home/ubuntu/project/wordbag/output/Type_3/ACE Aviation Holdings, Inc._2005-03-09_Q4 2004.txt.sentences.csv",ACE Aviation Holdings,Operator,risk_uncertainty,0.32836914,risk_uncertainty:0.328; risk_legal:0.324; risk_constraint:0.265,0.32836914,0.32421875,0.26464844,0.08294678

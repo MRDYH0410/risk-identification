@@ -1,0 +1,175 @@
+﻿input_id,resolved_company_name,status,recovery_status,processed_at,resolved_header_text,resolved_ticker_from_header,resolved_url,search_input_value,method,reason,extraction_selector,company_security_fix_status,company_security_fix_processed_at,company_security_fix_old_name,company_security_fix_old_header,company_security_fix_method,company_security_fix_reason,company_security_fix_selector
+CBCCQ-USA,Capitol Trust I 8 1/2 % Trust Pfd Secs 1997-31.12.27,success,success,2026-05-22 18:06:28,Capitol Trust I 8 1/2 % Trust Pfd Secs 1997-31.12.27,,https://my.apps.factset.com/workstation/navigator/company-security/security-overview/14064B208,CBCCQ-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:06:28,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+WPS-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:06:47,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/WPS-US,WPS-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:06:47,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+EGPT-USA,Van Eck Associates Corp.,success,success,2026-05-22 18:07:09,Van Eck Associates Corp.,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/EGPT-US,EGPT-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:07:09,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+CPI-USA,IQ Real Return ETF,success,success,2026-05-22 18:07:22,IQ Real Return ETF,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/CPI-US,CPI-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:07:22,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+CYB-USA,WisdomTree Chinese Yuan Strategy Fund,success,success,2026-05-22 18:07:36,WisdomTree Chinese Yuan Strategy Fund,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/CYB-US,CYB-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:07:36,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+DBV-USA,Invesco DB G10 Currency Harvest Fund,,,,,,,,,,,,,,,,,
+DGL-USA,Invesco DB Gold Fund,,,,,,,,,,,,,,,,,
+DBS-USA,Invesco DB Silver Fund,,,,,,,,,,,,,,,,,
+IRL-USA,New Ireland Fund Inc,success,success,2026-05-22 18:07:50,New Ireland Fund Inc (IRL),IRL,https://my.apps.factset.com/workstation/navigator/company-security/balance-sheet/IRL-US,IRL-US,fix_direct_open,,div.tfv-app-header div.tfv-app-header-primary span.tfv-infobox-link.ks-infobox-target,success,2026-05-22 18:07:50,Company/Security,,fix_direct_open,,div.tfv-app-header div.tfv-app-header-primary span.tfv-infobox-link.ks-infobox-target
+RSX-USA,Van Eck Associates Corp.,success,success,2026-05-22 18:08:13,Van Eck Associates Corp.,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/RSX-US,RSX-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:08:13,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+PYS-USA,"Issuer, Industry and Credit Enhancement Details",,,,,,,,,,,,,,,,,
+RJI-USA,Elements Rogers International Commodity Index-Total Return ETN,,,,,,,,,,,,,,,,,
+SBM-USA,ProShares Short Basic Materials,,,,,,,,,,,,,,,,,
+IRR-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:09:55,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+WTMCX-USA,Segall Bryant & Hamill Mid Cap Value Dividend Fund Retail Class,,,,,,,,,,,,,,,,,
+WTMIX-USA,Segall Bryant & Hamill Micro Cap Fund Retail Class,,,,,,,,,,,,,,,,,
+WTMGX-USA,MUTUAL FUND | WTMGX-USA (US Composite),,,,,,,,,,,,,,,,,
+WIMGX-USA,Segall Bryant & Hamill Mid Cap Value Dividend Fund II Institutional Class,,,,,,,,,,,,,,,,,
+WTSLX-USA,Segall Bryant & Hamill Small Cap Growth Fund II Institutional Class,,,,,,,,,,,,,,,,,
+UST.PRA-TSE,Utility Split Tr Pfd,,,,,,,,,,,,,,,,,
+KHI-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:11:35,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+AHHAP-USA,Accredited Mortgage Loan REIT Trust 9 3/4 % Cum Perp Pfd Shs Series A Liquidating Distribution,,,,,,,,,,,,,,,,,
+MES.XX1-USA,Van Eck Associates Corp.,,,,,,,,,,,,,,,,,
+CMD.XX1-USA,ProShares UltraShort Bloomberg Commodity,,,,,,,,,,,,,,,,,
+UCD-USA,ProShares Ultra Bloomberg Commodity,,,,,,,,,,,,,,,,,
+JPX.XX1-USA,ProShares UltraShort MSCI Pacific ex-Japan,,,,,,,,,,,,,,,,,
+UXJ-USA,ProShares Ultra MSCI Pacific ex-Japan,,,,,,,,,,,,,,,,,
+INY-USA,SPDR Nuveen Barclays New York Municipal Bond ETF,,,,,,,,,,,,,,,,,
+CXA-USA,SPDR Nuveen Barclays California Municipal Bond ETF,,,,,,,,,,,,,,,,,
+BABS-USA,SPDR Nuveen Barclays Build America Bond ETF,,,,,,,,,,,,,,,,,
+HYF-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:13:16,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+SGL-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:14:55,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+GHI.XX1-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:16:37,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+MTS.XX1-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:18:18,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+TRF-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:19:57,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+TLL-USA,ProShares UltraShort Telecommunications,,,,,,,,,,,,,,,,,
+IFAS-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:20:26,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/IFAS-US,IFAS-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:20:26,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+IFNA-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:20:51,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/IFNA-US,IFNA-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:20:51,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+FCHI-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:21:14,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/FCHI-US,FCHI-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:21:14,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+ESR-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:21:32,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/ESR-US,ESR-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:21:32,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+1600105,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:23:13,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+TDX-USA,db x-trackers In-Target Date ETF,,,,,,,,,,,,,,,,,
+TDN-USA,Deutsche X-trackers 2030 Target Date ETF,,,,,,,,,,,,,,,,,
+TDH-USA,Deutsche X-trackers 2020 Target Date ETF,,,,,,,,,,,,,,,,,
+TDD-USA,Deutsche X-trackers 2010 Target Date ETF,,,,,,,,,,,,,,,,,
+RNE-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:24:52,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+KME-USA,SPDR S&P Mortgage Finance ETF,,,,,,,,,,,,,,,,,
+VRD-USA,SPDR Nuveen S&P VRDO Municipal Bond ETF,,,,,,,,,,,,,,,,,
+ONEF-USA,Russell Equity ETF,success,success,2026-05-22 18:25:08,Russell Equity ETF,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/ONEF-US,ONEF-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:25:08,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+SJH-USA,ProShares UltraShort Russell2000 Value,,,,,,,,,,,,,,,,,
+SFK-USA,ProShares UltraShort Russell1000 Growth,,,,,,,,,,,,,,,,,
+SJF-USA,ProShares UltraShort Russell1000 Value,,,,,,,,,,,,,,,,,
+SKK.XX1-USA,ProShares UltraShort Russell2000 Growth,,,,,,,,,,,,,,,,,
+UKF-USA,ProShares Ultra Russell1000 Growth,success,success,2026-05-22 18:25:22,ProShares Ultra Russell1000 Growth,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/UKF-US,UKF-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:25:22,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+SJL-USA,ProShares UltraShort Russell MidCap Value,success,success,2026-05-22 18:25:34,ProShares UltraShort Russell MidCap Value,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/SJL-US,SJL-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:25:34,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+UKW-USA,ProShares Ultra Russell MidCap Growth,,,,,,,,,,,,,,,,,
+UVU-USA,ProShares Ultra Russell MidCap Value,,,,,,,,,,,,,,,,,
+UVT-USA,ProShares Ultra Russell2000 Value,,,,,,,,,,,,,,,,,
+UVG-USA,ProShares Ultra Russell1000 Value,success,success,2026-05-22 18:25:49,ProShares Ultra Russell1000 Value,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/UVG-US,UVG-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:25:49,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+SDK-USA,ProShares UltraShort Russell MidCap Growth,,,,,,,,,,,,,,,,,
+UKK-USA,ProShares Ultra Russell2000 Growth,,,,,,,,,,,,,,,,,
+UWC-USA,ProShares Ultra Russell3000,,,,,,,,,,,,,,,,,
+TWQ-USA,ProShares UltraShort Russell3000,success,success,2026-05-22 18:26:03,ProShares UltraShort Russell3000,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/TWQ-US,TWQ-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:26:03,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+LATM-USA,Van Eck Associates Corp.,success,success,2026-05-22 18:26:25,Van Eck Associates Corp.,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/LATM-US,LATM-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:26:25,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+NY-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:26:51,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/NY-US,NY-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:26:51,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+NYC.XX1-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:27:22,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/NYC.XX1-US,NYC.XX1-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:27:22,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+FNIO-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:27:44,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/FNIO-US,FNIO-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:27:44,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+RTL.XX1-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:28:09,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/RTL.XX1-US,RTL.XX1-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:28:09,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+TZD-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:28:33,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/TZD-US,TZD-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:28:33,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+TGR.XX10-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:28:55,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/TGR.XX10-US,TGR.XX10-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:28:55,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+TZE-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:29:18,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/TZE-US,TZE-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:29:18,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+TZG-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:29:42,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/TZG-US,TZG-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:29:42,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+TZI-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:30:08,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/TZI-US,TZI-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:30:08,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+TZL-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:30:33,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/TZL-US,TZL-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:30:33,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+TZO-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:30:57,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/TZO-US,TZO-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:30:57,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+TZV-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:31:21,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/TZV-US,TZV-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:31:21,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+EMFN-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:31:43,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/EMFN-US,EMFN-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:31:43,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+EMMT-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:32:07,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/EMMT-US,EMMT-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:32:07,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+FEFN-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:32:31,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/FEFN-US,FEFN-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:32:31,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+CHXX.XX1-USA,EGShares China Infrastructure ETF,,,,,,,,,,,,,,,,,
+IMF.XX1-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:34:09,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+AXFN-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:34:35,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/AXFN-US,AXFN-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:34:35,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+GIY-USA,Guggenheim Enhanced Core Bond ETF,,,,,,,,,,,,,,,,,
+PXN.XX1-USA,PowerShares Lux Nanotech Portfolio,,,,,,,,,,,,,,,,,
+PIQ-USA,PowerShares Dynamic Magniquant Portfolio,,,,,,,,,,,,,,,,,
+PMNA-USA,PowerShares Mena Frontier Countries Portfolio,,,,,,,,,,,,,,,,,
+NAI-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:36:14,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+TF.XX2-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:37:53,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+ALT.XX2-USA,BlackRock Fund Advisors,success,success,2026-05-22 18:38:33,BlackRock Fund Advisors,,https://my.apps.factset.com/workstation/navigator/company-security/issuer-overview/ALT.XX2-US,ALT.XX2-US,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div,success,2026-05-22 18:38:33,Company/Security,,fix_direct_open,,div[class*='_issuerSummary_'] div.fds-fusion-heading div[role='heading'][aria-level='2'] > div
+DHFT-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:40:14,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+HAGRF-USA,Horizons Gartman ETF Trust Unit,,,,,,,,,,,,,,,,,
+HAP-TSE,Horizons Active Income Plus ETF,,,,,,,,,,,,,,,,,
+HAV-TSE,Horizons Active North American Value ETF Trust Units,,,,,,,,,,,,,,,,,
+RSU-USA,Guggenheim 2x S&P 500 ETF,,,,,,,,,,,,,,,,,
+RSW-USA,Guggenheim Inverse 2x S&P 500 ETF,success,success,2026-05-22 18:40:29,Guggenheim Inverse 2x S&P 500 ETF,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/RSW-US,RSW-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:40:29,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+PJB-USA,PowerShares Dynamic Banking Portfolio,,,,,,,,,,,,,,,,,
+PLK-USA,PowerShares Active Low Duration Fund,,,,,,,,,,,,,,,,,
+PTO-USA,PowerShares Ibbotson Alternative Completion Portfolio,,,,,,,,,,,,,,,,,
+PAO-USA,PowerShares RiverFront Tactical Balanced Growth Portfolio,,,,,,,,,,,,,,,,,
+PCA-USA,PowerShares RiverFront Tactical Growth & Income Portfolio,,,,,,,,,,,,,,,,,
+HIF-TSE,Horizons BetaPro S&P/TSX Capped Financials Inverse ETF,,,,,,,,,,,,,,,,,
+HIE-TSE,Horizons BetaPro S&P/TSX Capped Energy Inverse ETF,,,,,,,,,,,,,,,,,
+HIG.XX1-TSE,Horizons BetaPro S&P/TSX Gold Inverse ETF,,,,,,,,,,,,,,,,,
+JYF-USA,WisdomTree Dreyfus Japanese Yen Fund,,,,,,,,,,,,,,,,,
+SZR-USA,WisdomTree Dreyfus South African Rand Fund,,,,,,,,,,,,,,,,,
+ROI.XX1-USA,WisdomTree LargeCap Growth Fund,,,,,,,,,,,,,,,,,
+HIT.UT-TSE,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:42:09,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+LHB-USA,Direxion Daily Latin America Bear 3X,,,,,,,,,,,,,,,,,
+BRIS-USA,Direxion Daily BRIC Bear 3X Shares,success,success,2026-05-22 18:42:24,Direxion Daily BRIC Bear 3X Shares,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/BRIS-US,BRIS-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:42:24,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+BRIL-USA,Direxion Daily BRIC Bull 3X Shares,,,,,,,,,,,,,,,,,
+INDZ-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:44:04,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+MAY-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:45:45,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+SPO.UT-TSE,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:45:48,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+RNJ-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:45:51,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+JFP-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:45:54,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+RFA-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:45:57,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+FXM-USA,CurrencyShares Mexican Peso,,,,,,,,,,,,,,,,,
+FXRU-USA,CurrencyShares Russian Ruble Trust,,,,,,,,,,,,,,,,,
+JCO.XX1-USA,JETS Contrarian Opportunities Index Fund,,,,,,,,,,,,,,,,,
+DKI.UT-TSE,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:45:59,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+SNF-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:45:59,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+FOC-USA,FaithShares Christian Values Fund,,,,,,,,,,,,,,,,,
+FCV-USA,FaithShares Catholic Values Fund,,,,,,,,,,,,,,,,,
+FMV-USA,ESG Fund Overview,,,,,,,,,,,,,,,,,
+FZB-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:46:00,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+FKL-USA,FaithShares Lutheran Values Fund,,,,,,,,,,,,,,,,,
+PTJ-USA,PowerShares Dynamic Healthcare Services Portfolio,,,,,,,,,,,,,,,,,
+PEF-USA,PowerShares FTSE RAFI Europe Portfolio,,,,,,,,,,,,,,,,,
+PJO-USA,PowerShares FTSE RAFI Japan Portfolio,,,,,,,,,,,,,,,,,
+PQSC-USA,PowerShares FTSE NASDAQ Small Cap Portfolio,,,,,,,,,,,,,,,,,
+PBTQ-USA,PowerShares Global Biotech Portfolio,,,,,,,,,,,,,,,,,
+PTRP-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:46:02,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+06052E558,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:46:05,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+TWOL-USA,Direxion 2Yr Tresury Bull 3X,,,,,,,,,,,,,,,,,
+TWOZ-USA,Direxion 2Yr Treasury Bear 3X,,,,,,,,,,,,,,,,,
+46625H316,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:46:08,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+GSD.XX1-USA,Old Mut Global Shs Tr Globsh Dev Ctry,,,,,,,,,,,,,,,,,
+GSW.XX1-USA,Old Mut Global Shs Tr Globsh FTSE All,,,,,,,,,,,,,,,,,
+GSZ-USA,Old Mut Global Shs Tr Globsh Ft Japan,,,,,,,,,,,,,,,,,
+GSO.XX1-USA,Old Mut Global Shs Tr Globsh FTSE Us,,,,,,,,,,,,,,,,,
+FCM-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:46:09,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+TXF-USA,Txf Fds Inc Large Cos Etf,,,,,,,,,,,,,,,,,
+RAA.XX1-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:46:12,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+EXB-USA,Claymore ETF Trust 2 Beacon Glb Brkr,,,,,,,,,,,,,,,,,
+CRO-USA,Claymore ETF Trust 2 Zacks Ctry Rot,,,,,,,,,,,,,,,,,
+ROB-USA,Claymore ETF Trust 2 Robb Rept Glbl,,,,,,,,,,,,,,,,,
+RPQ-USA,Grail Advisors Tr Rp Technology ETF,,,,,,,,,,,,,,,,,
+RFF.XX1-USA,Grail Advisors Tr Rp Financil ETF,,,,,,,,,,,,,,,,,
+EBI.XX1-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:46:13,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+SRQ-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:46:16,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+SRO.XX1-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:46:17,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+RCC.XX2-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:48:00,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+BEO-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:49:44,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+RMS-USA,Rydex S&P 400 2X ETF,,,,,,,,,,,,,,,,,
+RRY-USA,Rydex Rus2000 2X ETF,,,,,,,,,,,,,,,,,
+RMM.XX1-USA,Rydex S&P Midcap 2X ETF,,,,,,,,,,,,,,,,,
+RRZ-USA,Rydex Rus2000 2X ETF,,,,,,,,,,,,,,,,,
+RHO-USA,Rydex 2X Ssh ETF,,,,,,,,,,,,,,,,,
+RHM-USA,Rydex 2X S&P Ssh ETF,,,,,,,,,,,,,,,,,
+RTW.XX1-USA,Rydex 2X Sst ETF,,,,,,,,,,,,,,,,,
+RFN-USA,Rydex 2X Ssf ETF,,,,,,,,,,,,,,,,,
+RFL.XX1-USA,Rydex 2X S&P Ssf ETF,,,,,,,,,,,,,,,,,
+REC.XX10-USA,Rydex 2X S&P ETF,,,,,,,,,,,,,,,,,
+PPM-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:51:25,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+SEA.XX1-USA,Claymore ETF Trust 2 Delta Glob Etf,success,success,2026-05-22 18:51:41,Claymore ETF Trust 2 Delta Glob Etf,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/SEA.XX1-US,SEA.XX1-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:51:41,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+DGG-USA,WisdomTree International Communications Fund,success,success,2026-05-22 18:51:51,WisdomTree International Communications Fund,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/DGG-US,DGG-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:51:51,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+DPC-USA,WisdomTree International Consumer Cyclicals Fund,,,,,,,,,,,,,,,,,
+DPN-USA,WisdomTree International Consumer Non-Cyclicals Fund,success,success,2026-05-22 18:52:05,WisdomTree International Consumer Non-Cyclicals Fund,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/DPN-US,DPN-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:52:05,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+DBR-USA,WisdomTree International Health Care Fund,,,,,,,,,,,,,,,,,
+DDI.XX1-USA,WisdomTree International Industrials Fund,,,,,,,,,,,,,,,,,
+DBT-USA,WisdomTree International Technology Fund,success,success,2026-05-22 18:52:17,WisdomTree International Technology Fund,,https://my.apps.factset.com/workstation/navigator/company-security/fund-esg/DBT-US,DBT-US,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child,success,2026-05-22 18:52:17,Company/Security,,fix_direct_open,,div[aria-labelledby] div[data-qa-class='entity-header-name'] div[role='heading'][aria-level='2'] .fds-fusion-auto-tooltip > span:first-child
+BEP.XX1-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:53:57,Company/Security,,fix_direct_and_search_failed,switch_company_failed,
+858912108,"Stericycle, Inc. (858912108) - Subsidiary",,,,,,,,,,,,,,,,,
+NSL-USA,Company/Security,,,,,,,,,,,still_failed,2026-05-22 18:55:38,Company/Security,,fix_direct_and_search_failed,switch_company_failed,

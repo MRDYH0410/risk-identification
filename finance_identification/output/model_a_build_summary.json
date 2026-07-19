@@ -1,0 +1,10 @@
+{
+  "rows": 706,
+  "core_complete_rows": 0,
+  "without_market_complete_rows": 371,
+  "market_return_available_rows": 0,
+  "distance_to_default_available_rows": 372,
+  "merton_dd_proxy_rows": 199,
+  "book_dd_proxy_rows": 372,
+  "note": "Current uploaded project lacks a true S&P 500 price-history file; market_return_1y is left missing rather than using the legacy duplicated latest_SPX_t field."
+}
