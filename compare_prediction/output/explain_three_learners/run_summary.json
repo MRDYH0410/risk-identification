@@ -1,0 +1,14 @@
+{
+  "splits": 1,
+  "learners": [
+    "TFIDF_Logistic",
+    "Ensemble",
+    "MLP"
+  ],
+  "ensemble_weights": [
+    0.5,
+    0.5
+  ],
+  "attribution": "validation-only text occlusion and financial permutation",
+  "outer_label_tuning": false
+}

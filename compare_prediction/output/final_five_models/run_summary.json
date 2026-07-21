@@ -1,0 +1,8 @@
+{
+  "splits": 30,
+  "train_per_split": 120,
+  "validation_per_split": 30,
+  "text_svd_components_for_non_logistic": 16,
+  "ft_epochs_fixed": 10,
+  "outer_label_tuning": false
+}

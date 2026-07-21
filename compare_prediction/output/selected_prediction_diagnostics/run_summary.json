@@ -1,0 +1,9 @@
+{
+  "splits": 30,
+  "selected_diagnostics_only": true,
+  "prediction_probabilities_saved": true,
+  "finbert_pca_components": 24,
+  "a_mij_features": 56,
+  "embedding_features": 3840,
+  "outer_label_tuning": false
+}

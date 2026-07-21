@@ -1,0 +1,113 @@
+company,term,dominant_cause_early,days_to_bankrupt_early,main_speaker_role_early,early_n_sent,dominant_cause_late,days_to_bankrupt_late,main_speaker_role_late,late_n_sent
+"Acorda Therapeutics, Inc.",cost,external,3115,Analyst,10.0,external,660,Analyst,12.0
+"Acorda Therapeutics, Inc.",cash flow,legal,3227,Analyst,10.0,external,532,Analyst,25.0
+"Audacy, Inc.",cash,external,3512,CEO,59.0,external,2156,CEO,80.0
+"Avid Technology, Inc.",generated,external,3107,Analyst,16.0,uncertainty,1106,Analyst,10.0
+BSQUARE Corp.,revenue,external,2584,IR,250.0,external,638,IR,188.0
+"Basic Energy Services, Inc.",capital,legal,1858,Analyst,11.0,external,1033,Analyst,49.0
+"BowFlex, Inc.",gross margin,uncertainty,4130,Analyst,40.0,external,1853,Analyst,39.0
+"BowFlex, Inc.",cost,uncertainty,4312,Analyst,25.0,external,656,Analyst,77.0
+"BowFlex, Inc.",profitable,external,4494,Analyst,10.0,external,2009,Analyst,14.0
+"Carrols Restaurant Group, Inc.",guidance,uncertainty,3209,Analyst,48.0,external,1289,Analyst,10.0
+"Carrols Restaurant Group, Inc.",capital,uncertainty,3573,Analyst,51.0,external,919,Analyst,104.0
+Cineworld Group Plc,bond,external,2910,Analyst,13.0,legal,502,Analyst,10.0
+"Computer Task Group, Inc.",cash,uncertainty,4524,Analyst,48.0,legal,1759,Analyst,38.0
+"Computer Task Group, Inc.",expense,uncertainty,5775,Analyst,39.0,uncertainty,497,Analyst,12.0
+"Consolidated Communications Holdings, Inc.",liquidity,legal,4071,Analyst,11.0,external,1705,Analyst,44.0
+Crestwood Equity Partners LP,corporate,uncertainty,3376,Analyst,13.0,external,1354,Analyst,11.0
+"Eagle Bulk Shipping, Inc.",generate,external,2436,Analyst,16.0,external,886,Analyst,10.0
+"Eagle Bulk Shipping, Inc.",sales,external,2566,Analyst,11.0,external,704,Analyst,10.0
+Essential Energy Services Ltd.,outlook,external,3844,Analyst,26.0,external,1715,Analyst,28.0
+FLYHT Aerospace Solutions Ltd.,hardware sales,external,2456,Analyst,13.0,external,417,Analyst,10.0
+FLYHT Aerospace Solutions Ltd.,margin,uncertainty,2615,Analyst,11.0,uncertainty,628,Analyst,24.0
+"GSE Systems, Inc.",release,uncertainty,4256,Analyst,12.0,external,812,Analyst,59.0
+"GSE Systems, Inc.",cash,legal,4836,Analyst,43.0,external,539,Analyst,79.0
+"Greenhill & Co., Inc.",release,external,3144,Analyst,10.0,external,2500,Analyst,12.0
+"Haynes International, Inc.",rate,external,3396,Analyst,11.0,external,736,Analyst,49.0
+"Heritage-Crystal Clean, Inc.",facility,external,3526,Analyst,11.0,external,447,Analyst,15.0
+"Heritage-Crystal Clean, Inc.",operating costs,uncertainty,4255,Analyst,10.0,uncertainty,727,Analyst,16.0
+Hersha Hospitality Trust,yield,external,3673,Analyst,10.0,external,1007,Analyst,17.0
+Holly Energy Partners LP,rate,external,3571,Analyst,16.0,external,211,Analyst,30.0
+Holly Energy Partners LP,expenses,uncertainty,3867,Analyst,35.0,uncertainty,211,Analyst,10.0
+Holly Energy Partners LP,distributable cash,external,4047,Analyst,36.0,uncertainty,850,Analyst,16.0
+Holly Energy Partners LP,asset,external,6514,Analyst,10.0,external,850,Analyst,17.0
+HollySys Automation Technologies Ltd.,rate,external,3182,Analyst,36.0,external,1355,Analyst,26.0
+ION Geophysical Corp.,costs,external,2595,Analyst,10.0,external,397,Analyst,26.0
+ION Geophysical Corp.,capital,external,2686,Analyst,10.0,external,1412,Analyst,31.0
+ION Geophysical Corp.,liquidity,external,2686,Analyst,14.0,external,859,Analyst,24.0
+"ImmunoGen, Inc.",capital,uncertainty,3119,Analyst,15.0,external,928,Analyst,13.0
+"Indigo Books & Music, Inc.",margin,uncertainty,2492,Analyst,32.0,external,1099,Analyst,18.0
+Internap Holding LLC,credit,legal,2573,Analyst,10.0,external,368,Analyst,26.0
+Invacare Corp.,profitability,external,3207,Analyst,23.0,external,1275,Analyst,67.0
+Invacare Corp.,guidance,external,3375,Analyst,12.0,external,638,Analyst,73.0
+Invacare Corp.,net loss,uncertainty,3375,Analyst,21.0,external,1368,Analyst,10.0
+Invacare Corp.,earnings release,external,3571,Analyst,14.0,external,1180,Analyst,14.0
+Invacare Corp.,release,external,3571,Analyst,68.0,external,360,Analyst,18.0
+Invacare Corp.,earnings,external,4026,Analyst,102.0,external,1180,Analyst,15.0
+"Iteris, Inc.",earnings,legal,6129,Analyst,55.0,external,641,Analyst,41.0
+KAZ Minerals Ltd.,rate,external,2574,Analyst,19.0,external,565,Analyst,11.0
+KAZ Minerals Ltd.,assets,external,2749,Analyst,70.0,external,1118,Analyst,27.0
+KAZ Minerals Ltd.,cash flow,external,2938,Analyst,20.0,legal,194,Analyst,24.0
+KAZ Minerals Ltd.,margin,external,3666,Analyst,17.0,legal,565,Analyst,15.0
+Kaman Corp.,sales growth,external,3458,Analyst,15.0,uncertainty,356,Analyst,10.0
+Kaman Corp.,organic sales,external,3549,Analyst,19.0,uncertainty,1265,Analyst,12.0
+Kaman Corp.,lower sales,external,3829,Analyst,11.0,uncertainty,627,Analyst,18.0
+"LL Flooring Holdings, Inc.",cash,external,1601,Analyst,18.0,legal,294,Analyst,17.0
+"LL Flooring Holdings, Inc.",liquidity,external,1601,Analyst,18.0,external,782,Analyst,27.0
+"LL Flooring Holdings, Inc.",outlook,external,1763,Analyst,10.0,external,964,Analyst,23.0
+"LL Flooring Holdings, Inc.",profit,external,1763,Analyst,16.0,uncertainty,964,Analyst,11.0
+"Lannett Co., Inc.",sales,external,4304,CFO,67.0,uncertainty,3058,CFO,224.0
+"Liminal BioSciences, Inc.",cash,external,4487,Analyst,11.0,external,2602,Analyst,60.0
+"Mace Security International, Inc.",sale,legal,4863,Analyst,41.0,external,2036,Analyst,11.0
+"Navios Maritime Holdings, Inc.",maturities,legal,3766,Analyst,15.0,external,728,Analyst,26.0
+Newcrest Mining Ltd.,facilities,legal,3740,Analyst,25.0,external,1181,Analyst,24.0
+Newcrest Mining Ltd.,liquidity,external,3740,Analyst,13.0,external,446,Analyst,13.0
+Newcrest Mining Ltd.,margins,legal,3740,Analyst,14.0,external,1364,Analyst,13.0
+Newcrest Mining Ltd.,operating cash,external,4104,Analyst,13.0,legal,1545,Analyst,10.0
+Newcrest Mining Ltd.,outlook,external,4104,Analyst,14.0,external,811,Analyst,11.0
+Newcrest Mining Ltd.,portfolio,constraint,4104,Analyst,11.0,external,265,Analyst,46.0
+"OpSens, Inc.",expenses,external,1065,Analyst,11.0,uncertainty,700,Analyst,15.0
+"Orbital Infrastructure Group, Inc.",capital,external,3041,Analyst,11.0,external,1207,Analyst,69.0
+"P&F Industries, Inc.",dividend,legal,-476,Analyst,32.0,external,-3537,Analyst,28.0
+"PCTEL, Inc.",capital,external,4253,Analyst,11.0,external,1866,Analyst,38.0
+Pareteum Corp.,strategic,external,3492,Analyst,11.0,external,1631,Analyst,47.0
+Park Lawn Corp.,credit facility,uncertainty,1917,Analyst,17.0,external,529,Analyst,28.0
+Park Lawn Corp.,facility,uncertainty,1917,Analyst,17.0,external,529,Analyst,30.0
+Park Lawn Corp.,credit,uncertainty,2099,Analyst,23.0,external,529,Analyst,28.0
+Park Lawn Corp.,revenue growth,uncertainty,2099,Analyst,22.0,uncertainty,893,Analyst,16.0
+Park Lawn Corp.,earnings attributable,uncertainty,2329,Analyst,11.0,external,1005,Analyst,11.0
+Park Lawn Corp.,cash,external,2463,Analyst,47.0,external,529,Analyst,15.0
+Pennsylvania Real Estate Investment Trust,rate,external,3331,Analyst,51.0,external,1707,Analyst,13.0
+"Pernix Therapeutics Holdings, Inc.",expenses,uncertainty,2645,Analyst,20.0,external,1146,Analyst,21.0
+"Pernix Therapeutics Holdings, Inc.",cash,legal,2779,Analyst,15.0,external,1146,Analyst,20.0
+"Pernix Therapeutics Holdings, Inc.",cost,external,2779,Analyst,26.0,external,474,Analyst,23.0
+"Pernix Therapeutics Holdings, Inc.",portfolio,uncertainty,2870,Analyst,17.0,external,819,Analyst,17.0
+RPT Realty,outlook,uncertainty,3905,Analyst,15.0,external,1776,Analyst,40.0
+RPT Realty,cash,uncertainty,3975,Analyst,21.0,external,1776,Analyst,105.0
+"Sculptor Capital Management, Inc.",corporate,external,2663,Analyst,13.0,external,374,Analyst,26.0
+"Sculptor Capital Management, Inc.",hedge,external,3118,Analyst,18.0,external,1103,Analyst,17.0
+"Sculptor Capital Management, Inc.",generate,external,3300,Analyst,16.0,external,471,Analyst,16.0
+"Sculptor Capital Management, Inc.",revenue,uncertainty,3300,Analyst,11.0,external,743,Analyst,18.0
+"Sculptor Capital Management, Inc.",strategic,external,3851,Analyst,17.0,external,1009,Analyst,11.0
+"SilverBow Resources, Inc.",liquidity,external,2343,Analyst,15.0,legal,880,Analyst,32.0
+"SilverBow Resources, Inc.",rate,legal,2343,Analyst,11.0,external,635,Analyst,52.0
+"SilverBow Resources, Inc.",hedging,external,2457,Analyst,23.0,external,516,Analyst,36.0
+"SilverBow Resources, Inc.",strategic,external,5563,Analyst,11.0,constraint,635,Analyst,10.0
+SunPower Corp.,corporate,external,2300,Analyst,14.0,uncertainty,562,Analyst,10.0
+"Surgalign Holdings, Inc.",revenue,uncertainty,1524,Analyst,24.0,external,335,Analyst,36.0
+Triangle Petroleum Corp.,costs,external,2625,Analyst,12.0,external,1384,Analyst,22.0
+"Tricon Residential, Inc.",generated,external,3460,Analyst,21.0,uncertainty,1527,Analyst,28.0
+"Tricon Residential, Inc.",capital,external,3824,CEO,162.0,legal,1822,CEO,329.0
+"Tricon Residential, Inc.",lease,external,4069,Analyst,12.0,external,359,Analyst,157.0
+"Tricon Residential, Inc.",dividend,external,4554,Analyst,30.0,legal,995,Analyst,14.0
+TrueContext Corp.,revenue growth,uncertainty,2199,Analyst,15.0,external,638,Analyst,15.0
+Vector Group Ltd.,margins,external,4360,Analyst,20.0,external,953,Analyst,33.0
+Vector Group Ltd.,dividend,legal,4814,Analyst,21.0,external,1800,Analyst,50.0
+Vector Group Ltd.,profit,external,4814,Analyst,29.0,external,953,Analyst,102.0
+Vector Group Ltd.,profit growth,external,4814,Analyst,11.0,external,2050,Analyst,29.0
+Vigie SA _Old_,profit,external,2770,Analyst,33.0,legal,852,Analyst,14.0
+Vigie SA _Old_,outlook,external,3673,Analyst,16.0,external,367,Analyst,11.0
+Vigie SA _Old_,portfolio,external,3673,Analyst,16.0,external,948,Analyst,15.0
+Vigie SA _Old_,margins,external,3862,Analyst,11.0,uncertainty,487,Analyst,12.0
+Vigie SA _Old_,earnings,external,4037,Analyst,11.0,external,579,Analyst,12.0
+"Wireless Telecom Group, Inc.",strategic,external,2186,Analyst,13.0,external,360,Analyst,22.0

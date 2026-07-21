@@ -1,0 +1,99 @@
+{
+  "a_mij": {
+    "file": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\identification\\output\\a_mij__sentence_ctx.csv",
+    "rows": 3528,
+    "companies": 192,
+    "roles": 14,
+    "source_types": [
+      "Type_1",
+      "Type_2",
+      "Type_3"
+    ],
+    "role_firm_cells": 882,
+    "duplicate_key_rows": 0,
+    "complete_four_bucket_cells": 882,
+    "incomplete_cells": 0,
+    "n_sent_inconsistent_cells": 0,
+    "max_abs_a_sum_error": 3.3306690738754696e-16,
+    "mean_abs_a_sum_error": 1.3091065142972366e-16,
+    "max_abs_sum_prob_minus_n_sent": 0.02810240003054787,
+    "mean_abs_sum_prob_minus_n_sent": 0.0021834270099674283
+  },
+  "sentence_file": {
+    "available": true,
+    "rows": 956445,
+    "documents": 3880,
+    "by_source": [
+      {
+        "source_type": "Type_1",
+        "firms": 81,
+        "documents": 2296,
+        "sentence_units": 606240
+      },
+      {
+        "source_type": "Type_2",
+        "firms": 95,
+        "documents": 1204,
+        "sentence_units": 251167
+      },
+      {
+        "source_type": "Type_3",
+        "firms": 16,
+        "documents": 380,
+        "sentence_units": 99038
+      }
+    ]
+  },
+  "wordcloud": {
+    "sentence_file": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\identification\\output\\sentences_scored_llm_ctx.csv",
+    "scanned_rows": 956445,
+    "target_rows_per_group": 140000,
+    "estimated_group_rows": {
+      "Management / corporate speakers": 149788,
+      "Analyst questions": 756665
+    },
+    "sample_rates": {
+      "Management / corporate speakers": 0.9346543114268165,
+      "Analyst questions": 0.1850224339701189
+    },
+    "sampled_rows_before_risk_filter": {
+      "Analyst questions": 140144,
+      "Management / corporate speakers": 139967
+    },
+    "risk_eligible_rows": {
+      "Management / corporate speakers": 24436,
+      "Analyst questions": 25736
+    },
+    "skipped_low_risk_sampled_rows": 229939,
+    "skipped_short_risk_rows": 2927,
+    "minimum_risk_ratio": 0.0,
+    "minimum_approx_companies": 3,
+    "ngram_max": 2,
+    "minimum_occurrences": 8,
+    "terms_retained": {
+      "Analyst questions": 180,
+      "Management / corporate speakers": 180
+    },
+    "excluded_roles": [
+      "Operator"
+    ],
+    "weighting": "risk salience x posterior confidence x role importance x theme importance x c-TF-IDF x theme lift",
+    "generated": true
+  },
+  "settings": {
+    "a_mij": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\identification\\output\\a_mij__sentence_ctx.csv",
+    "sentences": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\identification\\output\\sentences_scored_llm_ctx.csv",
+    "output_dir": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\identification\\stats_performance\\output",
+    "top_roles": 8,
+    "top_role_theme_cells": 10,
+    "chunksize": 50000,
+    "skip_sentence_scan": false,
+    "skip_wordcloud": false,
+    "wordcloud_target_rows_per_group": 140000,
+    "wordcloud_ngram_max": 2,
+    "wordcloud_min_occurrences": 8,
+    "wordcloud_min_risk_ratio": 0.0,
+    "wordcloud_min_companies": 3,
+    "wordcloud_max_terms": 180
+  }
+}

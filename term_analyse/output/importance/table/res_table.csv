@@ -1,0 +1,56 @@
+company,term,imp_early,imp_late,imp_delta,term_score_mean,mode_speaker_early,mode_speaker_late,mode_dominant_cause_early,mode_dominant_cause_late
+BSQUARE Corp.,revenue,-29.899425555572115,-22.48436801779023,7.415057537781884,1.2278094602299694,IR,IR,risk_external,risk_external
+Cineworld Group Plc,bond,-2.6341750487485047,-1.2676102592700456,1.3665647894784592,1.934315005977232,Analyst,Analyst,risk_external,risk_legal
+Crestwood Equity Partners LP,corporate,2.217805683238653,2.57149299836355,0.3536873151248967,1.7066786259266644,Analyst,Analyst,risk_uncertainty,risk_external
+Essential Energy Services Ltd.,outlook,3.886461645568792,4.185420233689468,0.2989585881206769,1.3005798324128215,Analyst,Analyst,risk_external,risk_external
+FLYHT Aerospace Solutions Ltd.,margin,1.8564562355358996,4.050449968441963,2.1939937329060637,1.4078623042651552,Analyst,Analyst,risk_uncertainty,risk_uncertainty
+FLYHT Aerospace Solutions Ltd.,hardware sales,3.0064078999913675,2.312621461531821,-0.6937864384595462,3.969085578830025,Analyst,Analyst,risk_external,risk_external
+Hersha Hospitality Trust,yield,2.354706758390173,4.003001489263294,1.648294730873121,2.201407572344134,Analyst,Analyst,risk_external,risk_external
+Holly Energy Partners LP,rate,3.6466763296822777,6.837518118154271,3.190841788471993,1.5174025024639155,Analyst,Analyst,risk_external,risk_external
+Holly Energy Partners LP,asset,2.2791727060514235,3.87459360028742,1.5954208942359962,1.576130063832772,Analyst,Analyst,risk_external,risk_external
+Holly Energy Partners LP,expenses,5.8214712702677724,1.6632775057907925,-4.15819376447698,1.8859054674770488,Analyst,Analyst,risk_uncertainty,risk_uncertainty
+Holly Energy Partners LP,distributable cash,8.205021741785124,2.661244009265268,-5.543777732519857,1.2724445472240808,Analyst,Analyst,risk_external,risk_uncertainty
+HollySys Automation Technologies Ltd.,rate,8.533014657992407,6.162732808550071,-2.3702818494423363,6.512490603076465,Analyst,Analyst,risk_external,risk_external
+ION Geophysical Corp.,liquidity,-2.4161822201531,-4.1420266631196005,-1.7258444429665003,2.368653675935976,Analyst,Analyst,risk_external,risk_external
+ION Geophysical Corp.,costs,-1.7258444429665,-4.4871955517129,-2.7613511087464,1.5478067767669688,Analyst,Analyst,risk_external,risk_external
+ION Geophysical Corp.,capital,-1.7258444429665,-5.35011777319615,-3.6242733302296495,1.4272342146824917,Analyst,Analyst,risk_external,risk_external
+Internap Holding LLC,credit,-1.5356756822991138,-6.382464224629446,-4.846788542330333,1.5900355566969204,Analyst,Analyst,risk_legal,risk_external
+Invacare Corp.,earnings,-19.25971683522413,-2.8323112992976656,16.427405535926464,2.5622668418778494,Analyst,Analyst,risk_external,risk_external
+Invacare Corp.,release,-12.839811223482752,-3.3987735591571986,9.441037664325554,1.6024725613501598,Analyst,Analyst,risk_external,risk_external
+Invacare Corp.,net loss,-3.511678146194644,-1.8882075328651104,1.6234706133295338,3.162420759921833,Analyst,Analyst,risk_uncertainty,risk_external
+Invacare Corp.,earnings release,-2.643490546011155,-2.643490546011155,0.0,1.4825666701552649,Analyst,Analyst,risk_external,risk_external
+Invacare Corp.,profitability,-4.342877325589754,-12.65099047019624,-8.308113144606487,1.3104691378764652,Analyst,Analyst,risk_external,risk_external
+Invacare Corp.,guidance,-2.2658490394381325,-13.783914989915306,-11.518065950477174,1.8791763963432724,Analyst,Analyst,risk_external,risk_external
+KAZ Minerals Ltd.,cash flow,0.1734300554544382,1.620465214186489,1.447035158732051,2.1218333866450534,Analyst,Analyst,risk_external,risk_legal
+KAZ Minerals Ltd.,margin,0.1474155471362725,1.0127907588665557,0.8653752117302829,2.7112453012760693,Analyst,Analyst,risk_external,risk_legal
+KAZ Minerals Ltd.,rate,0.1647585526817163,0.095386530499941,-0.0693720221817752,1.6156146904651116,Analyst,Analyst,risk_external,risk_external
+KAZ Minerals Ltd.,assets,0.607005194090534,0.2341305748634916,-0.3728746192270423,1.4790709863903633,Analyst,Analyst,risk_external,risk_external
+Kaman Corp.,lower sales,2.607306827146864,3.113575781483793,0.5062689543369294,1.33287841793193,Analyst,Analyst,risk_external,risk_uncertainty
+Kaman Corp.,sales growth,3.555418400654814,1.7297643230465518,-1.8256540776082624,1.2586682802716924,Analyst,Analyst,risk_external,risk_uncertainty
+Kaman Corp.,organic sales,4.503529974162764,2.0757171876558624,-2.4278127865069017,1.343807589794696,Analyst,Analyst,risk_external,risk_uncertainty
+Minerva Bunkering,sales volumes,-6.237259087369173,-4.078207864818306,2.159051222550868,2.265244502370992,Analyst,Analyst,risk_external,risk_external
+Minerva Bunkering,sales volume,-2.6388403831177265,-3.611728050533161,-0.9728876674154344,1.3605627517403878,Analyst,Analyst,risk_external,risk_uncertainty
+Minerva Bunkering,margin,-2.549455094493996,-3.5984187042514457,-1.04896360975745,3.5274332840219813,Analyst,Analyst,risk_uncertainty,risk_external
+Newcrest Mining Ltd.,portfolio,1.4528476567894486,10.67180218118482,9.218954524395372,1.6159978187624144,Analyst,Analyst,risk_constraint,risk_external
+Newcrest Mining Ltd.,facilities,2.089997089486073,5.567896790183385,3.477899700697312,1.6338689150783845,Analyst,Analyst,risk_legal,risk_external
+Newcrest Mining Ltd.,margins,1.1703983701122007,3.0159440946826663,1.8455457245704656,5.417812744935072,Analyst,Analyst,risk_legal,risk_external
+Newcrest Mining Ltd.,liquidity,3.0159440946826663,3.0159440946826663,0.0,2.062019664876768,Analyst,Analyst,risk_external,risk_external
+Newcrest Mining Ltd.,outlook,3.247939794273641,2.551952695500718,-0.6959870987729233,1.9575400346766605,Analyst,Analyst,risk_external,risk_external
+Newcrest Mining Ltd.,operating cash,3.0159440946826663,0.8359988357944291,-2.179945258888237,2.4683100692254047,Analyst,Analyst,risk_external,risk_legal
+Pareteum Corp.,strategic,-2.34994247276617,-10.040663292728183,-7.6907208199620145,1.836252470536088,Analyst,Analyst,risk_external,risk_external
+Park Lawn Corp.,facility,2.657345188506252,6.425883201493631,3.768538012987379,3.4359201616272363,Analyst,Analyst,risk_uncertainty,risk_external
+Park Lawn Corp.,credit facility,2.657345188506252,5.997490988060721,3.34014579955447,3.576611095050137,Analyst,Analyst,risk_uncertainty,risk_external
+Park Lawn Corp.,credit,3.5952317256261046,5.997490988060721,2.4022592624346166,3.538143129824679,Analyst,Analyst,risk_uncertainty,risk_external
+Park Lawn Corp.,earnings attributable,1.719458651386398,2.3561571738809977,0.6366985224945998,2.8269700228817944,Analyst,Analyst,risk_uncertainty,risk_external
+Park Lawn Corp.,revenue growth,3.438917302772796,2.5010307656529425,-0.9378865371198531,1.371260036579892,Analyst,Analyst,risk_uncertainty,risk_uncertainty
+Park Lawn Corp.,cash,10.067217015673354,3.2129416007468152,-6.854275414926539,4.870044087924658,Analyst,Analyst,risk_external,risk_external
+Pennsylvania Real Estate Investment Trust,rate,-12.215914417277816,-3.1138605377374837,9.102053879540334,1.3351251501102197,Analyst,Analyst,risk_external,risk_external
+RPT Realty,cash,3.441414603473283,23.578681870990376,20.137267267517093,1.449880708719837,Analyst,Analyst,risk_uncertainty,risk_external
+RPT Realty,outlook,2.4581532881952017,8.982354998472525,6.524201710277323,2.119476994823927,Analyst,Analyst,risk_uncertainty,risk_external
+SunPower Corp.,corporate,-3.4390646965650937,-2.1754945246091832,1.2635701719559105,1.4079896315338452,Analyst,Analyst,risk_external,risk_uncertainty
+Triangle Petroleum Corp.,costs,-2.4473545865831534,-4.486816742069114,-2.0394621554859604,1.5528185887587256,Analyst,Analyst,risk_external,risk_external
+TrueContext Corp.,revenue growth,2.3641391089996118,3.239556425058986,0.8754173160593748,2.356371906567809,Analyst,Analyst,risk_uncertainty,risk_external
+Vector Group Ltd.,profit,5.795341729416376,20.383615737947256,14.58827400853088,2.156479778787379,Analyst,Analyst,risk_external,risk_external
+Vector Group Ltd.,dividend,1.5122586754047374,9.991968498993751,8.479709823589015,1.487118270915683,Analyst,Analyst,risk_legal,risk_external
+Vector Group Ltd.,profit growth,2.198233069778625,5.795341729416376,3.5971086596377506,10.082291785767929,Analyst,Analyst,risk_external,risk_external
+Vector Group Ltd.,margins,3.9967873995975007,6.594699209335877,2.597911809738376,4.160436752097748,Analyst,Analyst,risk_external,risk_external
