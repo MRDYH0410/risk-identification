@@ -46,12 +46,20 @@ def load_model_c() -> pd.DataFrame:
         df["sample_id_model_c"] = df.get("sample_id", pd.Series(range(len(df)))).astype(str)
     df["comparison_id"] = df["sample_id_model_c"].astype(str)
     df["outcome_z"] = pd.to_numeric(df["outcome_z"], errors="coerce").astype(int)
+    enhanced_path = BASE_DIR.parent / "identification" / "output" / "enhanced_text_features__sentence_ctx.csv"
+    if enhanced_path.exists():
+        enhanced = pd.read_csv(enhanced_path)
+        enhanced = enhanced.rename(columns={"company_id": "text_company_id"})
+        join = [c for c in ["text_company_id", "source_type"] if c in df.columns and c in enhanced.columns]
+        if join:
+            enhanced = enhanced.drop_duplicates(join)
+            df = df.merge(enhanced, on=join, how="left", validate="many_to_one")
     return df
 
 
 def construct_tables(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     fin_cols = sorted([c for c in df.columns if c.startswith("fin__")])
-    text_cols = sorted([c for c in df.columns if c.startswith("text__a__")])
+    text_cols = sorted([c for c in df.columns if c.startswith("text__a__") or c.startswith("text__e__")])
     prior_cols = sorted([c for c in df.columns if c.startswith("prior_z")])
     id_cols = [c for c in ID_COLS if c in df.columns]
     if "comparison_id" not in id_cols:
@@ -80,6 +88,8 @@ def construct_tables(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, pd.D
                 family = "model_a_financial_macro"
             elif c.startswith("text__a__"):
                 family = "model_b_text_role_risk_share"
+            elif c.startswith("text__e__"):
+                family = "model_b_text_sentence_aggregate_label_free"
             elif c.startswith("prior_z"):
                 family = "model_b_text_prior_precomputed"
             else:
@@ -138,9 +148,9 @@ def main() -> None:
         "val_size": float(args.val_size),
         "random_seed": int(args.seed),
         "model_a_feature_count": int(len([c for c in model_a.columns if c.startswith("fin__")])),
-        "model_b_text_feature_count": int(len([c for c in model_b.columns if c.startswith("text__a__")])),
+        "model_b_text_feature_count": int(len([c for c in model_b.columns if c.startswith("text__a__") or c.startswith("text__e__")])),
         "model_b_prior_feature_count_precomputed": int(len([c for c in model_b.columns if c.startswith("prior_z")])),
-        "model_c_feature_count": int(len([c for c in model_c.columns if c.startswith("fin__") or c.startswith("text__a__") or c.startswith("prior_z")])),
+        "model_c_feature_count": int(len([c for c in model_c.columns if c.startswith("fin__") or c.startswith("text__a__") or c.startswith("text__e__") or c.startswith("prior_z")])),
         "strict_prediction_note": "Tree/deep comparison scripts recompute fold_prior_z inside each training split by default, so precomputed prior_z columns are not used unless --use-precomputed-prior is specified.",
         "outputs": {
             "common_sample": str(COMMON_SAMPLE_FILE),

@@ -1,73 +1,55 @@
-# compare_prediction
+# Final Model A/B/C prediction pipeline
 
-This folder runs the fair layered comparison required by the review comments.
+This folder contains the formal prediction specification used in the final
+report. Earlier tree, deep-model, semantic-SVD, and parameter-screening test
+files are not part of this delivery.
 
-## Goal
+## Final information sets
 
-Construct and evaluate three feature sets on exactly the same common sample:
+- **Model A — Financial:** 15 financial, market, and macro-financial variables.
+- **Model B — Textual:** word-level TF-IDF features constructed from the
+  LLM-identified risk-salient earnings-call sentences.
+- **Model C — Combined:** the identical TF-IDF matrix concatenated with the 15
+  Model A variables.
 
-- **Model A**: traditional financial / market / macro variables only.
-- **Model B**: text-only LLM-derived role-risk features only.
-- **Model C**: Model B text features + Model A traditional features.
+All three information sets use the same balanced multinomial Logistic
+classifier and the same 30 repeated stratified 80/20 splits.
 
-The scripts train separate fitted models for each feature set under the same split protocol and the same algorithms. This makes the comparison isolate the contribution of the information set rather than differences in sample composition or train/validation split.
+## Leakage controls
 
-## Files
+- Sentence salience uses only the existing near-risk ratio and LLM confidence.
+- Company names, generic call headers, and explicit date strings are removed.
+- Outcome labels, `source_type`, document paths, and validation observations do
+  not enter the text feature matrix.
+- Vocabulary, IDF weights, financial imputation, scaling, and class weights are
+  fitted independently in each outer training fold.
+- `C=1.0`, the 20,000-term cap, and nominal argmax prediction are fixed in
+  advance; outer validation labels do not select parameters or thresholds.
 
-```text
-compare_prediction/
-  common.py
-  input/build_comparison_inputs.py
-  run_tree_comparison.py
-  run_deep_comparison.py
-  output/
-```
-
-## Recommended commands
+## Run
 
 From the project root:
 
 ```bash
 python compare_prediction/input/build_comparison_inputs.py --n-splits 30 --val-size 0.2 --seed 42
-python compare_prediction/run_tree_comparison.py
-python compare_prediction/run_deep_comparison.py --model mlp
-python compare_prediction/run_deep_comparison.py --model ft_transformer
+python -m compare_prediction.run_tfidf_logistic_comparison
 ```
 
-For quick testing:
-
-```bash
-python compare_prediction/run_tree_comparison.py --max-splits 2
-python compare_prediction/run_deep_comparison.py --model mlp --max-splits 2 --epochs 40
-```
-
-## Leakage note
-
-The upstream `combine_identification` output includes full-sample `prior_z1`, `prior_z2`, and `prior_z3`. These are useful for checking the interface, but final out-of-sample prediction should avoid using full-sample priors. Therefore, by default, both `run_tree_comparison.py` and `run_deep_comparison.py` recompute fold-level prior projections using only the training firms in each split. Use `--use-precomputed-prior` only for debugging or comparison with the earlier pipeline.
-
-## Main outputs
+## Formal outputs
 
 ```text
-compare_prediction/output/prepared_inputs/
-  common_sample.csv
-  model_a_comparison.csv
-  model_b_comparison.csv
-  model_c_comparison.csv
-  feature_manifest.csv
-  comparison_input_summary.json
-
-compare_prediction/output/splits/
-  repeated_stratified_splits.csv
-  split_summary.csv
-
-compare_prediction/output/tree_models/
+compare_prediction/output/tfidf_logistic/
+  company_documents.csv.gz
   metrics_by_split.csv
   metrics_summary.csv
-  predictions_val_all.csv
-  confusion_matrices_by_split.csv
-
-compare_prediction/output/deep_models/
-  metrics_by_split_mlp.csv
-  metrics_summary_mlp.csv
-  predictions_val_all_mlp.csv
+  predictions_outer_validation.csv
+  run_summary.json
 ```
+
+The completed 30-split mean validation results are:
+
+| Feature set | Accuracy | Macro-F1 |
+|---|---:|---:|
+| Model A | 0.6867 | 0.5425 |
+| Model B | 0.6678 | 0.4666 |
+| Model C | 0.7678 | 0.5814 |

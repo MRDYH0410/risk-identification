@@ -16,6 +16,7 @@ from sklearn.metrics import (
 )
 from sklearn.impute import SimpleImputer
 from sklearn.preprocessing import StandardScaler
+from sklearn.feature_selection import mutual_info_classif
 
 BASE_DIR = Path(__file__).resolve().parent
 PROJ_ROOT = BASE_DIR.parent
@@ -82,7 +83,7 @@ def load_prepared_table(model_name: str) -> pd.DataFrame:
 
 def get_feature_columns(df: pd.DataFrame, model_name: str, use_precomputed_prior: bool = False) -> List[str]:
     fin_cols = sorted([c for c in df.columns if c.startswith("fin__")])
-    text_cols = sorted([c for c in df.columns if c.startswith("text__a__")])
+    text_cols = sorted([c for c in df.columns if c.startswith("text__a__") or c.startswith("text__e__")])
     prior_cols = sorted([c for c in df.columns if c.startswith("prior_z")])
     if model_name == "Model_A":
         cols = fin_cols
@@ -156,6 +157,8 @@ def build_xy_for_split(
     y_val = val_df["outcome_z"].astype(int).values
 
     feature_cols = get_feature_columns(df, model_name, use_precomputed_prior=use_precomputed_prior)
+    # Priors retain the paper's a_mij definition; enhanced sentence aggregates
+    # enter the predictor directly and are never multiplied by outcome labels.
     text_cols = sorted([c for c in df.columns if c.startswith("text__a__")])
 
     if add_fold_prior and model_name in ["Model_B", "Model_C"] and not use_precomputed_prior:
@@ -173,6 +176,21 @@ def build_xy_for_split(
             valid_cols.append(c)
     if not valid_cols:
         raise ValueError(f"No valid feature columns for {model_name}.")
+
+    # The enhanced block is intentionally wide relative to 120 training firms.
+    # Select it using outer-training observations only, with a pre-specified
+    # capacity ceiling of n_train/2. Raw a_mij, fold priors and finance controls
+    # are always retained. This avoids both test-fold selection and arbitrary
+    # post-hoc feature cherry-picking.
+    enhanced = [c for c in valid_cols if c.startswith("text__e__")]
+    protected = [c for c in valid_cols if c not in enhanced]
+    k_enhanced = min(len(enhanced), max(10, len(train_df) // 2))
+    if enhanced and len(enhanced) > k_enhanced:
+        raw_enh = train_df[enhanced].apply(pd.to_numeric, errors="coerce")
+        imp_enh = SimpleImputer(strategy="median").fit_transform(raw_enh)
+        scores = mutual_info_classif(imp_enh, y_train, discrete_features=False, random_state=42)
+        selected = [enhanced[i] for i in np.argsort(scores)[-k_enhanced:]]
+        valid_cols = protected + sorted(selected)
 
     X_train_raw = train_df[valid_cols].apply(pd.to_numeric, errors="coerce")
     X_val_raw = val_df[valid_cols].apply(pd.to_numeric, errors="coerce")
