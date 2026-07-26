@@ -1,10 +1,32 @@
 {
-  "rows": 706,
-  "core_complete_rows": 0,
-  "without_market_complete_rows": 371,
-  "market_return_available_rows": 0,
-  "distance_to_default_available_rows": 372,
-  "merton_dd_proxy_rows": 199,
-  "book_dd_proxy_rows": 372,
-  "note": "Current uploaded project lacks a true S&P 500 price-history file; market_return_1y is left missing rather than using the legacy duplicated latest_SPX_t field."
+  "rows": 149,
+  "exact_event_rows": 124,
+  "outcome_counts": {
+    "1": 60,
+    "2": 77,
+    "3": 12
+  },
+  "feature_count": 15,
+  "feature_names": [
+    "firm_return_1y",
+    "market_dd_proxy",
+    "book_dd_proxy",
+    "market_dd_available",
+    "market_equity_m",
+    "roa",
+    "current_ratio",
+    "quick_ratio",
+    "cfo_current_liabilities",
+    "free_cash_flow_margin",
+    "total_debt_total_assets_pct",
+    "total_debt_equity_pct",
+    "lt_debt_total_assets",
+    "price_book",
+    "tb3ms_decimal"
+  ],
+  "complete_15_rows": 76,
+  "market_dd_available_rows": 100,
+  "disclosure_lag_days": 90,
+  "market_dd_book_fallback": false,
+  "robustness": "asset_default_gap_ratio replaces book_dd_proxy; never enters with it"
 }

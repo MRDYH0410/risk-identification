@@ -22,13 +22,13 @@ prediction-ready wide table:
 
     X_C = [X_B, X_A]
 
-where X_B contains the text role-risk shares and text priors, and X_A contains
-traditional financial, market, and macro variables from Model A.
+where X_B contains the cutoff-aligned role-risk shares; TF-IDF and FinBERT
+semantics are attached by the prediction module. X_A is the locked 15-variable
+financial block. No outcome-derived text prior is constructed.
 
 Typical commands from the project root
 --------------------------------------
     python combine_identification/build_model_c_features.py
-    python combine_identification/build_model_c_features.py --no-expanded-model-a
 
 Mapping priority
 ----------------
@@ -64,18 +64,14 @@ import pandas as pd
 
 from common import (
     DEFAULT_LEVELS,
-    DEFAULT_OUTCOME_CLASSES,
     FINANCE_OUTPUT_DIR,
     IDENTIFICATION_OUTPUT_DIR,
     INPUT_DIR,
     MAPPING_FILE,
     MAPPING_TEMPLATE,
-    MODEL_A_CORE_FEATURES,
     MODEL_A_CURRENT_FEATURES,
-    MODEL_A_EXPANDED_FEATURES,
     MODEL_A_ID_COLUMNS,
     OUTPUT_DIR,
-    PREDICT_OUTPUT_DIR,
     TEXT_ID_COLUMNS,
     Z_TO_OUTCOME_NAME,
     bool_filter,
@@ -162,20 +158,6 @@ def _candidate_sentence_paths(level: str) -> List[Path]:
             IDENTIFICATION_OUTPUT_DIR / f"sentences_scored_llm_{sfx.replace('_ctx', '')}_ctx.csv",
         ])
     paths.append(IDENTIFICATION_OUTPUT_DIR / "sentences_scored_llm_ctx.csv")
-    return list(dict.fromkeys(paths))
-
-
-def _candidate_f_ijz_paths(level: str) -> List[Path]:
-    paths = []
-    for sfx in _level_aliases(level):
-        paths.extend([
-            IDENTIFICATION_OUTPUT_DIR / f"f_ijz__{sfx}.csv",
-            PREDICT_OUTPUT_DIR / f"fijz_logratio__{sfx}.csv",
-        ])
-    paths.extend([
-        PREDICT_OUTPUT_DIR / "fijz_logratio.csv",
-        PREDICT_OUTPUT_DIR / "logs" / "fijz_logratio.csv",
-    ])
     return list(dict.fromkeys(paths))
 
 
@@ -325,7 +307,7 @@ def load_haxi_mapping() -> Tuple[pd.DataFrame | None, dict]:
 # Model A feature loading
 # -----------------------------------------------------------------------------
 
-def load_model_a_features(mode: str = "without_market", include_expanded: bool = True) -> pd.DataFrame:
+def load_model_a_features(mode: str = "point_in_time") -> pd.DataFrame:
     path = FINANCE_OUTPUT_DIR / "model_a_features.csv"
     if not path.exists():
         raise FileNotFoundError(
@@ -339,28 +321,21 @@ def load_model_a_features(mode: str = "without_market", include_expanded: bool =
     df = df.copy()
     df["finance_company_id"] = df["company_id"].astype(str).str.strip()
 
-    if mode == "without_market":
-        df = bool_filter(df, "model_a_without_market_complete", True)
-        feature_cols = MODEL_A_CURRENT_FEATURES
-    elif mode == "core":
-        df = bool_filter(df, "model_a_core_complete", True)
-        feature_cols = MODEL_A_CORE_FEATURES
-    elif mode == "all":
-        feature_cols = MODEL_A_CURRENT_FEATURES + ["market_return_1y"]
-    else:
-        raise ValueError("mode must be one of: without_market, core, all")
-
-    if include_expanded:
-        feature_cols = feature_cols + MODEL_A_EXPANDED_FEATURES
+    if mode not in {"point_in_time", "without_market", "core", "all"}:
+        raise ValueError("mode must be point_in_time")
+    # Compatibility aliases all resolve to the locked point-in-time 15-variable
+    # schema. Missing values are retained for training-fold imputation.
+    feature_cols = MODEL_A_CURRENT_FEATURES
 
     audit_cols = [
         "model_a_feature_set",
-        "model_a_core_complete",
-        "model_a_without_market_complete",
+        "model_a_complete_15",
+        "model_a_primary_eligible",
+        "model_a_nonmissing_count",
         "dd_method",
-        "market_return_source",
-        "distance_to_default_available",
-        "tb3ms_available",
+        "exact_event_date",
+        "event_date_source",
+        "cutoff_date",
     ]
     keep = get_existing_columns(df, MODEL_A_ID_COLUMNS + ["finance_company_id"] + audit_cols + feature_cols)
     out = df[keep].copy()
@@ -486,83 +461,17 @@ def load_a_mij_long(level: str) -> Tuple[pd.DataFrame, Path, str]:
     return df[["sample_id", "text_company_id", "source_type", "outcome_z", "outcome_name", "role", "risk_bucket", "a_mij"]], path, source_kind
 
 
-def load_existing_f_ijz(level: str) -> Tuple[pd.DataFrame | None, Path | None]:
-    path = first_existing_path(_candidate_f_ijz_paths(level))
-    if path is None:
-        return None, None
-    raw = pd.read_csv(path)
-    cols = lower_col_map(raw)
-    role_col = first_existing(cols, ["role", "speaker_role", "speaker_clean", "speaker"])
-    risk_col = first_existing(cols, ["risk_bucket", "risk", "risk_class"])
-    z_col = first_existing(cols, ["z_label", "outcome_z", "z", "target", "y_true"])
-    f_col = first_existing(cols, ["f_ijz", "log_ratio", "weight"])
-    if any(c is None for c in [role_col, risk_col, z_col, f_col]):
-        return None, None
-    df = pd.DataFrame({
-        "role": raw[role_col].astype(str).map(safe_name),
-        "risk_bucket": raw[risk_col].astype(str).map(safe_name),
-        "z_label": pd.to_numeric(raw[z_col], errors="coerce"),
-        "f_ijz": pd.to_numeric(raw[f_col], errors="coerce").fillna(0.0),
-    }).dropna(subset=["z_label"])
-    df["z_label"] = df["z_label"].astype(int)
-    return df, path
-
-
-def estimate_f_ijz_from_a_mij(
-    a_long: pd.DataFrame,
-    outcome_classes: Iterable[int] = DEFAULT_OUTCOME_CLASSES,
-    smoothing: float = 1e-6,
-) -> pd.DataFrame:
-    """
-    Estimate empirical role-risk outcome weights from the current a_mij table.
-
-    This full-sample estimate is useful for building the current feature table.
-    In final out-of-sample validation, f_ijz should be re-estimated only on the
-    training fold inside the prediction script to avoid label leakage.
-    """
-    base = a_long.dropna(subset=["outcome_z"]).copy()
-    base["outcome_z"] = base["outcome_z"].astype(int)
-    pairs = base[["role", "risk_bucket"]].drop_duplicates()
-    rows = []
-    for _, pair in pairs.iterrows():
-        mask_pair = (base["role"] == pair["role"]) & (base["risk_bucket"] == pair["risk_bucket"])
-        pair_df = base.loc[mask_pair]
-        for z in outcome_classes:
-            in_z = pair_df.loc[pair_df["outcome_z"] == int(z), "a_mij"]
-            out_z = pair_df.loc[pair_df["outcome_z"] != int(z), "a_mij"]
-            mean_in = float(in_z.mean()) if len(in_z) else 0.0
-            mean_out = float(out_z.mean()) if len(out_z) else 0.0
-            f = float(np.log((mean_in + smoothing) / (mean_out + smoothing)))
-            rows.append({
-                "role": pair["role"],
-                "risk_bucket": pair["risk_bucket"],
-                "z_label": int(z),
-                "f_ijz": f,
-                "mean_a_in_class": mean_in,
-                "mean_a_out_class": mean_out,
-                "estimation_source": "full_sample_a_mij_current_output",
-            })
-    return pd.DataFrame(rows)
-
-
 def build_text_features(
     level: str,
-    outcome_classes: Iterable[int] = DEFAULT_OUTCOME_CLASSES,
-    prefer_existing_fijz: bool = False,
-) -> Tuple[pd.DataFrame, pd.DataFrame, dict]:
+) -> Tuple[pd.DataFrame, dict]:
     a_long, a_path, a_source_kind = load_a_mij_long(level)
 
-    f_df = None
-    f_path = None
-    f_source = "estimated_from_current_a_mij"
-    if prefer_existing_fijz:
-        f_df, f_path = load_existing_f_ijz(level)
-        if f_df is not None:
-            f_source = str(f_path)
-    if f_df is None:
-        f_df = estimate_f_ijz_from_a_mij(a_long, outcome_classes=outcome_classes)
-        f_path = OUTPUT_DIR / f"f_ijz__{level}.csv"
-        write_csv(f_df, f_path)
+    # Outcome-derived text priors are not part of the formal Model B
+    # construction. The final prediction interface consists of label-free
+    # TF-IDF, fold-reduced FinBERT semantics, and the 56 a_mij shares.
+    stale_fijz = OUTPUT_DIR / f"f_ijz__{level}.csv"
+    if stale_fijz.exists():
+        stale_fijz.unlink()
 
     keys = ["sample_id", "text_company_id", "source_type", "outcome_z", "outcome_name"]
     xx = a_long.copy()
@@ -570,22 +479,9 @@ def build_text_features(
     wide = xx.pivot_table(index=keys, columns="feature", values="a_mij", aggfunc="sum", fill_value=0.0).reset_index()
     wide.columns.name = None
 
-    m = xx.merge(f_df[["role", "risk_bucket", "z_label", "f_ijz"]], on=["role", "risk_bucket"], how="left")
-    m["f_ijz"] = pd.to_numeric(m["f_ijz"], errors="coerce").fillna(0.0)
-    m["term"] = m["a_mij"] * m["f_ijz"]
-    pri = m.pivot_table(index=keys, columns="z_label", values="term", aggfunc="sum", fill_value=0.0).reset_index()
-    pri.columns.name = None
-    pri = pri.rename(columns={c: f"prior_z{int(c)}" for c in pri.columns if c not in keys})
-    wide = wide.merge(pri, on=keys, how="left")
-
-    for z in outcome_classes:
-        col = f"prior_z{int(z)}"
-        if col not in wide.columns:
-            wide[col] = 0.0
-
     text_cols = [c for c in wide.columns if c.startswith("text__a__")]
-    prior_cols = [c for c in wide.columns if c.startswith("prior_z")]
-    wide["text_feature_nonmissing_count"] = wide[text_cols + prior_cols].notna().sum(axis=1)
+    prior_cols = []
+    wide["text_feature_nonmissing_count"] = wide[text_cols].notna().sum(axis=1)
     wide["model_b_text_available"] = len(text_cols) > 0
     wide["level"] = level
 
@@ -593,14 +489,13 @@ def build_text_features(
         "level": level,
         "a_mij_source": str(a_path),
         "a_mij_source_kind": a_source_kind,
-        "f_ijz_source": f_source,
         "rows": int(len(wide)),
         "unique_text_companies": int(wide["text_company_id"].nunique()),
         "text_share_feature_count": int(len(text_cols)),
         "prior_feature_count": int(len(prior_cols)),
-        "note": "prior_z columns are computed from the current a_mij/f_ijz. For strict final prediction, re-estimate f_ijz inside each training fold to avoid label leakage.",
+        "note": "No outcome-derived prior enters Model B or Model C. Prediction uses TF-IDF, FinBERT, and a_mij only.",
     }
-    return wide, f_df, metadata
+    return wide, metadata
 
 
 # -----------------------------------------------------------------------------
@@ -876,10 +771,12 @@ def merge_model_a_b(model_a: pd.DataFrame, model_b: pd.DataFrame, level: str) ->
 
 def order_columns_model_b(df: pd.DataFrame) -> pd.DataFrame:
     id_cols = get_existing_columns(df, TEXT_ID_COLUMNS + ["level", "model_b_text_available"])
-    prior_cols = sorted([c for c in df.columns if c.startswith("prior_z")])
+    prior_cols = [c for c in df.columns if c.startswith("prior_z")]
+    if prior_cols:
+        raise AssertionError("Outcome-derived prior columns are forbidden in formal Model B")
     text_cols = sorted([c for c in df.columns if c.startswith("text__a__")])
-    rest = [c for c in df.columns if c not in id_cols + prior_cols + text_cols]
-    return df[id_cols + prior_cols + text_cols + rest]
+    rest = [c for c in df.columns if c not in id_cols + text_cols]
+    return df[id_cols + text_cols + rest]
 
 
 def order_columns_model_c(df: pd.DataFrame) -> pd.DataFrame:
@@ -904,29 +801,31 @@ def order_columns_model_c(df: pd.DataFrame) -> pd.DataFrame:
         "haxi_resolved_ticker_from_header",
         "haxi_resolved_url",
         "model_a_feature_set",
-        "model_a_core_complete",
-        "model_a_without_market_complete",
+        "model_a_complete_15",
+        "model_a_primary_eligible",
+        "model_a_nonmissing_count",
+        "cutoff_date",
+        "exact_event_date",
+        "event_date_source",
         "dd_method",
-        "market_return_source",
         "model_b_text_available",
     ])
-    prior_cols = sorted([c for c in df.columns if c.startswith("prior_z")])
+    prior_cols = [c for c in df.columns if c.startswith("prior_z")]
+    if prior_cols:
+        raise AssertionError("Outcome-derived prior columns are forbidden in formal Model C")
     text_cols = sorted([c for c in df.columns if c.startswith("text__a__")])
     fin_cols = [c for c in df.columns if c.startswith("fin__")]
-    rest = [c for c in df.columns if c not in id_cols + prior_cols + text_cols + fin_cols]
-    return df[id_cols + prior_cols + text_cols + fin_cols + rest]
+    rest = [c for c in df.columns if c not in id_cols + text_cols + fin_cols]
+    return df[id_cols + text_cols + fin_cols + rest]
 
 
 def build_model_c_for_level(
     level: str,
-    model_a_mode: str = "without_market",
-    include_expanded_model_a: bool = True,
-    outcome_classes: Iterable[int] = DEFAULT_OUTCOME_CLASSES,
-    prefer_existing_fijz: bool = False,
+    model_a_mode: str = "point_in_time",
 ) -> Tuple[pd.DataFrame, pd.DataFrame, dict]:
     ensure_dirs()
-    model_a = load_model_a_features(mode=model_a_mode, include_expanded=include_expanded_model_a)
-    model_b, f_df, b_meta = build_text_features(level=level, outcome_classes=outcome_classes, prefer_existing_fijz=prefer_existing_fijz)
+    model_a = load_model_a_features(mode=model_a_mode)
+    model_b, b_meta = build_text_features(level=level)
 
     model_b = order_columns_model_b(model_b)
     b_out = OUTPUT_DIR / f"model_b_features__{level}.csv"
@@ -941,8 +840,6 @@ def build_model_c_for_level(
     write_csv(model_c, c_out)
 
     metadata_rows = []
-    for c in [c for c in model_b.columns if c.startswith("prior_z")]:
-        metadata_rows.append({"feature": c, "feature_family": "text_prior", "used_by_model_b": True, "used_by_model_c": True})
     for c in [c for c in model_b.columns if c.startswith("text__a__")]:
         metadata_rows.append({"feature": c, "feature_family": "text_role_risk_share", "used_by_model_b": True, "used_by_model_c": True})
     for c in [c for c in model_a.columns if c.startswith("fin__")]:
@@ -958,15 +855,13 @@ def build_model_c_for_level(
     summary = {
         "level": level,
         "model_a_mode": model_a_mode,
-        "include_expanded_model_a": bool(include_expanded_model_a),
         "model_a_rows_after_filter": int(len(model_a)),
         "model_b_rows": int(len(model_b)),
         "model_c_common_rows": int(len(model_c)),
         "model_b_output": str(b_out),
         "model_c_output": str(c_out),
-        "f_ijz_output_or_source": str(OUTPUT_DIR / f"f_ijz__{level}.csv") if (OUTPUT_DIR / f"f_ijz__{level}.csv").exists() else b_meta.get("f_ijz_source"),
         "text_share_feature_count": int(len([c for c in model_b.columns if c.startswith("text__a__")])),
-        "prior_feature_count": int(len([c for c in model_b.columns if c.startswith("prior_z")])),
+        "prior_feature_count": 0,
         "finance_feature_count": int(len([c for c in model_a.columns if c.startswith("fin__")])),
         "model_a_identifier_type": "finance/security identifier, e.g., CUSIP or ticker",
         "model_b_identifier_type": "text company name from transcript doc_id",
@@ -979,10 +874,7 @@ def build_model_c_for_level(
 
 def build_all(
     levels: Iterable[str] = DEFAULT_LEVELS,
-    model_a_mode: str = "without_market",
-    include_expanded_model_a: bool = True,
-    outcome_classes: Iterable[int] = DEFAULT_OUTCOME_CLASSES,
-    prefer_existing_fijz: bool = False,
+    model_a_mode: str = "point_in_time",
 ) -> dict:
     ensure_dirs()
     summaries = {}
@@ -992,9 +884,6 @@ def build_all(
             _, model_c, summary = build_model_c_for_level(
                 level=level,
                 model_a_mode=model_a_mode,
-                include_expanded_model_a=include_expanded_model_a,
-                outcome_classes=outcome_classes,
-                prefer_existing_fijz=prefer_existing_fijz,
             )
             summaries[level] = summary
             if not first_copied:
@@ -1009,10 +898,7 @@ def build_all(
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Build Model C combined financial-text feature tables.")
     parser.add_argument("--levels", nargs="+", default=DEFAULT_LEVELS, help="Text output levels to process. Default: sentence_ctx.")
-    parser.add_argument("--model-a-mode", default="without_market", choices=["without_market", "core", "all"], help="Model A feature filter.")
-    parser.add_argument("--no-expanded-model-a", action="store_true", help="Use only current/core Model A variables and exclude ratio controls.")
-    parser.add_argument("--outcome-classes", nargs="+", type=int, default=DEFAULT_OUTCOME_CLASSES, help="Outcome classes for prior_z columns.")
-    parser.add_argument("--prefer-existing-fijz", action="store_true", help="Use legacy f_ijz file if available instead of estimating from current a_mij.")
+    parser.add_argument("--model-a-mode", default="point_in_time", choices=["point_in_time"], help="Locked Model A feature schema.")
     return parser.parse_args()
 
 
@@ -1021,9 +907,6 @@ if __name__ == "__main__":
     summary = build_all(
         levels=args.levels,
         model_a_mode=args.model_a_mode,
-        include_expanded_model_a=not args.no_expanded_model_a,
-        outcome_classes=args.outcome_classes,
-        prefer_existing_fijz=args.prefer_existing_fijz,
     )
     print("[Model C build summary]")
     for level, info in summary.items():

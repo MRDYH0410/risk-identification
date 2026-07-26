@@ -33,6 +33,12 @@ WORDBAG_OUT_ROOT = os.path.join(PROJ_ROOT, "wordbag", "output")
 RAW_TXT_ROOT     = os.path.join(PROJ_ROOT, "grasp_data", "output")
 OUT_DIR    = os.path.join(PROJ_ROOT, "identification", "output")
 CKPT_DIR   = os.path.join(PROJ_ROOT, "identification", "llm_ckpt")
+CORPUS_FINGERPRINT_FILE = os.path.join(
+    PROJ_ROOT, "wordbag", "output", "corpus_fingerprint.json"
+)
+CORPUS_REBUILD_MARKER = os.path.join(
+    PROJ_ROOT, "wordbag", "output", "REBUILD_IN_PROGRESS.json"
+)
 os.makedirs(OUT_DIR, exist_ok=True); os.makedirs(CKPT_DIR, exist_ok=True)
 
 # ===================== 环境 =====================
@@ -59,14 +65,48 @@ def set_offline_env() -> None:
         os.environ["TRANSFORMERS_OFFLINE"] = "1"
         os.environ["HF_HUB_ENABLE_HF_TRANSFER"] = "1"
 
-def resolve_model_path(name_or_path: str, prefer_mlm: bool = False) -> str:
-    ckpt_ctx = os.path.join(CKPT_DIR, "mlm_continued_ctx")
+def resolve_model_path(
+    name_or_path: str,
+    prefer_mlm: bool = False,
+    allow_checkpoints: bool = True,
+) -> str:
+    if os.path.isdir(name_or_path):
+        return name_or_path
+    corpus_hash = os.environ.get("RQ1_CORPUS_SHA256", "")
+    ckpt_ctx = os.path.join(
+        CKPT_DIR,
+        f"mlm_continued_ctx_{corpus_hash[:16]}"
+        if corpus_hash
+        else "mlm_continued_ctx",
+    )
     ckpt_std = os.path.join(CKPT_DIR, "mlm_continued")
-    for p in ([ckpt_ctx, ckpt_std] if prefer_mlm else [ckpt_std, ckpt_ctx]):
-        if os.path.isdir(p): return p
+    if allow_checkpoints:
+        for p in ([ckpt_ctx, ckpt_std] if prefer_mlm else [ckpt_std, ckpt_ctx]):
+            if os.path.isdir(p): return p
     for p in LOCAL_MODEL_CANDIDATES.get(name_or_path, []):
         if os.path.isdir(p): return p
     return name_or_path
+
+
+def load_corpus_fingerprint() -> str:
+    if os.path.isfile(CORPUS_REBUILD_MARKER):
+        raise RuntimeError(
+            "wordbag sentence inputs are incomplete. Finish "
+            "wordbag/rebuild_sentence_inputs.py before identification."
+        )
+    if not os.path.isfile(CORPUS_FINGERPRINT_FILE):
+        raise FileNotFoundError(
+            "Missing wordbag corpus fingerprint. Run "
+            "wordbag/rebuild_sentence_inputs.py before identification."
+        )
+    with open(CORPUS_FINGERPRINT_FILE, "r", encoding="utf-8") as handle:
+        payload = json.load(handle)
+    fingerprint = str(payload.get("corpus_sha256", "")).strip()
+    if not re.fullmatch(r"[0-9a-fA-F]{64}", fingerprint):
+        raise ValueError(
+            f"Invalid corpus_sha256 in {CORPUS_FINGERPRINT_FILE}"
+        )
+    return fingerprint.lower()
 
 # ===================== 参数 =====================
 DEVICE_PREFERENCE  = "cuda"
@@ -662,7 +702,9 @@ def mlm_collate(batch, tokenizer, mask_prob: float, device: torch.device):
 
 def run_mlm_pretrain(base_model: str, texts: List[str], save_dir: str,
                      epochs=1, bs=16, lr=5e-5, mask_prob=0.15, device=None):
-    base = resolve_model_path(base_model, prefer_mlm=False)
+    base = resolve_model_path(
+        base_model, prefer_mlm=False, allow_checkpoints=False
+    )
     tokenizer = AutoTokenizer.from_pretrained(base, use_fast=True, local_files_only=OFFLINE)
     special_tokens = ["[CTX_BEFORE]", "[CTX_AFTER]"] + [f"[SPEAKER={r}]" for r in
         ["CEO","CFO","IR","Analyst","Operator","Other","Unknown","President","Chair","Director","SVP","EVP","VP"]]
@@ -944,6 +986,21 @@ def main():
     print("  MODEL_NAME       :", MODEL_NAME)
 
     set_offline_env(); set_seed(SEED)
+    corpus_sha256 = load_corpus_fingerprint()
+    os.environ["RQ1_CORPUS_SHA256"] = corpus_sha256
+    with open(
+        os.path.join(OUT_DIR, "identification_corpus_fingerprint.json"),
+        "w",
+        encoding="utf-8",
+    ) as handle:
+        json.dump(
+            {
+                "corpus_sha256": corpus_sha256,
+                "wordbag_fingerprint_file": CORPUS_FINGERPRINT_FILE,
+            },
+            handle,
+            indent=2,
+        )
     device = get_device(); print("  DEVICE           :", device)
 
     # 1) 读取 wordbag 并强化说话人
@@ -959,7 +1016,9 @@ def main():
 
     # 3) MLM 继续预训练（可选）
     init_model_path = MODEL_NAME
-    mlm_ckpt_dir = os.path.join(CKPT_DIR, "mlm_continued_ctx")
+    mlm_ckpt_dir = os.path.join(
+        CKPT_DIR, f"mlm_continued_ctx_{corpus_sha256[:16]}"
+    )
     if DO_MLM_PRETRAIN:
         if os.path.isdir(mlm_ckpt_dir):
             print(f"[MLM] found existing checkpoint -> {mlm_ckpt_dir}; skip MLM pretraining.")

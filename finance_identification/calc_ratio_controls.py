@@ -1,26 +1,27 @@
 # -*- coding: utf-8 -*-
-"""
-Extract optional accounting ratio controls from FactSet Ratio Analysis outputs.
-
-These controls are not required for the minimal four-variable Model A, but they
-help operationalize the broader reviewer suggestion that Model A may include
-leverage, liquidity, profitability, cash-flow and market-value controls.
-"""
+"""Extract the most recent accounting ratios available by each cutoff date."""
 
 from __future__ import annotations
 
 import re
 from pathlib import Path
-from typing import Dict, Optional, Tuple
+from typing import Dict, Tuple
 
+import numpy as np
 import pandas as pd
 
-from common import FINANCE_GRASP, OUTPUT_DIR, TYPE_TO_OUTCOME_Z, add_outcome_columns, clean_company_id, ensure_dirs, normalize_period_text, write_csv
+from common import (
+    DISCLOSURE_LAG_DAYS,
+    FINANCE_GRASP,
+    OUTPUT_DIR,
+    load_data_contract,
+    parse_period,
+    write_csv,
+)
 
 RATIO_ROOT = FINANCE_GRASP / "Ratio Analysis" / "output"
 OUTPUT = OUTPUT_DIR / "ratio_controls.csv"
 
-# Output name -> accepted label variants in FactSet file
 RATIO_LABELS: Dict[str, Tuple[str, ...]] = {
     "roa": ("Return on Assets", "= Return on Assets (%)"),
     "current_ratio": ("Current Ratio (x)",),
@@ -30,109 +31,82 @@ RATIO_LABELS: Dict[str, Tuple[str, ...]] = {
     "total_debt_total_assets_pct": ("Total Debt/Total Assets (%)",),
     "total_debt_equity_pct": ("Total Debt/Equity (%)",),
     "lt_debt_total_assets": ("LT Debt/Total Assets",),
-    "shares_outstanding_m": ("Total Shares Outstanding  (M)", "Diluted Shares Outstanding  (M)", "Basic Shares Outstanding  (M)"),
+    "shares_outstanding_m": (
+        "Total Shares Outstanding  (M)",
+        "Diluted Shares Outstanding  (M)",
+        "Basic Shares Outstanding  (M)",
+    ),
     "price_book": ("Price/Book Value",),
 }
 
-MONTH_PATTERN = re.compile(r"^(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|SEPT|OCT|NOV|DEC)\s*['’]?\d{2,4}$", re.I)
-
 
 def _norm(value: object) -> str:
-    return re.sub(r"\s+", " ", str(value or "").replace("’", "'").replace("\u00a0", " ").strip()).lower()
+    return re.sub(r"\s+", " ", str(value or "").replace("’", "'").strip()).lower()
 
 
-def _num(value: object) -> Optional[float]:
-    if value is None or pd.isna(value):
-        return None
-    if isinstance(value, (int, float)):
-        return float(value)
-    text = str(value).strip().replace(",", "").replace("$", "")
-    if not text:
-        return None
-    neg = text.startswith("(") and text.endswith(")")
-    if neg:
-        text = text[1:-1]
-    try:
-        v = float(text)
-        return -v if neg else v
-    except ValueError:
-        return None
-
-
-def _find_header_row(df: pd.DataFrame) -> Optional[int]:
-    best_idx, best_count = None, 0
-    for idx in range(min(len(df), 25)):
-        vals = df.iloc[idx, 1:].tolist()
-        count = sum(1 for v in vals if pd.notna(v) and MONTH_PATTERN.match(str(v).strip().replace("’", "'")))
-        if count > best_count:
-            best_idx, best_count = idx, count
-    return best_idx if best_count else None
-
-
-def _extract_one_file(path: Path, type_name: str) -> Dict[str, object]:
+def _load_ratio_history(source_type: str, company_id: str) -> pd.DataFrame:
+    path = RATIO_ROOT / source_type.lower() / f"{company_id}.xlsx"
+    if not path.exists():
+        return pd.DataFrame()
     raw = pd.read_excel(path, sheet_name=0, header=None, engine="openpyxl")
-    company_id = clean_company_id(path.stem)
-    row: Dict[str, object] = {
-        "type": type_name,
-        "company_id": company_id,
-        "source_file": path.name,
-        "sheet_name": path.stem,
-    }
-
-    header_idx = _find_header_row(raw)
-    row["header_row"] = None if header_idx is None else int(header_idx + 1)
+    header_idx = None
+    for idx in range(min(25, len(raw))):
+        periods = [parse_period(v) for v in raw.iloc[idx, 1:]]
+        if sum(pd.notna(periods)) >= 2:
+            header_idx = idx
+            break
     if header_idx is None:
-        row["ratio_error"] = "header row not found"
-        return row
-
-    periods = []
-    for pos, value in enumerate(raw.iloc[header_idx, 1:].tolist(), start=1):
-        period = normalize_period_text(value)
-        if period:
-            periods.append((pos, period))
-    if not periods:
-        row["ratio_error"] = "period columns not found"
-        return row
-    latest_col_idx, latest_period = periods[0]
-    row["ratio_period"] = latest_period
-
-    col0_norm = raw.iloc[:, 0].map(_norm)
-    for out_name, labels in RATIO_LABELS.items():
-        targets = {_norm(x) for x in labels}
-        matches = col0_norm[col0_norm.isin(targets)].index.tolist()
-        label_idx = matches[0] if matches else None
-        row[f"row_{out_name}"] = None if label_idx is None else int(label_idx + 1)
-        row[out_name] = None if label_idx is None else _num(raw.iat[label_idx, latest_col_idx])
-    return row
+        return pd.DataFrame()
+    labels = raw.iloc[:, 0].map(_norm)
+    rows = []
+    for col in range(1, raw.shape[1]):
+        period_end = parse_period(raw.iat[header_idx, col])
+        if pd.isna(period_end):
+            continue
+        rec = {
+            "ratio_period_end": period_end,
+            "ratio_available_date": period_end + pd.to_timedelta(DISCLOSURE_LAG_DAYS, unit="D"),
+        }
+        for name, variants in RATIO_LABELS.items():
+            matches = labels[labels.isin({_norm(v) for v in variants})].index.tolist()
+            value = raw.iat[matches[0], col] if matches else None
+            rec[name] = pd.to_numeric(str(value).replace(",", "") if value is not None else None, errors="coerce")
+        rows.append(rec)
+    return pd.DataFrame(rows).sort_values("ratio_available_date")
 
 
 def build_ratio_controls() -> pd.DataFrame:
-    ensure_dirs()
+    contract = load_data_contract(primary_only=True)
     rows = []
-    for type_name in TYPE_TO_OUTCOME_Z:
-        folder = RATIO_ROOT / type_name
-        if not folder.exists():
-            continue
-        for path in sorted(folder.glob("*.xlsx")):
-            if path.name.startswith("~$"):
-                continue
-            try:
-                rows.append(_extract_one_file(path, type_name))
-            except Exception as exc:
-                rows.append({"type": type_name, "company_id": clean_company_id(path.stem), "source_file": path.name, "ratio_error": str(exc)})
-
-    df = pd.DataFrame(rows)
-    if df.empty:
-        write_csv(df, OUTPUT)
-        return df
-    df = add_outcome_columns(df)
-    front = ["sample_id", "type", "outcome_z", "outcome_name", "company_id", "ratio_period"]
-    remaining = [c for c in df.columns if c not in front]
-    df = df[front + remaining]
-    write_csv(df, OUTPUT)
-    return df
+    for row in contract.itertuples(index=False):
+        history = _load_ratio_history(str(row.source_type), str(row.finance_company_id))
+        eligible = history.loc[history["ratio_available_date"] <= pd.Timestamp(row.cutoff_date)] if len(history) else history
+        selected = eligible.iloc[-1] if len(eligible) else None
+        rec = {
+            "sample_id": f"{str(row.source_type).lower()}::{row.finance_company_id}",
+            "type": str(row.source_type).lower(),
+            "source_type": row.source_type,
+            "outcome_z": int(row.outcome_z),
+            "outcome_name": row.outcome_name,
+            "company_id": str(row.finance_company_id),
+            "cutoff_date": row.cutoff_date,
+        }
+        for col in ["ratio_period_end", "ratio_available_date", *RATIO_LABELS]:
+            rec[col] = selected.get(col) if selected is not None else np.nan
+        rec["ratio_lag_days"] = (
+            (pd.Timestamp(row.cutoff_date) - pd.Timestamp(rec["ratio_available_date"])).days
+            if pd.notna(rec["ratio_available_date"]) else np.nan
+        )
+        rows.append(rec)
+    out = pd.DataFrame(rows)
+    comparable = out["ratio_available_date"].notna()
+    if not (pd.to_datetime(out.loc[comparable, "ratio_available_date"]) <= pd.to_datetime(out.loc[comparable, "cutoff_date"])).all():
+        raise AssertionError("Ratio availability dates must not exceed cutoff_date")
+    write_csv(out, OUTPUT)
+    return out
 
 
 if __name__ == "__main__":
-    df = build_ratio_controls()
-    print(f"Saved {len(df)} rows to {OUTPUT}")
+    result = build_ratio_controls()
+    print(f"Saved {len(result)} point-in-time ratio rows to {OUTPUT}")
+

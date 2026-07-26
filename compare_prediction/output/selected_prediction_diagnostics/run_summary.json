@@ -1,5 +1,10 @@
 {
   "splits": 30,
+  "learners": [
+    "FinBERT_Logistic",
+    "Ensemble",
+    "FT_Transformer"
+  ],
   "selected_diagnostics_only": true,
   "prediction_probabilities_saved": true,
   "finbert_pca_components": 24,

@@ -1,151 +1,150 @@
-﻿comparison_id,sample_id_model_c,company_id,finance_company_id,text_company_id,source_type,outcome_z,outcome_name
-type_1::00507V109::activision_blizzard,type_1::00507V109::activision_blizzard,00507V109,00507V109,Activision Blizzard,Type_1,1,acquisition_merger
-type_1::OROCF-USA::allkem_ltd,type_1::OROCF-USA::allkem_ltd,OROCF-USA,OROCF-USA,Allkem Ltd.,Type_1,1,acquisition_merger
-type_1::05367P100::avid_technology,type_1::05367P100::avid_technology,05367P100,05367P100,Avid Technology,Type_1,1,acquisition_merger
-type_1::11776U300::bsquare_corp,type_1::11776U300::bsquare_corp,11776U300,11776U300,BSQUARE Corp.,Type_1,1,acquisition_merger
-type_1::13123X508::callon_petroleum_co,type_1::13123X508::callon_petroleum_co,13123X508,13123X508,Callon Petroleum Co.,Type_1,1,acquisition_merger
-type_1::14574X104::carrols_restaurant_group,type_1::14574X104::carrols_restaurant_group,14574X104,14574X104,Carrols Restaurant Group,Type_1,1,acquisition_merger
-type_1::CELTF-USA::centamin_plc,type_1::CELTF-USA::centamin_plc,CELTF-USA,CELTF-USA,Centamin Plc,Type_1,1,acquisition_merger
-type_1::17273K109::circor_international,type_1::17273K109::circor_international,17273K109,17273K109,CIRCOR International,Type_1,1,acquisition_merger
-type_1::205477102::computer_task_group,type_1::205477102::computer_task_group,205477102,205477102,Computer Task Group,Type_1,1,acquisition_merger
-type_1::209034107::consolidated_communications_holdings,type_1::209034107::consolidated_communications_holdings,209034107,209034107,Consolidated Communications Holdings,Type_1,1,acquisition_merger
-type_1::226344208::crestwood_equity_partners_lp,type_1::226344208::crestwood_equity_partners_lp,226344208,226344208,Crestwood Equity Partners LP,Type_1,1,acquisition_merger
-type_1::CAWLF-USA::cwc_energy_services_corp,type_1::CAWLF-USA::cwc_energy_services_corp,CAWLF-USA,CAWLF-USA,CWC Energy Services Corp.,Type_1,1,acquisition_merger
-type_1::DOFSQ-USA::diamond_offshore_drilling,type_1::DOFSQ-USA::diamond_offshore_drilling,DOFSQ-USA,DOFSQ-USA,Diamond Offshore Drilling,Type_1,1,acquisition_merger
-type_1::Y2187A119::eagle_bulk_shipping,type_1::Y2187A119::eagle_bulk_shipping,Y2187A119,Y2187A119,Eagle Bulk Shipping,Type_1,1,acquisition_merger
-type_1::29076N206::emagin_corp,type_1::29076N206::emagin_corp,29076N206,29076N206,eMagin Corp.,Type_1,1,acquisition_merger
-type_1::EEYUF-USA::essential_energy_services_ltd,type_1::EEYUF-USA::essential_energy_services_ltd,EEYUF-USA,EEYUF-USA,Essential Energy Services Ltd.,Type_1,1,acquisition_merger
-type_1::FLYLF-USA::flyht_aerospace_solutions_ltd,type_1::FLYLF-USA::flyht_aerospace_solutions_ltd,FLYLF-USA,FLYLF-USA,FLYHT Aerospace Solutions Ltd.,Type_1,1,acquisition_merger
-type_1::36227K205::gse_systems,type_1::36227K205::gse_systems,36227K205,36227K205,GSE Systems,Type_1,1,acquisition_merger
-type_1::HTLZF-USA::hamilton_thorne_ltd,type_1::HTLZF-USA::hamilton_thorne_ltd,HTLZF-USA,HTLZF-USA,Hamilton Thorne Ltd.,Type_1,1,acquisition_merger
-type_1::419879101::hawaiian_holdings,type_1::419879101::hawaiian_holdings,419879101,419879101,Hawaiian Holdings,Type_1,1,acquisition_merger
-type_1::420877201::haynes_international,type_1::420877201::haynes_international,420877201,420877201,Haynes International,Type_1,1,acquisition_merger
-type_1::42726M106::heritage_crystal_clean,type_1::42726M106::heritage_crystal_clean,42726M106,42726M106,Heritage-Crystal Clean,Type_1,1,acquisition_merger
-type_1::428567101::hibbett,type_1::428567101::hibbett,428567101,428567101,Hibbett,Type_1,1,acquisition_merger
-type_1::435763107::holly_energy_partners_lp,type_1::435763107::holly_energy_partners_lp,435763107,435763107,Holly Energy Partners LP,Type_1,1,acquisition_merger
-type_1::G45667105::hollysys_automation_technologies_ltd,type_1::G45667105::hollysys_automation_technologies_ltd,G45667105,G45667105,HollySys Automation Technologies Ltd.,Type_1,1,acquisition_merger
-type_1::45253H101::immunogen,type_1::45253H101::immunogen,45253H101,45253H101,ImmunoGen,Type_1,1,acquisition_merger
-type_1::IDGBF-USA::indigo_books_music,type_1::IDGBF-USA::indigo_books_music,IDGBF-USA,IDGBF-USA,Indigo Books & Music,Type_1,1,acquisition_merger
-type_1::46564T107::iteris,type_1::46564T107::iteris,46564T107,46564T107,Iteris,Type_1,1,acquisition_merger
-type_1::483548103::kaman_corp,type_1::483548103::kaman_corp,483548103,483548103,Kaman Corp.,Type_1,1,acquisition_merger
-type_1::MACE-USA::mace_security_international,type_1::MACE-USA::mace_security_international,MACE-USA,MACE-USA,Mace Security International,Type_1,1,acquisition_merger
-type_1::559080106::magellan_midstream_partners_lp,type_1::559080106::magellan_midstream_partners_lp,559080106,559080106,Magellan Midstream Partners LP,Type_1,1,acquisition_merger
-type_1::565849106::marathon_oil_corp,type_1::565849106::marathon_oil_corp,565849106,565849106,Marathon Oil Corp.,Type_1,1,acquisition_merger
-type_1::575385109::masonite_international_corp,type_1::575385109::masonite_international_corp,575385109,575385109,Masonite International Corp.,Type_1,1,acquisition_merger
-type_1::VRXWF-USA::mediavalet,type_1::VRXWF-USA::mediavalet,VRXWF-USA,VRXWF-USA,MediaValet,Type_1,1,acquisition_merger
-type_1::60468T105::mirati_therapeutics,type_1::60468T105::mirati_therapeutics,60468T105,60468T105,Mirati Therapeutics,Type_1,1,acquisition_merger
-type_1::636518102::national_instruments_corp,type_1::636518102::national_instruments_corp,636518102,636518102,National Instruments Corp.,Type_1,1,acquisition_merger
-type_1::Y62197119::navios_maritime_holdings,type_1::Y62197119::navios_maritime_holdings,Y62197119,Y62197119,Navios Maritime Holdings,Type_1,1,acquisition_merger
-type_1::NCMGF-USA::newcrest_mining_ltd,type_1::NCMGF-USA::newcrest_mining_ltd,NCMGF-USA,NCMGF-USA,Newcrest Mining Ltd.,Type_1,1,acquisition_merger
-type_1::65343C102::nextgen_healthcare,type_1::65343C102::nextgen_healthcare,65343C102,65343C102,NextGen Healthcare,Type_1,1,acquisition_merger
-type_1::67058H102::nustar_energy_lp,type_1::67058H102::nustar_energy_lp,67058H102,67058H102,NuStar Energy LP,Type_1,1,acquisition_merger
-type_1::670704105::nuvasive,type_1::670704105::nuvasive,670704105,670704105,NuVasive,Type_1,1,acquisition_merger
-type_1::OPSSF-USA::opsens,type_1::OPSSF-USA::opsens,OPSSF-USA,OPSSF-USA,OpSens,Type_1,1,acquisition_merger
-type_1::OSGIQ-USA::overseas_shipholding_group,type_1::OSGIQ-USA::overseas_shipholding_group,OSGIQ-USA,OSGIQ-USA,Overseas Shipholding Group,Type_1,1,acquisition_merger
-type_1::692830508::p_f_industries,type_1::692830508::p_f_industries,692830508,692830508,P&F Industries,Type_1,1,acquisition_merger
-type_1::PRRWF-USA::park_lawn_corp,type_1::PRRWF-USA::park_lawn_corp,PRRWF-USA,PRRWF-USA,Park Lawn Corp.,Type_1,1,acquisition_merger
-type_1::69325Q105::pctel,type_1::69325Q105::pctel,69325Q105,69325Q105,PCTEL,Type_1,1,acquisition_merger
-type_1::69327R101::pdc_energy,type_1::69327R101::pdc_energy,69327R101,69327R101,PDC Energy,Type_1,1,acquisition_merger
-type_1::71375U101::perficient,type_1::71375U101::perficient,71375U101,71375U101,Perficient,Type_1,1,acquisition_merger
-type_1::717098206::pfsweb,type_1::717098206::pfsweb,717098206,717098206,PFSweb,Type_1,1,acquisition_merger
-type_1::PGSVY-USA::pgs_asa,type_1::PGSVY-USA::pgs_asa,PGSVY-USA,PGSVY-USA,PGS ASA,Type_1,1,acquisition_merger
-type_1::69336V101::pgt_innovations,type_1::69336V101::pgt_innovations,69336V101,69336V101,PGT Innovations,Type_1,1,acquisition_merger
-type_1::77634L105::r1_rcm,type_1::77634L105::r1_rcm,77634L105,77634L105,R1 RCM,Type_1,1,acquisition_merger
-type_1::83001P109::six_flags,type_1::83001P109::six_flags,83001P109,83001P109,Six Flags,Type_1,1,acquisition_merger
-type_1::845467109::southwestern_energy_co,type_1::845467109::southwestern_energy_co,845467109,845467109,Southwestern Energy Co.,Type_1,1,acquisition_merger
-type_1::78469C103::sp_plus_corp,type_1::78469C103::sp_plus_corp,78469C103,78469C103,SP Plus Corp.,Type_1,1,acquisition_merger
-type_1::84763A108::spectrum_pharmaceuticals,type_1::84763A108::spectrum_pharmaceuticals,84763A108,84763A108,Spectrum Pharmaceuticals,Type_1,1,acquisition_merger
-type_1::858912108::stericycle,type_1::858912108::stericycle,858912108,858912108,Stericycle,Type_1,1,acquisition_merger
-type_1::PPRRF-USA::truecontext_corp,type_1::PPRRF-USA::truecontext_corp,PPRRF-USA,PPRRF-USA,TrueContext Corp.,Type_1,1,acquisition_merger
-type_1::92240M108::vector_group_ltd,type_1::92240M108::vector_group_ltd,92240M108,92240M108,Vector Group Ltd.,Type_1,1,acquisition_merger
-type_1::96145D105::westrock_co,type_1::96145D105::westrock_co,96145D105,96145D105,WestRock Co.,Type_1,1,acquisition_merger
-type_1::976524108::wireless_telecom_group,type_1::976524108::wireless_telecom_group,976524108,976524108,Wireless Telecom Group,Type_1,1,acquisition_merger
-type_2::00484M700::acorda_therapeutics,type_2::00484M700::acorda_therapeutics,00484M700,00484M700,Acorda Therapeutics,Type_2,2,bankruptcy
-type_2::00108M102::ag_e_holdings,type_2::00108M102::ag_e_holdings,00108M102,00108M102,AG&E Holdings,Type_2,2,bankruptcy
-type_2::MIMOQ-USA::airspan_networks_holdings,type_2::MIMOQ-USA::airspan_networks_holdings,MIMOQ-USA,MIMOQ-USA,Airspan Networks Holdings,Type_2,2,bankruptcy
-type_2::05070N202::audacy,type_2::05070N202::audacy,05070N202,05070N202,Audacy,Type_2,2,bankruptcy
-type_2::05462D101::axion_international_holdings,type_2::05462D101::axion_international_holdings,05462D101,05462D101,Axion International Holdings,Type_2,2,bankruptcy
-type_2::BAS.XX2-USA::basic_energy_services,type_2::BAS.XX2-USA::basic_energy_services,BAS.XX2-USA,BAS.XX2-USA,Basic Energy Services,Type_2,2,bankruptcy
-type_2::74838C106::boardriders,type_2::74838C106::boardriders,74838C106,74838C106,Boardriders,Type_2,2,bankruptcy
-type_2::128126208::calamp_corp,type_2::128126208::calamp_corp,128126208,128126208,CalAmp Corp.,Type_2,2,bankruptcy
-type_2::137801106::cano_petroleum,type_2::137801106::cano_petroleum,137801106,137801106,Cano Petroleum,Type_2,2,bankruptcy
-type_2::G2022L114::cdc_corp,type_2::G2022L114::cdc_corp,G2022L114,G2022L114,CDC Corp.,Type_2,2,bankruptcy
-type_2::CNWGQ-USA::cineworld_group_plc,type_2::CNWGQ-USA::cineworld_group_plc,CNWGQ-USA,CNWGQ-USA,Cineworld Group Plc,Type_2,2,bankruptcy
-type_2::18911Q102::cloud_peak_energy,type_2::18911Q102::cloud_peak_energy,18911Q102,18911Q102,Cloud Peak Energy,Type_2,2,bankruptcy
-type_2::193068202::coldwater_creek,type_2::193068202::coldwater_creek,193068202,193068202,Coldwater Creek,Type_2,2,bankruptcy
-type_2::21036U206::constar_international,type_2::21036U206::constar_international,21036U206,21036U206,Constar International,Type_2,2,bankruptcy
-type_2::218868107::corinthian_colleges,type_2::218868107::corinthian_colleges,218868107,218868107,Corinthian Colleges,Type_2,2,bankruptcy
-type_2::252366109::dex_liquidating_co,type_2::252366109::dex_liquidating_co,252366109,252366109,Dex Liquidating Co.,Type_2,2,bankruptcy
-type_2::265338707::dune_energy,type_2::265338707::dune_energy,265338707,265338707,Dune Energy,Type_2,2,bankruptcy
-type_2::278715206::ebix,type_2::278715206::ebix,278715206,278715206,Ebix,Type_2,2,bankruptcy
-type_2::28141C104::education_holdings_1,type_2::28141C104::education_holdings_1,28141C104,28141C104,Education Holdings 1,Type_2,2,bankruptcy
-type_2::285324109::electroglas,type_2::285324109::electroglas,285324109,285324109,Electroglas,Type_2,2,bankruptcy
-type_2::292659109::energy_conversion_devices,type_2::292659109::energy_conversion_devices,292659109,292659109,Energy Conversion Devices,Type_2,2,bankruptcy
-type_2::302051206::exide_technologies_llc,type_2::302051206::exide_technologies_llc,302051206,302051206,Exide Technologies LLC,Type_2,2,bankruptcy
-type_2::339099103::fleetwood_enterprises,type_2::339099103::fleetwood_enterprises,339099103,339099103,Fleetwood Enterprises,Type_2,2,bankruptcy
-type_2::350405205::foundation_healthcare,type_2::350405205::foundation_healthcare,350405205,350405205,Foundation HealthCare,Type_2,2,bankruptcy
-type_2::FRPPF-USA::fraser_papers,type_2::FRPPF-USA::fraser_papers,FRPPF-USA,FRPPF-USA,Fraser Papers,Type_2,2,bankruptcy
-type_2::359360104::frozen_food_express_industries,type_2::359360104::frozen_food_express_industries,359360104,359360104,Frozen Food Express Industries,Type_2,2,bankruptcy
-type_2::372910307::geokinetics,type_2::372910307::geokinetics,372910307,372910307,Geokinetics,Type_2,2,bankruptcy
-type_2::37250A106::geopharma,type_2::37250A106::geopharma,37250A106,37250A106,GeoPharma,Type_2,2,bankruptcy
-type_2::433507100::hipcricket,type_2::433507100::hipcricket,433507100,433507100,Hipcricket,Type_2,2,bankruptcy
-type_2::58463F104::hni_holdco,type_2::58463F104::hni_holdco,58463F104,58463F104,HNI HoldCo,Type_2,2,bankruptcy
-type_2::45885A409::internap_holding_llc,type_2::45885A409::internap_holding_llc,45885A409,45885A409,Internap Holding LLC,Type_2,2,bankruptcy
-type_2::461203101::invacare_corp,type_2::461203101::invacare_corp,461203101,461203101,Invacare Corp.,Type_2,2,bankruptcy
-type_2::462044207::ion_geophysical_corp,type_2::462044207::ion_geophysical_corp,462044207,462044207,ION Geophysical Corp.,Type_2,2,bankruptcy
-type_2::468202106::jackson_hewitt_tax_service,type_2::468202106::jackson_hewitt_tax_service,468202106,468202106,Jackson Hewitt Tax Service,Type_2,2,bankruptcy
-type_2::470355207::james_river_coal_co,type_2::470355207::james_river_coal_co,470355207,470355207,James River Coal Co.,Type_2,2,bankruptcy
-type_2::516012200::lannett_co,type_2::516012200::lannett_co,516012200,516012200,Lannett Co.,Type_2,2,bankruptcy
-type_2::598148104::midway_games,type_2::598148104::midway_games,598148104,598148104,Midway Games,Type_2,2,bankruptcy
-type_2::624581203::movie_gallery,type_2::624581203::movie_gallery,624581203,624581203,Movie Gallery,Type_2,2,bankruptcy
-type_2::637277104::national_rv_holdings,type_2::637277104::national_rv_holdings,637277104,637277104,National RV Holdings,Type_2,2,bankruptcy
-type_2::67069V108::nxxi,type_2::67069V108::nxxi,67069V108,67069V108,NXXI,Type_2,2,bankruptcy
-type_2::02076X102::old_anr_llc,type_2::02076X102::old_anr_llc,02076X102,02076X102,Old ANR LLC,Type_2,2,bankruptcy
-type_2::68572N104::opp_liquidating_co,type_2::68572N104::opp_liquidating_co,68572N104,68572N104,OPP Liquidating Co.,Type_2,2,bankruptcy
-type_2::68559A208::orbital_infrastructure_group,type_2::68559A208::orbital_infrastructure_group,68559A208,68559A208,Orbital Infrastructure Group,Type_2,2,bankruptcy
-type_2::69946T207::pareteum_corp,type_2::69946T207::pareteum_corp,69946T207,69946T207,Pareteum Corp.,Type_2,2,bankruptcy
-type_2::70212G101::particle_drilling_technologies,type_2::70212G101::particle_drilling_technologies,70212G101,70212G101,Particle Drilling Technologies,Type_2,2,bankruptcy
-type_2::71426V306::pernix_therapeutics_holdings,type_2::71426V306::pernix_therapeutics_holdings,71426V306,71426V306,Pernix Therapeutics Holdings,Type_2,2,bankruptcy
-type_2::716748306::petroquest_energy,type_2::716748306::petroquest_energy,716748306,716748306,PetroQuest Energy,Type_2,2,bankruptcy
-type_2::696639103::phh_liquidation_trust,type_2::696639103::phh_liquidation_trust,696639103,696639103,PHH Liquidation Trust,Type_2,2,bankruptcy
-type_2::723443107::pinnacle_airlines_corp,type_2::723443107::pinnacle_airlines_corp,723443107,723443107,Pinnacle Airlines Corp.,Type_2,2,bankruptcy
-type_2::PTSXQ-USA::point_360,type_2::PTSXQ-USA::point_360,PTSXQ-USA,PTSXQ-USA,Point.360,Type_2,2,bankruptcy
-type_2::74735A104::quadrant_4_systems_corp,type_2::74735A104::quadrant_4_systems_corp,74735A104,74735A104,Quadrant 4 Systems Corp.,Type_2,2,bankruptcy
-type_2::74837R104::quicksilver_resources,type_2::74837R104::quicksilver_resources,74837R104,74837R104,Quicksilver Resources,Type_2,2,bankruptcy
-type_2::74955W307::r_h_donnelley_corp,type_2::74955W307::r_h_donnelley_corp,74955W307,74955W307,R.H. Donnelley Corp.,Type_2,2,bankruptcy
-type_2::752182105::rand_logistics,type_2::752182105::rand_logistics,752182105,752182105,Rand Logistics,Type_2,2,bankruptcy
-type_2::760112201::rentech,type_2::760112201::rentech,760112201,760112201,Rentech,Type_2,2,bankruptcy
-type_2::524706108::revenir_energy,type_2::524706108::revenir_energy,524706108,524706108,Revenir Energy,Type_2,2,bankruptcy
-type_2::761525609::revlon_group_holdings_llc,type_2::761525609::revlon_group_holdings_llc,761525609,761525609,Revlon Group Holdings LLC,Type_2,2,bankruptcy
-type_2::767754872::rite_aid_corp,type_2::767754872::rite_aid_corp,767754872,767754872,Rite Aid Corp.,Type_2,2,bankruptcy
-type_2::153435102::roust_corp,type_2::153435102::roust_corp,153435102,153435102,Roust Corp.,Type_2,2,bankruptcy
-type_2::812350106::sears_holdings_corp,type_2::812350106::sears_holdings_corp,812350106,812350106,Sears Holdings Corp.,Type_2,2,bankruptcy
-type_2::540211109::sonifi_solutions,type_2::540211109::sonifi_solutions,540211109,540211109,SONIFI Solutions,Type_2,2,bankruptcy
-type_2::853887206::src_liquidation_llc,type_2::853887206::src_liquidation_llc,853887206,853887206,SRC Liquidation LLC,Type_2,2,bankruptcy
-type_2::867652406::sunpower_corp,type_2::867652406::sunpower_corp,867652406,867652406,SunPower Corp.,Type_2,2,bankruptcy
-type_2::86882C204::surgalign_holdings,type_2::86882C204::surgalign_holdings,86882C204,86882C204,Surgalign Holdings,Type_2,2,bankruptcy
-type_2::875378101::tandy_brands_accessories,type_2::875378101::tandy_brands_accessories,875378101,875378101,Tandy Brands Accessories,Type_2,2,bankruptcy
-type_2::G8657Q104::tbs_international_plc,type_2::G8657Q104::tbs_international_plc,G8657Q104,G8657Q104,TBS International Plc,Type_2,2,bankruptcy
-type_2::69945P107::the_parent_co,type_2::69945P107::the_parent_co,69945P107,69945P107,The Parent Co.,Type_2,2,bankruptcy
-type_2::707832309::the_penn_traffic_co,type_2::707832309::the_penn_traffic_co,707832309,707832309,The Penn Traffic Co.,Type_2,2,bankruptcy
-type_2::872962105::tousa,type_2::872962105::tousa,872962105,872962105,TOUSA,Type_2,2,bankruptcy
-type_2::892782103::trailer_bridge,type_2::892782103::trailer_bridge,892782103,892782103,Trailer Bridge,Type_2,2,bankruptcy
-type_2::89600B201::triangle_petroleum_corp,type_2::89600B201::triangle_petroleum_corp,89600B201,89600B201,Triangle Petroleum Corp.,Type_2,2,bankruptcy
-type_2::896106200::trico_marine_services,type_2::896106200::trico_marine_services,896106200,896106200,Trico Marine Services,Type_2,2,bankruptcy
-type_2::91324T302::unitek_global_services,type_2::91324T302::unitek_global_services,91324T302,91324T302,UniTek Global Services,Type_2,2,bankruptcy
-type_2::925317208::verso_technologies,type_2::925317208::verso_technologies,925317208,925317208,Verso Technologies,Type_2,2,bankruptcy
-type_2::928551308::vivus,type_2::928551308::vivus,928551308,928551308,VIVUS,Type_2,2,bankruptcy
-type_2::460321201::waterman_logistics,type_2::460321201::waterman_logistics,460321201,460321201,Waterman Logistics,Type_2,2,bankruptcy
-type_2::XRGYQ-USA::xinergy_ltd,type_2::XRGYQ-USA::xinergy_ltd,XRGYQ-USA,XRGYQ-USA,Xinergy Ltd.,Type_2,2,bankruptcy
-type_3::26817F104::dynavox,type_3::26817F104::dynavox,26817F104,26817F104,DynaVox,Type_3,3,liquidation
-type_3::ICAYY-USA::empresas_ica_sab_de_cv,type_3::ICAYY-USA::empresas_ica_sab_de_cv,ICAYY-USA,ICAYY-USA,Empresas ICA SAB de CV,Type_3,3,liquidation
-type_3::362393100::gtt_communications,type_3::362393100::gtt_communications,362393100,362393100,GTT Communications,Type_3,3,liquidation
-type_3::431466101::hill_international,type_3::431466101::hill_international,431466101,431466101,Hill International,Type_3,3,liquidation
-type_3::IHLDY-USA::imperial_logistics_ltd,type_3::IHLDY-USA::imperial_logistics_ltd,IHLDY-USA,IHLDY-USA,Imperial Logistics Ltd.,Type_3,3,liquidation
-type_3::460593106::interphase_corp,type_3::460593106::interphase_corp,460593106,460593106,Interphase Corp.,Type_3,3,liquidation
-type_3::KZMYY-USA::kaz_minerals_ltd,type_3::KZMYY-USA::kaz_minerals_ltd,KZMYY-USA,KZMYY-USA,KAZ Minerals Ltd.,Type_3,3,liquidation
-type_3::549282101::luby_s,type_3::549282101::luby_s,549282101,549282101,Luby's,Type_3,3,liquidation
-type_3::81734P206::sequential_brands_group,type_3::81734P206::sequential_brands_group,81734P206,81734P206,Sequential Brands Group,Type_3,3,liquidation
-type_3::89214A102::town_sports_international_holdings,type_3::89214A102::town_sports_international_holdings,89214A102,89214A102,Town Sports International Holdings,Type_3,3,liquidation
-type_3::87960W203::vjgj,type_3::87960W203::vjgj,87960W203,87960W203,VJGJ,Type_3,3,liquidation
-type_3::MRWSY-USA::wm_morrison_supermarkets_ltd,type_3::MRWSY-USA::wm_morrison_supermarkets_ltd,MRWSY-USA,MRWSY-USA,Wm Morrison Supermarkets Ltd.,Type_3,3,liquidation
+﻿comparison_id,sample_id_model_c,company_id,finance_company_id,text_company_id,source_type,outcome_z,outcome_name,cutoff_date,exact_event_date,event_date_source
+type_1::00507V109::activision_blizzard,type_1::00507V109::activision_blizzard,00507V109,00507V109,Activision Blizzard,Type_1,1,acquisition_merger,2008-07-31,1,compustat_delisting_date
+type_1::OROCF-USA::allkem_ltd,type_1::OROCF-USA::allkem_ltd,OROCF-USA,OROCF-USA,Allkem Ltd.,Type_1,1,acquisition_merger,2022-08-24,0,legacy_finance_reference_fallback
+type_1::05367P100::avid_technology,type_1::05367P100::avid_technology,05367P100,05367P100,Avid Technology,Type_1,1,acquisition_merger,2022-11-08,1,compustat_delisting_date
+type_1::11776U300::bsquare_corp,type_1::11776U300::bsquare_corp,11776U300,11776U300,BSQUARE Corp.,Type_1,1,acquisition_merger,2022-11-10,1,compustat_delisting_date
+type_1::13123X508::callon_petroleum_co,type_1::13123X508::callon_petroleum_co,13123X508,13123X508,Callon Petroleum Co.,Type_1,1,acquisition_merger,2021-11-04,1,compustat_delisting_date
+type_1::14574X104::carrols_restaurant_group,type_1::14574X104::carrols_restaurant_group,14574X104,14574X104,Carrols Restaurant Group,Type_1,1,acquisition_merger,2023-02-28,1,compustat_delisting_date
+type_1::CELTF-USA::centamin_plc,type_1::CELTF-USA::centamin_plc,CELTF-USA,CELTF-USA,Centamin Plc,Type_1,1,acquisition_merger,2023-10-19,0,legacy_finance_reference_fallback
+type_1::17273K109::circor_international,type_1::17273K109::circor_international,17273K109,17273K109,CIRCOR International,Type_1,1,acquisition_merger,2021-08-10,1,compustat_delisting_date
+type_1::205477102::computer_task_group,type_1::205477102::computer_task_group,205477102,205477102,Computer Task Group,Type_1,1,acquisition_merger,2022-11-08,1,compustat_delisting_date
+type_1::209034107::consolidated_communications_holdings,type_1::209034107::consolidated_communications_holdings,209034107,209034107,Consolidated Communications Holdings,Type_1,1,acquisition_merger,2023-08-08,1,compustat_delisting_date
+type_1::226344208::crestwood_equity_partners_lp,type_1::226344208::crestwood_equity_partners_lp,226344208,226344208,Crestwood Equity Partners LP,Type_1,1,acquisition_merger,2022-11-02,1,compustat_delisting_date
+type_1::DOFSQ-USA::diamond_offshore_drilling,type_1::DOFSQ-USA::diamond_offshore_drilling,DOFSQ-USA,DOFSQ-USA,Diamond Offshore Drilling,Type_1,1,acquisition_merger,2005-10-26,0,legacy_finance_reference_fallback
+type_1::Y2187A119::eagle_bulk_shipping,type_1::Y2187A119::eagle_bulk_shipping,Y2187A119,Y2187A119,Eagle Bulk Shipping,Type_1,1,acquisition_merger,2023-03-03,1,compustat_delisting_date
+type_1::29076N206::emagin_corp,type_1::29076N206::emagin_corp,29076N206,29076N206,eMagin Corp.,Type_1,1,acquisition_merger,2022-08-11,1,compustat_delisting_date
+type_1::EEYUF-USA::essential_energy_services_ltd,type_1::EEYUF-USA::essential_energy_services_ltd,EEYUF-USA,EEYUF-USA,Essential Energy Services Ltd.,Type_1,1,acquisition_merger,2020-03-05,0,legacy_finance_reference_fallback
+type_1::FLYLF-USA::flyht_aerospace_solutions_ltd,type_1::FLYLF-USA::flyht_aerospace_solutions_ltd,FLYLF-USA,FLYLF-USA,FLYHT Aerospace Solutions Ltd.,Type_1,1,acquisition_merger,2023-11-10,0,legacy_finance_reference_fallback
+type_1::36227K205::gse_systems,type_1::36227K205::gse_systems,36227K205,36227K205,GSE Systems,Type_1,1,acquisition_merger,2023-08-14,1,compustat_delisting_date
+type_1::HTLZF-USA::hamilton_thorne_ltd,type_1::HTLZF-USA::hamilton_thorne_ltd,HTLZF-USA,HTLZF-USA,Hamilton Thorne Ltd.,Type_1,1,acquisition_merger,2023-05-15,0,legacy_finance_reference_fallback
+type_1::419879101::hawaiian_holdings,type_1::419879101::hawaiian_holdings,419879101,419879101,Hawaiian Holdings,Type_1,1,acquisition_merger,2023-01-31,1,compustat_delisting_date
+type_1::420877201::haynes_international,type_1::420877201::haynes_international,420877201,420877201,Haynes International,Type_1,1,acquisition_merger,2023-08-04,1,compustat_delisting_date
+type_1::42726M106::heritage_crystal_clean,type_1::42726M106::heritage_crystal_clean,42726M106,42726M106,Heritage-Crystal Clean,Type_1,1,acquisition_merger,2022-07-28,1,compustat_delisting_date
+type_1::428567101::hibbett,type_1::428567101::hibbett,428567101,428567101,Hibbett,Type_1,1,acquisition_merger,2005-08-19,1,compustat_delisting_date
+type_1::435763107::holly_energy_partners_lp,type_1::435763107::holly_energy_partners_lp,435763107,435763107,Holly Energy Partners LP,Type_1,1,acquisition_merger,2022-02-22,1,compustat_delisting_date
+type_1::G45667105::hollysys_automation_technologies_ltd,type_1::G45667105::hollysys_automation_technologies_ltd,G45667105,G45667105,HollySys Automation Technologies Ltd.,Type_1,1,acquisition_merger,2021-05-13,1,compustat_delisting_date
+type_1::45253H101::immunogen,type_1::45253H101::immunogen,45253H101,45253H101,ImmunoGen,Type_1,1,acquisition_merger,2022-11-04,1,compustat_delisting_date
+type_1::IDGBF-USA::indigo_books_music,type_1::IDGBF-USA::indigo_books_music,IDGBF-USA,IDGBF-USA,Indigo Books & Music,Type_1,1,acquisition_merger,2023-02-10,0,legacy_finance_reference_fallback
+type_1::46564T107::iteris,type_1::46564T107::iteris,46564T107,46564T107,Iteris,Type_1,1,acquisition_merger,2023-08-08,1,compustat_delisting_date
+type_1::483548103::kaman_corp,type_1::483548103::kaman_corp,483548103,483548103,Kaman Corp.,Type_1,1,acquisition_merger,2022-11-02,1,compustat_delisting_date
+type_1::MACE-USA::mace_security_international,type_1::MACE-USA::mace_security_international,MACE-USA,MACE-USA,Mace Security International,Type_1,1,acquisition_merger,2023-11-16,0,legacy_finance_reference_fallback
+type_1::559080106::magellan_midstream_partners_lp,type_1::559080106::magellan_midstream_partners_lp,559080106,559080106,Magellan Midstream Partners LP,Type_1,1,acquisition_merger,2018-08-02,1,compustat_delisting_date
+type_1::565849106::marathon_oil_corp,type_1::565849106::marathon_oil_corp,565849106,565849106,Marathon Oil Corp.,Type_1,1,acquisition_merger,2023-08-03,1,compustat_delisting_date
+type_1::575385109::masonite_international_corp,type_1::575385109::masonite_international_corp,575385109,575385109,Masonite International Corp.,Type_1,1,acquisition_merger,2021-05-05,1,compustat_delisting_date
+type_1::VRXWF-USA::mediavalet,type_1::VRXWF-USA::mediavalet,VRXWF-USA,VRXWF-USA,MediaValet,Type_1,1,acquisition_merger,2023-03-14,0,legacy_finance_reference_fallback
+type_1::60468T105::mirati_therapeutics,type_1::60468T105::mirati_therapeutics,60468T105,60468T105,Mirati Therapeutics,Type_1,1,acquisition_merger,2022-08-03,1,compustat_delisting_date
+type_1::636518102::national_instruments_corp,type_1::636518102::national_instruments_corp,636518102,636518102,National Instruments Corp.,Type_1,1,acquisition_merger,2022-01-27,1,compustat_delisting_date
+type_1::Y62197119::navios_maritime_holdings,type_1::Y62197119::navios_maritime_holdings,Y62197119,Y62197119,Navios Maritime Holdings,Type_1,1,acquisition_merger,2022-11-22,1,compustat_delisting_date
+type_1::NCMGF-USA::newcrest_mining_ltd,type_1::NCMGF-USA::newcrest_mining_ltd,NCMGF-USA,NCMGF-USA,Newcrest Mining Ltd.,Type_1,1,acquisition_merger,2022-08-18,0,legacy_finance_reference_fallback
+type_1::65343C102::nextgen_healthcare,type_1::65343C102::nextgen_healthcare,65343C102,65343C102,NextGen Healthcare,Type_1,1,acquisition_merger,2022-07-26,1,compustat_delisting_date
+type_1::67058H102::nustar_energy_lp,type_1::67058H102::nustar_energy_lp,67058H102,67058H102,NuStar Energy LP,Type_1,1,acquisition_merger,2016-11-02,1,compustat_delisting_date
+type_1::670704105::nuvasive,type_1::670704105::nuvasive,670704105,670704105,NuVasive,Type_1,1,acquisition_merger,2016-07-26,1,compustat_delisting_date
+type_1::OPSSF-USA::opsens,type_1::OPSSF-USA::opsens,OPSSF-USA,OPSSF-USA,OpSens,Type_1,1,acquisition_merger,2022-11-22,0,legacy_finance_reference_fallback
+type_1::OSGIQ-USA::overseas_shipholding_group,type_1::OSGIQ-USA::overseas_shipholding_group,OSGIQ-USA,OSGIQ-USA,Overseas Shipholding Group,Type_1,1,acquisition_merger,2007-07-26,0,legacy_finance_reference_fallback
+type_1::692830508::p_f_industries,type_1::692830508::p_f_industries,692830508,692830508,P&F Industries,Type_1,1,acquisition_merger,2022-11-10,1,compustat_delisting_date
+type_1::PRRWF-USA::park_lawn_corp,type_1::PRRWF-USA::park_lawn_corp,PRRWF-USA,PRRWF-USA,Park Lawn Corp.,Type_1,1,acquisition_merger,2023-05-12,0,legacy_finance_reference_fallback
+type_1::69325Q105::pctel,type_1::69325Q105::pctel,69325Q105,69325Q105,PCTEL,Type_1,1,acquisition_merger,2022-11-03,1,compustat_delisting_date
+type_1::69327R101::pdc_energy,type_1::69327R101::pdc_energy,69327R101,69327R101,PDC Energy,Type_1,1,acquisition_merger,2022-02-28,1,compustat_delisting_date
+type_1::71375U101::perficient,type_1::71375U101::perficient,71375U101,71375U101,Perficient,Type_1,1,acquisition_merger,2023-02-28,1,compustat_delisting_date
+type_1::717098206::pfsweb,type_1::717098206::pfsweb,717098206,717098206,PFSweb,Type_1,1,acquisition_merger,2022-08-08,1,compustat_delisting_date
+type_1::PGSVY-USA::pgs_asa,type_1::PGSVY-USA::pgs_asa,PGSVY-USA,PGSVY-USA,PGS ASA,Type_1,1,acquisition_merger,2020-10-22,0,legacy_finance_reference_fallback
+type_1::69336V101::pgt_innovations,type_1::69336V101::pgt_innovations,69336V101,69336V101,PGT Innovations,Type_1,1,acquisition_merger,2023-02-22,1,compustat_delisting_date
+type_1::77634L105::r1_rcm,type_1::77634L105::r1_rcm,77634L105,77634L105,R1 RCM,Type_1,1,acquisition_merger,2022-08-03,1,compustat_delisting_date
+type_1::83001P109::six_flags,type_1::83001P109::six_flags,83001P109,83001P109,Six Flags,Type_1,1,acquisition_merger,2005-11-08,1,compustat_delisting_date
+type_1::845467109::southwestern_energy_co,type_1::845467109::southwestern_energy_co,845467109,845467109,Southwestern Energy Co.,Type_1,1,acquisition_merger,2005-10-28,1,compustat_delisting_date
+type_1::78469C103::sp_plus_corp,type_1::78469C103::sp_plus_corp,78469C103,78469C103,SP Plus Corp.,Type_1,1,acquisition_merger,2023-05-03,1,compustat_delisting_date
+type_1::84763A108::spectrum_pharmaceuticals,type_1::84763A108::spectrum_pharmaceuticals,84763A108,84763A108,Spectrum Pharmaceuticals,Type_1,1,acquisition_merger,2022-05-12,1,compustat_delisting_date
+type_1::858912108::stericycle,type_1::858912108::stericycle,858912108,858912108,Stericycle,Type_1,1,acquisition_merger,2005-10-25,1,compustat_delisting_date
+type_1::PPRRF-USA::truecontext_corp,type_1::PPRRF-USA::truecontext_corp,PPRRF-USA,PPRRF-USA,TrueContext Corp.,Type_1,1,acquisition_merger,2023-03-09,0,legacy_finance_reference_fallback
+type_1::92240M108::vector_group_ltd,type_1::92240M108::vector_group_ltd,92240M108,92240M108,Vector Group Ltd.,Type_1,1,acquisition_merger,2023-08-04,1,compustat_delisting_date
+type_1::96145D105::westrock_co,type_1::96145D105::westrock_co,96145D105,96145D105,WestRock Co.,Type_1,1,acquisition_merger,2020-11-05,1,compustat_delisting_date
+type_1::976524108::wireless_telecom_group,type_1::976524108::wireless_telecom_group,976524108,976524108,Wireless Telecom Group,Type_1,1,acquisition_merger,2022-05-11,1,compustat_delisting_date
+type_2::00484M700::acorda_therapeutics,type_2::00484M700::acorda_therapeutics,00484M700,00484M700,Acorda Therapeutics,Type_2,2,bankruptcy,2023-08-08,1,compustat_delisting_date
+type_2::00108M102::ag_e_holdings,type_2::00108M102::ag_e_holdings,00108M102,00108M102,AG&E Holdings,Type_2,2,bankruptcy,2015-02-12,1,compustat_delisting_date
+type_2::MIMOQ-USA::airspan_networks_holdings,type_2::MIMOQ-USA::airspan_networks_holdings,MIMOQ-USA,MIMOQ-USA,Airspan Networks Holdings,Type_2,2,bankruptcy,2022-11-10,0,legacy_finance_reference_fallback
+type_2::05070N202::audacy,type_2::05070N202::audacy,05070N202,05070N202,Audacy,Type_2,2,bankruptcy,2023-05-10,1,compustat_delisting_date
+type_2::05462D101::axion_international_holdings,type_2::05462D101::axion_international_holdings,05462D101,05462D101,Axion International Holdings,Type_2,2,bankruptcy,2014-04-07,1,compustat_delisting_date
+type_2::BAS.XX2-USA::basic_energy_services,type_2::BAS.XX2-USA::basic_energy_services,BAS.XX2-USA,BAS.XX2-USA,Basic Energy Services,Type_2,2,bankruptcy,2009-02-27,0,legacy_finance_reference_fallback
+type_2::74838C106::boardriders,type_2::74838C106::boardriders,74838C106,74838C106,Boardriders,Type_2,2,bankruptcy,2005-12-16,1,compustat_delisting_date
+type_2::128126208::calamp_corp,type_2::128126208::calamp_corp,128126208,128126208,CalAmp Corp.,Type_2,2,bankruptcy,2021-04-22,1,compustat_delisting_date
+type_2::137801106::cano_petroleum,type_2::137801106::cano_petroleum,137801106,137801106,Cano Petroleum,Type_2,2,bankruptcy,2009-05-12,1,compustat_delisting_date
+type_2::G2022L114::cdc_corp,type_2::G2022L114::cdc_corp,G2022L114,G2022L114,CDC Corp.,Type_2,2,bankruptcy,2011-04-21,1,compustat_delisting_date
+type_2::CNWGQ-USA::cineworld_group_plc,type_2::CNWGQ-USA::cineworld_group_plc,CNWGQ-USA,CNWGQ-USA,Cineworld Group Plc,Type_2,2,bankruptcy,2022-03-17,0,legacy_finance_reference_fallback
+type_2::18911Q102::cloud_peak_energy,type_2::18911Q102::cloud_peak_energy,18911Q102,18911Q102,Cloud Peak Energy,Type_2,2,bankruptcy,2018-10-25,1,compustat_delisting_date
+type_2::193068202::coldwater_creek,type_2::193068202::coldwater_creek,193068202,193068202,Coldwater Creek,Type_2,2,bankruptcy,2013-09-10,1,compustat_delisting_date
+type_2::21036U206::constar_international,type_2::21036U206::constar_international,21036U206,21036U206,Constar International,Type_2,2,bankruptcy,2005-11-09,1,compustat_delisting_date
+type_2::218868107::corinthian_colleges,type_2::218868107::corinthian_colleges,218868107,218868107,Corinthian Colleges,Type_2,2,bankruptcy,2005-10-28,1,compustat_delisting_date
+type_2::252366109::dex_liquidating_co,type_2::252366109::dex_liquidating_co,252366109,252366109,Dex Liquidating Co.,Type_2,2,bankruptcy,2017-08-08,1,compustat_delisting_date
+type_2::265338707::dune_energy,type_2::265338707::dune_energy,265338707,265338707,Dune Energy,Type_2,2,bankruptcy,2009-11-04,1,compustat_delisting_date
+type_2::278715206::ebix,type_2::278715206::ebix,278715206,278715206,Ebix,Type_2,2,bankruptcy,2023-05-10,1,compustat_delisting_date
+type_2::28141C104::education_holdings_1,type_2::28141C104::education_holdings_1,28141C104,28141C104,Education Holdings 1,Type_2,2,bankruptcy,2008-05-08,1,compustat_delisting_date
+type_2::285324109::electroglas,type_2::285324109::electroglas,285324109,285324109,Electroglas,Type_2,2,bankruptcy,2008-12-18,1,compustat_delisting_date
+type_2::292659109::energy_conversion_devices,type_2::292659109::energy_conversion_devices,292659109,292659109,Energy Conversion Devices,Type_2,2,bankruptcy,2005-11-08,1,compustat_delisting_date
+type_2::302051206::exide_technologies_llc,type_2::302051206::exide_technologies_llc,302051206,302051206,Exide Technologies LLC,Type_2,2,bankruptcy,2006-08-09,1,compustat_delisting_date
+type_2::339099103::fleetwood_enterprises,type_2::339099103::fleetwood_enterprises,339099103,339099103,Fleetwood Enterprises,Type_2,2,bankruptcy,2006-03-09,1,compustat_delisting_date
+type_2::350405205::foundation_healthcare,type_2::350405205::foundation_healthcare,350405205,350405205,Foundation HealthCare,Type_2,2,bankruptcy,2016-08-15,1,compustat_delisting_date
+type_2::FRPPF-USA::fraser_papers,type_2::FRPPF-USA::fraser_papers,FRPPF-USA,FRPPF-USA,Fraser Papers,Type_2,2,bankruptcy,2008-08-01,0,legacy_finance_reference_fallback
+type_2::359360104::frozen_food_express_industries,type_2::359360104::frozen_food_express_industries,359360104,359360104,Frozen Food Express Industries,Type_2,2,bankruptcy,2009-03-05,1,compustat_delisting_date
+type_2::372910307::geokinetics,type_2::372910307::geokinetics,372910307,372910307,Geokinetics,Type_2,2,bankruptcy,2011-08-16,1,compustat_delisting_date
+type_2::37250A106::geopharma,type_2::37250A106::geopharma,37250A106,37250A106,GeoPharma,Type_2,2,bankruptcy,2010-03-02,1,compustat_delisting_date
+type_2::433507100::hipcricket,type_2::433507100::hipcricket,433507100,433507100,Hipcricket,Type_2,2,bankruptcy,2012-01-09,1,compustat_delisting_date
+type_2::58463F104::hni_holdco,type_2::58463F104::hni_holdco,58463F104,58463F104,HNI HoldCo,Type_2,2,bankruptcy,2006-04-27,1,compustat_delisting_date
+type_2::45885A409::internap_holding_llc,type_2::45885A409::internap_holding_llc,45885A409,45885A409,Internap Holding LLC,Type_2,2,bankruptcy,2019-05-09,1,compustat_delisting_date
+type_2::461203101::invacare_corp,type_2::461203101::invacare_corp,461203101,461203101,Invacare Corp.,Type_2,2,bankruptcy,2022-03-09,1,compustat_delisting_date
+type_2::462044207::ion_geophysical_corp,type_2::462044207::ion_geophysical_corp,462044207,462044207,ION Geophysical Corp.,Type_2,2,bankruptcy,2021-08-12,1,compustat_delisting_date
+type_2::468202106::jackson_hewitt_tax_service,type_2::468202106::jackson_hewitt_tax_service,468202106,468202106,Jackson Hewitt Tax Service,Type_2,2,bankruptcy,2005-12-01,1,compustat_delisting_date
+type_2::470355207::james_river_coal_co,type_2::470355207::james_river_coal_co,470355207,470355207,James River Coal Co.,Type_2,2,bankruptcy,2005-11-08,1,compustat_delisting_date
+type_2::516012200::lannett_co,type_2::516012200::lannett_co,516012200,516012200,Lannett Co.,Type_2,2,bankruptcy,2022-05-04,1,compustat_delisting_date
+type_2::598148104::midway_games,type_2::598148104::midway_games,598148104,598148104,Midway Games,Type_2,2,bankruptcy,2006-11-02,1,compustat_delisting_date
+type_2::624581203::movie_gallery,type_2::624581203::movie_gallery,624581203,624581203,Movie Gallery,Type_2,2,bankruptcy,2005-11-10,1,compustat_delisting_date
+type_2::637277104::national_rv_holdings,type_2::637277104::national_rv_holdings,637277104,637277104,National RV Holdings,Type_2,2,bankruptcy,2005-11-08,1,compustat_delisting_date
+type_2::67069V108::nxxi,type_2::67069V108::nxxi,67069V108,67069V108,NXXI,Type_2,2,bankruptcy,2009-05-12,1,compustat_delisting_date
+type_2::02076X102::old_anr_llc,type_2::02076X102::old_anr_llc,02076X102,02076X102,Old ANR LLC,Type_2,2,bankruptcy,2005-11-03,1,compustat_delisting_date
+type_2::68572N104::opp_liquidating_co,type_2::68572N104::opp_liquidating_co,68572N104,68572N104,OPP Liquidating Co.,Type_2,2,bankruptcy,2018-08-13,1,compustat_delisting_date
+type_2::68559A208::orbital_infrastructure_group,type_2::68559A208::orbital_infrastructure_group,68559A208,68559A208,Orbital Infrastructure Group,Type_2,2,bankruptcy,2022-11-14,1,compustat_delisting_date
+type_2::69946T207::pareteum_corp,type_2::69946T207::pareteum_corp,69946T207,69946T207,Pareteum Corp.,Type_2,2,bankruptcy,2021-06-17,1,compustat_delisting_date
+type_2::70212G101::particle_drilling_technologies,type_2::70212G101::particle_drilling_technologies,70212G101,70212G101,Particle Drilling Technologies,Type_2,2,bankruptcy,2006-08-09,1,compustat_delisting_date
+type_2::71426V306::pernix_therapeutics_holdings,type_2::71426V306::pernix_therapeutics_holdings,71426V306,71426V306,Pernix Therapeutics Holdings,Type_2,2,bankruptcy,2018-05-10,1,compustat_delisting_date
+type_2::716748306::petroquest_energy,type_2::716748306::petroquest_energy,716748306,716748306,PetroQuest Energy,Type_2,2,bankruptcy,2017-08-03,1,compustat_delisting_date
+type_2::696639103::phh_liquidation_trust,type_2::696639103::phh_liquidation_trust,696639103,696639103,PHH Liquidation Trust,Type_2,2,bankruptcy,2010-07-21,1,compustat_delisting_date
+type_2::723443107::pinnacle_airlines_corp,type_2::723443107::pinnacle_airlines_corp,723443107,723443107,Pinnacle Airlines Corp.,Type_2,2,bankruptcy,2011-11-03,1,compustat_delisting_date
+type_2::PTSXQ-USA::point_360,type_2::PTSXQ-USA::point_360,PTSXQ-USA,PTSXQ-USA,Point.360,Type_2,2,bankruptcy,2017-02-09,0,legacy_finance_reference_fallback
+type_2::74735A104::quadrant_4_systems_corp,type_2::74735A104::quadrant_4_systems_corp,74735A104,74735A104,Quadrant 4 Systems Corp.,Type_2,2,bankruptcy,2016-05-18,1,compustat_delisting_date
+type_2::74837R104::quicksilver_resources,type_2::74837R104::quicksilver_resources,74837R104,74837R104,Quicksilver Resources,Type_2,2,bankruptcy,2014-08-05,1,compustat_delisting_date
+type_2::74955W307::r_h_donnelley_corp,type_2::74955W307::r_h_donnelley_corp,74955W307,74955W307,R.H. Donnelley Corp.,Type_2,2,bankruptcy,2005-10-27,1,compustat_delisting_date
+type_2::752182105::rand_logistics,type_2::752182105::rand_logistics,752182105,752182105,Rand Logistics,Type_2,2,bankruptcy,2017-02-14,1,compustat_delisting_date
+type_2::760112201::rentech,type_2::760112201::rentech,760112201,760112201,Rentech,Type_2,2,bankruptcy,2017-03-16,1,compustat_delisting_date
+type_2::524706108::revenir_energy,type_2::524706108::revenir_energy,524706108,524706108,Revenir Energy,Type_2,2,bankruptcy,2018-11-01,1,compustat_delisting_date
+type_2::761525609::revlon_group_holdings_llc,type_2::761525609::revlon_group_holdings_llc,761525609,761525609,Revlon Group Holdings LLC,Type_2,2,bankruptcy,2021-11-05,1,compustat_delisting_date
+type_2::767754872::rite_aid_corp,type_2::767754872::rite_aid_corp,767754872,767754872,Rite Aid Corp.,Type_2,2,bankruptcy,2021-04-15,1,compustat_delisting_date
+type_2::153435102::roust_corp,type_2::153435102::roust_corp,153435102,153435102,Roust Corp.,Type_2,2,bankruptcy,2009-03-02,1,compustat_delisting_date
+type_2::812350106::sears_holdings_corp,type_2::812350106::sears_holdings_corp,812350106,812350106,Sears Holdings Corp.,Type_2,2,bankruptcy,2018-05-31,1,compustat_delisting_date
+type_2::540211109::sonifi_solutions,type_2::540211109::sonifi_solutions,540211109,540211109,SONIFI Solutions,Type_2,2,bankruptcy,2005-10-20,1,compustat_delisting_date
+type_2::853887206::src_liquidation_llc,type_2::853887206::src_liquidation_llc,853887206,853887206,SRC Liquidation LLC,Type_2,2,bankruptcy,2014-10-24,1,compustat_delisting_date
+type_2::867652406::sunpower_corp,type_2::867652406::sunpower_corp,867652406,867652406,SunPower Corp.,Type_2,2,bankruptcy,2023-05-03,1,compustat_delisting_date
+type_2::86882C204::surgalign_holdings,type_2::86882C204::surgalign_holdings,86882C204,86882C204,Surgalign Holdings,Type_2,2,bankruptcy,2022-05-10,1,compustat_delisting_date
+type_2::875378101::tandy_brands_accessories,type_2::875378101::tandy_brands_accessories,875378101,875378101,Tandy Brands Accessories,Type_2,2,bankruptcy,2010-08-26,1,compustat_delisting_date
+type_2::G8657Q104::tbs_international_plc,type_2::G8657Q104::tbs_international_plc,G8657Q104,G8657Q104,TBS International Plc,Type_2,2,bankruptcy,2011-03-15,1,compustat_delisting_date
+type_2::69945P107::the_parent_co,type_2::69945P107::the_parent_co,69945P107,69945P107,The Parent Co.,Type_2,2,bankruptcy,2007-12-18,1,compustat_delisting_date
+type_2::707832309::the_penn_traffic_co,type_2::707832309::the_penn_traffic_co,707832309,707832309,The Penn Traffic Co.,Type_2,2,bankruptcy,2009-09-16,1,compustat_delisting_date
+type_2::872962105::tousa,type_2::872962105::tousa,872962105,872962105,TOUSA,Type_2,2,bankruptcy,2005-11-09,1,compustat_delisting_date
+type_2::892782103::trailer_bridge,type_2::892782103::trailer_bridge,892782103,892782103,Trailer Bridge,Type_2,2,bankruptcy,2011-04-01,1,compustat_delisting_date
+type_2::89600B201::triangle_petroleum_corp,type_2::89600B201::triangle_petroleum_corp,89600B201,89600B201,Triangle Petroleum Corp.,Type_2,2,bankruptcy,2015-09-09,1,compustat_delisting_date
+type_2::896106200::trico_marine_services,type_2::896106200::trico_marine_services,896106200,896106200,Trico Marine Services,Type_2,2,bankruptcy,2009-03-02,1,compustat_delisting_date
+type_2::91324T302::unitek_global_services,type_2::91324T302::unitek_global_services,91324T302,91324T302,UniTek Global Services,Type_2,2,bankruptcy,2013-11-13,1,compustat_delisting_date
+type_2::925317208::verso_technologies,type_2::925317208::verso_technologies,925317208,925317208,Verso Technologies,Type_2,2,bankruptcy,2008-08-07,1,compustat_delisting_date
+type_2::928551308::vivus,type_2::928551308::vivus,928551308,928551308,VIVUS,Type_2,2,bankruptcy,2019-11-05,1,compustat_delisting_date
+type_2::460321201::waterman_logistics,type_2::460321201::waterman_logistics,460321201,460321201,Waterman Logistics,Type_2,2,bankruptcy,2016-05-05,1,compustat_delisting_date
+type_2::XRGYQ-USA::xinergy_ltd,type_2::XRGYQ-USA::xinergy_ltd,XRGYQ-USA,XRGYQ-USA,Xinergy Ltd.,Type_2,2,bankruptcy,2014-08-15,0,legacy_finance_reference_fallback
+type_3::26817F104::dynavox,type_3::26817F104::dynavox,26817F104,26817F104,DynaVox,Type_3,3,liquidation,2013-02-11,1,compustat_delisting_date
+type_3::ICAYY-USA::empresas_ica_sab_de_cv,type_3::ICAYY-USA::empresas_ica_sab_de_cv,ICAYY-USA,ICAYY-USA,Empresas ICA SAB de CV,Type_3,3,liquidation,2015-10-29,0,legacy_finance_reference_fallback
+type_3::362393100::gtt_communications,type_3::362393100::gtt_communications,362393100,362393100,GTT Communications,Type_3,3,liquidation,2018-11-08,1,compustat_delisting_date
+type_3::431466101::hill_international,type_3::431466101::hill_international,431466101,431466101,Hill International,Type_3,3,liquidation,2021-11-09,1,compustat_delisting_date
+type_3::IHLDY-USA::imperial_logistics_ltd,type_3::IHLDY-USA::imperial_logistics_ltd,IHLDY-USA,IHLDY-USA,Imperial Logistics Ltd.,Type_3,3,liquidation,2021-09-07,0,legacy_finance_reference_fallback
+type_3::460593106::interphase_corp,type_3::460593106::interphase_corp,460593106,460593106,Interphase Corp.,Type_3,3,liquidation,2015-08-06,1,compustat_delisting_date
+type_3::KZMYY-USA::kaz_minerals_ltd,type_3::KZMYY-USA::kaz_minerals_ltd,KZMYY-USA,KZMYY-USA,KAZ Minerals Ltd.,Type_3,3,liquidation,2020-02-20,0,legacy_finance_reference_fallback
+type_3::549282101::luby_s,type_3::549282101::luby_s,549282101,549282101,Luby's,Type_3,3,liquidation,2020-02-03,1,compustat_delisting_date
+type_3::81734P206::sequential_brands_group,type_3::81734P206::sequential_brands_group,81734P206,81734P206,Sequential Brands Group,Type_3,3,liquidation,2020-11-16,1,compustat_delisting_date
+type_3::89214A102::town_sports_international_holdings,type_3::89214A102::town_sports_international_holdings,89214A102,89214A102,Town Sports International Holdings,Type_3,3,liquidation,2015-05-05,1,compustat_delisting_date
+type_3::87960W203::vjgj,type_3::87960W203::vjgj,87960W203,87960W203,VJGJ,Type_3,3,liquidation,2021-05-25,1,compustat_delisting_date
+type_3::MRWSY-USA::wm_morrison_supermarkets_ltd,type_3::MRWSY-USA::wm_morrison_supermarkets_ltd,MRWSY-USA,MRWSY-USA,Wm Morrison Supermarkets Ltd.,Type_3,3,liquidation,2021-03-11,0,legacy_finance_reference_fallback

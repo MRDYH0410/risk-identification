@@ -1,55 +1,64 @@
 # Final Model A/B/C prediction pipeline
 
-This folder contains the formal prediction specification used in the final
-report. Earlier tree, deep-model, semantic-SVD, and parameter-screening test
-files are not part of this delivery.
+The formal comparison uses 149 common firms and 30 shared repeated stratified
+119/30 train-validation splits.
 
-## Final information sets
+## Information sets
 
-- **Model A — Financial:** 15 financial, market, and macro-financial variables.
-- **Model B — Textual:** word-level TF-IDF features constructed from the
-  LLM-identified risk-salient earnings-call sentences.
-- **Model C — Combined:** the identical TF-IDF matrix concatenated with the 15
-  Model A variables.
+- **Model A - Financial:** the locked 15-variable point-in-time block.
+- **Model B - Textual:** cutoff-aligned TF-IDF, 24 training-fold FinBERT PCA
+  components, and 56 role-theme `a_mij` features.
+- **Model C - Combined:** `X_C = [X_B || X_A]`, with the identical 15 Model A
+  columns and values.
 
-All three information sets use the same balanced multinomial Logistic
-classifier and the same 30 repeated stratified 80/20 splits.
+For Logistic, Model B retains the training-fold sparse TF-IDF vocabulary and
+adds 24 FinBERT plus 56 `a_mij` components. For dense learners, TF-IDF is
+compressed to 16 training-fold components, so Model B has 96 dense features
+and Model C has 111. The text dimension must not be described as a fixed 59 or
+the combined model as a fixed 74.
 
-## Leakage controls
+## Learners
 
-- Sentence salience uses only the existing near-risk ratio and LLM confidence.
-- Company names, generic call headers, and explicit date strings are removed.
-- Outcome labels, `source_type`, document paths, and validation observations do
-  not enter the text feature matrix.
-- Vocabulary, IDF weights, financial imputation, scaling, and class weights are
-  fitted independently in each outer training fold.
-- `C=1.0`, the 20,000-term cap, and nominal argmax prediction are fixed in
-  advance; outer validation labels do not select parameters or thresholds.
+1. TF-IDF/FinBERT multinomial Logistic
+2. LightGBM
+3. XGBoost
+4. fixed 50/50 LightGBM-XGBoost Ensemble
+5. FT-Transformer
 
-## Run
+The Logistic specification is a conventional linear statistical-learning
+model; TF-IDF is its text representation, not a neural-network layer.
+FT-Transformer is the only deep-learning learner in the formal comparison.
+
+The selected prediction diagnostics and all attribution results use the same
+three focal learners: TF-IDF/FinBERT Logistic, the fixed tree Ensemble, and
+FT-Transformer.
+
+Vocabulary, IDF, dimensionality reduction, finance imputation, and scaling are
+fitted inside each training fold. No outcome-derived text prior is included.
+
+## Reproduction
 
 From the project root:
 
-```bash
+```powershell
 python compare_prediction/input/build_comparison_inputs.py --n-splits 30 --val-size 0.2 --seed 42
-python -m compare_prediction.run_tfidf_logistic_comparison
+python -m compare_prediction.run_finbert_semantic_comparison
+python -m compare_prediction.plot_finbert_results
+
+$env:DIAGNOSTIC_ONLY = "1"
+python -m compare_prediction.run_finbert_semantic_comparison
+python -m compare_prediction.plot_selected_prediction_diagnostics
+
+$env:FORCE_REBUILD = "1"
+python -m compare_prediction.explain.run_three_learner_attribution
+python -m compare_prediction.explain.plot_three_learner_attribution
+python -m compare_prediction.explain.plot_attribution_multiview
 ```
 
-## Formal outputs
+Formal outputs are written to:
 
 ```text
-compare_prediction/output/tfidf_logistic/
-  company_documents.csv.gz
-  metrics_by_split.csv
-  metrics_summary.csv
-  predictions_outer_validation.csv
-  run_summary.json
+compare_prediction/output/finbert_semantic_final/
+compare_prediction/output/selected_prediction_diagnostics/
+compare_prediction/output/attribution_three_learners/
 ```
-
-The completed 30-split mean validation results are:
-
-| Feature set | Accuracy | Macro-F1 |
-|---|---:|---:|
-| Model A | 0.6867 | 0.5425 |
-| Model B | 0.6678 | 0.4666 |
-| Model C | 0.7678 | 0.5814 |

@@ -10,12 +10,22 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 SENTENCES = ROOT / "identification" / "output" / "sentences_scored_llm_ctx.csv"
-CACHE = ROOT / "compare_prediction" / "output" / "tfidf_logistic" / "company_documents.csv.gz"
+CACHE = (
+    ROOT
+    / "compare_prediction"
+    / "output"
+    / "prepared_inputs"
+    / "company_documents.csv.gz"
+)
 
 
 def build_documents(top_sentences: int = 1500, rebuild: bool = False) -> pd.DataFrame:
     """Select risk-salient sentences without labels and build one document/firm."""
-    if CACHE.exists() and not rebuild:
+    cache_is_current = (
+        CACHE.exists() and SENTENCES.exists()
+        and CACHE.stat().st_mtime >= SENTENCES.stat().st_mtime
+    )
+    if cache_is_current and not rebuild:
         return pd.read_csv(CACHE, compression="gzip")
     use = ["company_id", "source_type", "text", "sc_near_risk_ratio", "llm_pred_prob"]
     d = pd.read_csv(SENTENCES, usecols=use, low_memory=False)

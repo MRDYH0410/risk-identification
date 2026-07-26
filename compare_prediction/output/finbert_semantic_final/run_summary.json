@@ -1,5 +1,14 @@
 {
   "splits": 30,
+  "learners": [
+    "FinBERT_Logistic",
+    "LightGBM",
+    "XGBoost",
+    "Ensemble",
+    "FT_Transformer"
+  ],
+  "selected_diagnostics_only": false,
+  "prediction_probabilities_saved": true,
   "finbert_pca_components": 24,
   "a_mij_features": 56,
   "embedding_features": 3840,

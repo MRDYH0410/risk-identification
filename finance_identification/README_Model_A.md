@@ -1,45 +1,55 @@
-# Model A financial identification module
+# Model A: point-in-time financial construction
 
-This folder constructs the hard-information baseline used as Model A.
-It is intentionally separate from `identification/`, because Model B is a text-identification module while Model A is a financial-market-macro feature-construction module.
+This module constructs the hard-information benchmark on the same information
+cutoff used by the textual model.
 
-## Core output
+## Data contract
 
-`output/model_a_features.csv`
+`build_data_contract.py` creates one row per locked firm:
 
-Each row is a firm-outcome observation identified by `sample_id = type::company_id`.
-The current type-to-label mapping is:
+```text
+(company, outcome_z, event_date, cutoff_date)
+```
 
-- `type_1` -> `outcome_z = 1`
-- `type_2` -> `outcome_z = 2`
-- `type_3` -> `outcome_z = 3`
+The cutoff is the latest earnings call no later than twelve months before the
+terminal event. Market dates, accounting availability dates, macro dates, and
+text document dates must not exceed the cutoff. Annual accounting observations
+become available 90 days after fiscal period-end.
 
-## Core Model A variables
+The formal sample contains 149 firms. The 124 firms with exact event dates are
+also exported as a prespecified robustness sample.
+
+## Locked 15-variable specification
 
 1. `firm_return_1y`
+2. `market_dd_proxy`
+3. `book_dd_proxy`
+4. `market_dd_available`
+5. `market_equity_m`
+6. `roa`
+7. `current_ratio`
+8. `quick_ratio`
+9. `cfo_current_liabilities`
+10. `free_cash_flow_margin`
+11. `total_debt_total_assets_pct`
+12. `total_debt_equity_pct`
+13. `lt_debt_total_assets`
+14. `price_book`
+15. `tb3ms_decimal`
 
-   `ln(P_m,t / P_m,t-12)`
+`market_dd_proxy` has constant market-informed semantics and is never filled
+with `book_dd_proxy`. Its missing values are imputed only inside each prediction
+training fold, with `market_dd_available` retaining the observation status.
 
-2. `default_point_used`
+`default_point_used` is an audit intermediate, not a predictor.
+`asset_default_gap_ratio` is available only in the robustness output, where it
+replaces `book_dd_proxy`; the two are not used together.
 
-   `max(ST Debt & Current Portion LT Debt, Total Current Liabilities) + 0.5 * Long-Term Debt`
+## Formal outputs
 
-3. `distance_to_default`
+- `output/data_contract.csv`
+- `output/model_a_features.csv`
+- `output/model_a_features_exact_event.csv`
+- `output/model_a_features_robust_ag.csv`
+- `output/model_a_feature_metadata.csv`
 
-   Preferred value is `merton_dd_proxy` when market equity and volatility are available:
-
-   `[ln((E + D) / D) + (r - 0.5 * sigma_V^2)] / sigma_V`
-
-   where `E = price_t * shares_outstanding_m`, `D = default_point_used`, and `sigma_V = E/(E+D) * sigma_E`.
-
-   Fallback value is `book_dd_proxy = ln(total_assets / default_point_used)`.
-
-4. `tb3ms_decimal`
-
-   `TB3MS / 100` matched to the firm reference month.
-
-5. `market_return_1y`
-
-   `ln(SPX_t / SPX_t-12)` matched to the firm reference month.
-
-   The current uploaded project does not include a true S&P 500 price-history file. The old `latest_SPX_t` field is audited and not used because it duplicates firm stock return.

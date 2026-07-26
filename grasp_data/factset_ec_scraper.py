@@ -1,16 +1,30 @@
 # factset_ec_scraper.py
 # -*- coding: utf-8 -*-
 
-import os, re, time
-from datetime import datetime
+import csv, hashlib, os, re, time
 from contextlib import contextmanager
 from dateutil import parser as dateparser
 from playwright.sync_api import sync_playwright, TimeoutError as PwTimeout, Page, Frame, Route, Request
 
 # ========== 配置 ==========
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 START_URL = "https://my.apps.factset.com/workstation/calendar"
-TICKER = "PERSONAL:NEW_TYPE3_MQ.OFDB"       # 可留空，手动切公司
-OUTPUT_DIR = "output/Type_3"
+TICKER = os.environ.get(
+    "FACTSET_SEARCH_QUERY", "PERSONAL:NEW_TYPE3_MQ.OFDB"
+)       # Portfolio, ticker, CUSIP, or another FactSet identifier.
+OUTPUT_TYPE = os.environ.get("FACTSET_OUTPUT_TYPE", "Type_3")
+if OUTPUT_TYPE not in {"Type_1", "Type_2", "Type_3"}:
+    raise ValueError("FACTSET_OUTPUT_TYPE must be Type_1, Type_2, or Type_3")
+OUTPUT_DIR = os.path.join(BASE_DIR, "output", OUTPUT_TYPE)
+SUPPLEMENT_AUDIT_DIR = os.path.join(
+    BASE_DIR, "factset_supplement", "output"
+)
+DOWNLOAD_LEDGER = os.path.join(
+    SUPPLEMENT_AUDIT_DIR, "download_ledger.csv"
+)
+FACTSET_USERNAME = os.environ.get("FACTSET_USERNAME", "")
+FACTSET_PASSWORD = os.environ.get("FACTSET_PASSWORD", "")
+FACTSET_MFA_CODE = os.environ.get("FACTSET_MFA_CODE", "")
 HEADLESS = False                        # 建议 False，方便验证码/调试
 WAIT_LOGIN_SECONDS = 150
 ROW_LIMIT = None                        # 仅处理前 N 个；None 不限
@@ -30,6 +44,7 @@ MIN_SAVE_LEN             = 200           # 文本太短才二次抓取
 # =========================
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
+os.makedirs(SUPPLEMENT_AUDIT_DIR, exist_ok=True)
 
 def log(*a):
     if DEBUG: print(*a)
@@ -44,6 +59,99 @@ def _norm_text(txt: str) -> str:
 def _safe_stem(s: str) -> str:
     s = re.sub(r"[\\/*?\"<>|:]", "_", s)
     return re.sub(r"\s+", " ", s).strip()
+
+
+def _sha256_text(text: str) -> str:
+    return hashlib.sha256((text or "").encode("utf-8")).hexdigest()
+
+
+def _append_download_ledger(row: dict) -> None:
+    fields = [
+        "transcript_id",
+        "event_date",
+        "company",
+        "quarter",
+        "variant",
+        "source_type",
+        "output_path",
+        "text_sha256",
+        "text_characters",
+        "quality_status",
+        "write_status",
+    ]
+    exists = os.path.isfile(DOWNLOAD_LEDGER)
+    with open(
+        DOWNLOAD_LEDGER, "a", encoding="utf-8-sig", newline=""
+    ) as handle:
+        writer = csv.DictWriter(handle, fieldnames=fields)
+        if not exists:
+            writer.writeheader()
+        writer.writerow({key: row.get(key, "") for key in fields})
+
+
+def save_transcript_without_overwrite(
+    *,
+    text: str,
+    filename: str,
+    transcript_id: str,
+    event_date: str,
+    company: str,
+    quarter: str,
+    variant: str,
+) -> tuple[str, str]:
+    """Save a transcript and preserve any different file already at its path."""
+    digest = _sha256_text(text)
+    target = os.path.join(OUTPUT_DIR, filename)
+    status = "written"
+    if os.path.isfile(target):
+        with open(
+            target, "r", encoding="utf-8", errors="ignore"
+        ) as handle:
+            existing_digest = _sha256_text(handle.read())
+        if existing_digest == digest:
+            status = "duplicate_identical"
+        else:
+            stem, extension = os.path.splitext(filename)
+            suffix = _safe_stem(f"{transcript_id}_{variant}")
+            target = os.path.join(
+                OUTPUT_DIR,
+                clean_filename(f"{stem}__{suffix}{extension}"),
+            )
+            if os.path.isfile(target):
+                with open(
+                    target, "r", encoding="utf-8", errors="ignore"
+                ) as handle:
+                    candidate_digest = _sha256_text(handle.read())
+                if candidate_digest == digest:
+                    status = "duplicate_identical_versioned"
+                else:
+                    raise FileExistsError(
+                        "Versioned path already contains different text: "
+                        f"{target}"
+                    )
+            else:
+                status = "written_versioned_conflict"
+    if status.startswith("written"):
+        with open(target, "w", encoding="utf-8") as handle:
+            handle.write(text or "")
+    _append_download_ledger(
+        {
+            "transcript_id": transcript_id,
+            "event_date": event_date,
+            "company": company,
+            "quarter": quarter,
+            "variant": variant,
+            "source_type": OUTPUT_TYPE,
+            "output_path": target,
+            "text_sha256": digest,
+            "text_characters": len(text or ""),
+            "quality_status": (
+                "pass" if len(text or "") >= MIN_SAVE_LEN else "too_short"
+            ),
+            "write_status": status,
+        }
+    )
+    return target, status
 
 def _parse_date_to_yyyy_mm_dd(s: str) -> str:
     """解析失败返回空串（不回退今天）。"""
@@ -101,8 +209,91 @@ def browser_ctx():
         yield page, ctx, b
         ctx.close(); b.close()
 
+
+def _first_visible(page: Page, selectors: list[str]):
+    for selector in selectors:
+        locator = page.locator(selector).first
+        try:
+            if locator.count() and locator.is_visible():
+                return locator
+        except Exception:
+            continue
+    return None
+
+
+def _click_login_action(page: Page) -> bool:
+    control = _first_visible(
+        page,
+        [
+            "button[type='submit']",
+            "input[type='submit']",
+            "button:has-text('Sign in')",
+            "button:has-text('Log in')",
+            "button:has-text('Next')",
+            "button:has-text('Continue')",
+            "button:has-text('Verify')",
+        ],
+    )
+    if control is None:
+        return False
+    control.click()
+    page.wait_for_timeout(1200)
+    return True
+
+
+def maybe_submit_credentials(page: Page) -> str:
+    """Submit credentials from environment variables without logging them."""
+    if not (FACTSET_USERNAME and FACTSET_PASSWORD):
+        return "manual_login_required"
+    username = _first_visible(
+        page,
+        [
+            "input[type='email']",
+            "input[name*='user' i]",
+            "input[id*='user' i]",
+            "input[name*='email' i]",
+            "input[id*='email' i]",
+        ],
+    )
+    if username is not None:
+        username.fill(FACTSET_USERNAME)
+        _click_login_action(page)
+    password = _first_visible(
+        page,
+        [
+            "input[type='password']",
+            "input[name*='password' i]",
+            "input[id*='password' i]",
+        ],
+    )
+    if password is None:
+        return "password_control_not_found"
+    password.fill(FACTSET_PASSWORD)
+    _click_login_action(page)
+
+    mfa = _first_visible(
+        page,
+        [
+            "input[autocomplete='one-time-code']",
+            "input[name*='otp' i]",
+            "input[id*='otp' i]",
+            "input[name*='verification' i]",
+            "input[id*='verification' i]",
+            "input[inputmode='numeric']",
+        ],
+    )
+    if mfa is not None:
+        if not FACTSET_MFA_CODE:
+            return "mfa_code_required"
+        mfa.fill(FACTSET_MFA_CODE)
+        _click_login_action(page)
+    return "credentials_submitted"
+
+
 def wait_for_calendar(page: Page):
     page.goto(START_URL, wait_until="domcontentloaded")
+    login_status = maybe_submit_credentials(page)
+    print(f"Login automation status: {login_status}")
     print("请完成登录与验证码，系统会进入 Calendar。")
     deadline = time.time() + WAIT_LOGIN_SECONDS
     markers = [
@@ -544,18 +735,30 @@ def run():
                     except Exception:
                         pass
 
-                date_for_name = date_str or datetime.today().strftime("%Y-%m-%d")
                 if not date_str:
-                    print("    ！该行未解析出日期，使用当前日期作为文件名的一部分（fallback）。")
+                    print("    × 未解析出事件日期；为防止污染 cutoff，跳过该文档。")
+                    if newp is not page:
+                        newp.close()
+                    continue
+                date_for_name = date_str
                 parts = [_safe_stem(company), date_for_name]
                 if quarter:
                     parts.append(_safe_stem(quarter))
                 fname = clean_filename("_".join(parts) + ".txt")
 
-                outp = os.path.join(OUTPUT_DIR, fname)
-                with open(outp, "w", encoding="utf-8") as f:
-                    f.write(text or "")
-                print(f"    ✓ 已保存：{outp}（{len(text or '')} 字符）")
+                outp, write_status = save_transcript_without_overwrite(
+                    text=text or "",
+                    filename=fname,
+                    transcript_id=tid or "",
+                    event_date=date_for_name,
+                    company=company,
+                    quarter=quarter,
+                    variant=variant,
+                )
+                print(
+                    f"    ✓ {write_status}：{outp}"
+                    f"（{len(text or '')} 字符）"
+                )
 
                 processed_total += 1
 

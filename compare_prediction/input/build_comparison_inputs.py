@@ -46,21 +46,13 @@ def load_model_c() -> pd.DataFrame:
         df["sample_id_model_c"] = df.get("sample_id", pd.Series(range(len(df)))).astype(str)
     df["comparison_id"] = df["sample_id_model_c"].astype(str)
     df["outcome_z"] = pd.to_numeric(df["outcome_z"], errors="coerce").astype(int)
-    enhanced_path = BASE_DIR.parent / "identification" / "output" / "enhanced_text_features__sentence_ctx.csv"
-    if enhanced_path.exists():
-        enhanced = pd.read_csv(enhanced_path)
-        enhanced = enhanced.rename(columns={"company_id": "text_company_id"})
-        join = [c for c in ["text_company_id", "source_type"] if c in df.columns and c in enhanced.columns]
-        if join:
-            enhanced = enhanced.drop_duplicates(join)
-            df = df.merge(enhanced, on=join, how="left", validate="many_to_one")
     return df
 
 
 def construct_tables(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     fin_cols = sorted([c for c in df.columns if c.startswith("fin__")])
     text_cols = sorted([c for c in df.columns if c.startswith("text__a__") or c.startswith("text__e__")])
-    prior_cols = sorted([c for c in df.columns if c.startswith("prior_z")])
+    prior_cols = []
     id_cols = [c for c in ID_COLS if c in df.columns]
     if "comparison_id" not in id_cols:
         id_cols = ["comparison_id"] + id_cols
@@ -76,6 +68,20 @@ def construct_tables(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, pd.D
     model_a = df[id_cols + fin_cols].copy()
     model_b = df[id_cols + prior_cols + text_cols].copy()
     model_c = df[id_cols + prior_cols + text_cols + fin_cols].copy()
+
+    expected_fin = {
+        "fin__firm_return_1y", "fin__market_dd_proxy", "fin__book_dd_proxy",
+        "fin__market_dd_available", "fin__market_equity_m", "fin__roa",
+        "fin__current_ratio", "fin__quick_ratio", "fin__cfo_current_liabilities",
+        "fin__free_cash_flow_margin", "fin__total_debt_total_assets_pct",
+        "fin__total_debt_equity_pct", "fin__lt_debt_total_assets",
+        "fin__price_book", "fin__tb3ms_decimal",
+    }
+    if set(fin_cols) != expected_fin:
+        raise AssertionError(f"Unexpected Model A schema: {sorted(fin_cols)}")
+    forbidden = {"fin__distance_to_default", "fin__asset_default_gap_ratio", "fin__default_point_used"}
+    if forbidden.intersection(fin_cols):
+        raise AssertionError("Deprecated structural variables entered the prediction matrix")
 
     manifest_rows = []
     for model_name, cols in [
@@ -130,6 +136,14 @@ def main() -> None:
     ensure_dirs()
     df = load_model_c()
     common, model_a, model_b, model_c, manifest = construct_tables(df)
+    fin_a = sorted([c for c in model_a.columns if c.startswith("fin__")])
+    fin_c = sorted([c for c in model_c.columns if c.startswith("fin__")])
+    if fin_a != fin_c:
+        raise AssertionError("Model A and Model C finance column names/order differ")
+    if not model_a[fin_a].equals(model_c[fin_c]):
+        raise AssertionError("Model A and Model C finance values differ")
+    if "cutoff_date" in common.columns and common["cutoff_date"].isna().any():
+        raise AssertionError("Common sample contains missing cutoff_date")
     splits, split_summary = build_repeated_stratified_splits(common, args.n_splits, args.val_size, args.seed)
 
     write_csv(common, COMMON_SAMPLE_FILE)
@@ -151,7 +165,8 @@ def main() -> None:
         "model_b_text_feature_count": int(len([c for c in model_b.columns if c.startswith("text__a__") or c.startswith("text__e__")])),
         "model_b_prior_feature_count_precomputed": int(len([c for c in model_b.columns if c.startswith("prior_z")])),
         "model_c_feature_count": int(len([c for c in model_c.columns if c.startswith("fin__") or c.startswith("text__a__") or c.startswith("text__e__") or c.startswith("prior_z")])),
-        "strict_prediction_note": "Tree/deep comparison scripts recompute fold_prior_z inside each training split by default, so precomputed prior_z columns are not used unless --use-precomputed-prior is specified.",
+        "model_a_model_c_finance_equal": True,
+        "strict_prediction_note": "All missing finance values are imputed inside each training split. No outcome-derived text prior is included.",
         "outputs": {
             "common_sample": str(COMMON_SAMPLE_FILE),
             "model_a": str(PREPARED_FILES["Model_A"]),

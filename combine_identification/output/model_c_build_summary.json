@@ -1,16 +1,14 @@
 {
   "sentence_ctx": {
     "level": "sentence_ctx",
-    "model_a_mode": "without_market",
-    "include_expanded_model_a": true,
-    "model_a_rows_after_filter": 371,
-    "model_b_rows": 192,
-    "model_c_common_rows": 150,
+    "model_a_mode": "point_in_time",
+    "model_a_rows_after_filter": 149,
+    "model_b_rows": 149,
+    "model_c_common_rows": 149,
     "model_b_output": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject\\combine_identification\\output\\model_b_features__sentence_ctx.csv",
     "model_c_output": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject\\combine_identification\\output\\model_c_features__sentence_ctx.csv",
-    "f_ijz_output_or_source": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject\\combine_identification\\output\\f_ijz__sentence_ctx.csv",
     "text_share_feature_count": 56,
-    "prior_feature_count": 3,
+    "prior_feature_count": 0,
     "finance_feature_count": 15,
     "model_a_identifier_type": "finance/security identifier, e.g., CUSIP or ticker",
     "model_b_identifier_type": "text company name from transcript doc_id",
@@ -29,27 +27,26 @@
     "haxi_normalized_output": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject\\combine_identification\\output\\haxi_mapping_normalized.csv",
     "mapping_file": null,
     "mapping_used": true,
-    "mapped_text_rows": 176,
-    "mapped_text_companies": 176,
+    "mapped_text_rows": 149,
+    "mapped_text_companies": 149,
     "mapped_by_method": {
-      "haxi_exact_strict_name": 170,
+      "haxi_exact_strict_name": 143,
       "haxi_exact_loose_name": 6
     },
     "merge_keys": [
       "finance_company_id",
       "outcome_z"
     ],
-    "model_c_unique_text_companies": 150,
-    "model_c_unique_finance_ids": 150,
+    "model_c_unique_text_companies": 149,
+    "model_c_unique_finance_ids": 149,
     "mapping_template": null,
     "empty_common_sample_warning": null,
     "model_b_level": "sentence_ctx",
     "model_b_a_mij_source": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject\\identification\\output\\a_mij__sentence_ctx.csv",
     "model_b_a_mij_source_kind": "aggregated_a_mij",
-    "model_b_f_ijz_source": "estimated_from_current_a_mij",
-    "model_b_unique_text_companies": 192,
+    "model_b_unique_text_companies": 149,
     "model_b_text_share_feature_count": 56,
-    "model_b_prior_feature_count": 3,
-    "model_b_note": "prior_z columns are computed from the current a_mij/f_ijz. For strict final prediction, re-estimate f_ijz inside each training fold to avoid label leakage."
+    "model_b_prior_feature_count": 0,
+    "model_b_note": "No outcome-derived prior enters Model B or Model C. Prediction uses TF-IDF, FinBERT, and a_mij only."
   }
 }

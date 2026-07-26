@@ -1,135 +1,172 @@
 # -*- coding: utf-8 -*-
-"""
-Compute default point and distance-to-default proxies for Model A.
+"""Construct constant-semantics structural variables at the common cutoff.
 
-Default point follows the reviewer note:
-  DP = max(ST Debt & Current Portion LT Debt, Total Current Liabilities)
-       + 0.5 * Long-Term Debt
+Primary structural inputs
+-------------------------
+market_dd_proxy       Merton-style market-informed proxy; never book-filled.
+book_dd_proxy         log(total assets / default point).
+market_dd_available   one when market_dd_proxy is observed, zero otherwise.
 
-Two distance measures are produced:
-1. merton_dd_proxy: a market-based Merton-style approximation using
-   market equity = price * shares outstanding and equity volatility.
-2. book_dd_proxy: log(Total Assets / Default Point), an accounting fallback.
-
-The final distance_to_default column chooses merton_dd_proxy when available,
-otherwise book_dd_proxy, and records dd_method.
+Default point is an auditable intermediate only.  The asset gap is exported
+solely for the prespecified robustness specification that replaces book DD.
 """
 
 from __future__ import annotations
 
-from pathlib import Path
-from typing import Optional
-
 import numpy as np
 import pandas as pd
 
-from common import FINANCE_GRASP, OUTPUT_DIR, add_outcome_columns, clean_company_id, ensure_dirs, safe_log_ratio, write_csv
+from common import (
+    DISCLOSURE_LAG_DAYS,
+    FINANCE_GRASP,
+    OUTPUT_DIR,
+    load_data_contract,
+    parse_period,
+    safe_log_ratio,
+    write_csv,
+)
 from calc_firm_return_1y import build_firm_return_1y
 from calc_ratio_controls import build_ratio_controls
 from calc_treasury_rate import build_tb3ms_aligned
 
-DEBT_SOURCE = FINANCE_GRASP / "debt in current liabilities" / "calculate_output" / "all_types_latest_snapshot.csv"
 OUTPUT = OUTPUT_DIR / "default_point_distance.csv"
 
 
-def _load_debt_snapshot() -> pd.DataFrame:
-    df = pd.read_csv(DEBT_SOURCE)
-    df["company_id"] = df["company_id"].map(clean_company_id)
-    df = add_outcome_columns(df)
-    df = df.rename(
-        columns={
-            "period": "financial_statement_period",
-            "data45_st_debt_curr_portion_lt_debt": "st_debt_current_portion_lt_debt",
-            "data49_total_current_liabilities": "total_current_liabilities",
-            "data51_long_term_debt": "long_term_debt",
-        }
+def _load_balance_history(source_type: str, company_id: str) -> pd.DataFrame:
+    path = (
+        FINANCE_GRASP / "debt in current liabilities" / "calculate_output"
+        / source_type.lower() / f"{company_id}_balance_sheet.csv"
     )
-    return df
+    if not path.exists():
+        return pd.DataFrame()
+    df = pd.read_csv(path)
+    df["statement_period_end"] = df["period"].map(parse_period)
+    df["statement_available_date"] = (
+        df["statement_period_end"] + pd.to_timedelta(DISCLOSURE_LAG_DAYS, unit="D")
+    )
+    numeric = [
+        "data45_st_debt_curr_portion_lt_debt", "data49_total_current_liabilities",
+        "short_term_debt", "data51_long_term_debt", "default_point", "total_assets",
+    ]
+    for col in numeric:
+        if col in df.columns:
+            df[col] = pd.to_numeric(df[col], errors="coerce")
+    return df.sort_values("statement_available_date")
 
 
-def _compute_equity_volatility() -> pd.DataFrame:
-    """Annualized volatility from monthly firm returns already calculated in one year stock/calculate_outcome/type_*/*.csv."""
-    rows = []
-    root = FINANCE_GRASP / "one year stock" / "calculate_outcome"
-    for type_dir in ["type_1", "type_2", "type_3"]:
-        folder = root / type_dir
-        if not folder.exists():
-            continue
-        for path in sorted(folder.glob("*.csv")):
-            cid = clean_company_id(path.stem)
-            try:
-                df = pd.read_csv(path)
-                if "RET_it" not in df.columns:
-                    continue
-                r = pd.to_numeric(df["RET_it"], errors="coerce").dropna()
-                # Use the most recent 12 valid monthly trailing return observations if possible.
-                # It is a proxy because the source provides monthly price observations, not daily returns.
-                r_recent = r.head(12) if len(r) >= 12 else r
-                vol = float(r_recent.std(ddof=1) * np.sqrt(12)) if len(r_recent) >= 3 else np.nan
-                rows.append({"type": type_dir, "company_id": cid, "equity_vol_annualized_proxy": vol, "equity_vol_obs": int(len(r_recent))})
-            except Exception as exc:
-                rows.append({"type": type_dir, "company_id": cid, "equity_vol_annualized_proxy": np.nan, "equity_vol_obs": 0, "equity_vol_error": str(exc)})
-    return pd.DataFrame(rows)
+def _select_balance(source_type: str, company_id: str, cutoff: pd.Timestamp) -> dict:
+    history = _load_balance_history(source_type, company_id)
+    if history.empty:
+        return {}
+    eligible = history.loc[history["statement_available_date"] <= cutoff]
+    return eligible.iloc[-1].to_dict() if len(eligible) else {}
 
 
 def build_default_point_distance() -> pd.DataFrame:
-    ensure_dirs()
-    debt = _load_debt_snapshot()
-    ret = build_firm_return_1y()[["sample_id", "type", "outcome_z", "outcome_name", "company_id", "firm_return_1y", "firm_return_date", "price_t"]]
-    ratios = build_ratio_controls()
-    if not ratios.empty:
-        ratios = ratios[["sample_id", "type", "company_id", "shares_outstanding_m"] + [c for c in ["roa", "current_ratio", "cfo_current_liabilities", "free_cash_flow_margin", "total_debt_total_assets_pct", "total_debt_equity_pct", "lt_debt_total_assets", "price_book"] if c in ratios.columns]]
-    tb = build_tb3ms_aligned(ret.rename(columns={"firm_return_date": "firm_return_date"}))[["sample_id", "tb3ms_decimal", "tb3ms", "tb3ms_date"]]
-    vol = _compute_equity_volatility()
+    contract = load_data_contract(primary_only=True)
+    returns = build_firm_return_1y().set_index("sample_id")
+    ratios = build_ratio_controls().set_index("sample_id")
+    rates = build_tb3ms_aligned().set_index("sample_id")
+    rows = []
 
-    out = debt.merge(ret.drop(columns=["outcome_z", "outcome_name"], errors="ignore"), on=["sample_id", "type", "company_id"], how="left")
-    if not ratios.empty:
-        out = out.merge(ratios, on=["sample_id", "type", "company_id"], how="left")
-    out = out.merge(tb, on="sample_id", how="left")
-    if not vol.empty:
-        out = out.merge(vol, on=["type", "company_id"], how="left")
+    for row in contract.itertuples(index=False):
+        sample_id = f"{str(row.source_type).lower()}::{row.finance_company_id}"
+        cutoff = pd.Timestamp(row.cutoff_date)
+        balance = _select_balance(str(row.source_type), str(row.finance_company_id), cutoff)
+        market = returns.loc[sample_id] if sample_id in returns.index else pd.Series(dtype=object)
+        ratio = ratios.loc[sample_id] if sample_id in ratios.index else pd.Series(dtype=object)
+        rate = rates.loc[sample_id] if sample_id in rates.index else pd.Series(dtype=object)
 
-    # Recompute/verify default point from components to make this script self-contained.
-    out["short_term_debt_recomputed"] = out[["st_debt_current_portion_lt_debt", "total_current_liabilities"]].max(axis=1, skipna=True)
-    out["default_point_recomputed"] = out["short_term_debt_recomputed"] + 0.5 * out["long_term_debt"]
-    out["default_point_used"] = out["default_point"].where(out["default_point"].notna(), out["default_point_recomputed"])
+        data45 = pd.to_numeric(balance.get("data45_st_debt_curr_portion_lt_debt"), errors="coerce")
+        data49 = pd.to_numeric(balance.get("data49_total_current_liabilities"), errors="coerce")
+        long_debt = pd.to_numeric(balance.get("data51_long_term_debt"), errors="coerce")
+        short_candidates = [x for x in (data45, data49) if pd.notna(x)]
+        short_debt = max(short_candidates) if short_candidates else np.nan
+        default_point = short_debt + 0.5 * long_debt if pd.notna(short_debt) and pd.notna(long_debt) else np.nan
+        if pd.isna(default_point):
+            default_point = pd.to_numeric(balance.get("default_point"), errors="coerce")
+        total_assets = pd.to_numeric(balance.get("total_assets"), errors="coerce")
+        book_dd = safe_log_ratio(total_assets, default_point)
+        asset_gap = (
+            float((total_assets - default_point) / total_assets)
+            if pd.notna(total_assets) and pd.notna(default_point) and total_assets > 0 else np.nan
+        )
 
-    # Accounting fallback distance.
-    out["book_dd_proxy"] = safe_log_ratio(out["total_assets"], out["default_point_used"])
-    out["asset_default_gap_ratio"] = (pd.to_numeric(out["total_assets"], errors="coerce") - pd.to_numeric(out["default_point_used"], errors="coerce")) / pd.to_numeric(out["total_assets"], errors="coerce")
+        price = pd.to_numeric(market.get("price_t"), errors="coerce")
+        shares = pd.to_numeric(ratio.get("shares_outstanding_m"), errors="coerce")
+        sigma_e = pd.to_numeric(market.get("equity_vol_annualized_proxy"), errors="coerce")
+        rf = pd.to_numeric(rate.get("tb3ms_decimal"), errors="coerce")
+        market_equity = price * shares if pd.notna(price) and pd.notna(shares) else np.nan
+        asset_value = market_equity + default_point if pd.notna(market_equity) and pd.notna(default_point) else np.nan
+        sigma_v = (
+            market_equity / asset_value * sigma_e
+            if pd.notna(asset_value) and asset_value > 0 and pd.notna(sigma_e) and sigma_e > 0 else np.nan
+        )
+        market_dd = np.nan
+        if all(pd.notna(x) and x > 0 for x in (asset_value, default_point, sigma_v)):
+            market_dd = (
+                np.log(asset_value / default_point)
+                + ((rf if pd.notna(rf) else 0.0) - 0.5 * sigma_v ** 2)
+            ) / sigma_v
 
-    # Merton-style market approximation.
-    out["market_equity_m"] = pd.to_numeric(out.get("price_t"), errors="coerce") * pd.to_numeric(out.get("shares_outstanding_m"), errors="coerce")
-    out["asset_value_proxy_m"] = out["market_equity_m"] + pd.to_numeric(out["default_point_used"], errors="coerce")
-    out["asset_vol_annualized_proxy"] = (
-        out["market_equity_m"] / out["asset_value_proxy_m"]
-    ) * pd.to_numeric(out.get("equity_vol_annualized_proxy"), errors="coerce")
-    r = pd.to_numeric(out.get("tb3ms_decimal"), errors="coerce")
-    sigma = pd.to_numeric(out["asset_vol_annualized_proxy"], errors="coerce")
-    V = pd.to_numeric(out["asset_value_proxy_m"], errors="coerce")
-    D = pd.to_numeric(out["default_point_used"], errors="coerce")
-    valid = (V > 0) & (D > 0) & (sigma > 0)
-    out["merton_dd_proxy"] = np.nan
-    out.loc[valid, "merton_dd_proxy"] = (np.log(V.loc[valid] / D.loc[valid]) + (r.loc[valid].fillna(0.0) - 0.5 * sigma.loc[valid] ** 2)) / sigma.loc[valid]
+        rec = {
+            "sample_id": sample_id,
+            "type": str(row.source_type).lower(),
+            "source_type": row.source_type,
+            "outcome_z": int(row.outcome_z),
+            "outcome_name": row.outcome_name,
+            "company_id": str(row.finance_company_id),
+            "text_company_id": row.text_company_id,
+            "event_date": row.event_date,
+            "event_date_source": row.event_date_source,
+            "exact_event_date": int(row.exact_event_date),
+            "cutoff_date": cutoff,
+            "statement_period_end": balance.get("statement_period_end"),
+            "statement_available_date": balance.get("statement_available_date"),
+            "data45_st_debt_curr_portion_lt_debt": data45,
+            "data49_total_current_liabilities": data49,
+            "long_term_debt": long_debt,
+            "short_term_debt": short_debt,
+            "default_point_used": default_point,
+            "total_assets": total_assets,
+            "book_dd_proxy": book_dd,
+            "asset_default_gap_ratio": asset_gap,
+            "market_equity_m": market_equity,
+            "asset_value_proxy_m": asset_value,
+            "equity_vol_annualized_proxy": sigma_e,
+            "asset_vol_annualized_proxy": sigma_v,
+            "market_dd_proxy": market_dd,
+            "market_dd_available": int(pd.notna(market_dd)),
+            "dd_method": "merton_style_market_proxy" if pd.notna(market_dd) else "market_proxy_missing",
+            "firm_return_1y": market.get("firm_return_1y"),
+            "firm_return_date": market.get("firm_return_date"),
+            "price_t": price,
+            "shares_outstanding_m": shares,
+            "tb3ms": rate.get("tb3ms"),
+            "tb3ms_decimal": rf,
+            "tb3ms_date": rate.get("tb3ms_date"),
+            "ratio_period_end": ratio.get("ratio_period_end"),
+            "ratio_available_date": ratio.get("ratio_available_date"),
+        }
+        rows.append(rec)
 
-    out["distance_to_default"] = out["merton_dd_proxy"].where(out["merton_dd_proxy"].notna(), out["book_dd_proxy"])
-    out["dd_method"] = np.where(out["merton_dd_proxy"].notna(), "merton_style_market_proxy", np.where(out["book_dd_proxy"].notna(), "book_asset_default_point_proxy", "missing"))
-    out["distance_to_default_available"] = out["distance_to_default"].notna()
-
-    cols_front = [
-        "sample_id", "type", "outcome_z", "outcome_name", "company_id", "financial_statement_period",
-        "st_debt_current_portion_lt_debt", "total_current_liabilities", "short_term_debt", "long_term_debt",
-        "default_point_used", "total_assets", "distance_to_default", "dd_method",
-        "merton_dd_proxy", "book_dd_proxy", "asset_default_gap_ratio", "market_equity_m",
-        "asset_value_proxy_m", "equity_vol_annualized_proxy", "asset_vol_annualized_proxy",
-        "firm_return_1y", "firm_return_date", "price_t", "shares_outstanding_m", "tb3ms", "tb3ms_decimal", "tb3ms_date",
-    ]
-    cols = [c for c in cols_front if c in out.columns] + [c for c in out.columns if c not in cols_front]
-    out = out[cols]
+    out = pd.DataFrame(rows)
+    for date_col in ["firm_return_date", "statement_available_date", "ratio_available_date", "tb3ms_date"]:
+        comparable = out[date_col].notna()
+        if not (pd.to_datetime(out.loc[comparable, date_col]) <= pd.to_datetime(out.loc[comparable, "cutoff_date"])).all():
+            raise AssertionError(f"{date_col} contains observations after cutoff_date")
+    if not out["market_dd_available"].eq(out["market_dd_proxy"].notna().astype(int)).all():
+        raise AssertionError("market_dd_available is inconsistent with market_dd_proxy")
+    # Constant semantics: the market measure is never replaced by book DD.
+    missing_market = out["market_dd_proxy"].isna() & out["book_dd_proxy"].notna()
+    if out.loc[missing_market, "market_dd_proxy"].notna().any():
+        raise AssertionError("Market DD must not use the book-distance fallback")
     write_csv(out, OUTPUT)
     return out
 
 
 if __name__ == "__main__":
-    df = build_default_point_distance()
-    print(f"Saved {len(df)} rows to {OUTPUT}")
+    result = build_default_point_distance()
+    print(result["dd_method"].value_counts(dropna=False).to_string())
+    print(f"Saved {len(result)} structural rows to {OUTPUT}")
+

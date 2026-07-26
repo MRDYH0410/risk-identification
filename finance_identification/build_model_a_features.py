@@ -1,41 +1,24 @@
 # -*- coding: utf-8 -*-
-"""
-Build the final Model A feature table.
-
-Model A is a hard-information baseline. It does not output x_mij/a_mij. Its
-output is a firm-level feature table X_A that can be passed to the same
-prediction protocol as Model B and Model C.
-"""
+"""Build the final point-in-time 15-variable Model A feature table."""
 
 from __future__ import annotations
 
-import json
-from pathlib import Path
-
-import numpy as np
 import pandas as pd
 
-from common import OUTPUT_DIR, ensure_dirs, write_csv
-from calc_firm_return_1y import build_firm_return_1y
-from calc_ratio_controls import build_ratio_controls
-from calc_treasury_rate import build_tb3ms_aligned
-from calc_market_return_1y import build_market_return_1y
+from common import DISCLOSURE_LAG_DAYS, OUTPUT_DIR, write_csv, write_json
 from calc_default_point_distance import build_default_point_distance
+from calc_ratio_controls import RATIO_LABELS, build_ratio_controls
 
 OUTPUT = OUTPUT_DIR / "model_a_features.csv"
+EXACT_EVENT_OUTPUT = OUTPUT_DIR / "model_a_features_exact_event.csv"
+ROBUST_AG_OUTPUT = OUTPUT_DIR / "model_a_features_robust_ag.csv"
 METADATA_OUTPUT = OUTPUT_DIR / "model_a_feature_metadata.csv"
-SUMMARY_OUTPUT = OUTPUT_DIR / "model_a_build_summary.json"
 
-CORE_FEATURES = [
+MODEL_A_FEATURES = [
     "firm_return_1y",
-    "distance_to_default",
-    "tb3ms_decimal",
-    "market_return_1y",
-]
-
-EXPANDED_FEATURES = [
+    "market_dd_proxy",
     "book_dd_proxy",
-    "asset_default_gap_ratio",
+    "market_dd_available",
     "market_equity_m",
     "roa",
     "current_ratio",
@@ -46,84 +29,103 @@ EXPANDED_FEATURES = [
     "total_debt_equity_pct",
     "lt_debt_total_assets",
     "price_book",
+    "tb3ms_decimal",
 ]
+
+FORBIDDEN_PRIMARY_FEATURES = {
+    "distance_to_default", "asset_default_gap_ratio", "default_point_used"
+}
 
 
 def build_model_a_features() -> pd.DataFrame:
-    ensure_dirs()
-    firm = build_firm_return_1y()
-    dd = build_default_point_distance()
-    tb = build_tb3ms_aligned(firm)
-    market = build_market_return_1y(firm)
+    structural = build_default_point_distance()
     ratios = build_ratio_controls()
+    ratio_cols = [c for c in RATIO_LABELS if c != "shares_outstanding_m"]
+    base = structural.merge(
+        ratios[["sample_id", *ratio_cols]], on="sample_id", how="left", validate="one_to_one"
+    )
 
-    base = firm[["sample_id", "type", "outcome_z", "outcome_name", "company_id", "firm_return_1y", "firm_return_date", "price_t"]].copy()
-    keep_dd = [
-        "sample_id", "distance_to_default", "dd_method", "merton_dd_proxy", "book_dd_proxy", "asset_default_gap_ratio",
-        "default_point_used", "total_assets", "market_equity_m", "asset_value_proxy_m", "financial_statement_period",
-        "shares_outstanding_m", "distance_to_default_available"
+    missing_schema = [c for c in MODEL_A_FEATURES if c not in base.columns]
+    if missing_schema:
+        raise AssertionError(f"Missing Model A features: {missing_schema}")
+    if FORBIDDEN_PRIMARY_FEATURES.intersection(MODEL_A_FEATURES):
+        raise AssertionError("Deprecated structural fields entered the primary Model A schema")
+    if len(MODEL_A_FEATURES) != 15 or len(set(MODEL_A_FEATURES)) != 15:
+        raise AssertionError("Model A must contain exactly 15 unique primary features")
+
+    base["model_a_nonmissing_count"] = base[MODEL_A_FEATURES].notna().sum(axis=1)
+    base["model_a_complete_15"] = base[MODEL_A_FEATURES].notna().all(axis=1).astype(int)
+    base["model_a_primary_eligible"] = 1
+    base["model_a_feature_set"] = "point_in_time_constant_semantics_15"
+
+    audit_cols = [
+        "sample_id", "type", "source_type", "outcome_z", "outcome_name", "company_id",
+        "text_company_id", "event_date", "event_date_source", "exact_event_date", "cutoff_date",
+        "firm_return_date", "statement_period_end", "statement_available_date", "ratio_period_end",
+        "ratio_available_date", "tb3ms_date", "dd_method", "model_a_nonmissing_count",
+        "model_a_complete_15", "model_a_primary_eligible", "model_a_feature_set",
     ]
-    base = base.merge(dd[[c for c in keep_dd if c in dd.columns]], on="sample_id", how="left")
-    base = base.merge(tb[["sample_id", "tb3ms", "tb3ms_decimal", "tb3ms_date", "tb3ms_available"]], on="sample_id", how="left")
-    market_cols = ["sample_id", "market_return_1y", "market_return_date", "market_return_source", "market_return_available", "legacy_latest_SPX_t"]
-    market_cols = [c for c in market_cols if c in market.columns]
-    base = base.merge(market[market_cols], on="sample_id", how="left")
-
-    ratio_cols = ["sample_id"] + [c for c in EXPANDED_FEATURES if c in ratios.columns and c not in base.columns]
-    if len(ratio_cols) > 1:
-        base = base.merge(ratios[ratio_cols], on="sample_id", how="left")
-
-    # Quality flags for prediction-stage filtering and reviewer audit.
-    base["model_a_core_nonmissing_count"] = base[[c for c in CORE_FEATURES if c in base.columns]].notna().sum(axis=1)
-    base["model_a_core_complete"] = base[[c for c in CORE_FEATURES if c in base.columns]].notna().all(axis=1)
-    base["model_a_without_market_complete"] = base[["firm_return_1y", "distance_to_default", "tb3ms_decimal"]].notna().all(axis=1)
-    base["model_a_feature_set"] = np.where(base["model_a_core_complete"], "core_complete", np.where(base["model_a_without_market_complete"], "missing_market_return", "incomplete"))
-
-    preferred_cols = [
-        "sample_id", "type", "outcome_z", "outcome_name", "company_id", "firm_return_date",
-        "firm_return_1y", "distance_to_default", "dd_method", "tb3ms_decimal", "tb3ms", "market_return_1y",
-        "market_return_source", "model_a_feature_set", "model_a_core_complete", "model_a_without_market_complete",
-        "merton_dd_proxy", "book_dd_proxy", "asset_default_gap_ratio", "default_point_used", "total_assets",
-        "market_equity_m", "asset_value_proxy_m", "shares_outstanding_m", "price_t", "financial_statement_period",
-        "tb3ms_date", "market_return_date", "market_return_available", "legacy_latest_SPX_t",
-    ] + EXPANDED_FEATURES
-    cols_raw = [c for c in preferred_cols if c in base.columns] + [c for c in base.columns if c not in preferred_cols]
-    cols = []
-    for c in cols_raw:
-        if c not in cols:
-            cols.append(c)
-    base = base[cols]
+    intermediate = [
+        "default_point_used", "total_assets", "asset_default_gap_ratio", "asset_value_proxy_m",
+        "equity_vol_annualized_proxy", "asset_vol_annualized_proxy", "price_t",
+        "shares_outstanding_m", "tb3ms",
+    ]
+    ordered = [c for c in audit_cols + MODEL_A_FEATURES + intermediate if c in base.columns]
+    base = base[ordered].sort_values(["outcome_z", "company_id"]).reset_index(drop=True)
     write_csv(base, OUTPUT)
 
-    metadata_rows = [
-        {"feature": "firm_return_1y", "formula": "ln(P_m,t / P_m,t-12)", "source": "one year stock/calculate_outcome", "used_in_core_model_a": True},
-        {"feature": "default_point_used", "formula": "max(ST debt and current portion LT debt, total current liabilities) + 0.5 * long-term debt", "source": "debt in current liabilities/calculate_output", "used_in_core_model_a": False},
-        {"feature": "distance_to_default", "formula": "merton_dd_proxy if available, else ln(total assets / default point)", "source": "constructed in finance_identification", "used_in_core_model_a": True},
-        {"feature": "merton_dd_proxy", "formula": "[ln((E+D)/D) + (r - 0.5*sigma_V^2)] / sigma_V, with E=price*shares and sigma_V=(E/(E+D))*sigma_E", "source": "price history + ratio analysis + debt + TB3MS", "used_in_core_model_a": False},
-        {"feature": "tb3ms_decimal", "formula": "TB3MS / 100 matched to firm reference month", "source": "3-Month Treasury Bill Rate/TB3MS.xlsx", "used_in_core_model_a": True},
-        {"feature": "market_return_1y", "formula": "ln(SPX_t / SPX_t-12), matched to firm reference month", "source": "requires true S&P 500 price history file", "used_in_core_model_a": True},
-        {"feature": "roa", "formula": "FactSet Return on Assets", "source": "Ratio Analysis/output", "used_in_core_model_a": False},
-        {"feature": "current_ratio", "formula": "FactSet Current Ratio", "source": "Ratio Analysis/output", "used_in_core_model_a": False},
-        {"feature": "cfo_current_liabilities", "formula": "FactSet CFO / Current Liabilities", "source": "Ratio Analysis/output", "used_in_core_model_a": False},
-        {"feature": "total_debt_total_assets_pct", "formula": "FactSet Total Debt / Total Assets", "source": "Ratio Analysis/output", "used_in_core_model_a": False},
-    ]
-    write_csv(pd.DataFrame(metadata_rows), METADATA_OUTPUT)
+    exact = base.loc[base["exact_event_date"].eq(1)].copy()
+    write_csv(exact, EXACT_EVENT_OUTPUT)
 
-    summary = {
-        "rows": int(len(base)),
-        "core_complete_rows": int(base["model_a_core_complete"].sum()),
-        "without_market_complete_rows": int(base["model_a_without_market_complete"].sum()),
-        "market_return_available_rows": int(base.get("market_return_available", pd.Series(False, index=base.index)).fillna(False).sum()),
-        "distance_to_default_available_rows": int(base["distance_to_default"].notna().sum()),
-        "merton_dd_proxy_rows": int(base.get("merton_dd_proxy", pd.Series(dtype=float)).notna().sum()),
-        "book_dd_proxy_rows": int(base.get("book_dd_proxy", pd.Series(dtype=float)).notna().sum()),
-        "note": "Current uploaded project lacks a true S&P 500 price-history file; market_return_1y is left missing rather than using the legacy duplicated latest_SPX_t field.",
-    }
-    SUMMARY_OUTPUT.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+    robust = base.copy()
+    robust["asset_default_gap_ratio"] = pd.to_numeric(robust["asset_default_gap_ratio"], errors="coerce")
+    robust_features = [
+        "asset_default_gap_ratio" if c == "book_dd_proxy" else c for c in MODEL_A_FEATURES
+    ]
+    robust["robustness_feature_set"] = "asset_gap_replaces_book_dd"
+    robust["robustness_feature_count"] = robust[robust_features].notna().sum(axis=1)
+    write_csv(robust, ROBUST_AG_OUTPUT)
+
+    metadata = pd.DataFrame([
+        {"feature": "firm_return_1y", "family": "market", "definition": "ln(P_t/P_t-12) at cutoff"},
+        {"feature": "market_dd_proxy", "family": "structural", "definition": "Merton-style market-informed DD proxy; no book fallback"},
+        {"feature": "book_dd_proxy", "family": "structural", "definition": "ln(total assets/default point)"},
+        {"feature": "market_dd_available", "family": "measurement", "definition": "1 if market_dd_proxy observed; 0 otherwise"},
+        {"feature": "market_equity_m", "family": "market", "definition": "cutoff price times latest available shares"},
+        {"feature": "roa", "family": "profitability", "definition": "Return on Assets"},
+        {"feature": "current_ratio", "family": "liquidity", "definition": "Current Ratio"},
+        {"feature": "quick_ratio", "family": "liquidity", "definition": "Quick Ratio"},
+        {"feature": "cfo_current_liabilities", "family": "cash_flow", "definition": "CFO/Current Liabilities"},
+        {"feature": "free_cash_flow_margin", "family": "cash_flow", "definition": "Free Cash Flow Margin"},
+        {"feature": "total_debt_total_assets_pct", "family": "leverage", "definition": "Total Debt/Total Assets"},
+        {"feature": "total_debt_equity_pct", "family": "leverage", "definition": "Total Debt/Equity"},
+        {"feature": "lt_debt_total_assets", "family": "leverage", "definition": "Long-Term Debt/Total Assets"},
+        {"feature": "price_book", "family": "valuation", "definition": "Price/Book Value"},
+        {"feature": "tb3ms_decimal", "family": "macro_rate", "definition": "FRED TB3MS/100 at cutoff month"},
+    ])
+    metadata["primary_model_a"] = True
+    write_csv(metadata, METADATA_OUTPUT)
+
+    write_json(
+        {
+            "rows": int(len(base)),
+            "exact_event_rows": int(len(exact)),
+            "outcome_counts": base["outcome_z"].value_counts().sort_index().to_dict(),
+            "feature_count": 15,
+            "feature_names": MODEL_A_FEATURES,
+            "complete_15_rows": int(base["model_a_complete_15"].sum()),
+            "market_dd_available_rows": int(base["market_dd_available"].sum()),
+            "disclosure_lag_days": DISCLOSURE_LAG_DAYS,
+            "market_dd_book_fallback": False,
+            "robustness": "asset_default_gap_ratio replaces book_dd_proxy; never enters with it",
+        },
+        OUTPUT_DIR / "model_a_build_summary.json",
+    )
     return base
 
 
 if __name__ == "__main__":
-    df = build_model_a_features()
-    print(f"Saved {len(df)} rows to {OUTPUT}")
-    print(SUMMARY_OUTPUT.read_text(encoding="utf-8"))
+    result = build_model_a_features()
+    print(result[["outcome_z", "model_a_complete_15", "market_dd_available"]].value_counts().to_string())
+    print(f"Saved {len(result)} rows and 15 primary features to {OUTPUT}")
+

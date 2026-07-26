@@ -1,104 +1,447 @@
 # -*- coding: utf-8 -*-
-"""Publication-style multi-view attribution figures from fixed permutation results."""
+"""Publication-style multiview attribution figures for three focal learners."""
+from __future__ import annotations
+
 from pathlib import Path
-import numpy as np, pandas as pd
+
 import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
 from matplotlib.colors import TwoSlopeNorm
-from matplotlib.lines import Line2D
 
-ROOT=Path(__file__).resolve().parents[2]
-IN=ROOT/'compare_prediction'/'output'/'attribution_two_learners'/'importance_by_split.csv'
-OUT=ROOT/'compare_prediction'/'output'/'attribution_two_learners'/'figures_multiview'; OUT.mkdir(parents=True,exist_ok=True)
-df=pd.read_csv(IN); df=df[df.outcome_z.isin([1,2,3])].copy()
-learners=['Logistic','Ensemble']; outcomes=[1,2,3]
-blue='#2A6F97'; orange='#D97757'; green='#4F8A70'; gray='#B8C2CC'; cmap='RdBu_r'
-plt.rcParams.update({'font.family':'Arial','font.size':9,'axes.titlesize':10,'axes.labelsize':9,'figure.dpi':180})
 
-def save(fig,name):
- fig.savefig(OUT/name,dpi=300,bbox_inches='tight',facecolor='white'); plt.close(fig)
+ROOT = Path(__file__).resolve().parents[2]
+INPUT = (
+    ROOT
+    / "compare_prediction"
+    / "output"
+    / "attribution_three_learners"
+    / "importance_by_split.csv"
+)
+OUTPUT = (
+    ROOT
+    / "compare_prediction"
+    / "output"
+    / "attribution_three_learners"
+    / "figures_multiview"
+)
+OUTPUT.mkdir(parents=True, exist_ok=True)
+DATA = pd.read_csv(INPUT)
+CLASS_DATA = DATA[DATA["outcome_z"].isin([1, 2, 3])].copy()
+OVERALL_DATA = DATA[DATA["outcome_z"].eq(0)].copy()
+LEARNERS = ["Logistic", "Ensemble", "FT-Transformer"]
+OUTCOMES = [1, 2, 3]
+ROLES = ["Analyst", "Operator", "CEO", "CFO", "President", "CTO", "IR", "Chair"]
+THEMES = [
+    "risk_uncertainty",
+    "risk_legal",
+    "risk_constraint",
+    "risk_external",
+]
+THEME_LABELS = {
+    "risk_uncertainty": "Uncertainty",
+    "risk_legal": "Legal",
+    "risk_constraint": "Constraint",
+    "risk_external": "External",
+}
+BLUE = "#2A6F97"
+ORANGE = "#D97757"
+GREEN = "#4F8A70"
+COLORS = {"Logistic": BLUE, "Ensemble": ORANGE, "FT-Transformer": GREEN}
+CMAP = "RdBu_r"
+FINANCIAL_LABELS = {
+    "firm_return_1y": "1-year firm return",
+    "market_dd_proxy": "Market DD proxy",
+    "book_dd_proxy": "Book DD proxy",
+    "market_dd_available": "Market DD observed",
+    "market_equity_m": "Market equity",
+    "roa": "ROA",
+    "current_ratio": "Current ratio",
+    "quick_ratio": "Quick ratio",
+    "cfo_current_liabilities": "CFO / current liabilities",
+    "free_cash_flow_margin": "Free-cash-flow margin",
+    "total_debt_total_assets_pct": "Debt / total assets",
+    "total_debt_equity_pct": "Debt / equity",
+    "lt_debt_total_assets": "LT debt / assets",
+    "price_book": "Price / book",
+    "tb3ms_decimal": "3-month T-bill rate",
+}
 
-def norm_signed(x):
- a=np.nanmax(np.abs(x)); return x/(a if a else 1)
+plt.rcParams.update(
+    {
+        "font.family": "Arial",
+        "font.size": 9,
+        "axes.titlesize": 10,
+        "axes.labelsize": 9,
+        "figure.dpi": 180,
+    }
+)
 
-# Financial fingerprint: outcome-specific signed importance, encoded by color and rank-sized bubbles.
-fd=df[df.group_type.eq('financial')]
-overall=fd.groupby(['learner','group']).probability_drop.mean().groupby(level=0).mean()
-top=(fd.groupby('group').probability_drop.mean().abs().sort_values(ascending=False).head(12).index.tolist())
-labels={'firm_return_1y':'1-year firm return','tb3ms_decimal':'3-month T-bill rate','book_dd_proxy':'Book DD proxy','free_cash_flow_margin':'Free-cash-flow margin','lt_debt_total_assets':'LT debt / assets','market_equity_m':'Market equity','distance_to_default':'Distance to default','current_ratio':'Current ratio','quick_ratio':'Quick ratio','roa':'ROA','total_debt_equity_pct':'Debt / equity','asset_default_gap_ratio':'Asset-default gap'}
-fig,axs=plt.subplots(1,2,figsize=(11,5.8),sharey=True)
-for ax,L in zip(axs,learners):
- sub=fd[fd.learner.eq(L)].groupby(['group','outcome_z']).probability_drop.mean().unstack(fill_value=0).reindex(top)
- vals=sub.values; scaled=norm_signed(vals)
- ranks=pd.DataFrame(np.abs(vals),index=sub.index).rank(pct=True,axis=0).values
- for yi,g in enumerate(sub.index):
-  for xi,z in enumerate(outcomes): ax.scatter(xi,yi,s=45+250*ranks[yi,xi],c=scaled[yi,xi],cmap=cmap,norm=TwoSlopeNorm(vcenter=0,vmin=-1,vmax=1),edgecolor='white',linewidth=.7)
- ax.set_xticks(range(3),['Type 1','Type 2','Type 3']); ax.set_title(L,loc='left',fontweight='bold'); ax.grid(axis='both',color='#E7EDF2',lw=.7); ax.set_axisbelow(True); ax.invert_yaxis(); ax.spines[['top','right','left','bottom']].set_visible(False)
-axs[0].set_yticks(range(len(top)),[labels.get(x,x) for x in top]); axs[1].tick_params(labelleft=False)
-fig.suptitle('Financial attribution fingerprints across failure paths',fontweight='bold',fontsize=13,y=.98)
-fig.text(.5,.02,'Bubble area = within-outcome importance rank; color = signed contribution scaled within learner',ha='center',color='#52606D')
-save(fig,'figure_02_financial_fingerprint.png')
 
-# Role winner frequency: directly parallels MS2's top-role logic, but summarizes split stability.
-rd=df[df.group_type.eq('role')]
-roles=['Analyst','Operator','CEO','CFO','President','CTO','IR','Chair']
-fig,axs=plt.subplots(1,2,figsize=(10.5,4.8),sharey=True)
-for ax,L in zip(axs,learners):
- sub=rd[rd.learner.eq(L)]
- winners=sub.loc[sub.groupby(['split_id','outcome_z']).probability_drop.idxmax()]
- freq=winners.groupby(['outcome_z','group']).size().div(winners.groupby('outcome_z').size()).unstack(fill_value=0).T.reindex(roles).fillna(0)
- mean=sub.groupby(['group','outcome_z']).probability_drop.mean().unstack(fill_value=0).reindex(roles)
- cs=norm_signed(mean.values)
- for yi,r in enumerate(roles):
-  for xi,z in enumerate(outcomes): ax.scatter(xi,yi,s=30+700*freq.loc[r,z],c=cs[yi,xi],cmap=cmap,norm=TwoSlopeNorm(vcenter=0,vmin=-1,vmax=1),edgecolor='white',linewidth=.8)
- ax.set_xticks(range(3),['Type 1','Type 2','Type 3']); ax.set_title(L,loc='left',fontweight='bold'); ax.grid(color='#E7EDF2',lw=.7); ax.set_axisbelow(True); ax.invert_yaxis(); ax.spines[:].set_visible(False)
-axs[0].set_yticks(range(len(roles)),roles); axs[1].tick_params(labelleft=False)
-fig.suptitle('Which speaker role most often carries the marginal textual signal?',fontweight='bold',fontsize=13)
-fig.text(.5,.02,'Bubble area = share of validation splits in which the role ranks first; color = signed mean probability drop',ha='center',color='#52606D')
-save(fig,'figure_03a_role_winners.png')
+def save(fig, filename: str) -> None:
+    fig.savefig(
+        OUTPUT / filename,
+        dpi=300,
+        bbox_inches="tight",
+        facecolor="white",
+    )
+    plt.close(fig)
 
-# Theme composition radar plots; positive shares remove scale domination and emphasize composition.
-td=df[df.group_type.eq('theme')]; themes=['risk_uncertainty','risk_legal','risk_constraint','risk_external']; tlabels=['U','L','C','E']
-ang=np.linspace(0,2*np.pi,len(themes),endpoint=False); aang=np.r_[ang,ang[0]]
-fig,axs=plt.subplots(2,3,figsize=(12,7.4),subplot_kw={'polar':True})
-for ri,L in enumerate(learners):
- for ci,z in enumerate(outcomes):
-  ax=axs[ri,ci]; v=td[(td.learner==L)&(td.outcome_z==z)].groupby('group').probability_drop.mean().reindex(themes).clip(lower=0); v=v/(v.sum() if v.sum()>0 else 1); vv=np.r_[v.values,v.values[0]]
-  ax.plot(aang,vv,color=blue if L=='Logistic' else orange,lw=2); ax.fill(aang,vv,color=blue if L=='Logistic' else orange,alpha=.20); ax.set_xticks(ang,tlabels,fontsize=8); ax.tick_params(axis='x',pad=7); ax.set_yticklabels([]); ax.grid(color='#DDE5EC'); ax.set_title(f'{L} · Type {z}',fontweight='bold',pad=20)
-fig.subplots_adjust(hspace=.42,wspace=.34,top=.88,bottom=.10)
-fig.text(.5,.02,'U = uncertainty  ·  L = legal/regulatory  ·  C = internal constraint  ·  E = external shock',ha='center',color='#52606D')
-save(fig,'figure_03b_theme_profiles.png')
 
-# Role-theme fingerprints by learner and outcome.
-rtd=df[df.group_type.eq('role_theme')].copy(); rtd[['role','theme']]=rtd.group.str.split('|',expand=True)
-theme_short={'risk_uncertainty':'Uncertainty','risk_legal':'Legal','risk_constraint':'Constraint','risk_external':'External'}
-fig,axs=plt.subplots(2,3,figsize=(11,7),sharex=True,sharey=True)
-for ri,L in enumerate(learners):
- for ci,z in enumerate(outcomes):
-  ax=axs[ri,ci]; s=rtd[(rtd.learner==L)&(rtd.outcome_z==z)].groupby(['role','theme']).probability_drop.mean(); mat=s.unstack(fill_value=0).reindex(index=roles,columns=themes).fillna(0); val=norm_signed(mat.values); rk=pd.DataFrame(np.abs(mat.values)).rank(pct=True).values
-  for yi in range(len(roles)):
-   for xi in range(len(themes)): ax.scatter(xi,yi,s=20+250*rk[yi,xi],c=val[yi,xi],cmap=cmap,norm=TwoSlopeNorm(vcenter=0,vmin=-1,vmax=1),edgecolor='white',lw=.6)
-  ax.set_title(f'{L} · Type {z}',fontweight='bold'); ax.grid(color='#E7EDF2',lw=.6); ax.set_axisbelow(True); ax.invert_yaxis(); ax.spines[:].set_visible(False)
-for ax in axs[-1]: ax.set_xticks(range(4),[theme_short[x] for x in themes],rotation=25,ha='right')
-for ax in axs[:,0]: ax.set_yticks(range(len(roles)),roles)
-fig.suptitle('Role × theme textual fingerprints',fontweight='bold',fontsize=13,y=.99)
-fig.text(.5,.01,'Bubble area = within-cell importance rank; color = signed contribution scaled within each learner-outcome panel',ha='center',color='#52606D')
-save(fig,'figure_04_role_theme_fingerprints.png')
+def normalize_signed(values: np.ndarray) -> np.ndarray:
+    scale = np.nanmax(np.abs(values))
+    return values / (scale if scale else 1)
 
-# Cross-modal bipartite priority network (descriptive co-priority, not an interaction estimator).
-f0=pd.read_csv(IN); f0=f0[f0.outcome_z.eq(0)]
-fig,axs=plt.subplots(1,2,figsize=(12,5.5))
-for ax,L in zip(axs,learners):
- f=f0[(f0.learner==L)&(f0.group_type=='financial')].groupby('group').probability_drop.mean().clip(lower=0).nlargest(5); t=f0[(f0.learner==L)&(f0.group_type=='role_theme')].groupby('group').probability_drop.mean().clip(lower=0).nlargest(5); fn=f/(f.max() or 1); tn=t/(t.max() or 1)
- yf=np.linspace(.88,.12,len(f)); yt=np.linspace(.88,.12,len(t))
- for i,(a,wa) in enumerate(fn.items()):
-  for j,(b,wb) in enumerate(tn.items()):
-   w=np.sqrt(wa*wb)
-   if w>=.48: ax.plot([.18,.82],[yf[i],yt[j]],color=blue,alpha=.08+.38*w,lw=.3+3.5*w,zorder=1)
- ax.scatter(np.full(len(f),.18),yf,s=250+520*fn.values,color=blue,edgecolor='white',zorder=3); ax.scatter(np.full(len(t),.82),yt,s=250+520*tn.values,color=orange,edgecolor='white',zorder=3)
- for y,n in zip(yf,f.index): ax.text(.13,y,labels.get(n,n),ha='right',va='center',fontsize=8)
- for y,n in zip(yt,t.index): ax.text(.87,y,n.replace('|',' × ').replace('risk_',''),ha='left',va='center',fontsize=8)
- ax.text(.18,.98,'Financial indicators',ha='center',fontweight='bold',color=blue); ax.text(.82,.98,'Textual fingerprints',ha='center',fontweight='bold',color=orange); ax.set_title(L,fontweight='bold',fontsize=11); ax.set_xlim(-.12,1.14); ax.set_ylim(0,1.04); ax.axis('off')
-fig.suptitle('Cross-modal co-priority network',fontweight='bold',fontsize=13)
-fig.text(.5,.02,'Node and edge weights combine within-modality normalized marginal importance; links are prioritization cues, not causal interactions',ha='center',color='#52606D')
-save(fig,'figure_07_cross_modal_network.png')
-print(OUT)
+
+# Figure 2: financial fingerprints by learner and failure path.
+financial = CLASS_DATA[CLASS_DATA["group_type"].eq("financial")]
+top_financial = (
+    financial.groupby("group")["probability_drop"]
+    .mean()
+    .abs()
+    .sort_values(ascending=False)
+    .head(12)
+    .index.tolist()
+)
+fig, axes = plt.subplots(1, 3, figsize=(15.8, 5.8), sharey=True)
+for axis, learner in zip(axes, LEARNERS):
+    panel = (
+        financial[financial["learner"].eq(learner)]
+        .groupby(["group", "outcome_z"])["probability_drop"]
+        .mean()
+        .unstack(fill_value=0)
+        .reindex(top_financial)
+    )
+    values = panel.values
+    signed = normalize_signed(values)
+    ranks = pd.DataFrame(np.abs(values), index=panel.index).rank(
+        pct=True, axis=0
+    ).values
+    for row_index, _ in enumerate(panel.index):
+        for column_index, _ in enumerate(OUTCOMES):
+            axis.scatter(
+                column_index,
+                row_index,
+                s=45 + 250 * ranks[row_index, column_index],
+                c=signed[row_index, column_index],
+                cmap=CMAP,
+                norm=TwoSlopeNorm(vcenter=0, vmin=-1, vmax=1),
+                edgecolor="white",
+                linewidth=0.7,
+            )
+    axis.set_xticks(range(3), ["Type 1", "Type 2", "Type 3"])
+    axis.set_title(learner, loc="left", fontweight="bold")
+    axis.grid(axis="both", color="#E7EDF2", linewidth=0.7)
+    axis.set_axisbelow(True)
+    axis.invert_yaxis()
+    axis.spines[["top", "right", "left", "bottom"]].set_visible(False)
+axes[0].set_yticks(
+    range(len(top_financial)),
+    [FINANCIAL_LABELS.get(value, value) for value in top_financial],
+)
+for axis in axes[1:]:
+    axis.tick_params(labelleft=False)
+fig.suptitle(
+    "Financial attribution fingerprints across failure paths",
+    fontweight="bold",
+    fontsize=13,
+    y=0.98,
+)
+fig.text(
+    0.5,
+    0.02,
+    "Bubble area = within-outcome importance rank; color = signed contribution scaled within learner.",
+    ha="center",
+    color="#52606D",
+)
+save(fig, "figure_02_financial_fingerprint.png")
+
+
+# Figure 3: role winner frequency across validation splits.
+role_data = CLASS_DATA[CLASS_DATA["group_type"].eq("role")]
+fig, axes = plt.subplots(1, 3, figsize=(15.2, 4.8), sharey=True)
+for axis, learner in zip(axes, LEARNERS):
+    panel = role_data[role_data["learner"].eq(learner)]
+    winners = panel.loc[
+        panel.groupby(["split_id", "outcome_z"])["probability_drop"].idxmax()
+    ]
+    frequency = (
+        winners.groupby(["outcome_z", "group"])
+        .size()
+        .div(winners.groupby("outcome_z").size())
+        .unstack(fill_value=0)
+        .T.reindex(ROLES)
+        .fillna(0)
+    )
+    mean = (
+        panel.groupby(["group", "outcome_z"])["probability_drop"]
+        .mean()
+        .unstack(fill_value=0)
+        .reindex(ROLES)
+        .fillna(0)
+    )
+    signed = normalize_signed(mean.values)
+    for row_index, role in enumerate(ROLES):
+        for column_index, outcome in enumerate(OUTCOMES):
+            axis.scatter(
+                column_index,
+                row_index,
+                s=30 + 700 * frequency.loc[role, outcome],
+                c=signed[row_index, column_index],
+                cmap=CMAP,
+                norm=TwoSlopeNorm(vcenter=0, vmin=-1, vmax=1),
+                edgecolor="white",
+                linewidth=0.8,
+            )
+    axis.set_xticks(range(3), ["Type 1", "Type 2", "Type 3"])
+    axis.set_title(learner, loc="left", fontweight="bold")
+    axis.grid(color="#E7EDF2", linewidth=0.7)
+    axis.set_axisbelow(True)
+    axis.invert_yaxis()
+    axis.spines[["top", "right", "left", "bottom"]].set_visible(False)
+axes[0].set_yticks(range(len(ROLES)), ROLES)
+for axis in axes[1:]:
+    axis.tick_params(labelleft=False)
+fig.suptitle(
+    "Which speaker role most often carries the marginal textual signal?",
+    fontweight="bold",
+    fontsize=13,
+)
+fig.text(
+    0.5,
+    0.02,
+    "Bubble area = share of validation splits in which the role ranks first; color = signed mean probability drop.",
+    ha="center",
+    color="#52606D",
+)
+save(fig, "figure_03a_role_winners.png")
+
+
+# Figure 4: risk-theme composition profiles.
+theme_data = CLASS_DATA[CLASS_DATA["group_type"].eq("theme")]
+angles = np.linspace(0, 2 * np.pi, len(THEMES), endpoint=False)
+closed_angles = np.r_[angles, angles[0]]
+fig, axes = plt.subplots(
+    3,
+    3,
+    figsize=(12, 10.4),
+    subplot_kw={"polar": True},
+)
+for row_index, learner in enumerate(LEARNERS):
+    for column_index, outcome in enumerate(OUTCOMES):
+        axis = axes[row_index, column_index]
+        values = (
+            theme_data[
+                theme_data["learner"].eq(learner)
+                & theme_data["outcome_z"].eq(outcome)
+            ]
+            .groupby("group")["probability_drop"]
+            .mean()
+            .reindex(THEMES)
+            .clip(lower=0)
+        )
+        values = values / (values.sum() if values.sum() > 0 else 1)
+        closed_values = np.r_[values.values, values.values[0]]
+        axis.plot(closed_angles, closed_values, color=COLORS[learner], linewidth=2)
+        axis.fill(closed_angles, closed_values, color=COLORS[learner], alpha=0.20)
+        axis.set_xticks(angles, ["U", "L", "C", "E"], fontsize=8)
+        axis.tick_params(axis="x", pad=7)
+        axis.set_yticklabels([])
+        axis.grid(color="#DDE5EC")
+        axis.set_title(
+            f"{learner} · Type {outcome}",
+            fontweight="bold",
+            pad=20,
+        )
+fig.subplots_adjust(hspace=0.42, wspace=0.34, top=0.90, bottom=0.08)
+fig.text(
+    0.5,
+    0.02,
+    "U = uncertainty · L = legal/regulatory · C = internal constraint · E = external shock",
+    ha="center",
+    color="#52606D",
+)
+save(fig, "figure_03b_theme_profiles.png")
+
+
+# Figure 5: role-theme fingerprints.
+role_theme = CLASS_DATA[CLASS_DATA["group_type"].eq("role_theme")].copy()
+role_theme[["role", "theme"]] = role_theme["group"].str.split(
+    "|", expand=True
+)
+fig, axes = plt.subplots(3, 3, figsize=(11, 10.2), sharex=True, sharey=True)
+for row_index, learner in enumerate(LEARNERS):
+    for column_index, outcome in enumerate(OUTCOMES):
+        axis = axes[row_index, column_index]
+        series = (
+            role_theme[
+                role_theme["learner"].eq(learner)
+                & role_theme["outcome_z"].eq(outcome)
+            ]
+            .groupby(["role", "theme"])["probability_drop"]
+            .mean()
+        )
+        matrix = (
+            series.unstack(fill_value=0)
+            .reindex(index=ROLES, columns=THEMES)
+            .fillna(0)
+        )
+        signed = normalize_signed(matrix.values)
+        ranks = pd.DataFrame(np.abs(matrix.values)).rank(pct=True).values
+        for role_index in range(len(ROLES)):
+            for theme_index in range(len(THEMES)):
+                axis.scatter(
+                    theme_index,
+                    role_index,
+                    s=20 + 250 * ranks[role_index, theme_index],
+                    c=signed[role_index, theme_index],
+                    cmap=CMAP,
+                    norm=TwoSlopeNorm(vcenter=0, vmin=-1, vmax=1),
+                    edgecolor="white",
+                    linewidth=0.6,
+                )
+        axis.set_title(
+            f"{learner} · Type {outcome}",
+            fontweight="bold",
+        )
+        axis.grid(color="#E7EDF2", linewidth=0.6)
+        axis.set_axisbelow(True)
+        axis.invert_yaxis()
+        axis.spines[["top", "right", "left", "bottom"]].set_visible(False)
+for axis in axes[-1]:
+    axis.set_xticks(
+        range(4),
+        [THEME_LABELS[value] for value in THEMES],
+        rotation=25,
+        ha="right",
+    )
+for axis in axes[:, 0]:
+    axis.set_yticks(range(len(ROLES)), ROLES)
+fig.suptitle(
+    "Role × theme textual fingerprints",
+    fontweight="bold",
+    fontsize=13,
+    y=0.99,
+)
+fig.text(
+    0.5,
+    0.01,
+    "Bubble area = within-cell importance rank; color = signed contribution scaled within each learner-outcome panel.",
+    ha="center",
+    color="#52606D",
+)
+save(fig, "figure_04_role_theme_fingerprints.png")
+
+
+# Figure 7: cross-modal co-priority networks.
+fig, axes = plt.subplots(1, 3, figsize=(17.2, 5.5))
+for axis, learner in zip(axes, LEARNERS):
+    financial_score = (
+        OVERALL_DATA[
+            OVERALL_DATA["learner"].eq(learner)
+            & OVERALL_DATA["group_type"].eq("financial")
+        ]
+        .groupby("group")["probability_drop"]
+        .mean()
+        .clip(lower=0)
+        .nlargest(5)
+    )
+    textual_score = (
+        OVERALL_DATA[
+            OVERALL_DATA["learner"].eq(learner)
+            & OVERALL_DATA["group_type"].eq("role_theme")
+        ]
+        .groupby("group")["probability_drop"]
+        .mean()
+        .clip(lower=0)
+        .nlargest(5)
+    )
+    financial_norm = financial_score / (
+        financial_score.max() if financial_score.max() > 0 else 1
+    )
+    textual_norm = textual_score / (
+        textual_score.max() if textual_score.max() > 0 else 1
+    )
+    financial_y = np.linspace(0.88, 0.12, len(financial_score))
+    textual_y = np.linspace(0.88, 0.12, len(textual_score))
+    for left_index, (_, left_weight) in enumerate(financial_norm.items()):
+        for right_index, (_, right_weight) in enumerate(textual_norm.items()):
+            edge_weight = np.sqrt(left_weight * right_weight)
+            if edge_weight >= 0.48:
+                axis.plot(
+                    [0.18, 0.82],
+                    [financial_y[left_index], textual_y[right_index]],
+                    color=BLUE,
+                    alpha=0.08 + 0.38 * edge_weight,
+                    linewidth=0.3 + 3.5 * edge_weight,
+                    zorder=1,
+                )
+    axis.scatter(
+        np.full(len(financial_score), 0.18),
+        financial_y,
+        s=250 + 520 * financial_norm.values,
+        color=BLUE,
+        edgecolor="white",
+        zorder=3,
+    )
+    axis.scatter(
+        np.full(len(textual_score), 0.82),
+        textual_y,
+        s=250 + 520 * textual_norm.values,
+        color=ORANGE,
+        edgecolor="white",
+        zorder=3,
+    )
+    for y_value, name in zip(financial_y, financial_score.index):
+        axis.text(
+            0.13,
+            y_value,
+            FINANCIAL_LABELS.get(name, name),
+            ha="right",
+            va="center",
+            fontsize=8,
+        )
+    for y_value, name in zip(textual_y, textual_score.index):
+        axis.text(
+            0.87,
+            y_value,
+            name.replace("|", " × ").replace("risk_", ""),
+            ha="left",
+            va="center",
+            fontsize=8,
+        )
+    axis.text(
+        0.18,
+        0.98,
+        "Financial indicators",
+        ha="center",
+        fontweight="bold",
+        color=BLUE,
+    )
+    axis.text(
+        0.82,
+        0.98,
+        "Textual fingerprints",
+        ha="center",
+        fontweight="bold",
+        color=ORANGE,
+    )
+    axis.set_title(learner, fontweight="bold", fontsize=11)
+    axis.set_xlim(-0.12, 1.14)
+    axis.set_ylim(0, 1.04)
+    axis.axis("off")
+fig.suptitle(
+    "Cross-modal co-priority network",
+    fontweight="bold",
+    fontsize=13,
+)
+fig.text(
+    0.5,
+    0.02,
+    "Node and edge weights combine within-modality normalized marginal importance; links are prioritization cues, not causal interactions.",
+    ha="center",
+    color="#52606D",
+)
+save(fig, "figure_07_cross_modal_network.png")
+
+print(OUTPUT)

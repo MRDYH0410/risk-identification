@@ -1,8 +1,8 @@
 {
   "model_c_source": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject\\combine_identification\\output\\model_c_features.csv",
-  "common_rows": 150,
+  "common_rows": 149,
   "outcome_counts": {
-    "1": 61,
+    "1": 60,
     "2": 77,
     "3": 12
   },
@@ -10,10 +10,11 @@
   "val_size": 0.2,
   "random_seed": 42,
   "model_a_feature_count": 15,
-  "model_b_text_feature_count": 458,
-  "model_b_prior_feature_count_precomputed": 3,
-  "model_c_feature_count": 476,
-  "strict_prediction_note": "Tree/deep comparison scripts recompute fold_prior_z inside each training split by default, so precomputed prior_z columns are not used unless --use-precomputed-prior is specified.",
+  "model_b_text_feature_count": 56,
+  "model_b_prior_feature_count_precomputed": 0,
+  "model_c_feature_count": 71,
+  "model_a_model_c_finance_equal": true,
+  "strict_prediction_note": "All missing finance values are imputed inside each training split. No outcome-derived text prior is included.",
   "outputs": {
     "common_sample": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject\\compare_prediction\\output\\prepared_inputs\\common_sample.csv",
     "model_a": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject\\compare_prediction\\output\\prepared_inputs\\model_a_comparison.csv",

@@ -7,7 +7,7 @@ legacy columns and adds auditable FinBERT fields. Company-level semantic
 embeddings are exported separately for the prediction pipeline.
 """
 from pathlib import Path
-import json, os
+import hashlib, json, os
 import numpy as np
 import pandas as pd
 import torch
@@ -35,13 +35,29 @@ def encode(texts,tok,model):
             z=mean_pool(model(**x).last_hidden_state,x['attention_mask']); z=torch.nn.functional.normalize(z,p=2,dim=1); out.append(z.cpu().numpy())
     return np.vstack(out).astype('float32')
 
+def selection_fingerprint(d, chosen):
+    """Hash the exact selected sentences so stale embeddings cannot be reused."""
+    digest=hashlib.sha256()
+    digest.update(f'{MODEL}|top={TOP}\n'.encode('utf-8'))
+    cols=[c for c in ['company_id','source_type','doc_id','sent_idx','text'] if c in d.columns]
+    for row in d.loc[chosen,cols].itertuples(index=False,name=None):
+        digest.update(('\x1f'.join(map(str,row))+'\n').encode('utf-8'))
+    return digest.hexdigest()
+
 def main():
     d=pd.read_csv(SRC,low_memory=False); d['text']=d.text.fillna('').astype(str); d['_row']=np.arange(len(d))
     sal=pd.to_numeric(d.sc_near_risk_ratio,errors='coerce').fillna(0)+pd.to_numeric(d.llm_pred_prob,errors='coerce').fillna(0)
     chosen=(d.assign(_sal=sal).sort_values(['company_id','source_type','_sal'],ascending=[True,True,False]).groupby(['company_id','source_type'],as_index=False).head(TOP).index)
     tok=AutoTokenizer.from_pretrained(MODEL,local_files_only=True); model=AutoModel.from_pretrained(MODEL,local_files_only=True)
-    proto=encode(DESCRIPTIONS,tok,model); cache=OUT/f'finbert_sentence_embeddings_top{TOP}.npz'
-    if cache.exists(): emb=np.load(cache)['emb']
+    proto=encode(DESCRIPTIONS,tok,model)
+    selected_sha256=selection_fingerprint(d,chosen)
+    cache=OUT/f'finbert_sentence_embeddings_top{TOP}_{selected_sha256[:16]}.npz'
+    if cache.exists():
+        emb=np.load(cache)['emb']
+        if len(emb)!=len(chosen):
+            raise AssertionError(
+                f'FinBERT cache row mismatch: cache={len(emb)}, selected={len(chosen)}'
+            )
     else:
         emb=encode(d.loc[chosen,'text'].tolist(),tok,model); np.savez_compressed(cache,emb=emb)
     sim=emb@proto.T; sem=np.exp((sim-sim.max(1,keepdims=True))/0.08); sem/=sem.sum(1,keepdims=True)
@@ -65,6 +81,6 @@ def main():
     totals=a.groupby(['company_id','role','source_type']).sum_prob.transform('sum'); a['a_mij']=a.sum_prob/np.maximum(totals,1e-12)
     a[['company_id','role','risk_bucket','sum_prob','N_sent','a_mij','source_type']].to_csv(AMIJ_OUT,index=False,encoding='utf-8-sig')
     d.drop(columns=['_row']).to_csv(SENT_OUT,index=False,encoding='utf-8-sig')
-    (OUT/'finbert_upgrade_summary.json').write_text(json.dumps({'model':MODEL,'top_sentences_per_firm':TOP,'reencoded_rows':int(len(chosen)),'total_rows':int(len(d)),'semantic_weight':.70,'legacy_llm_weight':.30,'embedding_dimensions':int(len(rows[0])-2)},indent=2),encoding='utf-8')
+    (OUT/'finbert_upgrade_summary.json').write_text(json.dumps({'model':MODEL,'top_sentences_per_firm':TOP,'reencoded_rows':int(len(chosen)),'total_rows':int(len(d)),'semantic_weight':.70,'legacy_llm_weight':.30,'embedding_dimensions':int(len(rows[0])-2),'selection_sha256':selected_sha256,'embedding_cache':str(cache)},indent=2),encoding='utf-8')
     print(SENT_OUT,AMIJ_OUT,EMB_OUT,sep='\n')
 if __name__=='__main__': main()

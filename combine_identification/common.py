@@ -51,25 +51,14 @@ Z_TO_OUTCOME_NAME = {
     3: "liquidation",
 }
 
-# Current Model A core used in the experimental version, without the true S&P
-# 500 market return because the current project only contains a legacy field
-# that duplicates firm return.
+# Locked point-in-time Model A schema.  The market distance has constant
+# semantics and is never replaced by the book distance.  Default Point and the
+# asset-gap transform remain construction/robustness fields, not primary inputs.
 MODEL_A_CURRENT_FEATURES = [
     "firm_return_1y",
-    "distance_to_default",
-    "tb3ms_decimal",
-]
-
-MODEL_A_CORE_FEATURES = [
-    "firm_return_1y",
-    "distance_to_default",
-    "tb3ms_decimal",
-    "market_return_1y",
-]
-
-MODEL_A_EXPANDED_FEATURES = [
+    "market_dd_proxy",
     "book_dd_proxy",
-    "asset_default_gap_ratio",
+    "market_dd_available",
     "market_equity_m",
     "roa",
     "current_ratio",
@@ -80,6 +69,13 @@ MODEL_A_EXPANDED_FEATURES = [
     "total_debt_equity_pct",
     "lt_debt_total_assets",
     "price_book",
+    "tb3ms_decimal",
+]
+
+MODEL_A_CORE_FEATURES = list(MODEL_A_CURRENT_FEATURES)
+MODEL_A_EXPANDED_FEATURES = [
+    # Kept empty by design.  The formal Model A block is the 15-variable list
+    # above; robustness variables are loaded through separate files.
 ]
 
 MODEL_A_ID_COLUMNS = [

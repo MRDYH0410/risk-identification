@@ -1,11 +1,16 @@
-﻿feature,formula,source,used_in_core_model_a
-firm_return_1y,"ln(P_m,t / P_m,t-12)",one year stock/calculate_outcome,True
-default_point_used,"max(ST debt and current portion LT debt, total current liabilities) + 0.5 * long-term debt",debt in current liabilities/calculate_output,False
-distance_to_default,"merton_dd_proxy if available, else ln(total assets / default point)",constructed in finance_identification,True
-merton_dd_proxy,"[ln((E+D)/D) + (r - 0.5*sigma_V^2)] / sigma_V, with E=price*shares and sigma_V=(E/(E+D))*sigma_E",price history + ratio analysis + debt + TB3MS,False
-tb3ms_decimal,TB3MS / 100 matched to firm reference month,3-Month Treasury Bill Rate/TB3MS.xlsx,True
-market_return_1y,"ln(SPX_t / SPX_t-12), matched to firm reference month",requires true S&P 500 price history file,True
-roa,FactSet Return on Assets,Ratio Analysis/output,False
-current_ratio,FactSet Current Ratio,Ratio Analysis/output,False
-cfo_current_liabilities,FactSet CFO / Current Liabilities,Ratio Analysis/output,False
-total_debt_total_assets_pct,FactSet Total Debt / Total Assets,Ratio Analysis/output,False
+﻿feature,family,definition,primary_model_a
+firm_return_1y,market,ln(P_t/P_t-12) at cutoff,True
+market_dd_proxy,structural,Merton-style market-informed DD proxy; no book fallback,True
+book_dd_proxy,structural,ln(total assets/default point),True
+market_dd_available,measurement,1 if market_dd_proxy observed; 0 otherwise,True
+market_equity_m,market,cutoff price times latest available shares,True
+roa,profitability,Return on Assets,True
+current_ratio,liquidity,Current Ratio,True
+quick_ratio,liquidity,Quick Ratio,True
+cfo_current_liabilities,cash_flow,CFO/Current Liabilities,True
+free_cash_flow_margin,cash_flow,Free Cash Flow Margin,True
+total_debt_total_assets_pct,leverage,Total Debt/Total Assets,True
+total_debt_equity_pct,leverage,Total Debt/Equity,True
+lt_debt_total_assets,leverage,Long-Term Debt/Total Assets,True
+price_book,valuation,Price/Book Value,True
+tb3ms_decimal,macro_rate,FRED TB3MS/100 at cutoff month,True

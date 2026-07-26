@@ -47,6 +47,7 @@ SPLITS_FILE = SPLIT_DIR / "repeated_stratified_splits.csv"
 ID_COLS = [
     "comparison_id", "sample_id_model_c", "company_id", "finance_company_id",
     "text_company_id", "source_type", "outcome_z", "outcome_name",
+    "cutoff_date", "exact_event_date", "event_date_source",
 ]
 
 
