@@ -1,0 +1,563 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,Good day and welcome to the Avid Q2 2017 Earnings Release Call. ,12,0,0.0
+1,"Today's call is being recorded.
+
+",6,0,0.0
+2,"At this time, I'd like to turn the conference over to Emily Walt from Investor Relations. ",17,0,0.0
+3,"Please go ahead.
+
+Good afternoon. ",5,0,0.0
+4,"Thank you, operator. ",3,0,0.0
+5,"My name is Emily Walt and on behalf of Investor Relations at Avid Technology, I would like to welcome you to our second quarter 2017 earnings call. ",27,0,0.0
+6,"With me today are Louis Hernandez, Jr.",7,0,0.0
+7,", Avid's Chairman and CEO; and Brian Agle, Avid's Senior Vice President and Chief Financial Officer.
+
+",17,0,0.0
+8,"On our call today, we will be using both non-GAAP measures and certain operational metrics, both of which are defined on our Form 8-K and supplemental financial and operational datasheet available on our Investor Relations web page. ",37,1,0.027027
+9,"These non-GAAP measures are also reconciled with GAAP measures in the slide deck that accompanies this call, the tables to our press release and in the supplemental financial and operational datasheet available on the Investor Relations section of our web site.
+
+",41,0,0.0
+10,"And now, I would like to turn the call over to our Chairman and Chief Executive Officer, Louis Hernandez, Jr.
+
+",20,0,0.0
+11,"Thank you, Emily. ",3,0,0.0
+12,"Hello everyone and thank you for joining us on our call today.
+
+",12,0,0.0
+13,"Bookings, revenue, non-GAAP operating expenses and adjusted EBITDA were in line with guidance and we saw our second consecutive quarter of free cash flow. ",24,0,0.0
+14,We completed the transformation we began in 2013 and I could not be prouder of this accomplishment. ,17,2,0.117647
+15,"I wanted to thank all of our employees, our customers, our partners and our investors for supporting us through this incredible journey.
+
+",22,0,0.0
+16,We've built the industry's first cloud-enabled enterprise platform. ,10,0,0.0
+17,It's essentially an operating system for the media industry. ,10,0,0.0
+18,"It's complemented with a comprehensive set of applications across the entire media workflow and we've certified almost 2,000 products to this ecosystem.
+
+",25,0,0.0
+19,This allows us to address the industry's most significant challenges and positions the company for long-term growth. ,18,5,0.277778
+20,"Now, the platform has allowed us to share common technologies across our suite of products, allowing us to create a leaner and more directed cost structure focused on high-return investments and the agility to launch new products and services less expensively. ",41,0,0.0
+21,"In total, we are on target to reduce total spend by $106 million by year-end.
+
+",15,0,0.0
+22,"At the same time, revenues have stabilized and adjusted EBITDA has improved. ",12,0,0.0
+23,"The end of the transformation also adds clarity and transparency to our financial results as the impact of the non-marketed products have run off and the accounting adjustments have ended.
+
+",30,0,0.0
+24,"As the company transitions to the growth mode, the company's operating results have become more predictable and there has been a significant shift to high recurring revenues. ",28,0,0.0
+25,Revenues as I mentioned have stabilized despite the significant shift to recurring revenues [indiscernible] (04:42) a dip in revenues. ,20,0,0.0
+26,"So, we're very pleased that it stabled while we are shifting to recurring. ",14,0,0.0
+27,"And adjusted EBITDA is converting to cash at a more normalized rate.
+
+",12,0,0.0
+28,"The company's cloud-enabled platform, comprehensive application suite and marketplace of third-party products, along with greater flexibility on delivering pricing, has driven a significant increase in recurring revenue bookings and contractually committed backlog, which is providing improved visibility going forward.
+
+",40,1,0.025
+29,"Today, Avid's cloud-enabled enterprise platform has uniquely positioned the company to capitalize on opportunities ahead. ",16,0,0.0
+30,The adoption of the MediaCentral Platform by large media enterprises continues. ,11,0,0.0
+31,"We've now had several quarters of enterprise transactions with several large enterprise deals, again, this quarter which I'll review in just a moment.
+
+",25,0,0.0
+32,"On the opposite side of this spectrum, for individuals, new customers made up a substantial majority of paying individual cloud-enabled subscribers, representing a 91% increase year-over-year. ",26,0,0.0
+33,"Our strategic alliance with Microsoft is going well and we're really excited about the coming quarters of cloud-related releases that we'll be announcing with them.
+
+",27,0,0.0
+34,"While there obviously remain challenges ahead, I'm confident in the company's ability to execute on this strategy moving forward and I look forward to sharing the results as we move to the second half of the year.
+
+",39,1,0.025641
+35,"I'm going to move to the next page now and I know we've talked -- some of you heard us talk about transformation, a quick recap. ",28,0,0.0
+36,"Upper left, we have this amazing distribution, great global brands, category-leading products, but they were in slower growth areas.
+
+",19,0,0.0
+37,"We built this enterprise platform for the entire workflow, put those applications on and then added applications to allow us to anticipate in the higher growth areas. ",27,1,0.037037
+38,"We knew it had to be an open and flexible platform, which is on the right in the center there in blue are all the certified applications. ",27,0,0.0
+39,"So, if you want competitive products that can share the platform or third-party products, they're all integrated onto a common platform.
+
+",22,0,0.0
+40,"The result would be an ability for us to package and price products for both Tier 1 at the high end and also Tier 3 at the low end in a very cost-effective way, thereby expanding our market, increasing revenue streams and driving down costs.
+
+",45,0,0.0
+41,And the next page really highlights what it took to complete this transition and why we're so excited about our position for long-term growth. ,25,0,0.0
+42,"I think it would be hard for you to find many companies that have gone through the dramatic set of changes that Avid has.
+
+",24,0,0.0
+43,"I know a lot of people talk about transformation but, if you look at some of these statistics, I think you'll agree it has been pretty amazing journey for us. ",31,0,0.0
+44,"You know the amount of innovation that we've done during this change, 20% of our entire code base has been written in the last 3.5 years.
+
+",28,0,0.0
+45,"22% of our patents, and you know we have a pretty large patent portfolio, have been granted during this transformation period. ",21,0,0.0
+46,"The platform that we have created, not only allowed us to lunch 44 new products, but actually decreased our development resource needs by 25% because of flexibility and extensibility. ",29,0,0.0
+47,"This has been a major shift and a technology investment for this company.
+
+",13,0,0.0
+48,"And of course, we needed a different kind of talent pool to help us address today's issues. ",18,0,0.0
+49,"65% of the employees are new since we started the transformation, 65% of the entire direct employee community and what we really needed was the teams in the right place with the right people to drive this strategy.
+
+",38,0,0.0
+50,"Of course, we also had to relocate 70% of our offices and redeployed our workforce to be closer to our customers to deliver better service. ",25,0,0.0
+51,"As a result of the changes in the investments, we've also been able to drive up efficiency. ",18,0,0.0
+52,"The $106 million savings program that we launched will be completed by the end of this year.
+
+",17,0,0.0
+53,We've already completed a majority of that and are on track to complete the planned changes this year. ,19,0,0.0
+54,"And as a result, you've seen us work through the non-marketed products, which we're completely finished with now and the tale of the restatement with some of the accounting adjustments is also complete.
+
+",35,0,0.0
+55,"The real thing I'm most excited about is why we did this in the first place and it is to benefit our community, our customers. ",26,0,0.0
+56,MediaCentral Platform was designed to address the most significant problems the industry faces. ,13,3,0.230769
+57,"We now have technologies and tools that allow much greater agility and flexibility, and we can provide better service and deployment models to meet those customers' needs.
+
+",27,0,0.0
+58,"In the end, it is an end-to-end solution for the media industry, positioning Avid to have a much more strategic role. ",21,0,0.0
+59,"I think for investors also, they'll benefit, clear financials are emerging due to the end of the revenue adjustments, improved predictability and visibility with increased recurring revenue and revenue backlog, consistent adjusted free cash flow growth and more importantly, a platform for long-term growth, which we're hoping to begin to see the second half of 2017.
+
+",58,0,0.0
+60,"If you turn to the next slide, you'll see the success that we've had and the progress. ",19,0,0.0
+61,"You've seen before in upper left, the platform adoption. ",10,0,0.0
+62,"This is really large media organizations adopting an enterprise-wide operating system to drive down costs and then they buy applications that we try to cross-sell and upsell, and increase in lifetime value over time.
+
+",34,0,0.0
+63,"Upper right is the other side of the spectrum, individuals and small teams with subscriptions and digital sales, both surging and it's really those subscriptions as opposed to digital sales and the platform adoption, which have been flipping over to most of the multiyear enterprise deals, which is driving this huge shift to recurring revenue bookings.
+
+",57,1,0.017544
+64,"It started at a nascent level, as you guys have heard, a couple years ago and now is at the 42% this last quarter. ",24,0,0.0
+65,"Remember, we started at about 13% before we started the transformation and that's what's driving this pretty significant increase in contractually committed backlog. ",25,0,0.0
+66,"And that would both include the off-balance sheet contracts that are committed as well as deferred revenue, pretty significant investments in both cases -- increases in both cases driving increased visibility.
+
+",31,3,0.096774
+67,"If you go to the next page, you'll see some examples of some of the traction. ",17,0,0.0
+68,"As I mentioned early on, I know you guys remember Sinclair or probably remember Sinclair, which was the early canary in the coal mine about what was to come. ",29,0,0.0
+69,"We now have had a couple of quarters of pretty steady stream enterprise agreement and our pipeline continues to build.
+
+",20,0,0.0
+70,"Most of these agreements have these typical characteristics, multiyear agreements, enterprise pricing models against multiple applications sitting on top of MediaCentral Platform. ",22,1,0.045455
+71,"And then we usually bundle in products and services, and they want operating models that are spread out over multiple years, drives down savings and efficiencies while delivering the best individual tools of the workflow and saves them money. ",39,0,0.0
+72,"And for us, it increases our total revenue and makes it a recurring revenue element.
+
+",15,0,0.0
+73,Meredith is a good example. ,5,0,0.0
+74,Meredith Corporation is one of America's leading media and marketing enterprises. ,12,0,0.0
+75,"In Q2, we signed a double-digit in millions multiyear agreement for the full MediaCentral Platform and several applications, an example of what we're continuing to see in this area.
+
+",30,0,0.0
+76,"If you look to the other side with individuals, what we've been able to do with the platform is deploy these individual applications at a much more cost-effective way. ",30,0,0.0
+77,"We've listed the first products, the free versions here, and you can see the freemium model and what this has done, was allowing us to attract professional users that couldn't afford to participate in our ecosystem.
+
+",38,0,0.0
+78,"What's happening, it has become a powerful low-cost acquisition tool with very high conversion rates and that's what's leading to the cloud-enabled subscriptions, which have now reached 78,000 in Q2. ",34,0,0.0
+79,This is a 91% increase year-over-year in subscribers. ,8,0,0.0
+80,The majority are net new customers. ,6,0,0.0
+81,"And the great thing about it is the Avid digital ecosystem allows those individual customers to purchase additional cloud services, plug-in hardware, plug-in software to increase the lifetime value.
+
+",29,0,0.0
+82,"So those are some examples about the kind of strategy you're seeing us follow, leading to my last slide on strategy which is what's next.
+
+",27,0,0.0
+83,"So, we've ended up with a platform that has a common shared services bus, multiple application sharing common user experience, and those are the applications, those three levels in the upper left. ",33,0,0.0
+84,"In the blue on the right is the ecosystem of partners, which we've certified which all work on the same platform.
+
+",22,0,0.0
+85,"Of course, you can deploy this on premise, private cloud or public cloud. ",13,0,0.0
+86,"So, what's next? ",4,0,0.0
+87,We've had a couple of applications in the cloud. ,10,0,0.0
+88,"We need to put the whole platform in the cloud, which we're doing with Microsoft and then you'll see us move to expand services offerings like things that used to be on premise, like data management services and employees, as they move to the cloud, Avid will be able to participate in some of those revenue streams. ",59,0,0.0
+89,"And of course, we'll continue to add products as well.
+
+",11,0,0.0
+90,"So, what's next for Avid? ",6,0,0.0
+91,"Focus on cloudifying the entire platform and all the applications; making everything that we have built just work better to make it more obvious, this is a better way to operate in the media ecosystem, and to get more people to use it. ",43,0,0.0
+92,"And that's what you'll see Avid focused on.
+
+",10,0,0.0
+93,"And so, as I wrap up here, we started this transformation with a pretty amazing brand and market-changing heritage products. ",20,0,0.0
+94,"However, we were operating in a slow growth and increasingly commoditized area that didn't address the larger business needs of the industry. ",23,1,0.043478
+95,"By creating an operating system for the media industry, the MediaCentral Platform, we were able to allow our heritage products to operate at a lower cost with greater flexibility and we were able to add new products and services to address the more significant business issues, while driving down the unit economics to be a part of the industry and allowing us to participate in higher growth areas with higher recurring revenues.
+
+",72,0,0.0
+96,"At the core, we've been shifting to the recurring revenue model, which you've seen, driven by both subscriptions on the individuals and maintenance, and also adding new services along with the enterprise customers embracing this strategy, which are increasingly looking for multiyear more cost-effective subscription models.
+
+",48,0,0.0
+97,"With the initial crate of products in the cloud, our announcement with Microsoft to move the entire stack to the cloud, the most comprehensive in the industry, we feel we're poised to continue our momentum.
+
+",36,0,0.0
+98,"Now that we've exited Avid's transformation phase, we can focus our efforts on taking advantage of the expanded market opportunities and the Avid Everywhere strategy overall. ",28,0,0.0
+99,"And with that, I'd like to turn over to Brian to review our more detailed financial results. Brian?
+
+",19,0,0.0
+100,"Thank you, Louis and good afternoon, everyone. ",7,0,0.0
+101,"We had a strong second quarter meeting or exceeding our guidance on all metrics.
+
+",14,0,0.0
+102,"In particular, adjusted free cash flow was favorable to our guidance. ",11,0,0.0
+103,"Bookings, revenue, non-GAAP operating expenses and adjusted EBITDA fell within the guidance range. ",13,0,0.0
+104,"Let's move to Slide 15 to discuss the Q2 results in more detail.
+
+",14,0,0.0
+105,We were pleased with our performance this quarter. ,8,0,0.0
+106,"Excluding Greater China, bookings on a constant currency basis were $104.",11,0,0.0
+107,"3 million, an increase of 3% year-over-year and flat sequentially. ",10,0,0.0
+108,"On a reported basis, bookings excluding Greater China were $98 million, an increase of 1% year-over-year and 2% sequentially, including storage which was up 19.",25,0,0.0
+109,"8% and digital which was up 24% year-over-year.
+
+",8,0,0.0
+110,Non-GAAP revenue was $102.,4,0,0.0
+111,"4 million for the second quarter, down 2% sequentially and 24% year-over-year. ",12,0,0.0
+112,"Excluding the impact of the pre-2011 revenue amortization and elimination of implied post-contract support or PCS, revenue was flat sequentially a positive indicator that revenue is stabilizing.
+
+We note a $22.",31,0,0.0
+113,6 million year-over-year decrease related to the impact of pre-2011 revenue amortization and the elimination of PCS. ,17,0,0.0
+114,"We are pleased to see these adjustments are moving to immaterial levels, providing a clear financial picture and also a better conversion of adjusted EBITDA to adjusted free cash flow.
+
+",30,0,0.0
+115,Non-GAAP gross margin as a percentage of revenue was 60.7%. ,11,0,0.0
+116,"As you normalize for the impact of pre-2011 revenue amortization and the elimination of PCS, our gross margin as a percentage of revenue was 60.",25,0,0.0
+117,"5%, down 2 percentage points sequentially and flat year-over-year.
+
+",9,0,0.0
+118,Non-GAAP operating expenses for the quarter were $56.6 million. ,10,0,0.0
+119,"Our non-GAAP operating expenses decreased $8 million year-over-year or 12%, and increased $0.",13,0,0.0
+120,5 million sequentially or 1%. ,5,0,0.0
+121,"This small sequential increase is primarily due to an increase in seasonal marketing spend related to our customer conference.
+
+",19,0,0.0
+122,"In addition, in the quarter -- in the current quarter, we experienced $1.",13,0,0.0
+123,8 million of expense related to unrealized foreign currency loss from revaluation of our balance sheet. ,16,0,0.0
+124,Adjusted EBITDA is $8.,4,0,0.0
+125,"5 million for the quarter, excluding the impact of the pre-2011 revenue amortization and the elimination of implied PCS was up 33% year-over-year and down 22% sequentially.
+
+",27,0,0.0
+126,Adjusted EBITDA margin as a percentage of revenue was 8.7%. ,11,0,0.0
+127,We were pleased to see a strong adjusted EBITDA conversion rate to adjusted free cash flow. ,16,0,0.0
+128,We note a year-over-year improvement of $36.,7,0,0.0
+129,"4 million of adjusted free cash flow.
+
+",7,0,0.0
+130,"As we turn to the next slide, we see the breakout of Greater China and Rest of World bookings by quarter. ",21,0,0.0
+131,We are pleased with Rest of World bookings growth on a sequential and year-over-year basis. ,15,0,0.0
+132,"I should also note, Jetsen, our Greater China business met their Q2 commitments.
+
+",13,1,0.076923
+133,We continue to be positive on the commercial arrangement which is now in its third quarter of operations. ,18,0,0.0
+134,"From an operational perspective, the additional $30 million efficiency program savings in 2017 – excuse me, we continue to execute on the additional $30 million efficiency program savings in 2017 by leveraging the development platform, enabling more opportunities for talent alignment, related facilities rationalization, and improved product profitability. ",47,1,0.021277
+135,We are on track with this 2017 initiative. ,8,0,0.0
+136,"Of course, this is in addition to the original $76 million annualized savings goal achieved last year.
+
+",17,0,0.0
+137,"Now on to Slide 18, at June 30, 2017, we had total liquidity of $52.",15,0,0.0
+138,4 million including $47.,4,0,0.0
+139,4 million of cash and a $5 million undrawn revolver. ,10,0,0.0
+140,Our accounts receivable balance was $34.,6,0,0.0
+141,"4 million, a substantial reduction sequentially and year-over-year.
+
+",8,0,0.0
+142,Day sales outstanding or DSO was 31 days at the end of the quarter. ,14,0,0.0
+143,Inventory was down by $7.,5,0,0.0
+144,9 million to $41.,4,0,0.0
+145,2 million sequentially with an inventory turn ratio of 3.9 times. ,12,0,0.0
+146,Long-term debt at the end of Q2 was $189.9 million. ,11,0,0.0
+147,"As outlined at the beginning of the year, our amended agreement with Cerberus provided more favorable leverage ratio requirements for future periods, beginning the quarter ending June 30, 2017.
+
+",29,1,0.034483
+148,"This quarter, we saw the ratio improve to 4.",9,0,0.0
+149,2 from the original ratio of 3.5. ,8,0,0.0
+150,"Next quarter, the leverage ratio moves to 4.8. ",9,0,0.0
+151,"Total revenue backlog at June 30, 2017 was $488 million. ",10,0,0.0
+152,"We continue to see year-over-year growth in total revenue backlog and excluding pre-2011 and elimination of PCS of $53.3 million.
+
+",21,0,0.0
+153,We continue to have mix changes between deferred revenue and off-balance-sheet backlog. ,12,0,0.0
+154,"The off-balance-sheet backlog, which is contractually committed revenue increased $86.",10,0,0.0
+155,2 million year-over-year. ,3,0,0.0
+156,More of our quarterly recognized revenue is coming directly from off-balance-sheet backlog. ,12,0,0.0
+157,"In Q2, 80% of our recognized revenue came from March 31, 2017 deferred revenue and off-balance-sheet backlog.
+
+",17,0,0.0
+158,"As we've completed the transformation, we highlight the move to a recurring revenue model driven by our mix of bookings and specifically illustrate the growth of off-balance-sheet backlog. ",29,0,0.0
+159,"Since December 31, 2013, our off-balance-sheet backlog has grown from $92 million to $284 million as of June 30, 2017. ",20,0,0.0
+160,"This is an increase of $192 million over this period.
+
+",10,0,0.0
+161,"Off-balance-sheet backlog is contractually committed bookings, representing future billings, revenue, EBITDA and cash. ",13,0,0.0
+162,"This is a valuable and material asset for us as we look forward.
+
+",13,0,0.0
+163,Now on to Slide 20. ,5,0,0.0
+164,"Turning to our adjusted free cash flow generation for the quarter, adjusted free cash flow increased $36.",17,0,0.0
+165,4 million year-over-year to $6.2 million. ,7,0,0.0
+166,"Please note in Q2 2016, a $9.",7,0,0.0
+167,1 million employee bonus was paid. ,6,0,0.0
+168,"In the current year, the bonus payout has been deferred to later this year.
+
+",14,0,0.0
+169,We are pleased that this is the third consecutive quarter of positive adjusted free cash flow and the second quarter of positive free cash flow. ,25,0,0.0
+170,"The increase was driven by continued execution of the efficiency program and working capital optimization.
+
+",15,0,0.0
+171,"Consistent with last quarter, we have provided details of free cash flow and adjusted free cash flow. ",17,0,0.0
+172,"In the current quarter, our free cash flow of $1.",10,0,0.0
+173,2 million improved $37.,4,0,0.0
+174,8 million over last year. ,5,0,0.0
+175,The Q2 2017 nonrecurring items were higher than expected due to higher restructuring payments. ,14,0,0.0
+176,"We expect these nonrecurring items to be materially lower in the next two quarters.
+
+",14,0,0.0
+177,"On Slide 22, we present our Q3 2017 financial guidance. ",10,0,0.0
+178,"For the third quarter, we expect bookings on a constant currency basis to be between $95 million to $109 million and on an as-reported basis to be between $87 million to $201 million. ",33,0,0.0
+179,"Please note that these guidance ranges exclude bookings for Greater China, which represented $4.",14,0,0.0
+180,"3 million of bookings in the third quarter of 2016.
+
+",10,0,0.0
+181,We are guiding GAAP revenue for Q3 to be in the range of $94 million to $104 million and non-GAAP operating expenses to be in the range of $52 million to $56 million. ,33,0,0.0
+182,Adjusted EBITDA is expected to be in the range of $8 million to $14 million. ,15,0,0.0
+183,Adjusted free cash flow to be in the range of negative $7 million to positive $1 million. ,17,0,0.0
+184,"We are reaffirming our guidance for the full year of 2017 as we communicated to you on our earnings call on March 23, 2017.
+
+",24,0,0.0
+185,Let me summarize our Q2 financial performance. ,7,0,0.0
+186,"We met or exceeded our guidance, cash and liquidity is steady and strengthening, backlog continues its growth trajectory, and we are pleased to reaffirm our 2017 guidance.
+
+",27,0,0.0
+187,"I'll now turn it back to Louis for some closing remarks.
+
+",12,0,0.0
+188,"Thank you, Brian. ",3,0,0.0
+189,"And I'd like to wrap things up, if you want to turn to Slide 25, we met or beat guidance on all metrics and performance drove an improvement in our liquidity position. ",33,0,0.0
+190,"These areas continue to be a top priority for Avid.
+
+",10,0,0.0
+191,"Our key metrics for platform adoption, subscriptions, digital, recurring and efficiencies demonstrate that Avid Everywhere strategy for enterprises and individuals is working. ",22,0,0.0
+192,"Q2 results and our reaffirmed 2017 guidance reveal a financial core model emerging that is clear, has greater visibility, and is profitable with improved cash flow conversion.
+
+",27,0,0.0
+193,"With the transformation complete, Avid is actively positioning itself for growth and profitability by offering the only cloud-enabled enterprise software platform, specifically for media. ",24,0,0.0
+194,"As more and more customers look for new and innovative ways to merge their needs and leverage the cloud, Avid's comprehensive platform delivers long-term value and improves total cost of ownership for both enterprises and the individuals, especially when compared to point solution providers.
+
+",45,0,0.0
+195,"We'll go first to Matthew Galinko with Sidoti.
+
+Hey. ",10,0,0.0
+196,"Good afternoon, guys. ",3,0,0.0
+197,"Louis, you touched on, I think your words were just making the platform easier to use with more obvious benefits to the user. ",23,0,0.0
+198,"I am just wondering if you could fill that in a little bit more in terms of, does that relate to feedback from early adopters or just kind of your internal roadmap? ",32,1,0.03125
+199,"And then how do you weigh that in terms of -- how important is that to getting more enterprise deals done?
+
+",21,0,0.0
+200,"First Matt, thanks for calling in. ",6,0,0.0
+201,"The enterprise pipeline is growing rather dramatically, absolutely we're learning a lot from the initial installation that we've done and I think we have a pretty steady stream now of enterprise deals coming in.
+
+",36,0,0.0
+202,"If you remember early on, it was hard for us to predict, and what I would say is – the reason I wanted to point that out is there is no more huge heavy lifting left. ",35,0,0.0
+203,"The NEXIS software define was a big step because you can be hardware independent and we certified as you know with our own, but it can also be put in a cloud, and putting everything in the cloud is the next big thing, but there's no big infrastructure elements that we have to build. ",55,0,0.0
+204,"And so we're going to turn our attention to just making everything better.
+
+",14,0,0.0
+205,"And what I mean is the balance between an individual application, let's say graphics or storage or media composer, and the question we have to ask ourselves is, is it better to make that individual application work better for the user? ",42,1,0.02381
+206,Is it better to make an investment to show that it works in concert with the platform or make everything just simpler to use in a more integrated way. ,29,0,0.0
+207,"And those are the kind of questions that we're now focused on as opposed to heavy component parts being built.
+
+",21,0,0.0
+208,"So, if you look at for instance the Cloud UX, which we demonstrated at NAB, if you walk around any major media enterprise and you walk into their newsroom and then you go to the editorial suite and then you go over to their studio or graphics, and then you go over to their storage area, you'll see different applications and different providers.
+
+",64,0,0.0
+209,"With a common UX on the platform, it all looks the same, whether or not it's Avid's products or in the future anybody else's, and today they're all integrated. ",33,0,0.0
+210,"So that's an example where we want to make that integrated simplistic experience better and more efficient, because training costs go down and it's all integrated.
+
+",28,0,0.0
+211,"So that's what I meant by that, the way you onboard a new customer or certified vendor, we want to make that simpler, the deployment model, the usability, and we have to balance that Matt with still making sure our individual applications remain very competitive.
+
+",46,0,0.0
+212,"So, certainly got a lot of great feedback from clients. ",10,0,0.0
+213,We want to get more people to use it. ,9,0,0.0
+214,"It seems like the market is ready to help us get more people, but of course we're learning a lot about the things we need to change. ",28,0,0.0
+215,"The last thing I would mention as you know and we talk about moving to these enterprise deployments, we used to let's say install 150, 300 Media Composer, and that was in enterprise deployment.
+
+",35,0,0.0
+216,"You go to a big client, you turn them all on, they work and you basically left because, if something happened, it didn't impact the rest of the workflow because they were individual components that the client put together. ",40,0,0.0
+217,"In our model now, how we deploy is quite different because we're deploying not only an end to end enterprise system, multiple applications at once and every one connects to the other parts.
+
+",34,0,0.0
+218,"It makes it more efficient, but it also makes it a more complicated deployment. ",14,1,0.071429
+219,"So, our training of our professional services, our project planning, the kind of people we have, the way we deliver a service, how long we're at the client is all changing and we're learning a lot from these early installations. ",42,0,0.0
+220,"So that's what we meant, Matt.
+
+Got it. Appreciate that. ",11,0,0.0
+221,"That's all from me for now.
+
+Thanks Matt.
+
+",9,0,0.0
+222,"We'll take our next question from Vahid Khorsand with BWS Financial.
+
+Hi. ",13,1,0.076923
+223,"First question, you were just talking about free cash flow and the relationship with deferred bonuses. ",16,1,0.0625
+224,"When do you expect to pay out those bonuses?
+
+",9,0,0.0
+225,We plan to pay those bonuses later in the year. ,10,0,0.0
+226,"So, we are comfortable where we are and we have a plan to pay between now and of course the end of the year.
+
+Okay. ",25,0,0.0
+227,"And then, so going forward, is that going to be something that is going to be towards the end of the year and so the beginning of the year then?
+
+",30,0,0.0
+228,"This year in particular, it's more of an exception.
+
+Okay. ",11,0,0.0
+229,"And then on your revenue guidance, what is driving that number? ",11,0,0.0
+230,"Is it -- can you give some kind of background on what the drivers are?
+
+",15,0,0.0
+231,"Well, the core drivers are, we have good visibility into our deferred revenue. ",13,0,0.0
+232,"We know in our – balance sheet backlog is scheduled to roll into revenue and we also have reasonably good visibility to not only our bookings forecast, but also the conversion rate to revenue. ",33,0,0.0
+233,"Those are the three pieces that make up our revenue forecast and projections.
+
+",13,0,0.0
+234,"And I would say, Vahid, that one thing that's happening it's not yet a majority but you're seeing the growth in our contractually committed backlog and that gives us more visibility into the coming quarters. ",38,1,0.026316
+235,"So, the good news is, as we enter a quarter, we know more about the percentage of revenue that's coming in.
+
+",22,0,0.0
+236,"The bad news is we have less of a chance to impact the current quarter, because less converts in the quarter for what we're booking. ",26,1,0.038462
+237,"And so, the good news is that visibility gives us a little more comfort into any successive quarter. ",18,0,0.0
+238,"And as you could see, the revenue has stabilized while we're shifting to this recurring and have greater visibility. ",20,0,0.0
+239,"So that's one of the things that gives us the confidence in reaffirming the full year.
+
+Okay. ",18,0,0.0
+240,"And so, with the restructuring complete and it seems like most of the, as you were saying, heavy lifting is out of the way, when should we expect to see more meaningful impacts on the free cash flow line?
+
+",39,0,0.0
+241,"So, we -- as you look at our guidance for the year, clearly the Q3 guidance as well as the implied Q4 guidance gives you a view of where that is and we'll provide more information as we go into 2018, but we're really pleased with our year-over-year progress.
+
+",51,0,0.0
+242,"We'll go next to Steven Frankel with Dougherty.
+
+Good afternoon. ",11,0,0.0
+243,"I would like to revisit this bonus payment deferral issue, could you give us an idea of how much that was. ",21,0,0.0
+244,"And again why late in the year I know one in the prior year it was pushed from Q1 to Q2, what made you push it further than that?
+
+",29,0,0.0
+245,"So, hi Steve, this is Brian. ",6,0,0.0
+246,The amount of the bonus that will be paid later in the year is just over $10 million. ,18,0,0.0
+247,We've decided to pay it later in the year to be very focused on our cash and want to make sure that we're being responsible as we pay those bonuses. ,32,0,0.0
+248,"We've communicated that and that's the path that we're taking.
+
+",13,0,0.0
+249,"So, let's define being responsible, that means if I'm an employee, that payment -- is that payment at risk if you don't hit your target between now and the end of the year?
+
+",36,0,0.0
+250,"It is not at risk.
+
+Okay. ",6,0,0.0
+251,"And can we go and bridge your free cash flow guidance for Q3 and the year from the adjusted basis that you're giving to GAAP free cash flow?
+
+",29,0,0.0
+252,"So, if you do that, I would suggest that for the nonrecurring items, because that's the large reconciling item, what's left in the second half of the year for nonrecurring will end up -- that will end up being $5 million to $6 million of nonrecurring in Q3 and Q4.
+
+",52,0,0.0
+253,"And how much of that is in Q3?
+
+",8,0,0.0
+254,"It's about half-half.
+
+All right. ",6,0,0.0
+255,"And that's the only difference between adjusted and GAAP, or you say are there other things, again are there other things in there? ",24,0,0.0
+256,"Before, you said there were $15 million of adjustments for the year in your prior guide, is that still right?
+
+Okay. ",21,0,0.0
+257,"And gross margins were down sequentially, where do you think they bottomed or what does it take to start to make them ramp up from here?
+
+",26,0,0.0
+258,"So gross margin, as you know, I think the important thing to do as you highlighted, you know this Steve, is to probably parse out the pre-2011 elimination of PCS. ",30,0,0.0
+259,"So, at the moment we're just slightly north of 60%. ",11,0,0.0
+260,"I think it's probably fair to say, this is probably where we bottom out, it's probably steady and hopefully we'll see some improvement from here.
+
+Okay. ",29,0,0.0
+261,"And you think from a product engineering standpoint, have you gotten the COGS down enough so that, if volumes ramp, you can get better gross margins?
+
+",26,0,0.0
+262,"Yes, I think – this is Louis, one of our opportunity is deciding that we don't have any of these huge building blocks. ",23,0,0.0
+263,"We have a big cloud release of Microsoft coming up at IBC, another one at NAB and the last one at NAB -- I mean at IBC the following year will be the storage piece, that would be the last piece.
+
+",41,1,0.02439
+264,"But those development efforts are largely funded by Microsoft, and so we have an opportunity to decide whether or not we want to gain more efficiencies or develop new growth areas, and that's one of the things we're going to be considering for the second half of the year.
+
+",51,0,0.0
+265,"But you can imagine, we've had some incredible work done by some fantastic employees building what we've had, but there's no big project left. ",27,0,0.0
+266,"So, there's a whole bunch of little things, we're deciding between I think we have an opportunity, that's one of the reasons we invested so much in this platform to decide whether or not at what level do we want to continue to innovate as opposed to just getting more people to use what we have and make it work better. ",64,1,0.015625
+267,"So, I doubt there will be upward pressure given the current plan on our R&D lines.
+
+",17,0,0.0
+268,"And this IBC announcement with Microsoft, is this more around the development or actual product that will be available this year?
+
+",21,1,0.047619
+269,"It'll be three -- I'm trying to repeat what we said with Microsoft, so let me make sure I use the words correctly. ",25,0,0.0
+270,"If you look at the Avid Everywhere suite with MediaCentral platform, we want to make the entire thing available in the cloud and that'll happen on key -- three key milestones.
+
+",32,0,0.0
+271,"A big piece will be this IBC, which will mean it's available and announced. ",15,1,0.066667
+272,There will be a big piece at NAB and the final piece is planned to be announced at IBC. ,19,0,0.0
+273,"And at that point, we should have the entire suite.
+
+",10,0,0.0
+274,"Obviously now, we're selling enterprise deals now and we have a couple of applications in the cloud that's driving our subscriptions. ",23,0,0.0
+275,"But as you know Steve, the big shift is our large media companies shifting to this recurring model and they're doing that now and many times, they want to make sure they have the option to ship to the cloud with their license agreement and with the type of terms that we're signing.
+
+",55,0,0.0
+276,"But there'll be a big chunk at NAB – at IBC, there'll be a big chunk at NAB and a smaller but important chunk at IBC in 2018.
+
+Okay. ",30,0,0.0
+277,"And Brian, going back to cash flow, what's the kind of bare-bones maintenance CapEx that you have to do this year?
+
+",22,0,0.0
+278,"So, I think we've previously said that $10 million is pretty bare-bones, but candidly at the moment I think we're even doing a little better than that. ",29,0,0.0
+279,"So, we've been very judicious in terms of how much we've spent.
+
+Yes. ",15,0,0.0
+280,"So, I guess I look at the first two quarters and say, are you being judicious or are you kind of starving the business just because where you are from a cash generation capability today?
+
+",35,0,0.0
+281,"No, I think Steve, I think we're being judicious. ",10,0,0.0
+282,"We know what we have to do and we're making those investments, but we're just having some tight discipline. ",21,0,0.0
+283,"So, I would not use the term starving. ",8,0,0.0
+284,"I would simply say that I think the business, we're very discreet when we look at the requests.
+
+Okay. ",20,0,0.0
+285,"And then in terms of inventory, was there anything in particular that drove such a sharp reduction in inventory in the quarter?
+
+",22,0,0.0
+286,"So, I think likewise, we put a lot of focus on inventory levels and as well as getting inventory out the door to fulfill to our customers So I think it's really a combination of both purchases and outflows.
+
+",40,0,0.0
+287,"I think that's right, and the two things I would add to that Steve is culturally, first of all, we've been -- you saw those statistics, massive changes going on. ",32,0,0.0
+288,"As things settle down and we realize what we've built, we start tightening up our processes internally.
+
+",18,1,0.055556
+289,"Also, storage was a big piece and we've done an excellent job of storage rebounding completely and that in anticipation of storage and actually there was a build-up and I would expect that the kind of working capital discipline that Brian and the team, Rashid and his team have enacted is probably what you'll see going forward.
+
+",59,3,0.050847
+290,"So, we probably were a little -- allowing a little bit of a build-up in anticipation of sales. ",18,1,0.055556
+291,"Also, I think because we're so busy with everything else, maybe didn't have that kind of discipline we would want. ",22,0,0.0
+292,"I think as things have settled down, enacted a little more discipline, new products are taking off.
+
+",17,0,0.0
+293,Probably you're going to see this kind of discipline going forward. ,12,0,0.0
+294,"I wouldn't expect anything other than the same kind of working capital management that you're seeing now.
+
+Okay. ",20,0,0.0
+295,"Great, thank you.
+
+",3,0,0.0
+296,"Thank you, Steve.
+
+",3,0,0.0
+297,And that does conclude today's question-and-answer session. ,8,0,0.0
+298,I'd like to turn it back to Louis Hernandez Jr. ,11,0,0.0
+299,"for closing remarks.
+
+Okay. ",4,0,0.0
+300,"Thank you everybody for joining us. Good afternoon.
+
+Thank you.
+
+",10,0,0.0
+301,This does conclude today's call. ,6,0,0.0
+302,Thank you for your participation. ,5,0,0.0
+303,You may now disconnect.,4,1,0.25

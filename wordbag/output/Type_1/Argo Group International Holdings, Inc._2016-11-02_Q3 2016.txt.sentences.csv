@@ -1,0 +1,371 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference call over to Susan Spivak Bernstein, SVP of Investor Relations. ",18,0,0.0
+1,"Please go ahead.
+
+",3,0,0.0
+2,"Thank you, and good morning everyone. ",6,0,0.0
+3,Welcome to Argo Group's conference call for the third quarter and nine months 2016 results. ,16,0,0.0
+4,"Last night, we issued a press release on earnings, which is available in the investors section of our Web site at www.argolimited.com. ",24,0,0.0
+5,"Presenting on the call today is Mark Watson, Chief Executive Officer; and Jay Bullock, Chief Financial Officer. ",17,0,0.0
+6,We're pleased to review the Company's results for the quarter as well as provide you with management's perspective on the business. ,24,0,0.0
+7,"As the operator mentioned, this call is being recorded.
+
+",9,0,0.0
+8,"With that, I'm pleased to turn the call over to Mark Watson, Chief Executive Officer of Argo Group. Mark?
+
+",20,0,0.0
+9,"After the market closed yesterday, Argo reported 10% growth in book value per share since the end of 2015 to $59.",21,0,0.0
+10,"65, that equaled an annualized return on average equity of 8.",11,0,0.0
+11,8%; growth in operating earnings per share of 58% to a $1.,12,0,0.0
+12,"12 per share in the third quarter, and for the first nine months of the year we grew operating earnings 23% to $3.",23,0,0.0
+13,"28 per share.
+
+",3,0,0.0
+14,The themes we've been talking about all year carried through in the third quarter. ,15,0,0.0
+15,"Rigorous in our underwriting standards, simplifying how we work and leveraging technology, always a focus on improving our margin and creating a more customer centric environment. ",26,2,0.076923
+16,"As you can see from our financial results I just discussed, the Company's performance continues to improve, and we're all positioned to continue the momentum. ",27,0,0.0
+17,"In short, in the quarter and frankly in a year where you've seen some not so favorable results in the market, we're executing and delivering strong results for our shareholders. ",32,0,0.0
+18,"Our long-term goal is to remain a leading global specialty underwriter with a reliable and increasingly visible brand.
+
+",18,0,0.0
+19,"In the first nine months of 2016, our gross written premium grew to $1.",14,0,0.0
+20,"67 billion, up 6.",4,0,0.0
+21,4% over the same period last year. ,7,0,0.0
+22,"And while our combined ratio remained relatively flat at 95%, we achieved these results notwithstanding an increase in catastrophic loss and reduction in prior-year positive development in 2016 compared to 2015.
+
+",31,2,0.064516
+23,I'm happy to report that net investment income was $89.,11,0,0.0
+24,"6 million, compared to $68.",5,0,0.0
+25,"5 million last year, with our alternative investment income contributing strongly. ",11,0,0.0
+26,An important point to note is that all four of our operating businesses generated an underwriting profit in both the quarter and the nine month periods. ,26,0,0.0
+27,"These results include the impact of $13 million of catastrophic losses in the third quarter, and $38.",17,0,0.0
+28,"9 million in a nine-month period.
+
+",6,0,0.0
+29,It also includes $2.,4,0,0.0
+30,"9 million of positive reserve development from prior periods in the third quarter, and $18.",15,0,0.0
+31,8 million in the first nine months of the year. ,10,0,0.0
+32,We continue to benefit from our prudent loss reserving strategies. ,10,0,0.0
+33,"Including this quarter, we have benefited from favorable loss reserve development now for the last 22 consecutive quarters, and each of the last 11 years – consecutive years.
+
+",27,2,0.074074
+34,"Also as discussed in previous calls, our expense ratio is showing favorable year-over-year improvement. ",14,0,0.0
+35,"Before going through each segment, let me say again for the second quarter in a row that our U.S. ",20,0,0.0
+36,business in total is doing very well. ,7,0,0.0
+37,"In fact, this quarter's U.S. ",7,0,0.0
+38,"underwriting income was one of the best in the history of the Company.
+
+",13,0,0.0
+39,Now let me briefly comment on each of our operating segments. ,11,0,0.0
+40,"For the quarter, our Excess and Surplus Lines business grew by 6% and by 4% for the nine-month period. ",19,0,0.0
+41,"Growth is primarily being driven by our casualty and environmental units which have benefited in part by new technologies that help us better analyze and select risk, allowing us to drastically reduce cycle time and increase the value of business we process to ourselves and to our clients. ",48,1,0.020833
+42,"As we continue making investments in these areas, we expect to see the benefit reflected across more of this segment over the coming quarters. ",24,0,0.0
+43,"On average, rates were up modestly across this segment, other than Property, which is down a fair bit due to the continued competition in this area.
+
+",26,0,0.0
+44,"Moving on, I'm happy to say that we're continuing to see significant improvement in our results from the Commercial Specialty segment. ",23,0,0.0
+45,Gross written premium was up a little over 24% in the quarter and 20% for the first nine months. ,19,0,0.0
+46,"More importantly, earned premium was up 4%. ",7,0,0.0
+47,"More importantly for the quarter, both underwriting income and operating income were more than any other business segment, thanks in part to positive prior year development. ",26,0,0.0
+48,"Growth was driven by our program, surety and professional lines businesses. ",11,1,0.090909
+49,Overall rates in this segment were down modestly with the largest declines in our retail establishment and surety businesses. ,19,1,0.052632
+50,"Having said that, we're still comfortable with our margins.
+
+While the U.S. ",14,0,0.0
+51,"results have done better than our international business, let me say that notwithstanding the above average Cat losses, our international businesses are holding their own and gaining momentum. ",28,2,0.071429
+52,We're excited to have Jose Hernandez aboard as the new Head of our International Platform. ,16,0,0.0
+53,Jose has a tremendous amount of experience building and running successful operations. ,12,0,0.0
+54,"His skill in leading and growing international business aligns fully with our ambitions, and we're delighted to have him on the team and here with us on the call today.
+
+",31,0,0.0
+55,"Turning to Syndicate 1200, competition remains robust in the Lloyd's market. ",12,0,0.0
+56,We did achieve modest premium growth in gross written premiums of 1.,12,0,0.0
+57,"5% in both the third quarter and first nine months of 2016, due in part to new product lines. ",19,0,0.0
+58,"But just as a reminder, this kind of overlooked how the Syndicate is doing in the whole, and what I mean by that is that in 2016, we reduced our ownership in the Syndicate by 5%, or I should our capacity in the Syndicate by 5% compared to a year ago. ",51,2,0.039216
+59,"So actually, on a like-for-like basis the Syndicate's gross written premium is up approximately 7.",16,0,0.0
+60,7% for both the quarter and the nine-month period versus 2015. ,11,0,0.0
+61,We continue to consider the Lloyd's market as one of the more challenging markets over the last couple of decades. ,21,1,0.047619
+62,"In this environment, our advantage lies in our strategy moving forward around profitable relationships, deepened over time by solid underwriting, actuarial analytics, and outstanding service.
+
+",25,0,0.0
+63,"Similar to Lloyd's, our International Specialty segment continues to experience challenging market conditions. ",14,0,0.0
+64,"Having said that, in the third quarter of 2016 we grew gross written premiums by 2%. ",16,0,0.0
+65,"Despite the strong competitive environment, our Bermuda Casualty and Professional lines businesses grew compared to prior year as modest rate declines were more than offset by new business opportunities.
+
+",29,0,0.0
+66,Our operations in Brazil were profitable again for the second quarter in a row as we gained scale and we saw record premium from our professional lines businesses. ,28,0,0.0
+67,We also benefited from favorable currency exchange rates in Brazil in the third quarter. ,14,0,0.0
+68,This growth was somewhat offset by lower premium in Argo Re due to increased competition. ,15,1,0.066667
+69,"Having said that, we do see some signs that the market is bottoming.
+
+",13,0,0.0
+70,Turning to investments. ,3,0,0.0
+71,I want to remind everyone that we began to include the performance of our alternative investments in investment income in the first quarter of this year. ,26,0,0.0
+72,All prior periods have been adjusted to reflect this change. ,10,0,0.0
+73,"For the quarter 2016, Argo's total return was 1.",10,0,0.0
+74,"3%, bringing year-to-date returns to 4.3%.
+
+",7,0,0.0
+75,We benefited during the quarter by allocation decisions made to certain less liquid investment grade and noninvestment credit instruments that showed particularly strong returns. ,24,0,0.0
+76,Our reported net investment income was $32.,7,0,0.0
+77,"8 million for the quarter, which while slightly lower than last quarter was up $14.",15,0,0.0
+78,3 million over the third quarter of 2015. ,8,0,0.0
+79,"In addition, you might note that our realized gain was larger than most past quarters. ",15,0,0.0
+80,"We took the opportunity in recent quarters to add modestly to positions post market dislocation, such as the Brexit in June, and as the markets have recovered, we've selectively reduced our exposures to some of these positions.
+
+",38,1,0.026316
+81,Moving on to capital management. ,5,0,0.0
+82,Our philosophy has not changed. ,5,0,0.0
+83,"Our first use of capital is to support the balance sheet, the second is to grow the business, third is to have capital available for opportunities as they arise, and fourth is to actively return excess capital to our shareholders in an effective manner. ",44,0,0.0
+84,"In the first nine months of 2016, we repurchased 815,000 shares or thereabout for about $45 million. ",18,0,0.0
+85,"In total over the last six years, we've returned more than $492 million of capital to shareholders, with $376 million of that through share repurchases, and the remaining $116 million in cash dividends. ",34,0,0.0
+86,"We continue to view our stock as one of the best investments available and will balance the return of capital to shareholders with our priority of building the Argo franchise and shareholder value in the long run.
+
+",37,3,0.081081
+87,"And with that, I'll turn it over to our CFO, Jay Bullock.
+
+",13,0,0.0
+88,"Thanks Mark, and good morning everyone.
+
+",6,0,0.0
+89,I'll be brief in providing some detail on the financials and then open it up to questions. ,18,1,0.055556
+90,"As Mark highlighted, operating earnings, book value growth, and our return on equity showed continued progression during the quarter and first nine months of the year, and at nearly $50 million through September 30, underwriting income is roughly equivalent to the same period in 2015, despite the increase in catastrophe related losses.
+
+",52,0,0.0
+91,"Almost all trends were positive in the quarter, and each incremental positive movement however small, added to the overall result for the quarter and for the continued momentum through nine months. ",31,0,0.0
+92,"And when you look back over the last four years, you see the consistency of results and continuation of improvement in the underlying results.
+
+",24,0,0.0
+93,Now to point out a few clarifying points on the financials. ,11,0,0.0
+94,Gross written premiums were up 10% in the quarter and 6% through the first nine months of 2016. ,18,0,0.0
+95,Net written premiums were up 8% in the quarter and 1% through the first nine months of 2016. ,18,0,0.0
+96,The increase in gross written premiums is partially driven by growth in our state funds fronting business and the commercial specialty segment. ,22,0,0.0
+97,"As a fronting business where we see 100% of the rest of these state funds, it's more of a fee-based business and thus doesn't contribute to the net or earned results. ",33,0,0.0
+98,"The smaller increase in net written premium is also due in part to the reduced participation on the Syndicate of approximately 5% that Mark mentioned.
+
+",25,1,0.04
+99,"Turning to loss trends, our current accident year non-cat loss ratio is 55.",13,2,0.153846
+100,1% in the third quarter of 2016 and 54.,9,0,0.0
+101,9% in the first nine months of 2016. ,8,0,0.0
+102,"Both compare favorably to the same metrics for 2015, demonstrating continued improvement in our underlying business. ",16,0,0.0
+103,"By segment and for the group, the current accident year loss ratios are displayed in a new table in the press release reconciling the various loss ratios. ",27,1,0.037037
+104,"In addition, through the first nine months of 2016, we continued the trend of overall favorable reserve development from prior accident years. ",22,0,0.0
+105,"For the third quarter, we experienced net favorable development of $2.9 million.
+
+",13,0,0.0
+106,"As you may recall, this is the quarter in which we do a more detailed review of runoff exposures. ",19,1,0.052632
+107,"So the favorable result was despite the charge in the runoff segment related primarily to greater than expected defense costs on primary asbestos exposures, and to a lesser extent workers' compensation activity on very old accident years. ",37,2,0.054054
+108,"As always, all the relevant figures on loss development are displayed in the table in the press release. ",18,2,0.111111
+109,Catastrophe losses that impacted our business for the quarter were $12.9 million. ,13,0,0.0
+110,That's net of reinsurance and reinstatement premiums or 3.,10,0,0.0
+111,6 points on the combined ratio. ,6,0,0.0
+112,"For the nine-month period of 2016, the losses were $38.",10,0,0.0
+113,9 million or 3.,4,0,0.0
+114,"7 points on the combined ratio.
+
+",6,0,0.0
+115,"In the quarter the losses were primarily related to the Louisiana floods, and to a lesser extent by late reported events from Texas hailstorms. ",24,3,0.125
+116,"For the nine-months, the losses related to these claims, along with other U.S. ",14,2,0.142857
+117,storms and the Canadian wildfires. ,5,0,0.0
+118,"As Mark mentioned, we continue to see a favorable trend in both our expense ratio and absolute expenses. ",18,0,0.0
+119,"We remain focused on organizing the business with a simplified approach in mind, that will allow us not only to scale our existing operations more effectively, but make it easier for our customers to do business with us.
+
+",38,3,0.078947
+120,A couple of comments on investment returns. ,7,0,0.0
+121,We saw a meaningful contribution to investment income from alternative investments of $9.,13,0,0.0
+122,"8 million in the quarter, and $20.",7,0,0.0
+123,8 million in the first nine months of 2016. ,9,0,0.0
+124,"As I noted in last quarter's call, these returns will be lumpy and the result through the first nine months of the year is more than we would expect in a normal annual period.
+
+",35,0,0.0
+125,The foreign currency movement through the income statement was a gain for the quarter of $1.,16,0,0.0
+126,5 million and a loss year-to-date of $4.5 million. ,10,0,0.0
+127,Recall that there are other offsetting effects that flow straight to the balance sheet as a result of movement in currencies. ,21,1,0.047619
+128,"And despite the significant currency fluctuation experienced thus far in 2016, most notably the drop in the British pound relative to the dollar, the net impact to our book value per share has been fairly modest.
+
+",36,2,0.055556
+129,"For the third quarter of 2016, the effective tax rate for the group was 11.",15,0,0.0
+130,"2%, more than our run rate expectation of 20% as more than half our income was attributable to the Bermuda platform. ",21,0,0.0
+131,"Year-to-date, the effective tax rate is about 16%. ",8,0,0.0
+132,"Finally, on the balance sheet, we ended the quarter with an unrealized – with a pre-tax unrealized embedded gain of $151.",20,0,0.0
+133,"3 million, compared to $84 million at December 31, demonstrating strong growth in asset values in the portfolio through the first nine months.
+
+",23,0,0.0
+134,The first question comes from Greg Peters with Raymond James. ,10,0,0.0
+135,"Please go ahead.
+
+",3,0,0.0
+136,"Good morning, and thank you for taking our questions. ",9,1,0.111111
+137,"Just three areas I wanted to touch upon, the reserve development, the loss ratios and expense ratios. ",17,0,0.0
+138,"On the favorable reserve development, I noted in your table, the favorable development in the quarter was down year-over-year. ",19,0,0.0
+139,Yet in the – for the year-to-date it's up. ,9,0,0.0
+140,"For most of the other companies that we follow, it seems like reserve development is trending downward or being less favorable going forward, and I'm wondering if that's an expectation that you guys are thinking about as well.
+
+",40,1,0.025
+141,Good morning Greg. ,3,0,0.0
+142,This is Mark. ,3,0,0.0
+143,"No, not at all. ",4,0,0.0
+144,"In fact and I'll let Jay be more precise in the second, but what we saw in the – what we reported in the quarter isn't terribly different from previous third quarters. ",33,0,0.0
+145,We put a little bit more on our loss reserves for our A&E business as Jay mentioned again earlier. ,20,0,0.0
+146,"But for the most part, this is kind of what we would have expected based upon, the last few years and how we see the business going forward. ",28,0,0.0
+147,"Jay you want to add?
+
+",5,0,0.0
+148,"Well yes, I just think if you take a look at Page 11 in the press release and focus on the nine-month numbers and focus on commercial specialty, the issues that we were having in Argo – in our retail business over the last couple of years, have really settled down. ",50,0,0.0
+149,And so you're starting to see real contribution from that. ,11,0,0.0
+150,So I think I agree with Mark. ,7,0,0.0
+151,"This feels a lot more like a normal result, because we don't have that segment in particular with issues.
+
+",20,0,0.0
+152,"And also, we had a bit more large loss activity at the Syndicate than we would've expected and so that drove a slight deterioration in loss reserves for the quarter.
+
+",31,1,0.032258
+153,Thanks for that color. ,4,0,0.0
+154,"On the loss ratios, I was looking at reconciliation of loss ratios, the table that you put in your press release and where it's showing some improvement, both on the quarter and year-to-date – on a year-over-year basis. ",38,0,0.0
+155,"And I'm wondering if we shouldn't expect some upward pressure going forward on some of those numbers, as we think about your comments about growth and the competitive pressures in the marketplace?
+
+",34,0,0.0
+156,"Well, I think if you go back and read our transcripts for the last 10 quarters, we've been saying the same thing. ",23,0,0.0
+157,"Having said that, perhaps not every single quarter, but certainly year-over-year, our loss ratios continue to improve and that's been our ability to select risk better than we did before, in part driven by better data analytics, which I talked about earlier today, and I've referred to in the last few calls.
+
+",54,1,0.018519
+158,"And equally important, our mix in business has changed. ",9,0,0.0
+159,"We haven't grown the top line as fast as we would have liked, or as fast as some of our competitors over the last couple of years, because we've spent most of our time realigning our portfolio and focusing on those lines of business where we think we have the best opportunity to generate an acceptable margin. ",59,1,0.016949
+160,"And that's still the case today.
+
+",7,0,0.0
+161,"I mentioned that our E&S business was growing mid-single digits, but if you look at – if you look inside of that, our Casualty portfolio, and our environmental portfolio which I made reference to in my remarks, they're growing double-digits. ",41,0,0.0
+162,"So as we continue to grow the parts of our portfolio that have better margin and deemphasize the parts that don't – I actually think that there's still some room for loss ratio improvement as opposed to deterioration.
+
+",39,2,0.051282
+163,"Perfect, that's great color. Thanks Mark. ",7,0,0.0
+164,And just finally on the expense ratio. ,7,0,0.0
+165,"I think this quarter is more flat or less year-over-year improvement, and I'm just wondering thinking ahead, if we've sort of plateaued in terms of expense ratio improvement or is there other low hanging fruit that you think you might be able to harvest over the course of the next 18 months.
+
+",54,1,0.018519
+166,Well it's true that that it only improved modestly. ,10,0,0.0
+167,What's driving that though is change in mix of business. ,11,0,0.0
+168,"If you look at our non-acquisition cost, that's been pretty flat year-over-year. ",13,0,0.0
+169,"And so what's happened is as we change the mix of business, it runs at a higher expense ratio. ",20,0,0.0
+170,So think Surety as an example. ,6,0,0.0
+171,That's one of the fastest-growing parts of the business on a percentage basis. ,14,0,0.0
+172,"And the average expense ratio all in for the Surety business is 50% or thereabouts, depending upon which part of the portfolio you're talking about. ",26,1,0.038462
+173,"Of course, the corresponding loss ratio is in the 20s or 30s. ",12,1,0.083333
+174,The same is true of some of our risk managed business within commercial specialty. ,14,1,0.071429
+175,"It runs at a higher expense ratio, but a lower loss ratio.
+
+",12,1,0.083333
+176,"Having said that, I think the biggest challenge that we all have in the marketplace today with expense ratio is commission expense. ",22,0,0.0
+177,"I think I mentioned on our on our call last quarter that at the Syndicate in particular, we're paying in some cases five points more commission. ",27,0,0.0
+178,"When I say we, I mean the market, not just Argo. ",11,0,0.0
+179,We're paying substantially more commission for the same business. ,10,0,0.0
+180,And that at some point becomes unsustainable. ,7,0,0.0
+181,"And while I was criticized by a few for my remarks about the London market last quarter, it's still a real issue that we as a market are dealing with. ",31,4,0.129032
+182,"So you'll note that other parts of the group may be growing a bit faster right now, and who would've thought that Commercial Specialty wood have generated the most amount of underwriting income in a quarter.
+
+Right. Excellent color. ",41,1,0.02439
+183,"Congratulations on your quarter.
+
+Thank you.
+
+",6,0,0.0
+184,Our next question is from Christopher Campbell with KBW. ,9,1,0.111111
+185,"Please go ahead.
+
+Good morning.
+
+Good morning.
+
+",7,0,0.0
+186,Quick question on the alternative net investment income. ,8,0,0.0
+187,"Can we get any additional color on what was driving that and how we would want to think about that on a run rate basis annually going forward?
+
+",28,0,0.0
+188,"Yes, I'll – Chris, this is Jay Bullock. ",8,0,0.0
+189,I'll try to give the same color that I gave last time. ,13,0,0.0
+190,"So if you look in the -- there's a disclosure table in the 10-Q, we haven't published this quarter's yet obviously, but from last quarter, that talks about hedge funds and then certain alternative – sorry, certain private equity investments. ",42,0,0.0
+191,Let's use a round number. ,6,0,0.0
+192,"Let's say that's around $300 million.
+
+",8,0,0.0
+193,"As I mentioned, the returns on that can be lumpy, but if you think somewhere between 4%, 5% or 6%, those are obviously conservative numbers. ",25,1,0.04
+194,"When we make those investments, we expect greater returns than that. ",11,0,0.0
+195,"But that's the amount of gain that we would expect to see out of that portfolio go from what would have historically been an increase in value through realized gains, but it's more of a recurring return and so that's why we've included it in investment income. ",51,0,0.0
+196,"So I think that's consistent with what I said last quarter and should give you some direction as to what you might want to expect.
+
+",26,1,0.038462
+197,"And we'll be filing that – I believe we're going to file the Q with the table in it on Friday.
+
+",22,0,0.0
+198,"That's the plan.
+
+Okay. ",5,0,0.0
+199,"And then just switching to your fee income, that was up about $700,000 this year-over-year. ",16,0,0.0
+200,"Is that being driven by the increased funding business or is there anything else that's driving that increase?
+
+",19,0,0.0
+201,It's coming from two different places. ,7,0,0.0
+202,"We've got a business that we call Alteris, that's on the margin doing better than it had been in the past, still not where we'd like for it to be from a scale standpoint. ",37,0,0.0
+203,"And then we're seeing – we've had good results in the Syndicate, and so what you see coming through there is as we manage third-party capital, we had paid fees for doing that, and so you're starting to see some of that flow through the numbers as well.
+
+",50,0,0.0
+204,Yet let me just jump in. ,6,0,0.0
+205,"So I mentioned in my remarks earlier, that we have 5% less of the capacity at the Syndicate this year. ",20,0,0.0
+206,So we're getting slightly more fee income from the 5% that we gave up to third-party capital. ,18,0,0.0
+207,"And as for Alteris, which Jay referred to first, that's a managing general agency that we own 100% of.
+
+Okay. ",21,0,0.0
+208,And then just to circle back on the expense – on the expense ratios. ,13,0,0.0
+209,"Is there – with your retentions coming down, how should we think about the expense ratio going forward? ",17,0,0.0
+210,"Could you get the seeding commission off of that and that would help offset the acquisition cost increases?
+
+",18,0,0.0
+211,I'm not sure we understand the question. ,8,0,0.0
+212,"Do you mind just saying it one more time?
+
+",9,0,0.0
+213,"With regard to retention specifically, I'm not sure what you're referring to.
+
+",14,0,0.0
+214,"Yes, so I was just thinking about how your net-to-gross overall has been decreasing, right, and so that you would be getting the seeding commissions back on that business, which would offset the acquisition costs. ",35,0,0.0
+215,"And so I just want to think about how that would feed into your run rate expense ratio?
+
+Okay. ",19,0,0.0
+216,"So let me start that, and then I'll let Jay jump in. ",13,0,0.0
+217,"For some of the quota share contracts, that's true. ",10,1,0.1
+218,Most of the changes that we've made to our quota share structures were done a couple of years ago. ,20,0,0.0
+219,"So some of the changes that you see on net retention today are a function of us taking slightly more net from some of our excess loss covers, but of course that puts more premium on the books, which actually improves expense ratio. ",43,0,0.0
+220,And also it's a function of a change in product mix. ,12,0,0.0
+221,"For some of our smaller account businesses, like I mentioned our casualty business within E&S earlier, we've always retained more of that net. ",25,0,0.0
+222,"So as we change our mix of business, that changes the difference between gross and net as well.
+
+Okay. Great. ",20,0,0.0
+223,"And just one final one on, can we get an update on your recruitment efforts? ",15,0,0.0
+224,"And are there any additional lines that Argo is looking to add or areas to grow?
+
+",16,0,0.0
+225,The answer is yes. ,4,0,0.0
+226,"I think it was this call a couple of years ago – sorry it was last year, the end of the third quarter that I suggested that I thought the best strategic thing we could do at the time and over the next year was to focus our attention on recruiting some very talented people to our organization, which is kind of what we've done.
+
+",65,0,0.0
+227,"I mentioned earlier on the call that we have Jose Hernandez, the Head of our International Business with us here today, but over the last year, we've hired more than a dozen senior people from the industry into our Group. ",41,0,0.0
+228,"There are couple of roles that we're still looking to fill that our product line focused, and a couple of geographic roles that we're looking to fill. ",29,0,0.0
+229,And I think we'll have that done by midyear 2017. ,11,0,0.0
+230,"The number of talented candidates continues to grow and it's a really nice place to be.
+
+Great. ",18,0,0.0
+231,"Well, thanks a lot for all the answers, and good luck in the fourth quarter.
+
+Thank you.
+
+",17,0,0.0
+232,This concludes our question-and-answer session. ,5,0,0.0
+233,"I would like to turn the conference back over to Mark Watson for any closing remarks.
+
+Thank you. ",18,0,0.0
+234,I'd like to just thank everyone for their time today. ,11,0,0.0
+235,I know today is a busy day for everyone. ,9,0,0.0
+236,We're not the only one that reported last night. ,10,0,0.0
+237,And I'd also like to thank my colleagues at Argo. ,11,0,0.0
+238,"You'll are doing a great job and I appreciate all the hard work and I appreciate everyone staying focused on our Company, and I look forward to talking to you all at the end of the fourth quarter. ",39,0,0.0
+239,Operator that concludes my remarks.,5,0,0.0

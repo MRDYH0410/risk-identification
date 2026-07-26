@@ -1,0 +1,509 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I would now like to hand the conference over to your speaker today Mr. David Calusdian. Thank you. ,18,0,0.0
+1,"Please go ahead.
+
+",3,0,0.0
+2,"On today's call, management will refer to adjusted operating income, adjusted operating margins, adjusted net income, adjusted EPS, free cash flow, net debt, and organic measures. ",27,2,0.074074
+3,These non-GAAP metrics excludes certain special charges and recoveries. ,9,0,0.0
+4,"The reconciliation of CIRCOR's non-GAAP measures to the comparable GAAP measures are available in the financial tables of the earnings press release on CIRCOR's website.
+
+",27,0,0.0
+5,I'll now turn the call over to Scott. ,9,0,0.0
+6,"Please turn to slide 3.
+
+",5,0,0.0
+7,"Thank you, David, and good morning, everyone. ",7,0,0.0
+8,CIRCOR delivered a strong third quarter despite unprecedented macro challenges. ,10,0,0.0
+9,The work we've done to transform our portfolio during the last three years has paid off. ,17,0,0.0
+10,"We now have a stronger, more resilient portfolio of essential products. ",11,0,0.0
+11,"Our diversification across geographies, end markets and products is mitigating the ongoing weakness from the pandemic.
+
+",16,1,0.0625
+12,"In addition, we've been able to raise prices through the downturn because our product portfolio has strong market positions and differentiated technology. ",23,2,0.086957
+13,We're executing well through the downturn. ,7,0,0.0
+14,Our continued focus on productivity and cost resulted in a companywide decremental of 19% in the quarter. ,17,0,0.0
+15,The $45 million cost plan for 2020 that we communicated in May remains on track. ,15,0,0.0
+16,Our pricing initiatives remain on plan in both Aerospace & Defense and Industrial. ,12,0,0.0
+17,"The CIRCOR operating system is delivering improved operating performance across most metrics and we expanded the margin of our Aerospace & Defense business by 360 basis points in the quarter despite lower volume.
+
+",32,0,0.0
+18,"Finally, we continue to take actions that best positioned CIRCOR to take advantage of a market recovery. ",17,2,0.117647
+19,"With 13 new product launches in Q3, we remain on track to deliver on our commitment of launching 45 new products this year. ",23,1,0.043478
+20,We continue to invest in front-end resources and strategic growth initiatives. ,11,0,0.0
+21,We're closely collaborating with suppliers and customers to ensure alignment as markets change. ,14,0,0.0
+22,"And finally, we continue to focus on deleveraging the balance sheet.
+
+",11,0,0.0
+23,Now I'd like to provide some highlights from the third quarter. ,12,0,0.0
+24,Please turn to page 4. ,5,0,0.0
+25,"We booked orders of $167 million, down 19% organically due to the impact of COVID-19 on our Industrial and commercial Aerospace businesses.
+
+",22,0,0.0
+26,Defense orders were relatively low in the quarter due to timing of large defense programs. ,15,0,0.0
+27,The growth outlook for Defense remains strong. ,7,0,0.0
+28,Sales came in as expected at $187 million flat to prior quarter and down 15% organically. ,16,0,0.0
+29,We continue to believe Q3 is the bottom for sales and orders. ,12,0,0.0
+30,"We expect sequential improvement across both businesses in Q4 which we'll talk about in more detail later in the call.
+
+",21,0,0.0
+31,"Adjusted operating income was slightly more than $17 million, representing a margin of 9.",14,0,0.0
+32,"3%, up 80 basis points from the prior quarter and down 130 basis points from last year driven by lower sales volume in Industrial. ",24,0,0.0
+33,"The company-wide decrementals were 19% in the quarter which is significantly lower than our contribution margin driven by productivity, aggressive cost actions and price.
+
+",24,0,0.0
+34,"Now let me turn the call over to Abhi to discuss our third quarter results in more detail before I review the outlook for our end markets.
+
+",27,0,0.0
+35,"Thank you, Scott and good morning, everyone. ",7,0,0.0
+36,Let's begin by reviewing our segment results. ,8,0,0.0
+37,All figures are from continuing operations and exclude divestitures. ,9,1,0.111111
+38,Starting with Industrial on slide 5. ,6,0,0.0
+39,"In Q3, Industrial segment orders were down 23% organically due to the impact of COVID-19 on most end markets. ",19,0,0.0
+40,Downstream orders were especially impacted in the quarter due to timing of capital projects and maintenance turnaround delays. ,18,0,0.0
+41,"Excluding our downstream business, orders in Industrial were down 15% organically.
+
+",11,0,0.0
+42,The benefit of the Industrial portfolio's regional diversity was evident in the quarter. ,14,0,0.0
+43,"We saw sequential improvement in Germany, India and China with orders increasing in the low double digit range partially offsetting pressure in North America.
+
+",24,0,0.0
+44,"While OEM capital projects remain depressed, we experienced sequential improvement in the Aftermarket side of the business on a global basis. ",21,0,0.0
+45,"As expected, the Industrial segment had sales of $124 million flat to prior quarter and down 18% organically. ",18,0,0.0
+46,The AOI margin was 7.,5,0,0.0
+47,"9%, down 210 basis points sequentially and a decline of 460 basis points versus last year. ",16,0,0.0
+48,"The margin decline versus prior year was primarily driven by lower sales volume and the impact on productivity associated with the need to maintain social distancing, among other safety protocols on the factory floor which was partially offset by cost actions and price.
+
+",43,1,0.023256
+49,"In addition, one of our facilities in North America experienced a COVID-19 outbreak which forced us to idle the factory through most of August and impacted our AOI by approximately $1.",31,2,0.064516
+50,5 million in the quarter. ,5,0,0.0
+51,Adjusted for the $1.,4,0,0.0
+52,"5 million of COVID outbreak impact, the Industrial margin would have been 9.",13,0,0.0
+53,"1% and the decrementals would be approximately 30%.
+
+",8,0,0.0
+54,Turning to slide 6. ,4,0,0.0
+55,"In Q3, in our Aerospace & Defense segment, we delivered orders of $59 million, down 9% organically. ",16,0,0.0
+56,Orders were impacted by the timing of large defense programs in the quarter and the continued impact of COVID-19 on commercial aerospace. ,22,0,0.0
+57,"While the timing of large defense programs resulted in lower orders in the quarter, the business remains strong overall and we remain confident in the segment strong growth outlook going forward.
+
+",31,0,0.0
+58,Sales for Aerospace & Defense were $62 million flat to the prior quarter and down 9% organically. ,16,0,0.0
+59,Strengthen in defense platforms partially offset the impact of COVID-19 on commercial aerospace. ,13,0,0.0
+60,The Aerospace & Defense operating margin was 23.,7,0,0.0
+61,"7%, up 360 basis points versus prior year and 260 basis points sequentially. ",13,0,0.0
+62,"With $6 million lower revenue, the Aerospace & Defense team delivered $1 million of incremental operating income driven by price, productivity, and other aggressive cost actions.
+
+",25,0,0.0
+63,Turning to slide 7. ,4,0,0.0
+64,"For Q3, the effective tax rate was approximately 13% lower than the 14.",13,1,0.076923
+65,"8% in the prior quarter, due to a change in the statutory tax rate where CIRCOR operates. ",17,1,0.058824
+66,"For Q4, the tax rate is projected to be approximately 15%. ",11,0,0.0
+67,The company took a noncash charge of approximately $42 million to create a valuation allowance against its remaining US deferred tax assets. ,22,0,0.0
+68,This noncash charge was required under GAAP accounting rules primarily due to recent US tax law changes and losses in the US from our divested businesses. ,26,1,0.038462
+69,"This charge does not impact our non-GAAP tax results for the quarter and is not expected to have an impact on our future non-GAAP tax results.
+
+",26,0,0.0
+70,"Looking at special items and restructuring charges, we recorded a total pre-tax charge of $13 million in the quarter. ",19,0,0.0
+71,The acquisition-related amortization and depreciation was a charge of $12 million with the remaining $1 million being associated with restructuring activities in the quarter. ,24,1,0.041667
+72,"Interest expense for the quarter was $8 million, down $4 million compared to last year. ",15,0,0.0
+73,"This was a result of lower debt balances and a favorable interest rate of 25 basis points.
+
+",17,0,0.0
+74,"Other income was $1 million charge in the quarter, primarily due to foreign exchange losses partially offset by pension income. ",20,1,0.05
+75,Corporate cost in the quarter were $7.,7,0,0.0
+76,"2 million, in line with previous guidance provided.
+
+",8,0,0.0
+77,Turning to slide 8. ,4,0,0.0
+78,"Our free cash flow from operations was flat in the third quarter, right in line with what we guided in our Q1 and Q2 earnings call. ",26,0,0.0
+79,"At the end of the third quarter, our net debt was at $468 million. ",14,0,0.0
+80,This represents a year-over-year debt reduction of $122 million. ,9,0,0.0
+81,"In Q3, we paid $52 million in the revolver, further reducing our debt balance and interest expense. ",17,0,0.0
+82,"We expect to generate strong free cash flow during the fourth quarter and intend to use that cash to continue to pay down debt.
+
+",24,0,0.0
+83,"Now, I will hand it back over to Scott to provide some color on our end markets and outlook.
+
+",19,0,0.0
+84,"Thank you, Abhi. ",3,0,0.0
+85,Now I'll provide an overview of what we're seeing in our end markets. ,15,0,0.0
+86,Please turn to page 9. ,5,0,0.0
+87,Let's start with Industrial. ,5,0,0.0
+88,"As Abhi mentioned, the impact of COVID-19 continued through the third quarter across most major industrial end markets. ",18,0,0.0
+89,"For Q3, orders were down 7% on a sequential basis with both foremarket and aftermarket orders coming in slightly lower than Q2. ",22,0,0.0
+90,Large projects remained weak due to ongoing delays of capital spend. ,11,1,0.090909
+91,"Regionally, we saw weakness in North America and most of Europe offset by strength in Germany, China and India across most major sectors.
+
+",23,0,0.0
+92,"As we mentioned in last quarter's earnings call, we believe that Q3 marks the bottom and we expect Industrial segment orders and revenue to improve sequentially in Q4. ",29,0,0.0
+93,"Both foremarket and aftermarket orders are expected to increase double-digits sequentially.
+
+",11,0,0.0
+94,"From an end market perspective, we expect slight sequential improvement in many of our larger end markets. ",17,0,0.0
+95,Power generation is showing early signs of improvement globally. ,9,0,0.0
+96,Downstream oil and gas orders are improving as high priority capital projects and certain maintenance activity moves forward. ,18,0,0.0
+97,"Our shorter cycles chemical processing end markets which are more closely linked to consumer demand are showing slow improvement.
+
+",19,0,0.0
+98,"For Industrial revenue in Q4, we expect a moderate improvement sequentially with growth ranging from flat to up 10%, while year-over-year revenue is expected to be down between 5% and 15%. ",31,0,0.0
+99,Most OEM and aftermarket end markets are expected to improve in Q4 compared to Q3. ,15,0,0.0
+100,"Downstream oil and gas revenue is expected to be up sequentially due to the timing of project shipments and higher aftermarket activity in the quarter.
+
+",25,0,0.0
+101,"Regionally, we're seeing pockets of economic improvement in China, India, and Germany which we expect to continue. ",18,0,0.0
+102,"Commercial marine and midstream oil and gas are expected to remain at low levels due to depressed activity in ship building, low ship utilization and ongoing project delays in midstream oil and gas.
+
+",33,3,0.090909
+103,Please turn to slides 10 and 11. ,7,0,0.0
+104,"Overall, we expect Aerospace & Defense orders in Q4 to be in line with Q3 sequentially and down versus prior year driven by the timing of defense program orders and ongoing COVID-related headwinds in the commercial business.
+
+",36,0,0.0
+105,"For Aerospace & Defense revenue in Q4, we expect a significant sequential improvement from Q3. ",14,0,0.0
+106,Defense revenue should see sequential growth of 20% to 25% and year-over-year growth of 15% to 20%. ,17,0,0.0
+107,"Growth in the quarter is driven by strong shipments across our submarine portfolio, our missile portfolio, and for the Joint Strike Fighter.
+
+",22,0,0.0
+108,Commercial revenue is expected to grow sequentially between 15% and 25% but will be down year-over-year between 40% and 45%. ,20,1,0.05
+109,"The sequential improvement is driven by slightly improving shipments across a variety of business jet, regional jet and other civil platforms partially offset by lower shipments to Boeing and Airbus.
+
+",30,0,0.0
+110,The outlook for price remains strong with a net 4% increase for defense and commercial aerospace driven by improved price management. ,21,0,0.0
+111,"To summarize, as the pandemic continues to significantly impact the global economy, CIRCOR remains committed to delivering long-term shareholder value. ",20,0,0.0
+112,Our portfolio transformation is largely complete. ,6,0,0.0
+113,"We've completely exited upstream oil and gas and the new CIRCOR is diversified across geographies, end markets and product technologies.
+
+",21,0,0.0
+114,Our portfolio of products has differentiated technology and strong market positions in the niches where they compete. ,17,0,0.0
+115,"As a result, we're able to raise prices across the portfolio despite the current market conditions.
+
+",17,0,0.0
+116,We remain focused on execution. ,5,0,0.0
+117,The $45 million cost plan for 2020 is on track. ,10,0,0.0
+118,"Our focus on productivity and cost resulted in a company-wide decremental of 19% in the quarter and the CIRCOR operating system is delivering improved operating performance across most metrics.
+
+",29,0,0.0
+119,"Finally, we continue to take actions that best position CIRCOR to take advantage of a market recovery. ",17,3,0.176471
+120,We remain on track to deliver on our commitment of launching a record 45 new products this year. ,18,1,0.055556
+121,We continue to invest in front end resources and strategic growth initiatives. ,12,0,0.0
+122,"We're closely collaborating with suppliers and customers to ensure alignment as markets change and we continue to focus on deleveraging the balance sheet.
+
+",24,0,0.0
+123,"In closing, I'd like to thank the entire CIRCOR team for their resilience and dedication during these unprecedented times. ",20,0,0.0
+124,"They've been doing an excellent job working every day to ensure that we continue our momentum and meet our customers' needs.
+
+",22,0,0.0
+125,"Now, Abhi and I would be happy to take your questions.
+
+Hey. ",12,0,0.0
+126,"Good morning, guys.
+
+",3,0,0.0
+127,"Good morning, Andy. How are you?
+
+",6,0,0.0
+128,"Good morning, Andy.
+
+",3,0,0.0
+129,"Scott, as you speak with customers regarding the overall industrial landscape, what are they thinking or telling you about the potential environment in 2021? ",24,0,0.0
+130,Obviously they've been putting off aftermarket at least to some extent and delaying bigger CapEx. ,16,2,0.125
+131,You mentioned that you expect refiners to move some projects forward in Q4. ,13,0,0.0
+132,"Have you seen customers, is there any evidence that they're starting to move those kinds of projects forward and is there any sense that larger project can move forward at some point in 2021?
+
+",35,0,0.0
+133,"Other markets are, I'd say just generally speaking, the other end markets that we're in are largely showing modest improvement into Q4 and with the exception of commercial marine which is still bouncing around the bottom and we're still seeing very low levels of activity in midstream oil and gas. ",53,0,0.0
+134,"Those two I'd try to call out as areas that are not showing much improvement.
+
+",16,0,0.0
+135,"When we talk to customers about 2021, there is general optimism about 2021. ",13,0,0.0
+136,"Most people are expecting a vaccine, most people are expecting the economy is going to recover. ",16,0,0.0
+137,Everybody is looking at the [ph] PMIs (18:22) are now all moving up. ,14,0,0.0
+138,So I'd say there's general optimism about ongoing sequential improvement as we go into Q1 and Q2 of next year. ,22,0,0.0
+139,"So I think most of our customer base is feeling good about next year.
+
+",14,0,0.0
+140,"That's helpful, Scott. ",4,0,0.0
+141,And you beat your own decremental margin forecast for Q3 coming in at 19% as you said. ,17,0,0.0
+142,"So how are you thinking about Q4, do you see A&D margin continuing to rise here? ",17,0,0.0
+143,"And then as we go into 2021, decrementals in the low 20% range, is that still what you would guide us to? ",22,0,0.0
+144,"And then assuming we do get a turn in your businesses, what kind of incremental margin do you think you could deliver?
+
+All right. ",24,1,0.041667
+145,"So, Andy, there is a couple of different pieces here. ",10,0,0.0
+146,"So as you think about our Q3 decrementals at 19%, you should expect Q4 in the mid-20s if you will, right. ",21,0,0.0
+147,So as you look at where we are and the work we have done around [indiscernible] (19:22) should feel pretty comfortable as we go into Q4 decrementals being in the mid-20s. ,32,0,0.0
+148,"As we talk about the A&D business and look at where we were in Q3, our margin going into Q4 should be close to what the margins were in Q3 on the A&D side of the world.
+
+",39,0,0.0
+149,"And, Abhi, any thoughts on incrementals, when you do start to recover?
+
+Absolutely. ",13,0,0.0
+150,"So as you think about our standard margin, it's in the 30% to 35% range across CIRCOR. ",18,0,0.0
+151,"So as we start to see the world turn, the best assumption I would make Andy is incrementals in the 30% to 35% range.
+
+Got it. ",26,0,0.0
+152,And then one more question for me on free cash flow. ,11,1,0.090909
+153,"Abhi, you talked about still expecting stronger free cash flow in Q4. ",12,0,0.0
+154,That's good to hear. ,5,0,0.0
+155,"As you go into 2021, do you expect kind of a relatively clean year in terms of limiting restructuring costs, improving working capital, any sort of initial thoughts about or extra thoughts about Q4 and initial thoughts about 2021?
+
+Absolutely, Andy. ",41,4,0.097561
+156,"So, look, first of all you should expect a clean cash flow in Q4 and into 2021. ",17,0,0.0
+157,We expect a strong free cash flow operationally in Q4. ,10,0,0.0
+158,"As you think about 2021, the best way to think about free cash flow is to assume 90% to 95% of adjusted net income is what we'll convert for the year from a free cash flow standpoint.
+
+Very helpful. Thanks, guys.
+
+",42,2,0.047619
+159,"Thank you, Andy.
+
+",3,0,0.0
+160,"Thank you, Andy.
+
+Thank you. ",5,0,0.0
+161,Our next question comes from Nathan Jones with Stifel. ,9,1,0.111111
+162,"Your line is now open.
+
+",5,0,0.0
+163,"Good morning, everyone.
+
+",3,0,0.0
+164,"Good morning, Nathan. How are you?
+
+Good. Thank you.
+
+",9,0,0.0
+165,"Good morning, Nathan.
+
+",3,0,0.0
+166,Just digging a little bit more on the Industrial side of it. ,12,0,0.0
+167,I know you guys had said you weren't seeing a lot of recovery in the aftermarket side of the business in 3Q or you were expecting that to start coming through maybe later in 3Q or into 4Q. ,39,0,0.0
+168,"So if you can just comment on the progression, on the aftermarket side which we've obviously assumed would pick up first. ",22,0,0.0
+169,"How that progressed through the quarter and how it's progressed so far into the fourth quarter?
+
+Sure. ",18,0,0.0
+170,"So we agree in general, we expect to see aftermarket recover sooner than foremarket with some notable exceptions. ",18,0,0.0
+171,"But, yes, so we did see aftermarket slightly improving in Q3. ",11,0,0.0
+172,"Coming into Q4, we're expecting that trend to continue. ",10,0,0.0
+173,"So, aftermarket, we still expect will lead the OEM recovery but we're also anticipating we're going to see the OEM business improve as we go into Q4 as well. ",31,1,0.032258
+174,"So maybe a little bit more improvement in aftermarket versus OEM but both are expected to improve in Q4 for both orders and revenue.
+
+",24,0,0.0
+175,Then maybe just specifically on the downstream business. ,8,0,0.0
+176,"Obviously, critical flow can be very lumpy when it comes to orders and pretty lumpy when it comes to revenue as well. ",22,0,0.0
+177,"I think you talked about a pretty low level of orders in the third quarter, expectation for that to improve in the fourth quarter. ",24,0,0.0
+178,Can you give us a little bit more color on what you're seeing out there in the market maybe from a little more long-term kind of trends in that business? ,31,0,0.0
+179,When those fourth quarter orders start to hit revenue? ,9,0,0.0
+180,"Will we see that early in the New Year or will it just take a few more months before that turns into revenue?
+
+Sure. ",24,1,0.041667
+181,"So that's exactly, right. ",5,0,0.0
+182,"In the downstream business, it can be very lumpy. ",9,0,0.0
+183,Our orders can be 50% of prior year or 100% up from prior year in any given quarter. ,18,0,0.0
+184,So you have to – kind of be careful about extrapolating too much from one quarter in that business. ,18,0,0.0
+185,"So orders were significantly down versus prior year in our downstream business in Q3 but we're expecting a pretty strong snapback in Q4 and we're going to see order intake in Q4 on both capital projects and aftermarket jump significantly from Q3.
+
+",44,0,0.0
+186,"When we look at the project business, we've been actively working a big project pipeline all year. ",18,0,0.0
+187,"And as you know, these projects have not turned into orders yet. ",12,0,0.0
+188,"We think that Q4 we're going to see a number of these projects start to turn into orders and we'll start executing them in Q4.
+
+",27,0,0.0
+189,Your question around timing of orders to revenue. ,8,2,0.25
+190,"In general, we start recognizing revenue about three months to six months after we receive an order on these capital projects. ",21,0,0.0
+191,"And we can ship anywhere between 6 months and 12 months, but the revenue recognition would start sooner simply because of the way the accounting works. ",26,0,0.0
+192,"And then the aftermarket of course it – the revenue recognition happens as we're executing the work.
+
+Got it. ",19,0,0.0
+193,One more on Defense. ,4,0,0.0
+194,Obviously some good solid growth there. ,6,0,0.0
+195,And I think you guys have pretty good visibility to that. ,11,0,0.0
+196,"Is there any kind of color you can give us on what you're thinking about the defense market for 2021?
+
+Sure. ",22,0,0.0
+197,So we – this is also lumpy as you know. ,9,0,0.0
+198,So you really have to look at about a 12-month rolling order intake for Defense. ,15,0,0.0
+199,"You're right, we have a lot of visibility. ",9,0,0.0
+200,We're very confident in strong double-digit growth on the Defense side going into next year. ,16,0,0.0
+201,"We're on platforms that are bipartisan platforms going into next year where we know the production rates and investment and spend from the government is going to happen going into next year, so we've got submarine platforms that are launching or increasing production rates. ",46,0,0.0
+202,We've got missile platforms. ,5,0,0.0
+203,We've got the Joint Strike Fighter. ,7,0,0.0
+204,"So we're very confident in strong growth on the Defense side going into next year.
+
+Great. ",17,0,0.0
+205,Thanks very much. ,3,0,0.0
+206,"I'll pass it on.
+
+",5,0,0.0
+207,"Thank you, Nathan.
+
+Thank you. ",5,0,0.0
+208,Our next question comes from John Franzreb with Sidoti & Company. ,10,2,0.2
+209,"Your line is now open.
+
+",5,0,0.0
+210,"Good morning, gentlemen.
+
+",3,0,0.0
+211,"Good morning, John.
+
+",3,0,0.0
+212,"Scott, I want to start with your ability to implement price increases. ",12,0,0.0
+213,"Can you talk about which businesses are having the most success in that and which ones are finding it the most challenging?
+
+Sure. ",23,1,0.043478
+214,We'll start with we're getting the most price on the Aerospace & Defense side as you know. ,18,0,0.0
+215,We are getting about the same net price increase on both the commercial as well as the Defense side of the business which is around 4% of total revenue. ,29,0,0.0
+216,"The bias on the price increases is aftermarket orders and spot orders for many of the smaller platforms that are no longer on long-term agreements.
+
+",25,0,0.0
+217,"So if you look at a distribution of the types of revenue that we have, there's quite a bit on long-term agreements. ",23,0,0.0
+218,We have some defense business that's subject to [indiscernible] (27:02). ,12,0,0.0
+219,Those are not areas where we're getting short-term price increases. ,11,0,0.0
+220,"As contracts roll over, we typically can get a price increase where there's a long-term agreement we do that but we're obviously leveraging the aftermarket and the spot orders on both the commercial and the Defense side in Aerospace & Defense. ",42,0,0.0
+221,And we're doing a very nice job of pricing based on value. ,13,0,0.0
+222,"When a customer needs an order urgently, we charge for that. ",11,0,0.0
+223,"And so we have a pretty detailed decision tree on how we do this and we're getting better at it every quarter.
+
+",23,0,0.0
+224,"On the Industrial side, we're netting about 1% of revenue on price. ",13,0,0.0
+225,This again is much more biased towards the aftermarket part of Industrial. ,12,0,0.0
+226,It's the same kind of thinking if you will around where we can price based on value. ,18,0,0.0
+227,"So when we're getting orders for screws for screw pumps and they're urgent, we will price based on the level of urgency required and so that's largely where the price is coming from right now as aftermarket on the Industrial side. ",44,2,0.045455
+228,"Again where we can raise prices on the OEM side, we will, but the majority of our price increases are in the aftermarket.
+
+Okay. ",24,1,0.041667
+229,"And I guess just to stick on the Defense side a little bit, I think in the commentary you said that the order outlook for the fourth quarter is supposed to be largely flat but you've also commented that the revenue profile seems to be looking better in Q4 and looking for improvements versus your prior expectations in your top programs, like the Joint Strike Fighter, the Virginia, and Dreadnought. ",71,1,0.014085
+230,"Could you just kind of talk a little bit about the improved revenue profile, which program it specifically is coming from and why has that change occurred versus the previous quarter?
+
+Sure. ",32,1,0.03125
+231,"So we – if you look at our backlog, I'm not sure if we disclose our backlog by defense or commercial, but we're right at a record backlog on our Defense business right now going into Q4 and into next year. ",42,0,0.0
+232,"So if you – and what we're doing here when we guided the quarter here is we're looking very much at the backlog and the shipments expected in the quarter and those things, that can move around a little bit based on when our customers ask for delivery. ",49,0,0.0
+233,So the improved outlook is based on the expectations our customers have for shipments in Q4 versus what we thought they were going to ask for last time we talked about this in Q3. ,34,0,0.0
+234,"So, yes, the top programs we're expecting better shipments in Q4 as well as many of the other OEM platforms that we're on in Defense.
+
+Okay. ",28,0,0.0
+235,"But there's no bias like Virginia [indiscernible] (30:01) if you will versus the JSF?
+
+No. ",17,0,0.0
+236,They're all higher than we thought coming – than we thought three months. ,13,0,0.0
+237,"All of them are running higher.
+
+Fine. Got it. ",9,0,0.0
+238,And then on the new product launches you touched on earlier 35 – 32 is it in A&D and 13 Industrial. ,21,0,0.0
+239,"Could you talk about how much incremental revenue that contributing in Q3 and maybe what your expectations of incremental revenue they'll contribute in 2021?
+
+",25,1,0.04
+240,"So we measure – John, we measure vitality for CIRCOR and because of the amount of time it takes for revenue to ramp up a product launched in Q2 this year is not going to generate a tremendous amount of revenue in this year. ",43,0,0.0
+241,"And so the way we measure vitality is we look at revenue in the current year from products launched within the last three years and that's a number that's been growing consistently for the last four or five years at CIRCOR and that's one that we measure.
+
+",50,0,0.0
+242,So looking at year-over-year from new products the way we look at it is products launched within the last three years. ,21,0,0.0
+243,"So the direct answer to your question is anything launched this year, the incremental revenue is going to be relatively small. ",21,2,0.095238
+244,It's not really moving the needle yet. ,8,0,0.0
+245,"It takes a year or two for the revenue to ramp up.
+
+Okay. ",13,0,0.0
+246,"That's helpful. Thanks, Scott. ",5,0,0.0
+247,"I'll get back into the queue.
+
+Okay. Thank you.
+
+Thank you. ",12,0,0.0
+248,And our next question comes from Jeff Hammond with KeyBanc Capital Markets. ,12,1,0.083333
+249,"Your line is now open.
+
+Hey, guys. ",7,0,0.0
+250,"This is [ph] Brad (31:47) on for Jeff.
+
+",9,0,0.0
+251,"Hey, [ph] Brad (31:48).
+
+",5,0,0.0
+252,"Good morning, [ph] Brad (31:49).
+
+Hey. Good morning. ",9,0,0.0
+253,"Just one upon aero and I'm sorry if I missed it, but I think it was a little bit weaker than you're expecting in the third quarter and I've seen a pretty big downshift in the aftermarket business at least in the fourth quarter. ",47,1,0.021277
+254,Was that the driver as you know maybe a little bit of weakness in 3Q [indiscernible] (32:11) coming out of 2Q? ,22,1,0.045455
+255,"And then when you kind of forecast that aftermarket business within Defense going forward, is this something that might be more of a near-term dynamic and could snap back pretty quickly or is this one of those kind of lower for longer situations there? ",44,0,0.0
+256,"[ph]
+
+Jeff (32:30), I think you broke up in the very beginning. ",13,0,0.0
+257,"You said, you asked about orders in Q3, was it revenue in Q3 for Aerospace & Defense?
+
+",16,0,0.0
+258,"Revenue, and just the impact that the aftermarket business may have surprised you in the third quarter?
+
+Yeah. Yeah. Okay. ",20,0,0.0
+259,"So, I'd say for Aerospace & Defense revenue in the third quarter was not too far. ",16,0,0.0
+260,It was in line more or less maybe a little light from what we expected in the third quarter. ,19,1,0.052632
+261,"To answer your question about aftermarket, aftermarket came in more or less as expected as well in the third quarter. ",20,1,0.05
+262,You'll notice the growth rate of aftermarket on Defense going into the fourth quarter is lower than what we saw in the third quarter. ,25,0,0.0
+263,And that's simply timing. ,5,0,0.0
+264,It's timing of project orders and shipments for aftermarket on Defense programs. ,13,0,0.0
+265,"So we would expect that to snap back as you said quickly, so we'll see that. ",17,0,0.0
+266,"Q1, Q2 next year you will see that snap back to being a kind of a more of a normalized rate if you will. ",24,0,0.0
+267,I think it was stronger than normal in Q3 with above 20% growth and it's a little weaker than normal now in Q4 with a relative single digit growth. ,30,2,0.066667
+268,"The right number is somewhere between the two.
+
+Okay. ",9,0,0.0
+269,That makes sense. ,3,0,0.0
+270,"And then maybe on the cost side, you guys seem pretty confident about the $45 million savings target. ",18,0,0.0
+271,"Could you just remind us what the temporary [ph] restructural (33:58) split out of that savings is, and maybe as you shift gears to 2021, how should we think about the carryover of some of these permanent savings versus the potential to maybe add back some stuff on the temporary side?
+
+",52,0,0.0
+272,"Absolutely, [ph] Brad (34:13). ",5,0,0.0
+273,"This is Abhi, I'll answer that for you. ",9,0,0.0
+274,"So, first of all, we're in line to as we talked about it earlier in the previous earnings calls, we're in line to deliver the $45 million of cost that we laid out, right. ",36,0,0.0
+275,"So out of the $45 million, $5 million of that is cost avoidance. ",13,0,0.0
+276,"So if you take a look at what's left over, you're left with about $40 million. ",18,0,0.0
+277,"Out of $40 million, $20 million is structural costs, so that's obviously incurred – that's already happened. ",18,0,0.0
+278,And that will carry forward into 2021. ,7,0,0.0
+279,"But that's cost that we took out of the business.
+
+",11,0,0.0
+280,The remaining $20 million was temporary cost. ,7,0,0.0
+281,"And quite frankly a very small portion of that is committed back to come back into business which is tied to the 401(k) match, for example. ",27,1,0.037037
+282,But majority of that cost is going to depend upon when the world turns and then the volume comes back. ,20,2,0.1
+283,So a great example would be a big chunk of that temporary cost out was furloughs. ,16,0,0.0
+284,So we obviously are not going to bring people back if you will unless the volume comes back. ,18,1,0.055556
+285,So that's how I would think about it. ,9,0,0.0
+286,So the $20 million of structural cost obviously [indiscernible] (35:15) will be part of our run rate next year. ,20,0,0.0
+287,"And the remaining $20 million of temporary, a small portion is committed to. ",13,1,0.076923
+288,"But the majority of the cost that we took out is going to depend upon when the world turns and the volume comes back.
+
+Okay. ",25,2,0.08
+289,That makes sense. ,3,0,0.0
+290,"And what did you realize in the third quarter relative to that target or maybe what is the saving target for the fourth quarter specifically?
+
+Yes. ",26,0,0.0
+291,"So third quarter we realized [ph] $13 million (35:40) and have received the same number for Q4.
+
+Okay. ",19,0,0.0
+292,"And then maybe just kind of focusing on the fourth quarter from a higher level, it sounds like things are going pretty well thus far in October. ",27,0,0.0
+293,"Have you seen any kind of retrenchment given the escalation in COVID or have you baked that into your guidance at all for any kind of step back in the latter two months of the year?
+
+",36,0,0.0
+294,So we have a range for Industrials growth of 0 to 10% in the fourth quarter. ,16,0,0.0
+295,"I think one thing, I don't know if I've mentioned this publicly before, but as we enter a quarter in Industrial, roughly 70% of the revenue is in the backlog. ",32,0,0.0
+296,So we're really dependent on orders for 30% of the revenue in the quarter. ,15,1,0.066667
+297,"30% of the revenue, we get the order in the quarter and ship it in the quarter. ",17,0,0.0
+298,"So that would be the part that might have some uncertainty.
+
+",11,0,0.0
+299,October so far is in line with the way we're guiding obviously. ,13,0,0.0
+300,"So, October, no indication of changes related to COVID in Europe or the US is going to change anything about what we're saying here. ",25,0,0.0
+301,So we did use a range for that reason. ,9,0,0.0
+302,There's obviously uncertainty as we exit the year here. ,10,0,0.0
+303,And we're seeing what's happening in all the major companies in – or major countries in Europe right now. ,20,0,0.0
+304,But we are not seeing an impact on the order intake and on our expectation and with shipments for Q4 at this point. ,23,0,0.0
+305,So still some unknowns and some uncertainty. ,7,0,0.0
+306,"But so far what we're seeing and what we're hearing from customers is in line with the way we're guiding Q4 on the top line.
+
+Okay. ",29,0,0.0
+307,It's very helpful. ,4,0,0.0
+308,"Thanks for the time.
+
+Thank you. ",6,0,0.0
+309,And I'm showing no further questions in the queue at this time. ,13,1,0.076923
+310,"Ladies and gentlemen, thank you for your participation on today's conference. ",12,0,0.0
+311,This does conclude your program and you may now disconnect.,10,2,0.2

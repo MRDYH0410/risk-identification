@@ -1,0 +1,145 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Question & Answer Section
+
+I would now like to turn the conference over to Ralph Derrickson, President and CEO. ",18,1,0.055556
+1,"Please go ahead.
+
+",3,0,0.0
+2,Let's start by having Cheryl take us through the Q2 results in detail and I'll continue with my remarks after that. ,23,0,0.0
+3,"Cheryl, why don't you get us started?
+
+",8,0,0.0
+4,"Thank you, Ralph. ",3,0,0.0
+5,"And good afternoon, investors. ",4,0,0.0
+6,"Today, I'll be providing an overview of our financial results for the second quarter of 2023. ",17,0,0.0
+7,Let's take a look now at the components of our results. ,12,0,0.0
+8,I'll start with a review of our income statement and then move to a discussion of our liquidity. ,19,0,0.0
+9,Most of my comparisons will be to the first quarter of 2023. ,12,0,0.0
+10,"I'll let you know when I'm comparing to other periods.
+
+",12,0,0.0
+11,Total revenue for the second quarter was approximately $6.,9,0,0.0
+12,"5 million, which was a decrease of $1.",8,0,0.0
+13,6 million or 20% from the first quarter. ,8,0,0.0
+14,The Partner Solutions segment was the primary driver of the decrease with a $1.,14,0,0.0
+15,5 million decline. ,3,0,0.0
+16,"Edge to Cloud revenue decreased $100,000. ",7,0,0.0
+17,"Despite the revenue decline, total gross profit increased by $90,000.
+
+",11,0,0.0
+18,"Let's take a look at our revenue and gross profit results at a segment level, starting first with Partner Solutions. ",21,0,0.0
+19,Partner Solutions' revenue decreased $1.,5,0,0.0
+20,5 million or 21% quarter-over-quarter. ,5,0,0.0
+21,The decline is the continuation of a general trend that we've seen in this segment for quite some time now. ,21,0,0.0
+22,"Partner Solutions' gross profit increased to $164,000 and gross margin rate improved 6.",14,0,0.0
+23,"8 percentage points.
+
+",3,0,0.0
+24,"The gross profit decrease driven by the revenue decline was offset by margin rate improvement, primarily related to rebate credits earned through Microsoft's distributor incentives program. ",27,0,0.0
+25,These credits are recorded as a reduction of Partner Solutions' cost of revenue and have always had a favorable impact on Partner Solutions' gross profit. ,25,1,0.04
+26,"However, the impact this quarter was greater as there were changes to the program. ",14,0,0.0
+27,"As a result of the changes, we recorded one-time adjustments of approximately $300,000 that favorably impacted Partner Solutions to gross profit.
+
+",22,0,0.0
+28,"approximately $300,000 that favorably impacted Partner Solutions' gross profit. ",10,0,0.0
+29,"In the Edge to Cloud segment revenue was $774,000, which was a decrease of $100,000 compared to the first quarter. ",22,0,0.0
+30,"The decline was driven by reduced professional services provided to one of our customers who is transitioning to a new technology platform.
+
+",22,2,0.090909
+31,"The revenue decrease was the primary driver of the quarter-over-quarter gross profit decline of $77,000. ",16,0,0.0
+32,Turning our attention now to expenses. ,6,0,0.0
+33,"Total operating expenses were $2 million, which was a $300,000 increase compared to the first quarter. ",17,0,0.0
+34,"The increase was entirely driven by selling, general, and administrative or SG&A cost, as our research and development costs were flat quarter-over-quarter. ",23,0,0.0
+35,"Off the $300,000 increase in SG&A, about two-thirds was due to a decrease in the recognition of cooperative rebate funds from Microsoft. ",24,0,0.0
+36,We recorded these co-op funds as a reduction of marketing expense in the period the expenditure is approved. ,18,0,0.0
+37,"Timing related to the process of submitting claims and receiving expenditure approval can cause fluctuations in the amount of co-op funds recognized each quarter.
+
+",24,1,0.041667
+38,"Please note that going forward, due to the changes in Microsoft's distributor incentive program, the full amount of rebate from Microsoft will be recognized as a reduction of partner solutions' cost of revenue. ",34,1,0.029412
+39,None of it will be recognized as a reduction of marketing expense because there will no longer be requirements related to how the funds are spent. ,26,2,0.076923
+40,"The remaining $100,000 increase in SG&A was due primarily to an increase in professional fees related to our annual shareholder meeting and strategic transaction activity.
+
+",27,0,0.0
+41,"As you may recall, during the third quarter of 2022, we implemented an investment strategy intended to take advantage of favorable interest rates while maintaining a focus on liquidity. ",29,0,0.0
+42,"Our Q2 results include $390,000 of interest income. ",9,0,0.0
+43,"We intend to continue investing our cash reserves for this for the foreseeable future until there is an alternative use of the reserves that will produce a higher return for our shareholders.
+
+",32,1,0.03125
+44,"Our loss from operations for the quarter was $650,000, which was a deterioration of $300,000 compared to the first quarter, driven by the SG&A cost changes discussed earlier. ",31,0,0.0
+45,"Net loss for the quarter was $300,000 or $0.",10,0,0.0
+46,"01 per diluted share compared to the first quarter net loss of $100,000 less than $0.",17,0,0.0
+47,"01 per diluted share.
+
+",4,0,0.0
+48,"On a year-to-date basis, loss from operations was $1.",9,0,0.0
+49,"1 million, an improvement of $500,000 compared to the same period in 2022. ",14,0,0.0
+50,"Year-to-date net loss was $300,000, an improvement of $1.",10,0,0.0
+51,2 million compared to the first half net loss of $1.,11,0,0.0
+52,"5 million in 2022.
+
+",4,0,0.0
+53,Turning now to our liquidity. ,5,0,0.0
+54,"Cash, cash equivalents, restricted cash and short-term investments totaled $33.",10,0,0.0
+55,"4 million on June 30, 2023, a decrease of $2.",10,0,0.0
+56,"3 million compared to December 31, 2022. ",7,0,0.0
+57,"$660,000 of the decrease was driven by share repurchases, and $1.",12,0,0.0
+58,5 million was due to changes in our working capital accounts. ,11,0,0.0
+59,"As a reminder, we announced a plan to repurchase up to $5 million worth of our common stock. ",18,0,0.0
+60,"During the first six months of 2023, we repurchased approximately 550,000 shares for just over $650,000. ",18,0,0.0
+61,"Since program inception, we have repurchased approximately 730,000 shares for just over $860,000. ",15,0,0.0
+62,"The repurchase program expired on June 30, 2023 and was not renewed, which Ralph will speak to in a moment. ",20,1,0.05
+63,This concludes my summary of our second quarter results. ,9,0,0.0
+64,"Now I'll turn it back to Ralph now.
+
+",9,0,0.0
+65,"Thank you, Cheryl. ",3,0,0.0
+66,"The decrease in Partner Solutions revenue is disappointing, but consistent with the year-over-year decline in Microsoft OS licensing revenue that we have discussed on previous calls. ",26,4,0.153846
+67,"Embedded product developers are increasingly turning to Linux and Android for their operating system in an effort to lower their product costs, especially for the smaller footprint devices.
+
+",28,0,0.0
+68,"That said, we are winning new customers for Windows IoT with superior service and technical support, aggressive pricing and giving them a path to device management and Iot operations. ",29,0,0.0
+69,"Unfortunately, revenue from new customers is not keeping pace with the erosion from customers whose products are going end of life are switching to alternatives for their OS software.
+
+",29,2,0.068966
+70,We continue to work closely with Microsoft to share our experience and help them to strengthen the story for Windows Iot in the embedded market. ,25,0,0.0
+71,"But, our expectation is that keeping licensing revenue erosion under 15% would be an achievement.
+
+",15,2,0.133333
+72,Let's turn our attention now to our bottom line and our efforts to run the business as efficiently as possible. ,21,0,0.0
+73,"As I've shared in the last three calls, achieving breakeven operations is a priority. ",15,0,0.0
+74,Our progress towards that goal is most evident in the difference in year-to-date result. ,14,0,0.0
+75,"2023 year-to-date, operating results are $500,000 better in 2022, a 31% improvement. ",13,0,0.0
+76,"Further, our net loss improved by $1.",7,0,0.0
+77,"2 million, a 78% improvement as our bottom-line results were bolstered by interest income. ",14,0,0.0
+78,The operating improvements came in part as a result of the staffing reductions we made in December of last year and efforts across the board to reduce expense. ,28,0,0.0
+79,"These improvements are playing out in our operational cash consumption as well.
+
+",12,0,0.0
+80,"Stepping back from operations, I'd like to turn our attention to what is happening on the strategic front. ",19,0,0.0
+81,"During the Q1 2023 earnings call, I said that we were not going to continue the status quo and that action would be taken in a time line measured in months and quarters. ",33,0,0.0
+82,"As we shared in the earnings press release today, we have been working with Telegraph Hill Advisors, a San Francisco-based investment bank, to run a process to explore the full range of strategic options for generating shareholder value. ",38,0,0.0
+83,"There isn't more information to share now, but rest assured we are moving thoughtfully and as aggressively as the process allows.
+
+",22,0,0.0
+84,"While the process is running, we opted not to renew the share repurchase program. ",14,0,0.0
+85,We don't believe the current share price captures the full potential value of the company. ,16,1,0.0625
+86,"Getting back to operations, we will continue to run the business as efficiently as possible and look for opportunities to demonstrate the potential for SquareOne to become the basis of a high margin SaaS business. ",35,3,0.085714
+87,"We haven't talked about SquareOne since we announced late last year that we were dialing back marketing, but that doesn't mean we've stopped our efforts. ",28,0,0.0
+88,"In fact, we are in active evaluation with a number of companies who are considering SquareOne as the basis for their device management needs and other customers considering SquareOne as the basis for their IoT system. ",36,0,0.0
+89,We have made significant architectural improvements to SquareOne that will allow developers to extend the core functionality via Plugins and WebSocket. ,21,0,0.0
+90,"Notably, this allows us to use AI and ML at the edge and in the cloud to build sophisticated systems that allow individual devices to contribute data and participate in shared decision making. ",33,0,0.0
+91,"All of these capabilities can be seen on the SquareOne evaluation site on our website that gives customers up to 30 days of access to SquareOne at no charge.
+
+",29,0,0.0
+92,"Concluding then, we will continue to serve our customers with superior products and services. ",14,0,0.0
+93,"At the same time, we will strive to maximize the operational assets of the business, while aggressively pursuing strategic options. ",20,0,0.0
+94,"The board, Cheryl and I, are balancing those priorities with the objective of developing options and opportunities to return value to our shareholders.
+
+",23,0,0.0
+95,"With that operator, please open the line for questions. ",9,1,0.111111
+96,"While people are signaling to ask questions, remember, if you'd like to arrange a follow-up conversation, please send an e-mail to Investor Relations at bsquare.com.
+
+",27,1,0.037037
+97,"Thank you, operator. ",3,0,0.0
+98,"And thank you, investors. ",4,0,0.0
+99,I really appreciate your time and attention this afternoon and I would like to close our call by wishing our CFO a very happy birthday. Thank you.,27,0,0.0

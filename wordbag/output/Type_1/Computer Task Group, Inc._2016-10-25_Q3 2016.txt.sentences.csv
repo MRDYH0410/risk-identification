@@ -1,0 +1,433 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"[Abrupt Start]
+
+I now would like to turn the call over to Jim Culligan. ",14,0,0.0
+1,"Please go ahead.
+
+",3,0,0.0
+2,"Thank you, Annie, and good morning, everyone. ",7,0,0.0
+3,"With me on today's call are Bud Crumlish CTG's Chief Executive Officer; and Brendan Harrington, Chief Financial Officer. ",20,0,0.0
+4,"Bud will begin the call with some opening remarks and an overview of the quarter followed by Brendan, who will provide an overview of our financial results. ",27,1,0.037037
+5,"We will then open the call for questions.
+
+",8,2,0.25
+6,"If you don't have a copy of the earnings results press release distributed early this morning, you can access it in the IR section of the company's website at ctg.com.
+
+",33,0,0.0
+7,"It's now my pleasure to turn the call over to Bud for his opening remarks.
+
+Thanks, Jim. ",18,0,0.0
+8,Good morning to everyone on today's call. ,8,0,0.0
+9,Revenue for the third quarter was $78.,7,0,0.0
+10,"1 million, primarily reflecting recurring weakness at our largest staffing clients and also lower than anticipated demand in our healthcare solutions business. ",22,3,0.136364
+11,"During the quarter, we proactively responded to this weakness by implementing cost reductions. ",13,1,0.076923
+12,This enabled us to deliver non-GAAP earnings of $0.,9,0,0.0
+13,"04 at the high end of our guidance range.
+
+",9,0,0.0
+14,The company's specific challenge is facing some of our largest staffing clients continue to result in significant headwinds for our business during the quarter. ,25,0,0.0
+15,"As indicated in our press release, earlier this morning, our largest staffing client also informed us they were reducing a portion of the service that we provide beginning in the fourth quarter.
+
+",32,0,0.0
+16,We expect the size of the reduction to be approximately 20% of our historical annualized revenue with this client and an another portion of the remaining business to be slightly less profitable due to lower pricing. ,36,1,0.027778
+17,"This was the result of the consolidation of service providers in an absolutely no way reflection of the quality of service that CTG provides to the client.
+
+",27,0,0.0
+18,"In fact, we've been working very closely with this longstanding client, and had recent meetings in regards to the remaining business that we'll continue to provide to them. ",30,0,0.0
+19,"Based on these discussions, I feel we have a solid position as it relates to remaining scope of business.
+
+",19,0,0.0
+20,CTG continues to provide a high level of valuable service to this client and we expect them to be a meaningful account for years to come. ,26,0,0.0
+21,"So while we are certainly disappointed by this recent development, we are focused on leveraging our strength in sales team to drive a more diversified client base consisting of higher gross margin revenue.
+
+",33,2,0.060606
+22,"Now, I would turn over to an overview of the actionable steps we've taken over the past quarter beginning with a few comments on my assessment of the company since being appointed CEO in late July.
+
+",37,0,0.0
+23,"Together with management, I've completed a comprehensive review of CTG's capabilities, objectives and strategies across the organization. ",19,0,0.0
+24,"Following this assessment, I am convinced that our strategy is fundamentally solid and does not require a significant shift in direction; rather it's imperative that we as a company remain focus on execution. ",34,2,0.058824
+25,"My first area of focus over these past 90 days with the leadership team, I've taken steps to emphasize the importance of accountability as we continue to broaden our sales, recruiting and delivery capabilities across the company. ",38,0,0.0
+26,"I've also expanded the profile of new accounts we're targeting to include medium-sized business in addition to the Fortune 1000, we've historically targeted.
+
+",26,0,0.0
+27,"During the third quarter, we successfully added a series of new accounts in our staffing, healthcare, and European lines of business. ",21,0,0.0
+28,"As is typical with new accounts, we expect them to increase in size over time with several offering meaningful growth potential.
+
+",21,0,0.0
+29,"Additionally, I want to mention a companywide initiative that I plan to formally rollout later in the fourth quarter, called [ph] one CTG (04:45). ",25,0,0.0
+30,The mission of this new initiative is to expand all of our staffing and solutions offerings through the pervasive collaboration across the organization. ,23,1,0.043478
+31,This initiative is designed to literally touch every area of our business and increase the total value we provide to clients. ,21,0,0.0
+32,"We created a new team specifically related to identify opportunities to leverage solution offerings more widely throughout the company, ultimately increasing the profitability of our business.
+
+",26,0,0.0
+33,"We're currently in a process of establishing clearly defined goals, rules of engagement, as well as compensation incentives that will encourage collaboration and support of our larger objectives. ",29,2,0.068966
+34,"I look forward in providing additional updates on this initiative in the coming quarters.
+
+",14,0,0.0
+35,"Now, I'd like to provide a few brief comments specific to each of our four lines of business; staffing, healthcare solutions, diversified industrials and Europe. ",26,0,0.0
+36,"Beginning with our staffing business, although we continue to face headwinds at multiple legacy accounts as I just discussed, the team remains focused on expanding our client base. ",28,0,0.0
+37,"We added a number of new staffing clients in the quarter, increasing our pipeline of future opportunities. ",17,0,0.0
+38,We recently added several business development executives and their plans for additional hires in the coming quarters. ,17,0,0.0
+39,"They each will support the objective of diversifying our portfolio clients in key geographies pursuing new accounts.
+
+",17,2,0.117647
+40,"Going forward, our highest priority will continue to be on increasing our business development success through expansion of existing clients and aggressively pursuing new clients. ",25,1,0.04
+41,"Also, during the quarter, we completed the implementation staffing of our recently launched offshore recruiting and sourcing center in Hyderabad, India. ",21,0,0.0
+42,"This fully staff fulfillment center consisting of approximately 50% recruiters and 50% sourcers, significantly increases our available recruiting capacity for both the U.S. and Europe. ",26,0,0.0
+43,"Today, the team in India is actively providing 24/7 support and approving our response time to clients. ",18,0,0.0
+44,"As we increase our business development capability, we can utilize its expanded capacity while continuing to increase efficiencies and cost.
+
+",20,0,0.0
+45,Our healthcare solutions business continued to be impacted by the trail-off in EMR implementations as we transitioned to other healthcare offerings in response to the market. ,26,0,0.0
+46,"For a number of years, we benefited from being a leading provider of the EMR implementations; however, healthcare organizations have evolved creating both new and different areas of opportunity. ",29,0,0.0
+47,"Despite the continued headwinds we have faced in this line of business, I remain absolutely committed to pursue the healthcare industry realizing the future growth it represents for CTG, in fact re-establishing growth in this business is one of my top priorities.
+
+",42,2,0.047619
+48,"In order to capitalize on future opportunities, it's critical, we strengthen the capabilities and offerings of our healthcare solutions business to better align with evolving trends and market demand and supported this objective. ",34,0,0.0
+49,We're now actively expanding our optimization and performance improvement solutions as well as our application management and service desk offerings. ,21,0,0.0
+50,"Each of these areas represent growing segments of the market with favorable margins and we are optimistic about the ability to introduce expanded offerings to successfully capitalize on these attractive opportunities over time.
+
+",33,0,0.0
+51,Shifting to Europe. ,3,0,0.0
+52,"Our offerings target a number of different market verticals including staffing, financial services, healthcare, life sciences, industrials, telecommunications and government. ",20,0,0.0
+53,Our European business performed in line with expectations during the quarter with modest year-over-year revenue and profit growth on a constant currency basis. ,23,0,0.0
+54,This is especially notable considering typical seasonality as well as the current macro and geopolitical environment in the region. ,19,0,0.0
+55,"More specifically, our prior investments and business developments continue to more than offset the softer business client in Belgium and Luxembourg, where we have a higher concentration of our business.
+
+",30,0,0.0
+56,"As further evidence of the team success and expanding our client base, we added a number of new clients in Europe for the third consecutive quarter highlighted by newly secured contracts with two prominent telecom service providers. ",37,3,0.081081
+57,"Our pipeline and perspective new accounts also increased despite what continues to be a relatively soft environment in the region.
+
+",20,0,0.0
+58,"Turning to diversified industrials, where we have the dedicated offerings across energy, logistics, mining, telecommunications and government, revenue in the quarter continued to be constrained by the relatively low price of oil and the reduced budgets throughout the energy sector. ",40,3,0.075
+59,"We continue to believe that this business unit represents a strong and differentiated platform, with the opportunity to scale a unique pool of skilled IT professionals across a diversified client base over time. ",33,1,0.030303
+60,"In support of this goal, during the quarter, we hired a new business development executive with existing relationships across multiple industries, including the energy sector.
+
+",25,0,0.0
+61,"In summary, as the challenges faced by a number of our clients translate into potential ongoing headwinds for CTG in the coming quarters, we continue to carefully manage costs in order to protect earnings, while prudently investing in future growth. ",40,3,0.075
+62,"Although disappointing, the lower future sales at our largest client, this represents an opportunity to replace that revenue with higher margin business, as we continue to win new accounts and further diversify our client portfolio across the larger number of clients. ",41,1,0.02439
+63,I am confident that we have the right strategy and foundation in place. ,13,0,0.0
+64,"Now, it's about execution.
+
+",5,0,0.0
+65,"Although it'll take some time for our recent initiatives to show results, I strongly believe we are taking the appropriate steps to ultimately return CTG to a path of growth in the future. ",34,3,0.088235
+66,"I'll now turn the call over to Brendan for a brief discussion of our financial results.
+
+Thanks Bud. ",19,0,0.0
+67,"Good morning, everyone. ",3,0,0.0
+68,"As we indicated in this morning's news release, revenue in the third quarter was $78.",16,0,0.0
+69,1 million compared with $83.,5,0,0.0
+70,5 million in the second quarter and $93.,8,0,0.0
+71,1 million in the third quarter last year. ,8,0,0.0
+72,The sequential decrease in revenue primarily reflects recurring weakness at our larger staffing clients and lower demand in our healthcare solutions business. ,22,2,0.090909
+73,"Unfavorable currency translation reduced revenue in the third quarter by approximately $100,000.
+
+",13,0,0.0
+74,There were 63 billing days in the third quarter versus 64 billing days in both the second quarter of 2016 and the year-ago quarter. ,24,0,0.0
+75,Staffing revenue decreased by $2.,5,0,0.0
+76,9 million from the second quarter or 4.,8,0,0.0
+77,9% and declined by $6.,5,0,0.0
+78,8 million or 10.8% year-over-year. ,6,0,0.0
+79,Revenue from our solutions business declined by $2.,8,0,0.0
+80,5 million or 10.,4,0,0.0
+81,3% sequentially and by $8.,5,0,0.0
+82,"2 million or 27.1% year-over-year.
+
+",6,0,0.0
+83,Revenue from IBM was $24.,5,0,0.0
+84,4 million or 31.,4,0,0.0
+85,"3% of revenue, compared with $26.",6,0,0.0
+86,3 million or 28.,4,0,0.0
+87,3% of revenue in last year's third quarter. ,9,0,0.0
+88,Revenue from Lenovo was $8.,5,0,0.0
+89,"6 million or 11% of revenue, compared with $10.",9,0,0.0
+90,5 million or 11.,4,0,0.0
+91,3% of revenue in the year-ago quarter. ,7,0,0.0
+92,"On a sequential basis, revenue from Lenovo increased by approximately $300,000 or 3.6%.
+
+",15,0,0.0
+93,Direct costs as a percentage of revenue were 82.,9,0,0.0
+94,2% in the third quarter compared with 80.,8,0,0.0
+95,9% in the second quarter of 2016 and 81.,9,0,0.0
+96,2% of revenue in the third quarter of 2015. ,9,0,0.0
+97,"The second quarter 2016 direct costs benefited by approximately $700,000 from payroll tax refunds received in our European operations.
+
+",20,2,0.1
+98,"Non-GAAP SG&A expense, excluding severance charges, was $13.",9,0,0.0
+99,1 million or 16.,4,0,0.0
+100,"8% of revenue in the third quarter, compared with $14 million or 16.",13,0,0.0
+101,8% of revenue in the second quarter and $13.,9,0,0.0
+102,9 million or 14.,4,0,0.0
+103,9% in the third quarter of 2015. ,7,0,0.0
+104,"SG&A declined $900,000 sequentially in part due to the proactive cost reduction initiatives we implemented during the quarter, as indicated previously by Bud.
+
+",25,0,0.0
+105,"Subsequent to quarter-end, we have taken further actions to reduce cost in response to the lower revenue and profit expected from our largest staffing client beginning in the fourth quarter. ",30,0,0.0
+106,"These additional measures included rationalizing resources and account management, recruiting and administrative support resources. ",14,4,0.285714
+107,"I'd like to emphasize that although these actions were necessary to offset the lower revenue and profits, we are not pulling back on our investments in sales and business development, as we believe these investments are essential to support our future growth objectives.
+
+",44,0,0.0
+108,"As described in our press release, we recorded a non-cash impairment charge in the third quarter of $15.",18,1,0.055556
+109,8 million or $1.,4,0,0.0
+110,01 per diluted share for the write-down of goodwill related to our healthcare business under Generally Accepted Accounting Principles. ,19,0,0.0
+111,"CTG's balance sheet after the impairment charge includes no goodwill related to any of its business units.
+
+",18,1,0.055556
+112,"In addition, CTG recorded charges of $1.",7,0,0.0
+113,5 million or $1 million net of tax or $0.,10,0,0.0
+114,06 per diluted share related to severance expenses for two former executives. ,12,0,0.0
+115,"Non-GAAP operating income, excluding the goodwill impairment and the severance charges in the third quarter, was $0.",17,1,0.058824
+116,"8 million or 1% of revenue, compared with $1.",9,0,0.0
+117,9 million or 2.,4,0,0.0
+118,3% of revenue in the second quarter of 2016. ,9,0,0.0
+119,Operating margin in the third quarter of 2015 was 3.,10,0,0.0
+120,"8% of revenue.
+
+",3,0,0.0
+121,The effective tax rate in the third quarter was 1.,10,0,0.0
+122,3% compared with 29.,4,0,0.0
+123,6% in the second quarter and 41.,7,0,0.0
+124,5% in last year's third quarter. ,7,0,0.0
+125,The non-GAAP income tax rate in the third quarter of 2016 was 32.2%. ,14,0,0.0
+126,GAAP net loss in the third quarter of 2016 was $16.,11,0,0.0
+127,2 million or $1.,4,0,0.0
+128,03 per share. ,3,0,0.0
+129,Excluding the non-cash goodwill impairment of $1.,7,1,0.142857
+130,01 per share and severance charges of $0.,8,0,0.0
+131,"06 per share, adjusted net income in the third quarter was $600,000 or $0.",15,0,0.0
+132,"04 per diluted share.
+
+",4,0,0.0
+133,This compares to GAAP net income of $1.,8,0,0.0
+134,3 million or $0.,4,0,0.0
+135,08 per diluted share last quarter and GAAP net income of $2.,12,0,0.0
+136,1 million or $0.,4,0,0.0
+137,13 per diluted share in the year-ago quarter. ,8,0,0.0
+138,Second quarter 2016 EPS included the benefit of $0.,9,0,0.0
+139,03 per diluted share related to foreign payroll tax credits. ,10,0,0.0
+140,"Our head count at the end of the third quarter of 2016 was 3,500 compared with 3,500 at the end of the prior quarter and 3,700 at the end of the third quarter 2015. ",37,0,0.0
+141,"Approximately 90% of our third quarter employees were billable resources.
+
+",10,0,0.0
+142,Cash at quarter-end was $9.,5,0,0.0
+143,"8 million and long-term debt was $500,000. ",8,0,0.0
+144,"Days sales outstanding were 86 days in the third quarter of 2016 compared with 73 days in year-ago third quarter, primarily reflecting longer contractual payment terms with larger clients. ",29,0,0.0
+145,The cash surrender value of life insurance is $29.,9,0,0.0
+146,"3 million at quarter-end.
+
+",4,0,0.0
+147,"The CTG corporate headquarters building, which has a net book value of $1.",13,0,0.0
+148,"2 million, continues to be on the market with an asking price of $3.3 million. ",16,0,0.0
+149,"We have engaged a new brokerage firm to market the headquarters building, as well as the other office building that company owns and occupies. ",24,0,0.0
+150,The second property has a book value of $1.,9,0,0.0
+151,8 million and an asking price of $3.2 million. ,10,0,0.0
+152,"Our intention is to consolidate our Buffalo-based workforce into one building in the Buffalo area.
+
+",15,0,0.0
+153,"Turning to our guidance, we anticipate total revenue for the fourth quarter of 2016 to range between $73 million and $75 million. ",22,1,0.045455
+154,"The lower revenue guidance is primarily due to less demand initially anticipated from our larger staffing customers, lowered revenue from our healthcare unit and the expected reductions in head count at our largest customer. ",34,1,0.029412
+155,Net income is expected to be between $0.04 and $0.,11,0,0.0
+156,"06 per diluted share.
+
+",4,0,0.0
+157,Operating margin is expected to be approximately 1.,8,0,0.0
+158,7% of revenue. ,3,0,0.0
+159,There are 63 billing days in the fourth quarter of 2016 compared to 62 days in the prior year fourth quarter. ,21,0,0.0
+160,"For the full-year 2016, we expect the revenue to range between $320 million and $322 million. ",16,0,0.0
+161,Full-year adjusted non-GAAP net income excluding the impairment and severance charges is expected to be between $0.20 and $0.,20,1,0.05
+162,"22 per diluted share, and non-GAAP operating margin is expected to be approximately 1.",14,0,0.0
+163,"6% of revenue.
+
+",3,0,0.0
+164,"And our first question will come from Bill Sutherland, Emerging Growth. ",11,2,0.181818
+165,"Please go ahead.
+
+Thanks operator. Good morning. ",7,0,0.0
+166,"So, I was a little surprised on the IBM information in the sense that vendor consolidation I would think would maybe yield more business for the surviving vendors. ",28,0,0.0
+167,"So, I'm just trying to understand that. Thanks.
+
+",9,0,0.0
+168,"Bill, this is Bud. ",4,0,0.0
+169,"Well, what actually we were – a portion of our business was actually dispersed – is being dispersed amongst the other suppliers as opposed to us. ",24,0,0.0
+170,"So, that was – that's really what it amounts to. ",10,0,0.0
+171,And we continue to maintain more than – a significant portion of our business we've always had and expect to continue that in the future. ,25,0,0.0
+172,"So, it's essentially a portion of what we had originally.
+
+",11,0,0.0
+173,"And what's the dimension of the price reduction on the other business?
+
+",13,0,0.0
+174,"It's just on a portion of the business that's remaining, Bill. ",13,0,0.0
+175,There's a – approximately 20% that we lost obviously. ,9,0,0.0
+176,"That goes away, and then for another probably 10% or so of the remaining business, there is a slight reduction in terms of the mark-ups that we're able to charge. ",31,0,0.0
+177,"So, we're not going to give out what that amounts to. ",12,0,0.0
+178,"But ultimately, we were able to offset that impact through cost reductions.
+
+Okay. ",13,0,0.0
+179,"So, it's on a pretty small fraction of the business. ",11,0,0.0
+180,"And then just, Brendan, while I've got you, directionally on DSO, is it – we're kind of in a range here of low-80s?
+
+",24,0,0.0
+181,I think it was 86 days at the end of the quarter. ,12,0,0.0
+182,That was impacted a little bit by how payments came in toward the end of the quarter. ,17,0,0.0
+183,"I would expect that low-80s, as you mentioned, to be about where we'd anticipate that to be going forward. ",20,0,0.0
+184,"The 86 days was maybe a little bit higher than what we would typically expect.
+
+Okay. ",16,0,0.0
+185,"And then, Bud, just finally on the healthcare investments that you're making, maybe a little color on each of those business lines that you're targeting.
+
+Sure. Yeah. ",29,1,0.034483
+186,"On the Optimization and Performance Improvement, that's – as the EMR implementations have – they really started taking off in the 2000 to 2008 range. ",24,0,0.0
+187,There is a number of them in. ,7,0,0.0
+188,"And it turns out that when systems are put in, either more and more hospital organizations, they haven't included some affiliates and things like that and they're not – and the other thing is they're not taking a total effective use of what the application can do for them on a whole. ",54,0,0.0
+189,"Say, for example, similar to Y2K, you put the system in and you got it about 75%, 80%.
+
+",18,0,0.0
+190,"Now, we're talking about optimization of that to make it run more efficiently, include more people, as well as improving performance as well. ",24,0,0.0
+191,"We do clinical and financial system optimization, clinical document improvement, and so that's one area. ",16,0,0.0
+192,"The application management outsourcing, that's something we've been in for a long time. ",15,0,0.0
+193,"And we're seeing more and more interest in the marketplace, not only to take over legacy systems, as they're finishing up the implementations of their EMR business, but we're actually getting some newer business as well to manage their existing applications for version upgrades and things like that.
+
+",51,0,0.0
+194,And in terms of – some of the hospital organizations have determined it's a bit of a challenge from a support perspective. ,22,2,0.090909
+195,"So, we're expanding our helpdesk, particularly in a clinical role in more or like – just call it like a Level 2. ",22,0,0.0
+196,It's not very basic things. ,6,0,0.0
+197,It's more dealing with people that are – whether it's a physician calling in or someone like that. ,19,0,0.0
+198,"So, we've expanded that and we see that to be a strong opportunity for us as well. ",18,0,0.0
+199,Those are just a few examples. ,6,0,0.0
+200,"There is many other things, especially related to some of the changes in the Medicaid, Medicare, MACRA, PCMH and some of the quality reporting strategies that are going as the whole movement changes from a fee-for-service to a value-based care.
+
+",40,0,0.0
+201,"On that last opportunity, would that be more as a – as a service side of an application initiative? ",18,0,0.0
+202,"In other words, would you be going into that opportunity with a software partner?
+
+",14,0,0.0
+203,"Well – yeah, it would be more – some of the methodologies and tools that we have as opposed with specific applications. ",20,0,0.0
+204,It's not like a product that we would have and utilize. ,12,0,0.0
+205,"It would be more systems and methodologies.
+
+Okay. ",8,0,0.0
+206,"Okay, thanks for the color.
+
+Thanks.
+
+",6,0,0.0
+207,"And our next question comes from Kevin Liu, B. Riley.
+
+",10,1,0.1
+208,"Hi, good morning.
+
+Good morning.
+
+",5,0,0.0
+209,I missed the head count numbers at the end of Q3 earlier. ,12,0,0.0
+210,"So, I was wondering if you could update me on that, as well as with the changes at this IBM relationship, where would you expect the head count to end up at year-end?
+
+",33,0,0.0
+211,"It was – the head count at the end of Q3 was 3,500, Kevin, and we're going through some transitions in – during the fourth quarter, it's going to be an impact at IBM between 100 people and 200 people. ",41,0,0.0
+212,"So, we would expect the head count to drop somewhat, but certainly in IBM between 100 and 200, but for some of that to be offset by some growth in other areas.
+
+Got it. ",34,1,0.029412
+213,"And Bud, you mentioned earlier that with the remainder of that IBM business, you do expect them to remain a client for some time. ",24,0,0.0
+214,"Can you give us a sense of the scope of work that you'll continue to do for them, how stable that book of business has been over the years and why you're confident that stays a meaningful portion of your business going forward?
+
+Sure, absolutely. ",47,0,0.0
+215,"We've dealt with several [ph] home lines (24:15) of business within IBM, and I'd say that one in particular is called the IBM Systems Group, which was formally known as Systems & Technology Group, and we became the predominant supplier in 2005, meaning that we were the sole-source for that group. ",53,0,0.0
+216,"And they're the ones that they're making all the servers, the large ones, [ph] E-series and that (24:35). ",21,0,0.0
+217,"And so, we've worked intimately with them and provided, as we – as you can imagine being more of a sole-source to them, we got ingrained in their management and all their initiatives that were going on. ",37,0,0.0
+218,"So, we understand the business exceptionally well, and so that enables us, so we can provide very talented technical resources to IBM for that particular group.
+
+",26,0,0.0
+219,"Now, there was a strategy change a few years ago, so that it's not a predominant supplier anymore, but we still maintain a very, very healthy portion of that business. ",31,0,0.0
+220,"And we built strong relationships with some of the other areas as well outside of that to support some of IBM's large clients, and we're very critical. ",29,0,0.0
+221,And it's the same type of thing. ,8,0,0.0
+222,We have – one of our differentiators is that we have a lot of account managers throughout the organization and they become ingrained and serving IBM's clients as well as internal IBM processes. ,33,0,0.0
+223,"So, we feel very confident that – we've had this relationship for many, many years, much – well before 2005 and we expect them to be a very strong account for us in the future.
+
+Got it. ",36,0,0.0
+224,"And with the new staffing customers that you've won year-to-date, can you give us a sense for how some of the ones secured earlier in the year have started to ramp and then perhaps how much of this loss IBM business do you feel you can replace with these new customers say over the next 12 months?
+
+",58,1,0.017241
+225,"Well, the new – if we've hired – we had a number of new clients, more than double digits and we have been and we've – with the recent development of adding – we're going to do this anyways, but in terms of adding business development executives, especially for our staffing organization, we have a solid infrastructure around it and with them being able to add the accounts, I feel very strongly there. ",72,0,0.0
+226,They're going to start off small as they do. ,10,0,0.0
+227,"We have to compete with other suppliers, we have to prove ourselves, we have to build a relationship business, we have to prove ourselves and – but a lot – one thing about this is that that's key in what we do is our recruiting capability and our capacity that go into a new account. ",54,0,0.0
+228,We have to bring forth a lot of talent and exceptional talent that differentiates us from the others and then that's how we get in. ,26,0,0.0
+229,"It's going to take time.
+
+",6,0,0.0
+230,"I don't have specific numbers of exactly how much we anticipate we're going to over the next 12 months, how much is this business, but as we added business development executives in the quarter and we plan to add the same in the future quarters as well and continue to drive that. ",54,2,0.037037
+231,"And some of those – I mean as you can imagine there is accounts that buy very large volumes and obviously get very significant price reductions, and those that not so much whereas say medium-sized businesses, it's – we expect that the margin on some of the – especially the medium-sized businesses to assist in our direct profit margin numbers.
+
+Okay. ",59,0,0.0
+232,And one last one. ,4,0,0.0
+233,"Just as you look at the company today, and you kind of see the need to invest alongside all these growth initiatives, can you just update us on your thoughts on priorities for cash flow, one, do you guys still see the dividend as important to maintain or do you believe things like investing in the business as well as acquisitions should start to take higher priority?
+
+",67,0,0.0
+234,"Well, it's just – the board frequently evaluates the dividend to determine it as a prudent use of capital, and when the board meets, all the potential ways to allocate capital including dividends, stock buybacks, acquisitions and organic investments are considered, it's a high priority for them.
+
+Yeah. ",49,0,0.0
+235,"It's something that gets looked at on a regular basis Kevin, and that's something that will continue and the board will continue to evaluate the best use of the capital.
+
+Great. ",33,1,0.030303
+236,"Thank you for taking the questions.
+
+",6,1,0.166667
+237,"And our next question comes from Vincent Colicchio – sorry, Barrington Research.
+
+No worries. ",13,1,0.076923
+238,It's Vince Colicchio of Barrington. ,6,0,0.0
+239,"So, Bud your predecessor made some investments on the healthcare side. ",11,0,0.0
+240,"Just curious, so we haven't really seen a return from that. ",12,0,0.0
+241,Do you think they were after the wrong type of business? ,11,0,0.0
+242,"What are your thoughts there?
+
+",5,0,0.0
+243,"Vince, honestly, I think sometimes that you try and go after really, really large deals, which is great to win those. ",21,0,0.0
+244,"But you know – and I think that with some of that going on, we're also in the process of very diligently evaluating these new individuals that came on board, and we expect to add some more and more large business development.
+
+",42,0,0.0
+245,"So I think that as when we look at [inaudible] (29:55) opportunities, we can go redirect them into some other that they were more closable opportunities, and still go after the big ones as well, but more closable opportunities that they may be smaller. ",45,1,0.022222
+246,So I think it's a refocused effort and we're working with them and that's one of my initiatives. ,21,0,0.0
+247,"I want to get away with all of them, see our clients, talk to them, remove any kind of potential barriers of ours so that they can be successful.
+
+",29,1,0.034483
+248,"A question on the Europe, [ph] EU has (30:27) been an important customer to my understanding. ",17,1,0.058824
+249,"Let's say, I don't know, all the uncertainty around the EU, has any of that investment tailed off or any concern about that?
+
+Hey, Vince. ",27,3,0.111111
+250,"I couldn't hear the first part of the question, it got cut off for a second.
+
+Sure. ",18,0,0.0
+251,"My understanding is the European Union has invested – has been a good customer in Belgium...
+
+Yeah.
+
+",16,0,0.0
+252,"Just wondering if any of that investment has tailed off or is likely to tail off, given the uncertainty around the Union?
+
+",22,3,0.136364
+253,"No, as a matter of fact, no we haven't seen any tail off, in fact we actually won – and we announced that last earnings release, we won a new engagement with the European Union. ",35,0,0.0
+254,"So it's actually – there's certainly some challenges over in Europe, but we're doing, we've been doing well. ",21,1,0.047619
+255,"And so we're really pleased about that, the team over there has been doing a great job and very aggressive in going after new business. ",26,0,0.0
+256,"We added new development individuals last year and it's really paying off for us.
+
+Okay. Thank you.
+
+Thanks, Vince.
+
+",20,0,0.0
+257,"There are no further questions in queue.
+
+",7,0,0.0
+258,"Thank you, Annie. ",3,0,0.0
+259,"I'd now like to take this opportunity to thank all of CTG's 3,500 employees for what they do every day, contributing to the company's exceptional track record by providing clients with a reliable IT services and solutions, so they can succeed in this global economy. ",49,0,0.0
+260,"I'd also like to thank our shareholders for their patience and continued support as we execute on our business plan to drive future growth and shareholder value.
+
+",28,0,0.0
+261,We appreciate your time today and look forward to reporting on our continued progress in the upcoming quarters. ,18,0,0.0
+262,"Annie, you may now disconnect the call. Thank you.
+
+",9,1,0.111111
+263,And that does conclude your call for today. ,8,0,0.0
+264,Thank you for calling AT&T Executive TeleConferencing. ,8,0,0.0
+265,You may now disconnect.,4,1,0.25

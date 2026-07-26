@@ -1,0 +1,295 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I would now like to turn the conference over to Mr. ,11,0,0.0
+1,"Denis Sheahan, Chairman, President and Chief Executive Officer. ",8,0,0.0
+2,"Please go ahead, sir.
+
+",4,0,0.0
+3,"Thank you, Marliz. ",3,0,0.0
+4,"And good morning, everyone. ",4,0,0.0
+5,Thank you for joining our earnings conference call today. ,9,0,0.0
+6,"I'm joined by our Chief Financial Officer, Mike Carotenuto, who will provide an update for the remainder of this year.
+
+",21,1,0.047619
+7,"To begin, I would like to welcome our new colleagues who recently joined from our merger with Northmark Bank. ",19,0,0.0
+8,"The merger closing was completed on October 1, representing about 4.",11,0,0.0
+9,5 months from announcement to close. ,6,0,0.0
+10,"Over these past few months, I've gotten to know the team from Northmark, and I look forward to working with each of them as we build the Cambridge Trust brand in these new markets.
+
+",35,0,0.0
+11,I'm also pleased to report another solid quarter. ,9,0,0.0
+12,"As expected, loan growth continued, asset quality remains excellent, and the net interest margin expanded, all balanced against a challenging period for deposit growth and wealth revenue as a result of market volatility. ",33,3,0.090909
+13,"The key highlights were loan growth continued during the third quarter in both commercial and residential lending, with 3% linked-quarter growth. ",21,0,0.0
+14,Asset quality remains superb. ,4,0,0.0
+15,"Nonperforming assets are just 12 basis points of total assets, and we are not seeing concerns in either consumer nor commercial credit at this point.
+
+",25,2,0.08
+16,"Core deposits decreased by 2% from the second quarter as a result of clients using funds for real estate purchase, business investment opportunities, combined with market competition and certainly search for yield. ",32,0,0.0
+17,The adjusted net interest margin expanded by 12 basis points to 2.,12,0,0.0
+18,"93% during the third quarter, reflective of our asset-sensitive position and our core deposit base. ",15,0,0.0
+19,Wealth management assets declined due to market performance and negative net flows by 4.,14,0,0.0
+20,"5% during the quarter.
+
+",4,0,0.0
+21,"While provision for loan loss expense and funding and costs increased during the quarter, noninterest expenses remained controlled and core profitability remained good with return on average assets of 1.",30,2,0.066667
+22,15% and return on tangible common equity of 14.,9,0,0.0
+23,"94% both on an operating basis.
+
+",6,0,0.0
+24,Moving to our local markets and outlook. ,7,0,0.0
+25,We are once again entering a period of considerable economic uncertainty. ,11,0,0.0
+26,"What distinguishes this cycle versus prior ones is obviously the speed of change, especially as the Federal Reserve makes sizable rate increases in an attempt to combat high inflationary forces.
+
+",30,0,0.0
+27,"The Greater Boston and Southern New Hampshire market, however, still provide both near and long-term growth opportunity and remain attractive despite potential near-term challenges. ",24,2,0.083333
+28,"Our crystal ball is no more accurate than any others, but it is pretty assured that growth will slow.
+
+",19,2,0.105263
+29,This is already evident in the significant decline in residential mortgage volumes occurring throughout the industry and at our company. ,20,0,0.0
+30,"While the net interest margin is poised to increase over the near term, deposit rates which typically lag the repricing of loans and other earning assets are increasing competitively to meet client demands for higher rates.
+
+",36,0,0.0
+31,The good news is our deposit base exceeds our loan book by a healthy margin. ,15,0,0.0
+32,"Given the scenario of potentially slower growth, we will look to continue to generate new loans as our local market is home to dynamic industries such as the innovation economy, healthcare and education. ",33,3,0.090909
+33,We will evaluate and slow the pace of investment spending where needed. ,12,3,0.25
+34,We'll look to maintain superb asset quality and a high percentage of core deposits. ,15,0,0.0
+35,"And we will look to continue to attract wealth management professionals, given recent consolidation in our marketplace. ",17,0,0.0
+36,"And lastly, our Northmark Bank merger is expected to be immediately accretive to earnings right here in this fourth quarter.
+
+",20,0,0.0
+37,"So, all in all, we intend to be proactive in advance of this looming environment. ",15,0,0.0
+38,"The real goal for us is to be prepared to hit the ground running to capitalize on opportunities that are available now as they present themselves whenever the economy inevitably turns positive.
+
+",32,0,0.0
+39,"Mike will now make a few comments, including the details of the quarter and outlook for the remainder of this year. Mike?
+
+Thanks, Denis. ",24,1,0.041667
+40,"Good morning, everyone. ",3,0,0.0
+41,"First, I will discuss our interest rate position, strategy, and margin. ",11,0,0.0
+42,"As Denis mentioned, we remain positioned for rising rates, particularly over a two-year period. ",14,0,0.0
+43,"We are asset-sensitive, and the latest model scenario based on a static balance sheet includes the total deposit beta in line with the last rising rate cycle which, as a reminder, was at 26% during 2015 to 2019.
+
+",38,0,0.0
+44,"Additionally, 26% of our loan portfolio reprices on the short end of the yield curve. ",15,0,0.0
+45,"These items, combined with lagging on funding costs, have contributed to the expansion of our adjusted net interest margin of 12 basis points during the third quarter. ",27,0,0.0
+46,This was expected and prior adjusted NIM guidance of 2.80% to 2.,13,0,0.0
+47,"95% for the full year of 2022 remains unchanged at this point, and we expect the fourth quarter to be just over 3%.
+
+",23,0,0.0
+48,What has changed is the deposit outlook for the remainder of this year. ,13,0,0.0
+49,"Given the pace and magnitude of the recent Federal Reserve rate hikes and market competition, we now expect deposits to end the year flat to Q3 levels. ",27,0,0.0
+50,"While we will look to exceed this updated guidance, we are also in the process of creating our budget and we will provide 2023 guidance in the first quarter, as we have done in the past few years.
+
+",38,2,0.052632
+51,"We remain, first, focused on client retention, retaining our high-valued households, and the cost of deposits, while secondly adding new households. ",21,0,0.0
+52,"Our office and banking teams have done an incredible job, thus far, and we look for that to continue. ",19,0,0.0
+53,"We anticipate that investment and loan portfolio amortization cash flows would be used to fund any excess lending growth for the remainder of this year and/or reduce wholesale funding.
+
+",30,0,0.0
+54,"Despite lower deposit growth than previously anticipated, we have the liquidity and flexibility to manage in this environment, given expected securities cash flows, our core deposit beta expectations, borrowing capacity, and the positive impact of Northmark's cash position which has already been used to reduce outstanding borrowings in the fourth quarter.
+
+",52,1,0.019231
+55,"Now, I will move to our lending pipelines. ",8,0,0.0
+56,"At quarter-end, the commercial and residential pipelines were approximately $90 million and $35 million, respectively, down from the last quarter, particularly on residential lending as we had anticipated. ",28,0,0.0
+57,"Our loan growth range for the full year of 2022 is now low-double digits, around 10%. ",16,0,0.0
+58,"However, as Denis alluded to, loan pricing is now in focus. ",11,0,0.0
+59,We want to ensure that new loan yields are at the appropriate level to reflect both risk and return on equity in this environment. ,24,1,0.041667
+60,"Right now, it's not a matter of demand, but loan pricing not increasing at the same level as funding cost.
+
+",21,0,0.0
+61,Moving to noninterest income. ,4,0,0.0
+62,"During the quarter, noninterest income included approximately $450,000 in revenue associated with the seasonal tax preparation fees within our wealth management revenue line. ",24,1,0.041667
+63,"Additionally, as a reminder, Q2 included approximately $1.",8,1,0.125
+64,2 million in BOLI income associated with a death claim and policy surrender which was nonrecurring. ,16,2,0.125
+65,Noninterest income growth for the full year remains unchanged from our prior guidance of minus 3% to minus 6% from 2021. ,21,0,0.0
+66,"Within noninterest expense, I would note that we anticipate marketing spend to remain elevated in the fourth quarter as we are active in a new marketing campaign.
+
+",27,1,0.037037
+67,Moving to capital. ,3,0,0.0
+68,"As you can see within this quarter's release, despite continued increases in market rates, tangible book value per share grew during the quarter. ",24,0,0.0
+69,"And while the tangible common equity ratio declined slightly during the quarter, we expect TCE to be approximately 8% by year-end inclusive of the impact of Northmark. ",27,1,0.037037
+70,We continue to guide to the lower end of the 26% to 27% operating effective tax rate previously provided. ,19,0,0.0
+71,"As a reminder, the operating tax rate removes the impact of the prior quarter's BOLI policy surrender and offsetting income received. ",22,0,0.0
+72,"There are no changes to other estimates from last quarter.
+
+",10,0,0.0
+73,"Finally, we are in the process of finalizing the Northmark fair value market impacts, and we expect to include a fair value table as a disclosure within our 10-Q. ",29,0,0.0
+74,"Northmark brings an engaged team, wonderful clients, logical expansion markets and a healthy balance sheet with approximately $317 million in loans and $373 million in deposits prior to the finalization of the accounting for mark-to-market. ",35,0,0.0
+75,"While rates have risen and the numbers will change from initial estimates, the updated results appear to be well contained.
+
+",20,1,0.05
+76,"Based upon preliminary estimates, we expect tangible book value dilution to be below 3% and have an earn-back under the crossover method of less than three years. ",27,0,0.0
+77,"We will now open the line for questions.
+
+",8,1,0.125
+78,"Good morning, and thanks for taking my question. ",8,1,0.125
+79,"Mike, just first, could you just clarify, I kind of missed your comments on the expense outlook.
+
+Sure, Mark. ",19,0,0.0
+80,"So, what I said for the fourth quarter is that we anticipate marketing spend to remain elevated as we're active in a new marketing campaign.
+
+Got you. Okay, great. ",30,1,0.033333
+81,"And then secondly, I wondered if you guys could kind of remind us of the timing of when you expect to extract all the Northmark synergies. ",26,0,0.0
+82,"When should we expect all those synergies will be out?
+
+Yes. ",11,0,0.0
+83,"So, Mark, that will be about 75% here in Q4. ",10,0,0.0
+84,"And then, our systems conversion is until April. ",8,0,0.0
+85,"So, you'll have 100% by the time we get to the systems conversion.
+
+Okay, great. ",16,0,0.0
+86,"In that margin that you referenced being just over 3%, that's kind of a combined adjusted margin for you guys in Northmark, was any restructuring that you contemplated being incorporated in that?
+
+",33,0,0.0
+87,"That's correct.
+
+Okay, great. ",5,0,0.0
+88,And can you help us think about the provision for the next couple of quarters? ,15,0,0.0
+89,"I know everybody's crystal ball is a little fuzzy, but any guidance you can give there would be great.
+
+Yeah. ",21,0,0.0
+90,"Mark, so it depends upon two things. ",7,1,0.142857
+91,"The level of our loan growth and what happens kind of with economic factors, particularly unemployment, right? ",17,1,0.058824
+92,"So, generally speaking, if unemployment is rising, provision expense generally rises alongside with it. ",14,0,0.0
+93,"And then, if loan growth is up, you'd expect some provision expense as well. ",15,0,0.0
+94,"What I would say, though, is that we continue to be very – we continue to perform very well from an asset quality standpoint. ",23,0,0.0
+95,"So, from an overall allowance for credit loss ratio, we're at just about 96 basis points today. ",18,1,0.055556
+96,"We'll probably be in that range into the future, and it may climb higher depending upon what happens with unemployment expectations.
+
+Okay. ",23,0,0.0
+97,"And then – and this is really not a question for you, guys, because your asset quality has been so good historically and delinquency is so low. ",26,0,0.0
+98,"But I guess I'm curious as you look at sort of the market around you, are there any areas of concern from a credit perspective in either commercial real estate or C&I, things that you guys are sort of shying away from or a little cautious on? Thank you.
+
+Sure. ",52,2,0.038462
+99,"Mark, it's Denis. ",4,0,0.0
+100,"I think clearly there's a big unknown relative to the office market broadly, I think, throughout the industry. ",19,0,0.0
+101,And we would share that concern. ,6,2,0.333333
+102,I think the answer there though will be sort of it will take years to fully answer what's going to happen in the office market. ,26,1,0.038462
+103,There is greater occupancy. ,4,0,0.0
+104,"Occupancy is growing, but it's certainly not back to pre-pandemic levels. ",12,0,0.0
+105,"You can look at data from the large real estate firms, look at transportation data. ",15,0,0.0
+106,We're not back to pre-pandemic levels. ,7,0,0.0
+107,"So, that's an area clearly of concern. ",8,3,0.375
+108,We have limited exposure there. ,5,1,0.2
+109,"But that is the one that I would highlight the most.
+
+Okay. ",12,0,0.0
+110,"And then lastly, Denis, I wonder if you could sort of share your thoughts on the M&A environment. ",19,1,0.052632
+111,I know bigger transactions are a little tricky to do right now. ,12,0,0.0
+112,"But do you think that some concerns about the credit environment might prompt more consolidation, more small banks to seek out a partner like Cambridge? ",25,2,0.08
+113,"And do you get that sense that that's likely in the coming quarters?
+
+",14,0,0.0
+114,"I think it's too early to say that, Mark. ",10,0,0.0
+115,I think this – we're all living with sort of individually and collectively a degree of uncertainty about where the Fed is taking rates and ultimately the consequence of it. ,30,7,0.233333
+116,"And then, the longer-term impact on that to financial institutions. ",10,0,0.0
+117,"We know there's a lot of, temporary or not, tangible book value dilution out there. ",16,0,0.0
+118,"You add a credit problem on top of that, that could spur some consolidation. ",14,0,0.0
+119,"I think it's too early to say.
+
+",8,0,0.0
+120,"I do know, though, that I have a lot of confidence in my team. ",14,0,0.0
+121,We've done three very good mergers in a little over three years. ,13,0,0.0
+122,And I have a lot of confidence in my team's ability to execute. ,14,0,0.0
+123,"You look at this, we closed this merger in 4.",10,0,0.0
+124,"5 months, that isn't happening today. ",7,0,0.0
+125,And there's a reason it happened. ,7,0,0.0
+126,It's because of the quality of the two firms here. ,11,0,0.0
+127,"So, I have confidence in our ability to do it. ",10,0,0.0
+128,I think it's too early to say that this particular cycle will drive more consolidation. ,16,3,0.1875
+129,"There's the obvious challenge of the mark-to-markets, the fair value accounting. ",12,0,0.0
+130,Mike referenced we feel good about where we are with Northmark. ,11,0,0.0
+131,"But in this rate environment, I think that's a hurdle realistically.
+
+Thank you.
+
+",14,0,0.0
+132,Our next question is coming from Chris O'Connell from KBW. ,11,1,0.090909
+133,"Please, Chris, go ahead.
+
+Morning.
+
+Good morning.
+
+",7,0,0.0
+134,I wanted to start out with some of the deposit commentary and some of the flows this quarter. ,18,0,0.0
+135,The CDs were up fairly materially. ,6,0,0.0
+136,I was just wondering what the pricing was in terms of what they were coming on at. ,17,0,0.0
+137,"And then, what you're hearing from your customers, obviously a little bit more of a tepid growth environment on deposits into the year-end here, but just what you're hearing from your customers as far as the flows going forward?
+
+Yes. ",42,0,0.0
+138,"So, Chris, on the deposit side of the house, we did use some brokered CDs during the quarter. ",18,0,0.0
+139,"When you back that out, the spot cost of deposits excluding wholesale was 28 basis points. ",16,0,0.0
+140,"So, I think that might be where you're seeing some increase in total CDs there. ",16,1,0.0625
+141,"And then, in terms of deposits during the quarter, as Denis mentioned, we had clients use funds for – to purchase businesses, purchase real estate. ",24,0,0.0
+142,"And certainly, some money has moved into Treasuries or competitor CDs, but some of it has also moved in to internal wealth strategies or off-balance sheet into a sweep. ",29,0,0.0
+143,"We talked about we expect deposits to be flat to Q3 levels and that's kind of our current outlook right now.
+
+Got it. ",24,0,0.0
+144,"And for the brokered CD – go ahead.
+
+",7,0,0.0
+145,"And just to add to what Mike said there, it's understandable. ",12,0,0.0
+146,Clients to a degree are searching for yield. ,8,0,0.0
+147,"And when you're bombarded in the news every night about the Fed increasing rates, it's understandable. ",18,0,0.0
+148,Our team is well conditioned to have conversations with our clients and to find a solution for them. ,18,0,0.0
+149,"So, these are normal conversations that happen in our industry and we're ready for it.
+
+Got it. ",18,0,0.0
+150,"And for the brokered CDs, what do those come on at, what rates? ",13,0,0.0
+151,"And what was the duration?
+
+",5,0,0.0
+152,It's short duration. ,4,0,0.0
+153,"So, three months and under, and their blended rate was between $2.50 and $3.
+
+Got it. ",17,0,0.0
+154,"And on the loan side from what you're seeing in your pipeline today, what are the origination yields coming on at?
+
+Yeah. ",23,0,0.0
+155,"So, as at today, as the new production today, we're looking for mid-6s to 7s for 30-year residential fixed. ",20,0,0.0
+156,It's mid-5 to 6s in residential arms. ,8,0,0.0
+157,"For commercial pricing, fixed rates are generally today in the mid-6s, but we're looking for more variable pricing there.
+
+Got it. ",22,0,0.0
+158,"So, I mean, given where you guys [indiscernible] (00:19:49) have been in the past, even if it runs a little above that, is it fair to say that the momentum for the margin may be less aggressive of pickups in the first half of 2023, but still an upward trajectory for the first couple of quarters at least?
+
+",60,2,0.033333
+159,"Yeah, I think that's fair, Chris. ",7,0,0.0
+160,"I mean, conceptually, we're going to put – you're right conceptually. ",12,0,0.0
+161,But we're going to put out some 2023 guidance in the first quarter. ,14,0,0.0
+162,"But it also depends upon what happens with the – where the Fed moves, how quickly they move. ",17,2,0.117647
+163,"So, there's a lot of moving pieces to that.
+
+Got it. ",12,0,0.0
+164,"And could you just outline, you mentioned some balance sheet movement posts quarter-end with Northmark and cash, paying down borrowings or wholesale funding, and just what the levels of movement were there?
+
+Yeah. ",33,0,0.0
+165,"So, Northmark had about $95 million worth of cash and securities that was used to pay down some wholesale early in Q4.
+
+Got it. ",24,0,0.0
+166,And I hear you on the marketing expense remaining elevated in the fourth quarter. ,14,0,0.0
+167,I think the last quarter you might have mentioned organic expenses around 4% to 5% for the year. ,18,0,0.0
+168,"Does that change that outlook at all?
+
+",7,0,0.0
+169,"Well, you're also going to include Northmark. ",8,0,0.0
+170,"But I think that's about right, yes.
+
+Great. All right. ",11,0,0.0
+171,That's all I had. ,5,0,0.0
+172,"I'll step out for now. Thanks.
+
+Thanks, Chris.
+
+",9,0,0.0
+173,And this concludes our question-and-answer session. ,6,0,0.0
+174,I would like to turn the conference back over to Denis Sheahan for any closing remarks. ,16,0,0.0
+175,"Please go ahead.
+
+",3,0,0.0
+176,"Thanks, everybody, for joining the call. ",6,0,0.0
+177,"We look forward to speaking to you after our next quarter.
+
+",11,0,0.0
+178,Thank you for attending today's conference. ,7,0,0.0
+179,You may now disconnect.,4,1,0.25

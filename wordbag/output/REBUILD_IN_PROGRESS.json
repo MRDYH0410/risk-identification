@@ -1,0 +1,4 @@
+{
+  "status": "incomplete_baseline_test",
+  "warning": "Do not run identification. The 2026-07-25 baseline rebuild was intentionally stopped after validating the joint old/new transcript path. Run rebuild_sentence_inputs.py to successful completion after FactSet supplementation."
+}

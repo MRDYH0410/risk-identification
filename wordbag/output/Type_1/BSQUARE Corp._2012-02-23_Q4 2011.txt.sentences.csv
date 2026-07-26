@@ -1,0 +1,342 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to Scott Mahan, CFO. ",13,0,0.0
+1,"Please go ahead, sir.
+
+",4,0,0.0
+2,"That said, let me recap our results. ",7,0,0.0
+3,We reported total revenue this quarter of $23.,8,0,0.0
+4,"4 million, down 15% year-over-year from $27.",7,0,0.0
+5,6 million and down 3% quarter-over-quarter from $24.0 million. ,10,0,0.0
+6,A decline in third-party software sales drove both declines. ,9,0,0.0
+7,"Ford accounted for 11% of total revenue this quarter and in Q3 compared to 7% in the year-ago quarter.
+
+",19,0,0.0
+8,Total revenue for the year was $96.,7,0,0.0
+9,"8 million, flat compared to 2010. ",6,0,0.0
+10,"As previously disclosed, we acquired MPC Data Limited, a UK-based engineering services company, in September. ",15,0,0.0
+11,MPC contributed $1.,3,0,0.0
+12,1 million of revenue this quarter and $1.,8,0,0.0
+13,"4 million for the year.
+
+",5,0,0.0
+14,Third-party software sales were $14.,5,0,0.0
+15,"4 million this quarter, down 22% year-over-year from $18.",9,0,0.0
+16,5 million and down 8% quarter-over-quarter from $15.6 million. ,10,0,0.0
+17,"Year-over-year and quarter-over-quarter declines were driven by lower Microsoft General Embedded and Windows Mobile license sales, which were down a combined 27% year-over-year and 14% quarter-over-quarter.
+
+",26,1,0.038462
+18,"We had expected third-party software sales to be up slightly this quarter on a sequential basis, but sales came in approximately $1.",22,1,0.045455
+19,8 million short of expectations. ,5,0,0.0
+20,Third-party software sales were $62.,5,0,0.0
+21,"7 million for the year, down 2% from $63.",9,0,0.0
+22,"9 million in 2010.
+
+",4,0,0.0
+23,Proprietary software revenue was $1.,5,0,0.0
+24,"0 million this quarter, down 52% year-over-year from $2.",9,0,0.0
+25,1 million and down 29% quarter-over-quarter from $1.4 million. ,10,0,0.0
+26,The quarter-over-quarter decline was due to the reclassification of bolt-on DevKit sales from proprietary to third-party software revenue in the quarter. ,21,0,0.0
+27,"The year-over-year decline was driven by a large $723,000 TestQuest sale which benefited the prior year and the decline in revenue from a number of our other legacy products.
+
+",30,1,0.033333
+28,"DevKit revenue was $476,000 this quarter, $525,000 in Q3 and $79,000 in year-ago quarter. ",17,0,0.0
+29,"Excluding the DevKit reclass, proprietary software revenue came in slightly above expectations. ",12,0,0.0
+30,Proprietary software revenue was $5.,5,0,0.0
+31,"6 million for the year, up 8% from $5.",9,0,0.0
+32,"2 million in 2010.
+
+",4,0,0.0
+33,Service revenue was $7.,4,0,0.0
+34,"9 million this quarter, up 14% year-over-year from $6.",9,0,0.0
+35,9 million and up 13% quarter-over-quarter from $7.0 million. ,10,0,0.0
+36,Ford accounted for $2.,4,0,0.0
+37,5 million in service revenue both this quarter and in Q3 and $1.,13,0,0.0
+38,9 million in the year-ago quarter. ,6,0,0.0
+39,"MPC accounted for $760,000 of the sequential increase, with the remainder coming from Asia.
+
+",15,0,0.0
+40,"Service revenue came in roughly $200,000 below expectations based on unanticipated softness primarily in North America. ",17,0,0.0
+41,Service revenue was $28.,4,0,0.0
+42,"5 million for the year, up 3% from $27.",9,0,0.0
+43,7 million in 2010. ,4,0,0.0
+44,Ford contributed $9.,3,0,0.0
+45,7 million in service revenue for the year compared to $12.,11,0,0.0
+46,9 million in 2010. The $3.,6,0,0.0
+47,"2 million full-year decline of Ford revenue was offset by growth in North America outside of Ford as well as growth in Asia and the MPC contribution.
+
+",27,0,0.0
+48,"Turning to gross profit margins, overall gross profit was $4.",10,0,0.0
+49,3 million this quarter or 18% of total revenue compared to $6.,12,0,0.0
+50,5 million or 24% of revenue in the year-ago quarter and $4.,12,0,0.0
+51,8 million or 20% of revenue in Q3. ,8,0,0.0
+52,"During the quarter, we recognized $518,000 impairment charge related to certain TestQuest intangible assets and classified this impairment charge as software cost of sales. ",25,0,0.0
+53,This charge accounted for the entire quarter-over-quarter decline in gross profit and gross margin. ,14,0,0.0
+54,"The year-over-year decline was driven by the same charge, the large TestQuest sale which benefited year-ago quarter and a fairly significant decline in third-party software sales.
+
+",26,2,0.076923
+55,Third-party software gross margin was 16% this quarter compared to 15% in both the year-ago quarter and in Q3. ,19,0,0.0
+56,"Proprietary software gross margin was 23% this quarter, 93% in the year-ago quarter and 62% in Q3. ",17,0,0.0
+57,"The sequential decline was driven by the TestQuest impairment charge.
+
+",10,1,0.1
+58,"Service gross margin was 21% this quarter, 26% in the year-ago quarter and 23% in Q3. ",16,0,0.0
+59,"The sequential and year-over-year margin declines were driven by lower utilization due to investment in engineering capacity, coupled with the service revenue shortfall I mentioned.
+
+",25,3,0.12
+60,Total gross profit was $19.,5,0,0.0
+61,4 million or 20% of total revenue for the year compared to $20.,13,0,0.0
+62,"5 million or 21% of total revenue in 2010.
+
+",9,0,0.0
+63,"Moving down to P&L, total OpEx was $5.",9,0,0.0
+64,"3 million this quarter, up 21% year-over-year from $4.",9,0,0.0
+65,4 million and flat in Q3. ,6,0,0.0
+66,"Of the increases, MPC accounted for $260,000 year-over-year and $42,000 quarter-over-quarter, including deal costs. ",16,0,0.0
+67,"We had expected OpEx to come in roughly $100,000 lower than it did, but we were impacted by some unanticipated staff reduction costs.
+
+",24,0,0.0
+68,Total OpEx was $20.,4,0,0.0
+69,5 million for the year compared to $16.,8,0,0.0
+70,2 million in 2010. ,4,0,0.0
+71,"The year-over-year increase is due to incremental MPC cost of $478,000, $1.",13,0,0.0
+72,"0 million of incremental stock compensation expense, and investments we have made primarily in sales and marketing to support our international growth.
+
+",22,0,0.0
+73,"Now, I'll speak to our bottom line results. ",9,0,0.0
+74,"We reported a net loss for the quarter of $502,000 or $0.",13,0,0.0
+75,05 per share compared to net income of $4.,9,0,0.0
+76,7 million or $0.,4,0,0.0
+77,"42 per share in the year-ago quarter and compared to net loss of $166,000 or $0.",17,1,0.058824
+78,02 per share in Q3. ,5,0,0.0
+79,"For the year, we reported net loss of $463,000 or $0.",12,0,0.0
+80,04 per share compared to net income of $6.,9,0,0.0
+81,2 million or $0.,4,0,0.0
+82,"56 per share in 2010.
+
+",5,0,0.0
+83,"The quarter and full year were negatively affected by the TestQuest impairment charge of $518,000 or $0.",18,1,0.055556
+84,"05 per share and positively affected by Auction Rate Security-related gains in the amount of $317,000 or $0.",19,0,0.0
+85,03 per share. ,3,0,0.0
+86,The year-ago quarter and full year were positively affected by $2.,11,0,0.0
+87,6 million or $0.,4,0,0.0
+88,"23 per share deferred tax asset allowance reversal as well as large TestQuest sale in the amount of $723,000 and $0.",22,0,0.0
+89,"07 per share.
+
+",3,0,0.0
+90,"We generated EBITDAS of $338,000 or $0.",8,0,0.0
+91,03 per share this quarter compared to EBITDAS of $2.,10,0,0.0
+92,5 million or $0.,4,0,0.0
+93,"23 per share in the year-ago quarter, and EBITDAS of $297,000 or $0.",14,0,0.0
+94,03 per share in Q3. ,5,0,0.0
+95,"For the year, we generated EBITDAS of $2.",8,0,0.0
+96,6 million or $0.,4,0,0.0
+97,24 per share compared to $5.,6,0,0.0
+98,9 million or $0.,4,0,0.0
+99,"54 per share in 2010.
+
+",5,0,0.0
+100,Cash and investments increased $1.,5,0,0.0
+101,3 million to $19.,4,0,0.0
+102,"0 million at quarter-end, $875,000 of which is classified as long term, coming in better than our forecasted $1.0 million. ",22,0,0.0
+103,"We currently expect cash and investments to decline by approximately $500,000 in Q1 due to negative working capital shifts.
+
+",20,0,0.0
+104,"CapEx was $258,000 this quarter and around $785,000 for the year. ",13,0,0.0
+105,"We currently expect 2012 CapEx to run approximately $600,000.
+
+",10,0,0.0
+106,"Head count, including contractors, is currently 341 compared to 363 as of the date of our last call. ",18,0,0.0
+107,"Engineering services head count is currently 235, down from 242.
+
+",10,0,0.0
+108,"Now, I'd like to turn the call over to Brian Crowley, BSQUARE's Chief Executive Officer
+
+Thanks, Scott. ",19,0,0.0
+109,I'll start off with my perspective on Q4 and the full year 2011 results and then I'll provide you with an update on our initiatives. ,27,0,0.0
+110,"Finally, I'll provide an outlook for Q1 and in a few cases 2012.
+
+",14,0,0.0
+111,"First, let's look at third-party software sales for the quarter. ",11,0,0.0
+112,"On the last call, I said the expectation with our third-party sales would increase slightly as compared to the third quarter. ",21,0,0.0
+113,"Our actual results were disappointing and as Scott mentioned earlier, came in roughly $1.",14,0,0.0
+114,"8 million below expectations.
+
+",4,0,0.0
+115,"Especially frustrating from my perspective was that sales were tracking to exceed expectations up until the last two weeks of the quarter when several orders valued at just under $2 million either pushed out of the fourth quarter or evaporated all together for various reasons.
+
+",45,0,0.0
+116,"Internally, we have reviewed what happened in Q4 and we've implemented changes to our forecasting processes designed to avoid a repeat in the future.
+
+",25,0,0.0
+117,"Overall for 2011, our third-party software results were mixed. ",9,0,0.0
+118,"Sales of Microsoft Embedded products were down 13% year-over-year, primarily as a result of the change in customer ordering patterns that we have discussed in the past call. ",28,0,0.0
+119,"Sales of Windows Mobile and Adobe Flash licenses were up by 41% and 63%, respectively, year-over-year. ",16,0,0.0
+120,"The net of this is that our overall third-party software sales were down slightly in 2011 as compared to 2010.
+
+",20,0,0.0
+121,"As we look out to 2012, we're expecting to return to growth based on several factors. ",17,0,0.0
+122,"As we have discussed in previous calls, we expect that the customers whose purchase volumes declined in 2011 due to overstocking will return to the normal ordering pattern.
+
+",28,0,0.0
+123,We have won significant new Windows Embedded and Windows Mobile licensing business through our relationship with Future Electronics that I will discuss in more detail in a moment. ,28,1,0.035714
+124,We expect growth in sales of the Qualcomm Snapdragon development platforms and we expect to start selling several new third-party products during the year. ,24,0,0.0
+125,"For example, yesterday, we announced a new distribution agreement with SoftMaker for their Office products. ",15,0,0.0
+126,"We have several other new third-party products in our pipeline and we'll be making announcements as we begin sales of those products.
+
+",23,0,0.0
+127,"As it relates to our software sales, let me spend a little time on our new Future Electronics relationship. ",19,0,0.0
+128,"Last September, we announced a global sales and marketing partnership with Future Electronics, a world-class innovator in the distribution and marketing of semiconductors, passive interconnect and electromechanical components. ",28,0,0.0
+129,"In this partnership, BSQUARE and Future have agreed to cooperate in the sales and marketing of each other's products and services to each company's respective customer base.
+
+",29,0,0.0
+130,I'm happy to say that our relationship has borne first fruit in the form of an agreement from a Fortune 100 manufacturer that purchased over $10 million of Windows Embedded and Windows Mobile licenses throughout 2012. ,37,0,0.0
+131,This manufacturer is the current customer for BSQUARE services. ,9,0,0.0
+132,"We performed over $1 million of services for the customer in 2011.
+
+",12,0,0.0
+133,"As part of the purchase agreement, we agreed to jointly look for other opportunities for BSQUARE to leverage its service expertise across customers' other operating divisions. ",26,0,0.0
+134,"We hope to capitalize on an opportunity to triple or quadruple the amount of service revenue we do with this customer in 2012.
+
+",23,0,0.0
+135,We believe this is a great example of the power of the Future Electronics relationship. ,15,1,0.066667
+136,Future has tremendous sales reach into a large number of customers that we don't always have access to. ,19,0,0.0
+137,"And we hope that this is just the beginning of what will be a long-term mutually beneficial relationship.
+
+",18,0,0.0
+138,"Next, I will discuss the results and activities of our service group. ",12,2,0.166667
+139,"As expected, our service revenue increased by just under $900,000 sequentially, but still did come in under our expectations. ",20,0,0.0
+140,"This increase was driven primarily by our acquisition of MPC Data in Q3 and to a lesser extent by an increase in our APAC service revenue.
+
+",26,0,0.0
+141,"Our utilization was softer than we expected, which is reflected in the lower service margins for the quarter as compared to Q3. ",22,0,0.0
+142,This softness was the result of additional head count we hired in Asia that were not fully utilized in Q4 due to ramp-up time and project timing issues. ,28,0,0.0
+143,We also experienced softness in our UK utilization related to heavy vacation usage by the UK team. ,17,0,0.0
+144,"And we carried excess capacity in North America due to project mix.
+
+",12,0,0.0
+145,Our Asia and UK utilization are improving in Q1 and we have been managing our excess capacity down. ,18,0,0.0
+146,Our overall service head count is down by 19 heads as compared to the peak in Q4. ,17,0,0.0
+147,"Continuous service margin improvement throughout the upcoming year is an important component for us to improve our profitability and is a key focus for the entire management team.
+
+",28,0,0.0
+148,"Just after the end of the quarter, we announced that we had entered into a new statement of work under our Microsoft Master Vendor agreement, extending the majority of our MyFord Touch engineering team through June 30, 2012. ",38,0,0.0
+149,"This agreement replaces and extends the direct agreement with Ford that we have been working under since 2008.
+
+",18,0,0.0
+150,"As Microsoft and Ford collaborated together on the road map for MyFord Touch, they agreed that it would be better for BSQUARE to work as part of the Microsoft development team, which is why our contract now rests with Microsoft. ",40,2,0.05
+151,"Our contract is timed to end with the end of Microsoft fiscal year, and while we certainly expect to continue working with Microsoft and Ford after the end of June, we do not currently have a contract to do so.
+
+",40,2,0.05
+152,"As we stated in an 8-K we released in January, we currently expect MyFord Touch-related service revenue to be approximately $3.",21,0,0.0
+153,"3 million for the first half of 2012, which would represent a roughly $1.",14,0,0.0
+154,"7 million drop from the second half of 2011.
+
+",9,0,0.0
+155,"A forward-looking initiative for our service team is to gain Windows 8 experience, especially Windows 8 for ARM architectures. ",19,0,0.0
+156,"Given our long history of providing products and services around Microsoft technologies and our view that Windows 8 will be successful on a variety of interesting form factors, we began augmenting our Windows 8 capabilities during Q4 and expect to continue that process over the coming quarters.
+
+",47,1,0.021277
+157,"We also began seeking long-term engagements with leading silicon vendors and OEMs, who are developing new products and technologies for Windows 8. ",22,0,0.0
+158,"We have won several initial Windows 8 engagements and we believe that as the Windows 8 ecosystem grows, we can leverage our initial efforts across many more OEMs, representing a nice growth opportunity for BSQUARE.
+
+",35,1,0.028571
+159,"Last year, we made investments in our Taiwan operation, opened our China operation, acquired MPC Data in the UK, built Android and Windows 8 skills. ",25,0,0.0
+160,"This coming year, we'll be about harvesting what we have sown, driving improvements in service margin, but most importantly growing service revenues by bringing to bear all the new capabilities that we have developed.
+
+",35,0,0.0
+161,We have several large opportunities in our pipeline that we would never have had access to if we had not made the investments we did in 2011. ,27,0,0.0
+162,"We're very excited about how we are positioned and I hope to discuss some nice wins in future quarters.
+
+",20,0,0.0
+163,"Finally, let me update the status of our proprietary product efforts, TestQuest 10 and the Handset Certification Platform. ",18,0,0.0
+164,"In December, we released the newest version of our TestQuest product, TestQuest 10. ",13,0,0.0
+165,"Until now, there have been two versions of the TestQuest product, TestQuest Pro, the original and industrial strength product; and CountDown, a graphical and distributed version of the product.
+
+",29,0,0.0
+166,"From a customer perspective, each product had its own strengths and weaknesses and we often had customers ask if we could add a feature from one product to the other. ",30,2,0.066667
+167,"From an internal perspective, trying to maintain both product versions put a strain on our R&D staff and limited how much we could invest in either. ",27,2,0.074074
+168,"Therefore, we have had a long goal of combining TestQuest Pro and CountDown into a single product, which we have done with TestQuest 10.
+
+",24,0,0.0
+169,"TestQuest 10 reduces the cost and complexity of test case development by integrating with the most popular commercial software development environment, Microsoft Visual Studio as well as popular software version control systems. ",32,0,0.0
+170,"TestQuest 10 also innovates the scalable test integration for the – scalable test execution framework from CountDown, which allows test cases to be used across many devices, enhancing the productivity of the test teams. ",33,0,0.0
+171,"We also incorporated a number of other features and functions requested by our TestQuest Pro and CountDown customers.
+
+",18,0,0.0
+172,"Now, that TestQuest 10 has been released, we have kicked off a focused sales campaign for the product. ",18,0,0.0
+173,"For our initial sales push, we identified over 60 existing key BSQUARE customers that we believe can benefit from the power of TestQuest 10. ",24,1,0.041667
+174,Our sales and product teams are working through these initial customers. ,11,0,0.0
+175,"And while they are still early in the process, we have several qualified opportunities that we are pushing towards closure.
+
+",20,1,0.05
+176,"We announced in Q3 our first Handset Certification Platform or HCP installation at China Mobile, the world's largest mobile network operator. ",22,0,0.0
+177,We are working with China Mobile's smartphone OEM partners who must certify their smartphones for sale and use in China Mobile's network. ,24,2,0.083333
+178,Our HCP installation is designed to primarily assess the stability of smartphones before China Mobile offers these phones to their customers. ,21,0,0.0
+179,"We have shown China Mobile and our OEM customers that HCP is able to expose problem areas that must be remedied before phones are offered for sale.
+
+",27,2,0.074074
+180,Our HCP sales to OEMs in 2011 were disappointing. ,9,0,0.0
+181,We achieved early momentum and sold HCP licenses to a number of handset OEMs. ,14,0,0.0
+182,But our HCP success model was based on OEMs' ordering additional licenses and purchasing support services and that's only happened in a couple of instances. ,26,0,0.0
+183,"Part of the problem was related to China Mobile and the expectations they put on the OEMs and part of the problem was related to how we license and price HCP to our OEM customers.
+
+",35,1,0.028571
+184,The initial subscriptions we sold last year all expire at the end of Q1. ,14,0,0.0
+185,"And in conjunct with China Mobile, we have substantially revamped the licensing, support and pricing model for HCP. ",18,0,0.0
+186,"Now, we are selling a site license subscription covering HCP testing enterprise-wide for a particular network operator and we have included a nominal set of initial support hours.
+
+",28,0,0.0
+187,"To cover these changes, we raised our subscription price to be four to six times the old price. ",18,0,0.0
+188,"Our goal is to make acquiring and implementing HCP as painless as possible for the OEM, while still providing a good revenue stream to BSQUARE.
+
+",25,1,0.04
+189,We worked with China Mobile to roll our new model out to OEMs and have had a very positive reception. ,20,0,0.0
+190,We now have signed or written commitments from five OEMs for new HCP subscriptions and we are working to get commitments from several other OEMs over the next two quarters. ,30,1,0.033333
+191,"Based on this momentum, we are expecting to recognize approximately seven times the revenue from our China Mobile HCP installation in 2012 as compared to 2011.
+
+",26,0,0.0
+192,We're still working to begin an HCP production trial with the second operator located in North America. ,18,0,0.0
+193,"You'll remember that we completed a successful proof-of-concept with this operator in 2011 and we're driving to move to a production trial before the end of the year, eventually leading to a full production deployment. ",37,0,0.0
+194,"Unfortunately, due to internal organization changes at this operator, we have not made a lot of new progress. ",18,1,0.055556
+195,There are still interest and we are still engaged. ,9,0,0.0
+196,"However, the sales process is taking frustratingly longer than expected.
+
+",10,1,0.1
+197,We remain excited about our HCP opportunity in general and our initial relationship with China Mobile's OEMs in particular. ,20,0,0.0
+198,"Our goals for 2012 are to expand our engagement with China Mobile, move our second HCP installation along, and engage with two other operators that we have held initial discussions with.
+
+",31,0,0.0
+199,I will finish our call today with expectations for the fourth quarter. ,12,0,0.0
+200,I currently expect that our revenue in Q1 will be up from Q4 in the $24 million to $26 million range. ,21,0,0.0
+201,I expect that our third-party sales will increase from Q4 based on the factors that I described earlier. ,18,1,0.055556
+202,I expect service from product revenue to be flat or slightly up from Q4. ,14,0,0.0
+203,"As I stated earlier, the key focuses for the remainder of 2012 are service margin improvement, growing revenue by reaping the investments we made in 2011, and controlling operating expenses.
+
+",30,0,0.0
+204,"Overall, while 2011 was a challenging year for us, it's important to look a little deeper on what's actually going on at the company. ",26,0,0.0
+205,"We still funded new investments in Asia, HCP, TestQuest 10, Android and Windows 8, and the acquisition of MPC Data. ",20,0,0.0
+206,We were able to grow our service revenue year-over-year despite a $3.,12,0,0.0
+207,2 million sequential decline in our forward service revenue run rate. ,11,0,0.0
+208,We generated $2.,3,0,0.0
+209,6 million of EBITDA and we finished the year with $19 million of cash and no debt. ,17,0,0.0
+210,"Taken as a whole, I believe that we have positioned BSQUARE to return to growth in 2012.
+
+",17,0,0.0
+211,We operate in a number of growing markets for connected devices of all kinds. ,14,0,0.0
+212,"But these markets are characterized by rapid change, which requires us to recognize new trends and opportunities and reposition our company in response. ",23,1,0.043478
+213,"I believe that through our actions in 2011, we have reinforced BSQUARE's strategic position for the future.
+
+",18,3,0.166667
+214,I thank you for your interest in our company. ,9,0,0.0
+215,"And with that, I will wrap up by ending the prepared portion of our call and opening up the call for question. Operator?
+
+",23,4,0.173913
+216,I have no closing remarks at this point. ,8,0,0.0
+217,Thank you for attending the call and we'll talk to you again next quarter. ,15,0,0.0
+218,"Thank you, operator.
+
+",3,0,0.0
+219,"Thank you, sir. ",3,0,0.0
+220,"Ladies and gentlemen, this concludes the BSQUARE Corporation's fourth quarter 2011 earnings conference call. ",15,0,0.0
+221,Thank you for your participation. ,5,0,0.0
+222,You may now disconnect.,4,1,0.25

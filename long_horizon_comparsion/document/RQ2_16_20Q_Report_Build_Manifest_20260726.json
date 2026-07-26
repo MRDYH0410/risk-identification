@@ -1,0 +1,24 @@
+{
+  "report": "C:\\MRDYH\\paper\\risk identification\\code\\document\\codex third round\\RQ2_16_20Q_Developmental_Method_and_Results_Full_CN_20260726.docx",
+  "report_sha256": "d6708960c28a0ec873007d2f8ab68ab732bfe77ad8c8d1e130dea849b3526e57",
+  "preset": "narrative_proposal",
+  "named_overrides": {
+    "body_font": "Microsoft YaHei/Aptos",
+    "body_size_pt": 10.5,
+    "body_line_spacing": 1.25,
+    "page_size": "US Letter",
+    "figure_style": "journal editorial, 600-dpi PNG + vector PDF"
+  },
+  "figures_embedded": 7,
+  "inputs": {
+    "model_metrics_sha256": "dab6fd62789380ba4d1d1761791567df4e91b92598e0c11496737692f1d7341c",
+    "learner_metrics_sha256": "e95b25378e0441ccbea57733ceb32e074d01576fd2e69eaddab57c0bf91841c9",
+    "inference_sha256": "7bb731992dd15594338bf2f33e4b5c8483cba092b805278e499ab698ecdad727",
+    "consensus_sha256": "a1d19083f7ea1995656a6b73ddee3edf05b99630d9b0df3328b7fa9dbb021f55",
+    "result_sha256": "39c34997fc6983ca37d6de12937d34c0ecaec5da3e197e67aaf266f74b6f3244",
+    "fit_manifest_sha256": "c6bbe561f1a6fad4880a885064f1b021cb1b64f4b5db4f2647995f42a7f93ced",
+    "rq1_integrity_sha256": "745d21afc09db1641619a4f2669533c86296a0e95a6572b7ccec5939926a290b",
+    "figure_manifest_sha256": "82cc148a0872b7ef87fbdc603bd0d4bd2d68205722723402ffcaa48f9a291027"
+  },
+  "developmental_guardrail": "DEVELOPMENTAL_INTERNAL_VALIDATION_ONLY"
+}

@@ -1,0 +1,6 @@
+﻿diagnostic,value,interpretation
+bankruptcy_firms,77,Locked RQ1 Type_2 contract
+zero_calls_16q,26,Highest-priority search
+fewer_than_4_calls_16q,43,Insufficient longitudinal coverage
+at_least_8_calls_16q,20,Provisional history threshold met
+proxy_dates_from_compustat_delisting,71,Not a legal-bankruptcy date

@@ -1,0 +1,394 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I would now like to turn the conference over to Mr. ,11,0,0.0
+1,"Jim Culligan, Director of Investor Relations. ",6,0,0.0
+2,"Please go ahead.
+
+",3,0,0.0
+3,"Thank you, Kathy, and good morning, everyone. ",7,0,0.0
+4,"We certainly appreciate your timing and interest in CTG.
+
+",9,0,0.0
+5,"Cliff Bleustein joined CTG on April 6, after spending two years at Dell Services where he was Chief Medical Officer and Global Provider Solutions Leader responsible for managing consulting teams and growing the practice.
+
+",34,0,0.0
+6,He was also responsible for the groups go-to-market strategies and results. ,11,0,0.0
+7,"Prior to his time at Dell, Cliff spent five years in PricewaterhouseCoopers health advisory practice where he managed teams of consultants while delivering consulting services to healthcare providers and growing PwC's practice. ",33,0,0.0
+8,"He as an MD has spent over 10 years practicing medicine, doing medical research and teaching others in the specialty of urology. ",22,0,0.0
+9,"In addition to his expensive medical training, Cliff earned an MBA at NYU's Stern School of Business where he recently served as an adjunct professor of healthcare economics.
+
+",29,0,0.0
+10,"With that introduction, I'd like to turn it over to Cliff to begin the discussion.
+
+",16,0,0.0
+11,"Thanks, Jim and good morning, everyone. ",6,0,0.0
+12,I'm honored to be speaking to you today as CTG's Chief Executive Officer. ,15,0,0.0
+13,I would like to take this opportunity to thank the board of directors for their vote of confidence and entrusting me with the leadership of this great company. ,28,0,0.0
+14,"I would like to share with you a few reasons why I was attracted to CTG.
+
+",16,0,0.0
+15,"First, I saw a company with a solid balance sheet, no debt and a sizable cash position which provides flexibility needed to grow the business. ",25,0,0.0
+16,"Second, I was impressed with CTG's performance in Europe, where I spent time as a business unit leader. ",19,0,0.0
+17,"I know how difficult it is to be successful in Europe, and CTG has an established well-run operation in Belgium, Luxembourg and the UK that we can leverage for growth. ",30,1,0.033333
+18,"CTG has been recognized as the best place to work for several years in each of the three countries where we do business.
+
+",23,0,0.0
+19,"Third, the company staffing business is on solid footing, and although not a hard margin business, it generates cash and has a high quality client list. ",26,0,0.0
+20,"In fact, CTG was ranked as the 17th largest staffing company in the U.S. ",15,0,0.0
+21,"in 2014 report published by the independent research group, Staffing Industry Analysts.
+
+",12,0,0.0
+22,"Lastly, I believe there is a tremendous potential for the company's solutions business. ",14,0,0.0
+23,"The opportunities in the healthcare market are real, and CTG has an established practice and a recognized name that was service foundation we can build upon. ",26,0,0.0
+24,"In 2014, we were cited by Modern Healthcare as having the 12th largest healthcare consulting practice. ",16,0,0.0
+25,"This on the heels of a similar ranking published for healthcare informatics earlier in the year, I also intuitively believe the company's other solution verticals, namely energy and financial services, are growth industries and a good complement to our healthcare focus.
+
+",42,1,0.02381
+26,"In my first three weeks at CTG, I spent time getting to know the company's leadership team. ",18,0,0.0
+27,I believe it's a strong experienced team committed to the success of CTG and its clients. ,17,0,0.0
+28,"I also met with some of our healthcare consultants at the recent HIMSS Conference and was impressed by their energy, talent and desire to innovate. ",25,0,0.0
+29,"HIMSS also afforded me the opportunity to meet a few CTG's healthcare clients.
+
+",14,0,0.0
+30,"My message to them was that they are important to CTG, and I welcome their feedback on how we can become better partners. ",23,0,0.0
+31,I will take the same message to other CTG customers across all of our markets during the next few months. ,20,1,0.05
+32,"In fact, I'm traveling to Europe next month to review our operations and then gain feedback from our clients there.
+
+",21,0,0.0
+33,"Finally, I'd like to thank you, our shareholders, analysts and other interested parties for participating in today's call. ",20,0,0.0
+34,I look forward to speaking with many of you in the coming months when I have a better field for our roadmap to the future. ,25,0,0.0
+35,"You were certainly an important part of our equation for success.
+
+",11,0,0.0
+36,"I will now turn the call over to Brendan and John for a discussion of our first quarter results. Brendan?
+
+Thanks, Cliff. ",22,0,0.0
+37,"Good morning, everyone, and thanks for joining us this morning. ",10,0,0.0
+38,"As you've seen in our news release, earnings per share for the first quarter were $0.",17,0,0.0
+39,08 which was the midpoint of our guidance provided in our February earnings release. ,14,0,0.0
+40,"In aggregate, our revenue declined by 0.",7,0,0.0
+41,4% in the 2015 first quarter compared with last year's quarter. ,12,0,0.0
+42,"There were four more billing days in the first quarter 2015 compared to the first quarter of 2014.
+
+",18,0,0.0
+43,Revenue from our solutions business which represented 33% of our total revenue decreased by 16%. ,15,0,0.0
+44,"The decline in our solutions business, almost all came from the healthcare vertical, where we saw the continued impact of several significant EMR projects that ended during 2014. ",28,0,0.0
+45,We started the first quarter of 2015 with seven active EMR projects. ,12,0,0.0
+46,"During the quarter, one new project started, and therefore, at the end of the first quarter, we had eight active EMR projects.
+
+",22,0,0.0
+47,"However, these projects are smaller than the EMR engagements we've historically worked on. ",14,0,0.0
+48,We continue to believe that our EMR business will be constrained in 2015 compared to 2014. ,16,1,0.0625
+49,"While the demand for a large scale EMR support has declined, there is increasing demand in the healthcare market for external assistance in other areas where CTG is offering to support these changing client needs.
+
+",35,3,0.085714
+50,"More hospitals are looking to realize the full value of their significant EMR investments by looking for external consulting help in the areas of EMR post-implementation support, optimization support and application management outsourcing. ",33,0,0.0
+51,Our staffing business increased by 7.,6,0,0.0
+52,"9% compared with the first quarter of 2014 or about 3% on a per billing day basis as we saw a pickup in demand in the U.S.
+
+",28,0,0.0
+53,"Our revenue from the technology service provider market, which is our lower margin staffing business, increased in the first quarter of 2015 by 14%. ",24,0,0.0
+54,We saw an increased demand in the quarter from our largest customers' current need for external IT resources. ,18,0,0.0
+55,"However, this increased demand was offset by the transition of IBM's x86 server division to Lenovo which was effective October 1, 2014. ",23,0,0.0
+56,"We retained a significant share of this business which subsequent to the transition is included in the general markets vertical.
+
+",20,0,0.0
+57,"Our financial services vertical, which is concentrated in European markets, had a revenue increase of 3% in local currencies which was offset by the stronger U.S. dollar. ",28,0,0.0
+58,Our energy business revenue decreased approximately 9.,7,1,0.142857
+59,"5% when compared to the first quarter of 2014 mainly due to the effect lower oil prices are having on our energy customers.
+
+",23,0,0.0
+60,Our European business experienced growth in local currencies during the first quarter of 2015 of approximately 4% and now represents approximately 18% of our consolidated revenue. ,26,2,0.076923
+61,"The growth in Europe is primarily from expanding our work with government agencies and financial services organization.
+
+",17,0,0.0
+62,"I'm going to talk more about our expectations for the second quarter and the full year, but I'm first going to ask John to review our financial results. John?
+
+Thanks, Brendan. ",33,0,0.0
+63,"Good morning, everyone. ",3,0,0.0
+64,"In addition to these comments, please see a summary sheet of other financial information at the end of today's earnings release, which provides a quick overview of our key financial information in one place. ",35,0,0.0
+65,"For the 2015 first quarter, CTG's revenue was $97.",10,0,0.0
+66,"5 million, a decrease of $0.",6,0,0.0
+67,4 million or 0.,4,0,0.0
+68,4% as compared with the 2014 first quarter. ,8,0,0.0
+69,The decrease was primarily due to lower revenue in our healthcare solutions business and the weakness in the value of the euro offset by a modest strength in our staffing business and additional billable days in the 2015 period. ,39,3,0.076923
+70,"The 2015 first quarter had 66 billing days as compared with 62 days in the 2014 first quarter.
+
+",18,0,0.0
+71,"2015 first quarter revenue from IBM, our largest customer, was $23.",11,0,0.0
+72,2 million or 23.,4,0,0.0
+73,8% of revenue as compared with $21.,7,0,0.0
+74,5 million or 22% of revenue in the 2014 first quarter. ,11,0,0.0
+75,"Additionally in the 2015 first quarter, our revenue at Lenovo generated through SDI International, a vendor manager for Lenovo, was $13.",21,0,0.0
+76,6 million or 13.,4,0,0.0
+77,9% of revenue as compared with $7.,7,0,0.0
+78,3 million or 7.,4,0,0.0
+79,4% of revenue in the 2014 first quarter. ,8,0,0.0
+80,"The increase in revenue with Lenovo in 2015 was in part due as Brendan previously mentioned to the sale of IBM's x86 server division to Lenovo, which was effective October 1, 2014.
+
+",33,0,0.0
+81,"Direct costs, as a percentage of revenue, were 82.",9,0,0.0
+82,2% in the 2015 first quarter as compared with 78.,10,0,0.0
+83,6% of revenue in the 2014 first quarter. ,8,0,0.0
+84,The increase in costs in 2015 is primarily due to the significant shift in our business mix to a much higher level of staffing which is a higher direct cost as compared with our IT solutions business. ,37,0,0.0
+85,"Additionally, we experienced pricing pressure from a large staffing customer in the 2015 first quarter as compared with 2014. ",19,0,0.0
+86,"This pricing pressure related to this customer began in mid-2014.
+
+",10,0,0.0
+87,SG&A expenses were 15.,5,0,0.0
+88,"5% of revenue in the 2015 first quarter, down from 15.",11,0,0.0
+89,"8% of revenue in the 2014 first quarter, primarily due to disciplined cost control. ",14,0,0.0
+90,The effective tax rate for the 2015 first quarter was 42.,11,0,0.0
+91,5% as compared with 41.,5,0,0.0
+92,1% in the 2014 first quarter. ,6,0,0.0
+93,The federal research and development tax credit and the work opportunity tax credit were not passed by the U.S. ,20,0,0.0
+94,"federal government for the respective periods, which is causing a higher effective rate in these periods. ",16,0,0.0
+95,"If these tax credits are passed in 2015, we anticipate our annual effective tax rate to be approximately 38% to 40%.
+
+",21,4,0.190476
+96,Net income in the 2015 first quarter was $1.,9,0,0.0
+97,"3 million, a decrease of $1.",6,0,0.0
+98,9 million as compared with the 2014 first quarter. ,9,0,0.0
+99,"On a per diluted share basis, net income was $0.",10,0,0.0
+100,08 in 2015 as compared with $0.19 in 2014. ,10,0,0.0
+101,The 2015 and 2014 first quarter results include equity-based compensation expense of approximately $0.,14,0,0.0
+102,"02 per diluted in both periods net of tax.
+
+",9,0,0.0
+103,"Our head count at the end of the 2015 first quarter was 3,900 people, 100 people more than at the end of the trailing 2014 fourth quarter and 200 people more than at the end of the 2014 first quarter. ",41,0,0.0
+104,The increase in head count from the end of December primarily relates to increased demand from our largest clients in our staffing business. ,23,0,0.0
+105,"Of the 3,900 employees at the end of the 2015 first quarter, approximately 92% were billable resources and 8% were non-billable resources.
+
+",23,0,0.0
+106,Our days sales outstanding were 65 days at the end of both of 2015 and 2014 first quarters and one day less than 66 days at the end of the 2014 fourth quarter. ,33,0,0.0
+107,Our cash used in operations in the 2015 first quarter was approximately $4.,13,0,0.0
+108,4 million as compared with cash used in operations were approximately $9.,12,0,0.0
+109,3 million in the 2014 first quarter. ,7,0,0.0
+110,"2014 first quarter, ended on a payroll date, while the 2015 first quarter ended between payroll dates. ",17,0,0.0
+111,"In the 2015 first quarter, we incurred $512,000 in capital expenditures and recorded depreciation expense of $597,000.
+
+",19,0,0.0
+112,"Finally, we repurchased 99,000 shares of CTG common stock during the 2015 first quarter at an average price of $7.",21,0,0.0
+113,99 per share. ,3,0,0.0
+114,"As of today, our repurchase authorization totals approximately 530,000 shares, and we intend to continue purchasing shares in 2015 under that authorization. Brendan?
+
+Thanks, John. ",26,0,0.0
+115,"As to our expectations for the second quarter of 2015, we're forecasting total revenue to be in the range of $93 million to $95 million. ",26,0,0.0
+116,We're forecasting earnings per share in the second quarter of 2015 to be in the range of $0.09 to $0.,22,0,0.0
+117,"11 per diluted share, a 50% decrease from the 2014 second quarter at the midpoint of our guidance.
+
+",18,0,0.0
+118,"For the 2015 full year, we currently expected revenue range of $375 million to $389 million or 3% lower at the midpoint of guidance when compared to 2014. ",28,0,0.0
+119,"Based upon our revenue forecast and the anticipated mix of business, we expect our 2015 net income per diluted share to be in the range of $0.35 to $0.",30,0,0.0
+120,"45 or a 38% decrease from 2014 at the midpoint of our guidance.
+
+",13,0,0.0
+121,"Looking at the mix of the revenue guidance for the year, we currently estimate that our healthcare solutions revenue will decline by approximately 18% in 2015. ",26,2,0.076923
+122,"For our non-healthcare solutions business, we are projecting revenue will decrease by 7%, primarily due to lower oil prices for energy clients and the weakness of the value of the euro for much of our financial services business. ",38,4,0.105263
+123,"We are forecasting a 4% increase in our staffing business for the year driven by several customers.
+
+",17,0,0.0
+124,"With that, I'd like to open the call to questions. ",11,2,0.181818
+125,"Operator, can you please manage our question-and-answer period.
+
+Good morning.
+
+Good morning.
+
+",12,0,0.0
+126,"Good morning, Rick.
+
+",3,0,0.0
+127,"Welcome on board, Cliff. ",4,0,0.0
+128,"So a quarter ago, Brendan, we talked about making investments in some growth initiatives and there is – the last paragraph in the press release has also referenced some thoughts on growth. ",31,0,0.0
+129,Just give me a sense of what you're spending on these growth initiatives and what you didn't cover here? ,21,0,0.0
+130,"And I assume it's because we don't really have anything, is all the software verticals that last year contributed some, but aren't contributing right now. ",28,0,0.0
+131,"Love to hear the thoughts from Cliff on where those – what's your thoughts on the opportunity on those verticals are?
+
+Okay. Yeah. Thanks, Rick. ",25,0,0.0
+132,"With regard to the data analytics area, we're continuing to build those capabilities and we're continuing to work the pipeline there, especially with regard to our medical model, so we continue to pursue opportunities there and like I said to build out the capabilities.
+
+",46,0,0.0
+133,"In addition to that as you know, we've had significant reduction in our EMR business and we're focused on some other services around healthcare specifically on our advisory services practice relating to EMR optimization, revenue cycle and application management. ",41,0,0.0
+134,"So we're making a shift from our EMR [indiscernible] (17:58) to some of these opportunities that we see or other services for the healthcare group, especially around those services that I mentioned including potential opportunities for population health management.
+
+Okay. ",42,0,0.0
+135,Can you put a number on what we're spending on the growth initiatives that aren't yet providing any return? ,21,0,0.0
+136,"I think there was some hiring going on there.
+
+",9,0,0.0
+137,"We have basically been doing some hiring to add to our advisory services group, basically putting some resources in place in order to build out those practices and build the pipeline of opportunities with our clients. ",36,0,0.0
+138,"I don't have specific numbers that I'll give you with regard to those, but to say that we are looking and we have been adding to our advisory services practice.
+
+",32,0,0.0
+139,"Any investment really is in the people to build those capabilities and build the offerings [indiscernible] (19:08) and a portion of those people are billing as well, so there is a component to those individuals of building the offerings and talking to clients about opportunities and then doing some of that work on their own as well. ",58,0,0.0
+140,"So they have billable components, and we look to try and cover some of the costs that those people would have by them generating revenue themselves.
+
+",26,0,0.0
+141,And other thing that you had had some recent success in is some of these healthcare related outsourcing opportunities that were none referenced here today. ,25,0,0.0
+142,"Any successes there?
+
+",3,0,0.0
+143,We continue to see opportunities there. ,6,0,0.0
+144,Clients are definitely looking to outsource some of their applications. ,10,0,0.0
+145,We continue to see good activity there. ,7,0,0.0
+146,"We didn't have any wins of significance that I would – and that's why we didn't put anything into the comments, but we continue to see good opportunities on the application management front.
+
+Okay. ",36,0,0.0
+147,"And then Cliff, the last paragraph that says I believe CTG's fundamentals [ph] or it sound I plan (20:35) to review and modify a business with unit strategy is necessary. ",32,1,0.03125
+148,"Give us a sense if you could preview where are you going with that statement – shareholder value is obviously important to us and what your thoughts are related to that.
+
+",30,1,0.033333
+149,"When you look at CTG, the staffing business itself in the first quarter is definitely showing growth and we were rated as the 17th largest firm in the U.S. ",30,1,0.033333
+150,"And companies in low margin businesses, as they get larger and continue to grow and get scale, more often than not their margins have a tendency to improve. ",28,0,0.0
+151,"So ultimately, you have a solid staffing business that is already growing, that continues to add resources to enhance the capacity to grow further as that market overall continues to grow. ",31,0,0.0
+152,"So when you look at the industry reports on staffing business, that market itself is essentially growing.
+
+",17,0,0.0
+153,"The EMR business, in 2012, CMS spent just under $10 billion to help implement meaningful use one. ",17,0,0.0
+154,"In 2013, they spent just over that, and in 2014, that number dropped to under $5 billion. ",17,2,0.117647
+155,So some of the softness that all consultancies are seeing in EMR business has to do with being at the tail end of meaningful use one implementations within the United States and a result of those organizations having already done their big bang. ,43,0,0.0
+156,"But as we look at our core competencies, we still have a very solid EMR business and that solid EMR business is migrating towards what the market is showing to be more optimization work and process improvement work as these EMRs continue to be running and need help in both cutting costs as well as building the efficiencies around that.
+
+",60,0,0.0
+157,"I think I've only been at the company for three weeks, so I'm looking at each of the other business units from oil and gas to European operations to our medical analytics and products groups to see what additional changes in strategy if we need to can be done to either decrease the costs that we have or improve the revenues associated with it. ",66,0,0.0
+158,"But that's a process that takes some time in order to go through that thoroughly.
+
+Okay. ",17,0,0.0
+159,Do you have any thoughts on data analytics opportunities there? ,10,0,0.0
+160,"As Brendan suggested we're going to continue to pursue the medical model, but there was a fraud, waste, and abuse and there were big data. ",26,2,0.076923
+161,"What are your early thoughts on those opportunities or have they likely passed you by?
+
+",15,0,0.0
+162,"The industry has a need for the conversion of data into information, and we at CTG have significant capabilities for creating the data governance, the data platforms, the creation of the unified data sets, the data normalization and standardization as well as the analysis of that. ",46,0,0.0
+163,All of those capabilities are already within the company and go above and beyond any product in and of itself. ,20,0,0.0
+164,"So as you look towards the strategy, there is clearly an ability to leverage the assets that we have in multiple different venues, and I would expect that as I continue to evaluate it, we will find some other opportunities for the people that we currently have employed.
+
+",48,1,0.020833
+165,"And then lastly on the healthcare side of the business, do you think you're staffed appropriately given the pullback in EMR especially? ",23,0,0.0
+166,"It felt like we were running a little bit high on the bench time in the past, a little slow to recognize those declines in the market. ",27,3,0.111111
+167,"What are your thoughts on that?
+
+",6,0,0.0
+168,So I've been successful in the past at looking at that. ,12,0,0.0
+169,"The first evaluations of CTG and their bench policy appears to be appropriate, so that it doesn't look as if bench time is increasing, so I think as of now, it looks like that's appropriately being managed, that we're still – I still need to do further analysis related to the entire cost structure of the entire group as we make changes. ",64,3,0.046875
+170,"Many of the assets that we're adding, as Brendan has already said, are billable from the beginning. ",18,0,0.0
+171,"So when you're talking about investments per se, these are consultants that more often than not are required to be billable to cover their own costs while at the same time they are building new solutions [indiscernible] (26:44) for the marketplace.
+
+Okay. Thank you.
+
+Thank you. ",48,2,0.041667
+172,Our next question will come from the line of Kevin Liu with B. Riley & Company. ,15,2,0.133333
+173,"Please go ahead.
+
+Good morning. ",5,0,0.0
+174,"This is actually Sarkis stepping in for Kevin.
+
+Good morning.
+
+",10,0,0.0
+175,"Just first question here, what changed in terms of the 2015 annual revenue outlook that you had to bring it down. ",21,2,0.095238
+176,"I think it was about $5 million, $6 million on the top end. ",13,0,0.0
+177,"Can you give us some more color around that please?
+
+Yeah. ",11,0,0.0
+178,We've tightened a range a little bit but the midpoint dropped by about $3 million and virtually all of that is related to the Euro and the fact that the U.S. ,33,0,0.0
+179,dollar has gotten stronger and [ph] we continue (27:29) to project that based on most recent exchange rates. ,19,0,0.0
+180,"So like I said the vast majority of that is the headwind in the euro conversions of the U.S. dollars.
+
+Okay. Understood. ",23,0,0.0
+181,"And [ph] just (27:47) given that you've only been here about three weeks to four weeks or so, can you maybe touch upon how you may view acquisitions and if there would be an integral part of the strategy?
+
+",41,1,0.02439
+182,"As I said in the beginning, one of the things that attracted me to CTG was the fact that they did not have any debt and that they had significant cash reserves. ",32,0,0.0
+183,That certainly create opportunities for growth as we move forward. ,10,0,0.0
+184,I think the first aspect is to understand what you have before you start moving into the next stage thinking about what your options are going forward. ,27,0,0.0
+185,But I am not leaving any options off of the table. ,11,0,0.0
+186,"I think we need to look at all options, and acquisitions are one of the options that you have for growth.
+
+Okay. Understood. ",23,0,0.0
+187,"Thank you so much.
+
+Thank you. ",6,0,0.0
+188,And our next question will come from the line of Bill Sutherland with Emerging Growth Equities. ,16,2,0.125
+189,"Please go ahead.
+
+Thank you. Good morning. ",7,0,0.0
+190,"And welcome to CTG, Cliff. ",5,0,0.0
+191,"Actually Brendan, I had a question on EMR and just whether you can give us kind of that revenue number for the quarter.
+
+Yeah. ",24,0,0.0
+192,The EMR was $7.,4,0,0.0
+193,"3 million, and last year, it was $13.5 million. ",10,0,0.0
+194,"It was down about 46%.
+
+",5,0,0.0
+195,"And that's actually – I guess, with the extra days, it's up slightly from Q4, so it feels like it's [ph] kind of (29:33) stable here?
+
+",29,0,0.0
+196,We added our project in the first quarter. ,8,0,0.0
+197,"For the Q1 to Q4, stable. ",6,0,0.0
+198,"I think that as you know as these projects typically have a certain lifespan, we'll certainly see some of those projects fall off as the year goes on.
+
+",29,0,0.0
+199,"Are you, well, pretty active in terms of marketing post implementation and optimization kind of services? ",16,0,0.0
+200,"Do you think – and you feel like there is pretty convertible pipeline as far as near term there?
+
+",18,0,0.0
+201,So pipeline in and of itself is always by definition convertible. ,11,0,0.0
+202,"I think many of the opportunities that we are seeing in the marketplace around EMRs as the entire market has changed is moving more towards process improvement, optimization and cost containment projects within the EMR space. ",36,0,0.0
+203,So I think that that's certainly where the industry appears to be going. ,14,0,0.0
+204,"Mergers and acquisitions are also a bigger area as organizations are acquiring other hospitals and that plays well in two of our areas, one is legacy support and the other is EMR work.
+
+",33,0,0.0
+205,"I mean, I'm just trying to get a feel for the kind of growth prospects for healthcare solutions thinking about how you're transitioning EMR and whether you are getting traction, AMO. ",33,0,0.0
+206,"And potentially I haven't heard any mention of ICD10, whether there is any project outlook there.
+
+Yeah. ",18,0,0.0
+207,"Bill, on the projection for the full year with regard to healthcare solutions, we expected to be down about 18% for the year. ",23,0,0.0
+208,And the EMR business is down about 36% in our projection year-over-year. ,12,0,0.0
+209,"We are definitely anticipating that to fall off a little bit.
+
+Okay. ",12,0,0.0
+210,"I will do the math and see what the other [ph] part is, what the (32:15) offset is. ",19,1,0.052632
+211,"And then on ICD10, any opportunities there for you guys?
+
+",10,0,0.0
+212,"So the ICD10 market is an interesting market in the sense that after the delay last year, many organizations put on hold all of their ICD10 projects. ",27,3,0.111111
+213,We haven't seen a huge uptick yet and clients looking to revive those programs and start new ICD10 programs. ,20,0,0.0
+214,What I'm hearing from clients more often than not is that they are waiting to see if Congress is going to delay it again or not. ,27,3,0.111111
+215,"And I think some of them are taking a more watch and wait approach than going straight into doing the implementations that they did before.
+
+",25,0,0.0
+216,"We all know that there won't be any time at this point for those people [ph] than what they are (33:19) hoping October comes and goes.
+
+",28,0,0.0
+217,"Yes, I understand that, but I can't change what clients believe that the market is.
+
+Yeah. Okay. ",18,1,0.055556
+218,"And finally for me, on the medical model, you all were in discussions with payers regarding the first [indiscernible] (33:47). ",21,0,0.0
+219,"Any progress report there?
+
+",4,0,0.0
+220,We continue to talk to some payers with regard to the medical model. ,13,0,0.0
+221,"There is still some resistance in terms of commitment on their end to go ahead with, starting up projects. ",19,3,0.157895
+222,"And again, we've definitely seen that sales cycle take much longer than we've anticipated in terms of trying to convince them that this is something that they ultimately will benefit from and see significant cost saving. ",38,0,0.0
+223,"So we're still in those discussions but the discussions are really trying to help them convince them that there is real savings there.
+
+",24,0,0.0
+224,"Does it move towards demonstration, projects with these guys or how do you – what do you think your next step is?
+
+",21,0,0.0
+225,"I think it is in terms of the demonstration and basically trying to convince a payer in order to allow us to implement it and ultimately show those results, so that really is what we're trying to get them to work with us on.
+
+Okay. Thanks, everybody.
+
+Thank you.
+
+Thank you. ",52,0,0.0
+226,"[indiscernible]
+
+(35:25)
+
+So I'd like to once again say [ph] I'm pleased and to (35:50) lead a great company like CTG. ",25,0,0.0
+227,"I look forward to leading the company to profitable growth in the coming years, by leveraging the talent we have in the organization to assist our clients with their various needs, thereby increasing value for our shareholders. ",37,0,0.0
+228,Thank you for your support and for joining us this morning.,11,0,0.0

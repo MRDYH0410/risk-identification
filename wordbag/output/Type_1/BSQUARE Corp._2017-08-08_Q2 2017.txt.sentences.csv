@@ -1,0 +1,208 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"[Abrupt Start]
+
+Second Quarter 2017 Financial Results Call. ",8,0,0.0
+1,"Today's conference is being recorded.
+
+",6,0,0.0
+2,"At this time, I'd like to turn the conference over to Jerry Chase, Chief Executive Officer. ",17,0,0.0
+3,"Please go ahead.
+
+",3,0,0.0
+4,"During the first half of 2017, we continued making progress, building a sustainable, high-margin enterprise software business around DataV, our industrial Internet of Things offering. ",25,0,0.0
+5,We are currently experiencing strong momentum with large high-quality customers. ,10,0,0.0
+6,Many of these customers have annual revenues in the billions of dollars. ,12,0,0.0
+7,"Since the beginning of Q2, we have entered into a total of eight paid pilot deployments with new customers, four of which closed after the end of the quarter.
+
+",29,0,0.0
+8,"You may recall that over the past few quarters, we have stated our goal to shorten our sales cycles. ",19,2,0.105263
+9,"As a result of those efforts, we have seen a marked compression and sales cycles leading to initial contracts. ",19,0,0.0
+10,Several factors have contributed to this positive development. ,8,0,0.0
+11,"The most significant contributor is our focus on IoT applications, which substantially reduces complexity and time-to-value for our customers. ",19,0,0.0
+12,"We also believe that general market readiness is improving the general outlook for industrial IoT solutions.
+
+",16,1,0.0625
+13,"Pilots we are deploying cover all seven of our DataV applications, including our newest application released during Q2, DataV Discover. ",20,0,0.0
+14,DataV Discover provides a standardized method for customers to determine if their data sets have the richness necessary to deliver on specific business objectives. ,24,0,0.0
+15,It was built in response to specific needs we saw in the marketplace. ,13,0,0.0
+16,"And while we currently have active DataV deployments with PACCAR in the transportation industry, Itron in the energy industry, and a customer in smart vending, our most recent pilots span an array of new industries, including oil and gas, petrochemical, retail, and government.
+
+",43,0,0.0
+17,These pilot deployments are for the most part with large multi-billion-dollar leaders in their respective industries. ,16,0,0.0
+18,A few examples include a European heavy-duty equipment manufacturer plans on using DataV Repair to reduce service cost and improve fleet uptime for its customers. ,25,0,0.0
+19,"A global provider of services and equipment for the oil and gas industry, looking at DataV Manage to control remote, difficult-to-access machinery. ",22,0,0.0
+20,"A major petrochemical firm, piloting a variety of DataV applications to improve refinery uptime and reduce maintenance and service costs.
+
+",20,0,0.0
+21,"Given that these pilots are paid commercial endeavors, we believe they are strategic to our customers and will in most cases lead to production deployments upon successful completion of the respective pilots. ",32,1,0.03125
+22,"Additionally, our demand generation programs and sales pipeline leads us to believe that we can more than double our DataV pilots closed by the end of 2017. ",27,0,0.0
+23,"Given the size of our customers and their various capital investment requirements, the timing and recognition of revenue for these opportunities will vary.
+
+",23,2,0.086957
+24,"Finally, DataV, which was recently covered by Gartner Group in an IoT platform report as a solution focused on solving business problems, is performing well with existing customers. ",28,4,0.142857
+25,We continue to explore expansion opportunities with these customers. ,9,0,0.0
+26,"For all these reasons, we continue to invest in DataV sales, marketing, customer solution and R&D. ",17,0,0.0
+27,"In order to maximize our pipeline and ensure customer success, approximately two-thirds of the Bsquare team are currently focused on DataV.
+
+",21,0,0.0
+28,"Now, let me turn to our traditional revenue drivers. ",9,0,0.0
+29,"With regard to our embedded software resale business and in line with expectations that have been regularly communicated in the past, our Microsoft Windows embedded business continues to soften from a top line perspective. ",34,0,0.0
+30,"As we have discussed, this was due to changes in Microsoft's distribution agreements. ",14,0,0.0
+31,"Fortunately, gross margins on this business were higher than anticipated, resulting in stronger bottom line contribution than we had forecasted. ",20,0,0.0
+32,"Our professional engineering services business remains profitable at lower revenue levels and continues to generate cash.
+
+",16,0,0.0
+33,"Before turning the call over to Peter, I'd like to welcome a new member to the Bsquare board of directors, Bob DeSantis. ",23,0,0.0
+34,"Bob is currently Chief Operating Officer at Conga, a provider of enterprise SaaS solutions. ",14,0,0.0
+35,"Prior to serving as COO at Conga, Bob has had a very successful career as a Senior Sales Executive in enterprise software and SaaS offerings at IBM Blue Box and DocuSign. ",31,0,0.0
+36,"Bob brings tremendous value to the company and we look forward to working with him as a friend and colleague to grow the value of Bsquare.
+
+",26,0,0.0
+37,"Now, I'd like to turn the call over to our CFO, Peter Biere, to address our financial performance in the second quarter.
+
+",23,0,0.0
+38,"Thank you, Jerry. ",3,0,0.0
+39,"First, let's review our revenues for the second quarter. ",10,0,0.0
+40,Our revenue during the second quarter totaled $18.8 million. ,10,0,0.0
+41,"In our last quarterly call, we expected Q2 revenues to be in the $18.",14,0,0.0
+42,5 million to $20 million range. ,6,0,0.0
+43,"And given the unknowns of early adopting new revenue recognition rules, we were within that range. ",16,0,0.0
+44,"We did not report material DataV revenue during the second quarter.
+
+",11,0,0.0
+45,"Overall, revenue was down 17% from both $22.",8,0,0.0
+46,7 million in the second quarter of 2016 and sequentially from $22.,12,0,0.0
+47,8 million in this year's Q1. ,7,0,0.0
+48,"For the first half of 2017, revenue was $41.",9,0,0.0
+49,"7 million, down $6.",4,0,0.0
+50,5 million or 13% from $48.,6,0,0.0
+51,"2 million in the comparable 2016 period.
+
+",7,0,0.0
+52,I'll break down the changes by revenue grouping. ,9,1,0.111111
+53,Third-party software revenues totaled $15.,5,0,0.0
+54,5 million for the second quarter and were in line with our expectations. ,13,0,0.0
+55,"The year-over-year decline of 15% moderated during the second quarter, falling only 8% sequentially.
+
+",14,0,0.0
+56,We've been discussing changes in Microsoft's distribution policies – pricing and policies for the last several quarters. ,18,0,0.0
+57,"With the end of Microsoft's volume purchase programs on December 31, 2016, certain customers bought in additional product to lock in pricing during the fourth quarter, which has impacted levels of 2017 purchases for these customers.
+
+",37,0,0.0
+58,"During the past two quarters, we've also seen increased competition for larger third-party software accounts, which were previously protected under our Microsoft agreements. ",24,0,0.0
+59,A large part of the revenue decline comes from the loss of several of these accounts to very low margin competitors. ,21,2,0.095238
+60,We believe our third-party software business is finding its level. ,10,1,0.1
+61,"Overall, we're fighting hard to keep and grow our more profitable accounts as evidenced by relatively stable margins.
+
+",19,0,0.0
+62,Professional engineering service revenue totaled $2.,6,0,0.0
+63,"9 million this quarter, 29% below the second quarter of 2016 and 16% lower than the sequential quarter. ",18,0,0.0
+64,"A year ago, we were completing a number of services contracts prior to our restructuring of this business, which explains the decline. ",22,1,0.045455
+65,"Since Q3 of 2016, we began reporting DataV service revenues in this segment of our business. ",16,0,0.0
+66,"In quarter one 2017, we completed a couple of more significant service deliveries. ",13,0,0.0
+67,"In quarter two, we completed one pilot and delivered hosting services, all of which explain the sequential decrease.
+
+",18,0,0.0
+68,"As you may be aware, we adopted new revenue recognition accounting rules or Topic 606 effective January 1, 2017. ",19,0,0.0
+69,The new rules essentially clarify how we measure our various contract performance obligations and then determine the periods in which to recognize the revenue. ,24,2,0.083333
+70,"We chose to early adopt these rules while DataV is in its infancy, and changing to start 2017 was more advantageous for us than waiting for 2018, which was the mandatory deadline for adoption. ",34,3,0.088235
+71,"The switch to the new rules had little impact on our legacy software and services business, but materially affect our DataV contracts, which contain differing license types and multiple performance obligations.
+
+",31,1,0.032258
+72,"As a result of adopting Topic 606, we were able to recognize an incremental $2.",15,0,0.0
+73,"8 million of DataV revenue during the first quarter of 2017, most of which came following PACCAR's acceptance of contract deliverables. ",22,0,0.0
+74,"Under the old rules, we would have had the spread PACCAR revenues over the life of the contract following their acceptance. ",21,2,0.095238
+75,"During the second quarter, without significant software or service deliveries, our revenue for DataV totaled $270,000 under the new Topic 606 rules.
+
+",23,0,0.0
+76,"Next, I'll turn to our gross profit and margins. ",10,0,0.0
+77,Gross profit totaled $3.,4,0,0.0
+78,"9 million in the second quarter or 21% of revenue, above our expected range of 16.8% to 18%. ",19,0,0.0
+79,"This improvement reflects our efforts to maintain margins from third-party software sales, as well as contribution from improved labor utilization rates.
+
+",21,0,0.0
+80,Gross profit dollars in quarter two were unchanged from the year ago quarter with contributions from higher service margins offsetting the impact of lower third-party software sales. ,27,0,0.0
+81,"Sequentially, gross profit and margin percentages are lower due to the effect of high margin DataV revenues recognized in quarter one.
+
+",21,0,0.0
+82,"Gross profit and margin will continue to vary for sometime depending on our mix of DataV revenues, but you can certainly see from our quarter one results how margins will grow significantly when DataV begins to predominate our revenue stream.
+
+",40,1,0.025
+83,"Next, I'll speak to operating expense and our bottom line results. ",12,0,0.0
+84,Total operating expenses were $6.,5,0,0.0
+85,"5 million this quarter, up from $4 million in quarter two of 2016, and from $6.",16,0,0.0
+86,2 million in quarter one of 2017. ,7,0,0.0
+87,"The sequential quarterly increase reflects additional investments in sales, marketing, and R&D personnel to grow DataV.
+
+",17,0,0.0
+88,Operating costs increased $2.,4,0,0.0
+89,5 million or 63% from the year ago quarter. ,9,0,0.0
+90,"As discussed each quarter, we're steadily investing in product development, sales, marketing, and customer support teams, all of which are critical for the success and scaling of DataV.
+
+",29,0,0.0
+91,We recorded net loss of $2.,6,0,0.0
+92,6 million or negative $0.,5,1,0.2
+93,"20 per share for the second quarter of 2017 compared to a net loss of $185,000 or negative $0.",20,0,0.0
+94,02 per share in the year ago quarter. ,8,0,0.0
+95,"The sequential quarter showed net income of $202,000 or $0.",11,0,0.0
+96,"02 per share, which included significant initial DataV revenues.
+
+",9,0,0.0
+97,Cash and investments totaled $27.,5,0,0.0
+98,"3 million as of the end of June 30, 2017. ",10,0,0.0
+99,"Including profits from both of our legacy businesses, we invested a net amount of $5.",15,0,0.0
+100,9 million to grow our DataV business in the first two quarters of 2017. ,14,0,0.0
+101,Our high-quality accounts receivable balance totaled $17.,7,0,0.0
+102,"9 million at June 30, 2017, approximately half of which was from Honeywell.
+
+",13,0,0.0
+103,I'll next discuss several non-GAAP metrics that we'll be providing on a regular basis to help investors better understand our cash flows and DataV business. ,27,0,0.0
+104,"We use adjusted EBITDAS, defined as operating income before depreciation, amortization, and stock-based compensation, to monitor our ability to generate cash from the operations of our business. ",27,0,0.0
+105,"We use bookings, backlog and unbilled deferred revenue as non-GAAP measures we believe provide meaningful information related to our new DataV product sales, since revenue will often be recognized in different periods than those in which orders have been received or cash has been collected.
+
+",45,3,0.066667
+106,"Our adjusted EBITDAS was negative $2 million this quarter, down $2.",11,0,0.0
+107,"3 million compared to a positive $282,000 in the year-ago quarter, and down $2.",15,0,0.0
+108,"6 million compared to a positive $593,000 in quarter one of 2017. ",13,0,0.0
+109,These changes were due to lower engineering services revenue and higher DataV expenses compared to last year. ,17,0,0.0
+110,"Several measures we're using to describe DataV include bookings, which is a non-GAAP measure defined as the value of new agreements we signed with customers. ",26,0,0.0
+111,"We recorded $473,000 in new DataV bookings during the second quarter of 2017. ",14,0,0.0
+112,We collected approximately $1.,4,0,0.0
+113,"5 million in cash from DataV contracts in the first half of 2017.
+
+",13,0,0.0
+114,"Backlog is a non-GAAP measure defined as total bookings, less revenue recognized to-date, and was approximately $3.",17,0,0.0
+115,"4 million at June 30, 2017, compared to $5.",9,0,0.0
+116,7 million at December 31 of 2016. ,7,0,0.0
+117,"Of the June 30 balance, $1.",6,0,0.0
+118,"4 million is unbilled deferred revenue and $2 million is reflected on our balance sheet as deferred revenues.
+
+",18,0,0.0
+119,"I'll now turn the call back to Jerry to provide an outlook for the third quarter and his closing remarks.
+
+",21,0,0.0
+120,"Thank you, Peter. ",3,0,0.0
+121,"As noted in today's press release, we currently have the following expectations for Q3 2017. ",16,0,0.0
+122,Revenue will be in the range of $18.,8,0,0.0
+123,5 million to $20 million. ,5,0,0.0
+124,"DataV revenue recognized in the quarter will not be significant, blended gross margin will be in the range of 19% to 21%. ",22,0,0.0
+125,"We successfully closed four paid pilots with new customers in the third quarter and expect additional pilots to close during the quarter.
+
+",22,0,0.0
+126,We will be working closely with customers to complete those pilots in timely manner as we believe this is a critical step to converting to production. ,26,2,0.076923
+127,We will report on progress towards conversion as well as any increased visibility on the timing and mix of SaaS and perpetual license revenue in subsequent calls. ,27,1,0.037037
+128,"Commensurate with the success we are having in the market with DataV, we will be increasing our level of investment in Q3. ",22,1,0.045455
+129,"Though we will incur losses for the near term, we expect cash flow from DataV, our traditional businesses, and cash on hand will be sufficient to fund these investments.
+
+",29,1,0.034483
+130,"Kathy, please open the call for questions.
+
+",7,2,0.285714
+131,"Before concluding the call, on behalf of the entire Bsquare team, I'd like to thank our investors and our customers for your interest and for your business. ",28,0,0.0
+132,We look forward to reporting back to you next quarter. ,10,0,0.0
+133,"Thank you for joining us.
+
+",5,0,0.0
+134,And this does conclude today's call. ,7,0,0.0
+135,Thank you for your participation. ,5,0,0.0
+136,You may now disconnect.,4,1,0.25

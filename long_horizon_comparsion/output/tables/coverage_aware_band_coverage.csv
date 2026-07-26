@@ -1,0 +1,7 @@
+﻿event_time_band,target_lead_q,band_lower_q,band_upper_q,prespecified_stable,bankruptcy_companies,bankruptcy_denominator,bankruptcy_coverage,comparison_companies,comparison_denominator,comparison_coverage,empirically_stable
+0-4,2.0,0.0,4.0,False,14,77,0.18181818181818182,36,72,0.5,False
+4-8,6.0,4.0,8.0,True,35,77,0.45454545454545453,47,72,0.6527777777777778,True
+8-12,10.0,8.0,12.0,True,35,77,0.45454545454545453,47,72,0.6527777777777778,True
+12-16,14.0,12.0,16.0,True,41,77,0.5324675324675324,53,72,0.7361111111111112,True
+16-20,18.0,16.0,20.0,True,43,77,0.5584415584415584,50,72,0.6944444444444444,True
+20-24,22.0,20.0,24.0,True,35,77,0.45454545454545453,51,72,0.7083333333333334,True

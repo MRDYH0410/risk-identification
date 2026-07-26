@@ -1,0 +1,410 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I would now like to turn the conference over to Brett Shirreffs. ,12,0,0.0
+1,"Please go ahead, sir.
+
+",4,0,0.0
+2,Thanks and good morning. ,4,0,0.0
+3,Welcome to Argo Group's conference call for the fourth quarter of 2020. ,13,0,0.0
+4,"After the market close last night, we issued a press release on our earnings, which is available in the Investors section of our website at www.argogroup.",27,0,0.0
+5,com and was filed with the SEC. ,7,0,0.0
+6,"Presenting on today's call is Kevin Rehnberg, Chief Executive Officer; and Jay Bullock, Chief Financial Officer. ",17,0,0.0
+7,"As the operator mentioned, this call is being recorded.
+
+",9,0,0.0
+8,"I will now turn the call over to Kevin Rehnberg, Chief Executive Officer of Argo Group.
+
+",16,0,0.0
+9,"Good morning and thank you for the introduction, Brett. ",9,0,0.0
+10,Welcome to everyone on the call. ,6,0,0.0
+11,The last 12 months have been a period of dramatic change for all of us as we have had to adapt to new ways of working and living. ,28,0,0.0
+12,This has created a number of challenges and opportunities as we manage through this period. ,15,0,0.0
+13,"Despite these challenges, and by embracing these opportunities, I'm proud of the Argo team's continued effective engagement with customers and producers, reinforcing our position as a go-to specialty insurer. ",31,1,0.032258
+14,"These challenges have not impacted our strategic focus or impeded progress as we have advanced on a number of our key objectives over the last 12 months.
+
+",27,2,0.074074
+15,"First, we streamlined and refreshed the senior leadership team with a number of new hires and internal promotions. ",18,0,0.0
+16,This work was capped off with Scott Kirk joining the team last week to take over the reins of CFO. ,20,0,0.0
+17,"We're excited about the experiences, perspective, and leadership he will bring to Argo. ",14,3,0.214286
+18,"The leadership team today is better positioned than ever to serve the business under our refocused strategy and is simpler as we have been able to eliminate certain senior positions, along with streamlining our strategy. ",35,0,0.0
+19,"The team is energized, and we are excited about the opportunity we have for profitable growth in the current market environment.
+
+",21,0,0.0
+20,"Second, we executed on a number of transactions to exit underperforming or nonstrategic businesses and have focused our go-forward strategy on our primary strength, US-focused specialty insurance. ",27,0,0.0
+21,"These actions demonstrate our emphasis on deploying our time, resources, and capital to businesses that we believe can have strong returns and can meaningfully contribute to our bottom line. ",29,2,0.068966
+22,"While there will be some lingering costs associated with these exits and transactions, these are necessary steps to achieve our desired outcome, which we believe will benefit our shareholders over time.
+
+",31,1,0.032258
+23,"Third, we announced the formal expense initiative with targets over the next two years designed to drive a more efficient organization and expand underwriting margin. ",25,0,0.0
+24,We plan to continue to invest in better systems and technology that will reduce manual processes and allow us to reduce staffing costs. ,23,1,0.043478
+25,We've already made progress on the moving expenses and this is an area where Scott has valuable experience. ,19,0,0.0
+26,"So, we're very excited for him to bring those best practices to Argo.
+
+",14,0,0.0
+27,"Lastly, the reconstituted board of directors is highly engaged in providing invaluable counsel to the leadership team. ",17,2,0.117647
+28,"In addition, there have been a number of governance policy and compensation enhancements led by the board also ensure our goals and targets are closely aligned with enhancing value for shareholders.
+
+",31,0,0.0
+29,These positive steps shouldn't be overshadowed by the impact COVID and a highly active catastrophe season had on our financial results for the year. ,25,1,0.04
+30,"We did not achieve our financial targets in 2020, but I'm pleased with the underlying strength and our underwriting results and confident in how we are positioned for the future. ",31,0,0.0
+31,"Our talent underwriting expertise and outstanding service will allow us to capitalize on the many market opportunities we are seeing today.
+
+",21,0,0.0
+32,"During the fourth quarter, we continue to push for improved rate terms and conditions. ",14,0,0.0
+33,"For the third quarter in a row, we achieved double-digit rate increases and pricing was above 10% in both our US and International segments. ",24,0,0.0
+34,"And while terms and conditions are improving, we were able to reduce our average limits exposed in several business lines. ",20,2,0.1
+35,"For example, in commercial D&O, we reduced our average limit expose by approximately 15% in 2020 versus 2019.
+
+",19,0,0.0
+36,The reduction was even more dramatic in our US and Bermuda excess casualty books where average limits were down approximately 20% and 30% respectively during 2020. ,26,0,0.0
+37,The combination of these actions by our underwriters will lead to more premium with less exposure of risk. ,18,2,0.111111
+38,We expect this to produce better loss ratios as these changes earned through our results over the next several quarters and as claims are paid over the next few years. ,30,0,0.0
+39,"Importantly, market conditions have not shown any signs of cooling. ",10,0,0.0
+40,The macro environment including the pressure that lower interest rates is having on investment income suggests that this momentum should continue. ,21,2,0.095238
+41,"And we plan to deploy our capital where we find the best underwriting opportunities.
+
+",14,2,0.142857
+42,"In terms of growth, our top line in the quarter continued to reflect our focus on strategic growth areas. ",19,0,0.0
+43,"Overall, gross premiums were up about 1% in the quarter. ",10,0,0.0
+44,US growth was 6.,4,0,0.0
+45,"6%, while International declined 10.4%. ",6,0,0.0
+46,"In International, the top line result primarily reflects underwriting actions that have been underway for the past 12 to 18 months or longer. ",23,0,0.0
+47,"We're carefully growing where we have confidence in our results and pulling back or exiting in other areas.
+
+",19,0,0.0
+48,"Excluding these businesses, such as the grocery and retail business in the US, our growth in the US was over 10% in the fourth quarter, which we feel very good about. ",31,0,0.0
+49,"We achieved strong growth in line so we have been adding talent and investing in underwriting tools such as Casualty, Inland Marine, and Argo Pro. ",25,0,0.0
+50,"Premiums in all of these businesses were up by more than 20% in the fourth quarter and in some cases, well above that.
+
+",23,0,0.0
+51,We also saw encouraging submission trends in some of our focus growth areas. ,13,0,0.0
+52,"For example, Casualty submissions were up 25% in the fourth quarter and Inland Marine submissions were up more than 50%. ",20,0,0.0
+53,Construction submission growth was also positive and had pockets of strength in the high-single digits. ,15,0,0.0
+54,"These trends give us confidence in our growth outlook for 2021.
+
+",11,0,0.0
+55,"As I mentioned, our financial results for the quarter were impacted by several natural catastrophe events namely US windstorms and wildfires, as well as additional catastrophe losses associated with COVID. ",30,0,0.0
+56,"No single natural catastrophe event was a surprise to us, but the frequency of events was significant. ",17,3,0.176471
+57,"According to Swiss Re, 2020 was the fifth costliest year on record for the industry, including a record number of named storms in the US.
+
+",25,0,0.0
+58,One of our key initiatives in 2021 and beyond is to reduce our aggregate catastrophe exposure. ,16,0,0.0
+59,We started with our sale of Ariel Re and we'll continue with actions on our insurance portfolio as well. ,20,0,0.0
+60,We are reducing property line sizes as well as exiting large property accounts in certain wildfire prone areas. ,18,0,0.0
+61,Our goal is to reduce the volatility of our underwriting results and allocate our capital to businesses with more stable returns. ,21,3,0.142857
+62,"This will be a gradual process as we see the impact of the actions over the next 18 to 24 months.
+
+",21,1,0.047619
+63,The impact of catastrophes pushed us to an underwriting loss for the quarter and the year. ,16,0,0.0
+64,"However, on an underlying basis, there were some very positive signs. ",11,0,0.0
+65,Our current accident year ex-CAT loss ratio improved by more than 7 points from the prior year quarter. ,18,1,0.055556
+66,The fourth quarter of 2019 included some current accident year strengthening so the full year comparison is more representative of the improvement at 3.4 points. ,26,3,0.115385
+67,"The better result which was seen in both the US and International segments was primarily related to rate and underwriting actions I spoke about a minute ago.
+
+",27,0,0.0
+68,The expense ratio improved 2.,5,0,0.0
+69,2 points in the fourth quarter to 40.9%. ,9,0,0.0
+70,"As we noted in our earnings release, there were a number of items related to strategic actions and other nonrecurring items that added approximately 3 points to the expense ratio for the quarter and about 1 point for the full year. ",41,1,0.02439
+71,This total includes professional fees for transactions we announced during the quarter and severance costs to right-size some of our infrastructure platforms. ,22,4,0.181818
+72,"These costs are part of our expense initiatives we have discussed and are expected to lead to future savings as we continue to make progress on our expense targets.
+
+",29,0,0.0
+73,"Some of the actions we took in the fourth quarter are important steps towards continued expense ratio improvement and we exited several businesses during the quarter, including the sale of Ariel Re, pending sale of our Italian business, the runoff operations in Malta, and our US grocery and retail business. ",50,1,0.02
+74,These decisions will allow us to exit certain high-cost areas and focus our resources on better-returning businesses. ,17,2,0.117647
+75,"As I mentioned last quarter, our expense improvement will not be linear due to some of the extraordinary costs associated with our actions.
+
+",23,0,0.0
+76,"Last week, we announced that we are hosting a virtual investor event on March 12. ",15,0,0.0
+77,We plan to use the time to dive deeper into our go-forward strategy and highlight certain businesses in a forum where we are not also trying to explain the movement of a single quarter. ,34,0,0.0
+78,We look forward to clarifying what Argo looks like as we trade forward after a number of changes we have announced in the recent months. ,25,0,0.0
+79,We will also give you some more detail on where we're heading with expenses and introduce additional members of the team. ,22,0,0.0
+80,"So, please join us if you can.
+
+",7,0,0.0
+81,"I'll now turn the call over to Jay to discuss our results in more detail.
+
+Thanks, Kevin. ",18,0,0.0
+82,"I'll spend a few minutes going over our results, and then we'll take your questions. ",17,0,0.0
+83,"For the fourth quarter of 2020, Argo reported a net operating loss to common shareholders of $18.",17,0,0.0
+84,2 million or $0.,4,0,0.0
+85,"52 per share, an improvement from last year's result of a loss of $2.",15,0,0.0
+86,15 per share. ,3,0,0.0
+87,"For the full year, our operating loss was $0.",9,0,0.0
+88,64 per share compared to a loss of $0.,9,0,0.0
+89,"90 per share in 2019.
+
+",5,0,0.0
+90,"The factors driving our financial results in each period are much different, with 2020 being driven by external factors, namely significant natural catastrophe activity and COVID-related losses, and materially lower investment yields, while 2019 reflected a number of internal challenges.
+
+",40,1,0.025
+91,"Importantly, the issues we faced in 2019 have not resurfaced this year as reserve development was very modest at less than half a point in 2020. ",26,0,0.0
+92,"The underlying results for 2020 provide a lot of optimism for the future, and with a more focused strategy, there should be a renewed confidence in Argo's outlook.
+
+",29,0,0.0
+93,First on the top line. ,5,0,0.0
+94,We reported gross premiums written of $718 million in the fourth quarter. ,12,0,0.0
+95,This was up approximately 1% from the prior year quarter. ,10,0,0.0
+96,"As has been the story for much of the year, we have seen good growth in our targeted areas, primarily in the US, which is being offset by business that we have been pulling back from for some time, primarily in areas in our International segment. ",46,0,0.0
+97,"There's also been a negative impact in certain lines from lower insured exposures and payrolls as a result of the pandemic.
+
+",22,3,0.136364
+98,"In the quarter – in the fourth quarter, US gross premiums were up just under 7% with the strongest growth in Professional lines. ",22,0,0.0
+99,This is a line that continues to benefit from favorable market conditions as rates were up approximately 20% for the third consecutive quarter. ,23,0,0.0
+100,"Rates on average across the US segment were up just over 10% with Professional lines, Casualty, and Property continuing to lead the way. ",23,0,0.0
+101,"Growth in net written and net earned premiums in the US was stronger at approximately 15% and 12% respectively and is amplified by an adjustment to seeded premium that impacted the prior year quarter.
+
+",34,4,0.117647
+102,"On a gross net and earned basis, the full year growth figures present a more representative pattern. ",17,0,0.0
+103,"On the International side, gross premiums declined 10.",8,0,0.0
+104,4% in the fourth quarter. ,5,0,0.0
+105,"The decline was primarily in Specialty and Property lines, partially offset by growth in Liability. ",15,0,0.0
+106,"Rates on average across the International segment were up in the high-teens and strength was – the strength was broad based.
+
+",20,0,0.0
+107,Our combined ratio in the quarter was 110% compared to 126.,11,0,0.0
+108,7% in the prior year period. ,6,0,0.0
+109,The 2020 result included 11.,5,0,0.0
+110,"1 points of catastrophe losses, which drove us to an underwriting loss for the quarter. ",15,1,0.066667
+111,About 75% of the catastrophe total was related to natural catastrophes and the balance was from COVID-related losses. ,18,1,0.055556
+112,I would note that a portion of our natural catastrophe losses in the fourth quarter reflect updated lost estimates related to events that occurred late in September most notably Hurricane Sally and certain wildfires. ,34,3,0.088235
+113,The timing and nature of these events and the nature of the losses made the initial estimation process difficult for everyone. ,21,0,0.0
+114,"But we believe we have fully captured these now.
+
+",9,0,0.0
+115,Our COVID-related losses were $12.,5,0,0.0
+116,7 million in the fourth quarter and were primarily related to event cancellation exposures in our International operations. ,18,0,0.0
+117,"Throughout the year, our losses from COVID have declined in magnitude and we expect this pattern will continue in the next year with a much lower level of losses anticipated in subsequent quarters.
+
+",33,1,0.030303
+118,"With regards to prior year development, overall, we're very pleased that the fourth quarter in a row – that for the fourth quarter in a row, net prior year reserve movements have been modest. ",34,0,0.0
+119,"On an underlying basis, excluding catastrophes and prior year development, our loss ratio and combined ratio showed strong year-over-year improvement. ",20,1,0.05
+120,Our ex-CAT accident year loss ratio improved 7.,8,1,0.125
+121,2 points from the 2019 fourth quarter. ,7,0,0.0
+122,"As Kevin mentioned, the year-to-date improvement of 3.",8,0,0.0
+123,"4 points is a better marker of our performance and profitability improvement during the year.
+
+",15,0,0.0
+124,"As you recall in the fourth quarter of 2019, we adjusted some of our accident year ratios in International to reflect pressure from recent accident years. ",26,1,0.038462
+125,"Additionally, as noted previously, we completed a reinsurance to close transaction in 2017 and prior years in our Lloyd's insurance operation giving us reason for confidence in 2018 and forward.
+
+",31,0,0.0
+126,Our expense ratio in the fourth quarter was 40.,9,0,0.0
+127,"1%, an improvement of 2.",5,0,0.0
+128,2 points from the fourth quarter of last year. ,9,0,0.0
+129,"For the full year, our expense ratio was roughly flat at 38.3%. ",13,1,0.076923
+130,"As Kevin mentioned, during the quarter, we incurred costs related to some of our strategic transactions, personnel and severance expenses, and the early exit of certain office facilities. ",28,1,0.035714
+131,These and other nonrecurring costs negatively impacted the expense ratio by roughly 3 points during the quarter and 1 point for the full year. ,24,0,0.0
+132,"The nonrecurring expenses impacted each segment, but primarily reside in the International and Corporate segments.
+
+",15,0,0.0
+133,One final thought on the consolidated operating result. ,8,0,0.0
+134,"At the beginning of last year, we established a combined ratio target for the business of 96% to 98% for 2020. ",21,0,0.0
+135,"No doubt it was a challenging and most unusual year, and we missed this range due to much higher-than-anticipated catastrophes, both naturally and COVID-related. ",24,0,0.0
+136,"However, if you remove the COVID losses and adjust for what might be an expected year of natural catastrophes and take out the nonrecurring costs related to certain transaction and other expense initiatives, the business was performing in that range. ",40,0,0.0
+137,"We are pleased with our underlying performance and feel even better today than we did 12 months ago about our underwriting prospects and profitability potential.
+
+",25,0,0.0
+138,Turning now for a moment to our segments. ,8,0,0.0
+139,"Despite the heightened catastrophe activity, we reported a small underwriting profit in our US operations, with a combined ratio of 99.3%. ",22,1,0.045455
+140,International fell to an underwriting loss and reported a combined ratio of 122.1%. ,14,0,0.0
+141,"In both segments, underwriting results improved from the prior-year period as higher catastrophe losses were offset by relatively small prior-year reserve movements compared to some significant prior-year strengthening in the fourth quarter of last year. ",35,0,0.0
+142,"And on a year-to-date basis, the International segment has reported favorable development.
+
+",12,0,0.0
+143,"In the US, our ex-CAT accident year loss ratio was 60.",11,1,0.090909
+144,"3%, improved 1 point – 9 points from the fourth quarter. ",10,0,0.0
+145,"Included in this are two large – excuse me, improved 1.",10,0,0.0
+146,9 points during the fourth quarter. ,6,0,0.0
+147,Including in this result are two large losses that added approximately 3 points to the ratio. ,16,0,0.0
+148,"One, a large property account we've already non-renewed and the other, a larger than expected liability loss in our public entity business.
+
+",23,1,0.043478
+149,"In International, we reported an ex-CAT accident year loss ratio of 55% for the fourth quarter and 54.",18,1,0.055556
+150,"4% for the full year, both strong improvements from 2019 levels. ",11,0,0.0
+151,"Overall, we're encouraged by what we're seeing in terms of underlying margin trends, particularly as market conditions appear to have strong momentum for some time to come.
+
+",29,2,0.068966
+152,"Turning to investments, our total investment income was down just 1.5% to $33.",14,0,0.0
+153,7 million in the fourth quarter. ,6,0,0.0
+154,"This reflected strong performance from our reduced private equity and hedge fund investments, offset by continued pressure on our fixed income portfolio. ",22,0,0.0
+155,Our core portfolio continues to reflect lower yields and tighter new issued credit spreads. ,14,0,0.0
+156,Investment income excluding alternatives was down approximately 30% from the prior year to $23.5 million. ,16,0,0.0
+157,Part of this decline also reflects repositioning decisions we made in the last 12 months as we continue to focus our capital deployment on attractive underwriting opportunities. ,27,1,0.037037
+158,"Note for the year, there was a sizable foreign exchange loss as throughout each quarter of the year, we've seen a deterioration in the US dollar against several other currencies. ",31,0,0.0
+159,"A portion of this is offset by gains in the value of assets held in these currencies, which has accounted for [ph] through (19:33) book value.
+
+",27,0,0.0
+160,"Finally on capital, we continue to be active during 2020, completing the $150 million preference share refinancing in the second half of the year. ",24,0,0.0
+161,"Overall, we remain well capitalized to take advantage of the market conditions and continue to grow the portfolio. ",18,0,0.0
+162,Book value per share end of the year at $49.,10,0,0.0
+163,"39, this was roughly flat with the September – with September 30 when adjusting for dividends paid. ",16,1,0.0625
+164,"While on a tangible basis, we saw an increase of almost a $1 as a result – $1 per share as a result of the Ariel sale.
+
+",26,2,0.076923
+165,"Good morning, everyone. ",3,0,0.0
+166,"I guess before I launch on to the couple of questions I should just wish you the best, Jay. ",19,1,0.052632
+167,You've done a good job on behalf of the company. ,11,0,0.0
+168,I know it's been a tough times and good luck in your future. ,14,0,0.0
+169,"[indiscernible]
+
+(21:13) I appreciate that.
+
+",6,0,0.0
+170,"So, the first question is going to be a tough question and your board is not going to be happy with this. ",22,0,0.0
+171,"But I know you said upfront, Kevin, that the board is actively engaged. ",13,0,0.0
+172,You guys are resetting everything. ,5,0,0.0
+173,"One of the observations I have is that the Argo board's compensation seems to be running at a much higher level than many of its peers, and I'm not sure I've seen anything out of the board looking at that. ",43,1,0.023256
+174,"I don't know what you can comment on that or not, but I just wanted to make that statement, see if there's any feedback.
+
+",26,0,0.0
+175,"Well, good morning, Greg, and I always expect tough questions right out of the gate from you, so that's fine. ",21,1,0.047619
+176,"We have engaged independent third parties to do overall review of the compensation for the board, and they looked at it on a relative basis with our peers, and that's where the compensation was reset. ",36,0,0.0
+177,"So, we used independents and advisers for best practices.
+
+I see. And – okay. ",13,2,0.153846
+178,"So, I don't need to – so there's been a reset there. ",13,0,0.0
+179,"And so, I guess that's a good thing. ",9,0,0.0
+180,"Then pivoting – so a lot of moving parts, you've announced disposals. ",12,0,0.0
+181,You've announced reinsurance transactions. ,5,0,0.0
+182,"If I just look at your full-year 2020 numbers, so let's look at US first, $1.",17,0,0.0
+183,"994 billion of gross written premium, $1.",7,0,0.0
+184,223 billion of net written premium. ,6,0,0.0
+185,If I – you talked about the grocery business. ,8,0,0.0
+186,"How would that – how would the 2020 results look on a pro forma basis with all the changes you've made, or is this kind of what we see is what we get for US? ",35,0,0.0
+187,"And the same question, of course, would then I would apply to the International, $1.",15,2,0.133333
+188,"2 billion of gross, $585 million net. ",7,0,0.0
+189,You've announced several transactions in that market. ,8,0,0.0
+190,"If I look at 2020, how do these numbers look with all these adjustments so I can use that as sort of a base just on top line to think about 2021 and 2022?
+
+Yeah. ",35,0,0.0
+191,That is a good question and we will certainly come back with more detail on that in the Investor Day. ,20,1,0.05
+192,"But I can tell you that some of the places where we're out of in terms of the size of those books, so, if you think about cyber, which we were moving out of, right. ",36,0,0.0
+193,We ended the year at $6.,6,0,0.0
+194,8 million there. ,3,0,0.0
+195,"And let's see – for our retail and grocery business, we ended the year at $30.",16,0,0.0
+196,"1 million, right. ",3,0,0.0
+197,But some of these things aren't going to – the earned premium will be there. ,15,1,0.066667
+198,"And then the ability to get off some of these things is not always as easy as one thinks, right. ",20,1,0.05
+199,We didn't sell the book. ,6,0,0.0
+200,"So, there are – there may be some more written premium in there, but you think about it as a baseline that $30 million is still away there.
+
+Okay. And International?
+
+",30,0,0.0
+201,"And then there's also – Greg, there's always re-underwriting that goes on. ",13,1,0.076923
+202,"So last year we did a big re-underwriting of the property book to shrink the P&Ls, which obviously helped but hurt us as well, what we still have left and we don't – but we're still in the Property business, right, and it's hard to quantify exactly how much of that went away as we write new stuff and get rate. ",64,2,0.03125
+203,"So, I'm going to take that question on board and we'll come back with some specificity in a couple of weeks for you.
+
+Got it. ",27,0,0.0
+204,"And then on the International side, do you have any – do you want to give us any markers there? Or do you...
+
+Yeah. ",23,0,0.0
+205,"I don't have the color right here for that, but we'll make sure we'll get that out. Thank you.
+
+Okay. ",23,0,0.0
+206,"And then I guess the final question.
+
+",7,0,0.0
+207,"Although, Greg, we did highlight in the third quarter call the amount of gross and net premium that was coming out of the businesses that we were exiting.
+
+Right.
+
+",29,0,0.0
+208,"So, if you go back to that, the – it gives a sense of what those things were on an annual basis. ",21,0,0.0
+209,"And again, there'll be some that carries forward as we work our way out just due to timing where Ariel will be a little bit easier to figure out.
+
+",30,0,0.0
+210,"So, my second question and then I'll – I guess I'll let others ask questions would just be on the International and the expense ratio in International. ",28,3,0.107143
+211,"Clearly, your US operations are chugging along at reasonable expense ratios, but you look at like for the full year International, 43.4%. ",23,0,0.0
+212,And it's just borderline [ph] I've seen (26:36) how high these expense ratios are. ,17,0,0.0
+213,I'm sure it's driving you crazy. ,8,0,0.0
+214,"But when I think about maybe not 2021 and when I think about 2022, 2023, what do you think the expense ratio on International should look like when you get finished with all the changes that you're going through?
+
+",40,0,0.0
+215,"Again, I think we'll give more clarity on that on the 12th. ",13,0,0.0
+216,"But I will say that the expense ratio where it is right now, there were – on the International segment almost half of that $14 million came out of stuff that was related to actions we took there. ",37,0,0.0
+217,So – and some of the things we got out of were more – were consumed more overall expense in the organization. ,20,0,0.0
+218,"So, some of the expense savings we'll see out of there are coming in a couple of years' time. ",20,0,0.0
+219,"So, we'll see some of the benefit in this year, but the majority of it will be in 2022 as that goes away. ",24,1,0.041667
+220,"And again, we'll give you some good clarity on that, on the 12th.
+
+Got it. ",16,0,0.0
+221,I guess I can't – I want to throw a question at Jay here. ,14,0,0.0
+222,"When you think about the capital structure of the company, you mentioned the offering in the second half of last year. ",21,0,0.0
+223,Your top line is not growing. ,6,0,0.0
+224,"Can you give us a sense of where – what the excess capital looks like for the consolidated company and how you think about that, at least where we are based on how the numbers closed out the year-end?
+
+",38,0,0.0
+225,"Well, Greg, I – that's a – that too is a challenging question, and the reason it's a challenging question is excess capital is what I would call in the eye of the beholder, right? ",35,0,0.0
+226,"So, we pay a lot of attention to capital ratios as defined by the rating agencies and as defined by our regulators, and try to maintain what we would consider strong levels of capital against those ratios. ",37,1,0.027027
+227,"And that, I think is – was more important, even more important as we moved through 2019 and through 2020 because of some of the external things that we were dealing with.
+
+",31,0,0.0
+228,I guess the simple way to put it is we looked at our plans over the next several years and through both the capital that we have today and the capital that we generate internally. ,35,0,0.0
+229,We've got the capital to meet the market opportunities that we see. ,13,0,0.0
+230,"I don't think I want to quantify what would be an arbitrary – my word, an arbitrary measure of excess capital.
+
+Okay. ",22,2,0.090909
+231,"Well, I thought I'd try and get an answer. ",10,0,0.0
+232,"So, anyways, best of luck.
+
+Thanks.
+
+",6,1,0.166667
+233,And our next question will come from Bob Farnam with Boenning & Scattergood. ,12,2,0.166667
+234,"Please go ahead.
+
+Yeah. ",4,0,0.0
+235,"Hey there, and good morning. ",5,0,0.0
+236,"I know Kevin, you mentioned with the expenses, you're still going to have some lingering costs. ",17,0,0.0
+237,"Can you quantify how much going forward do you think that the expense ratio might still be higher than expected because of non-continuing expenses?
+
+Okay. ",25,0,0.0
+238,"So, let me to sort of dissect the question, I guess, it's – you're wondering in 2021 what it might be if we're looking at a targeted end of 2022 to end of 36%, is that roughly it?
+
+Yeah. ",41,2,0.04878
+239,"I'm just trying to think – I know you say it's not going to be linear, but I'm just still kind of curious how much of these costs might stay up... ",33,0,0.0
+240,"[indiscernible]
+
+(30:51)
+
+Yeah. ",4,0,0.0
+241,"So, I mean, I think it's fair to think about it being in sort of the mid-37% to 38% range for the full year this year.
+
+Okay.
+
+",28,0,0.0
+242,"But don't just – we'll get there, right? ",9,0,0.0
+243,"It's – some of these things come up, they may be lease buyouts, there's other things that occur that are worth it over the two-year period [indiscernible] (31:18) a particular quarter would be expensive or look expensive, right.
+
+Right. Okay. ",42,1,0.02381
+244,"And Jay, I'm not sure if this is a detail that you have. ",14,0,0.0
+245,But you mentioned there were some CAT losses that were related to development from the third quarter. ,17,1,0.058824
+246,"Do you have an idea of how much of the fourth quarter's numbers came from the third quarter?
+
+Yeah. ",20,0,0.0
+247,"On the natural catastrophes, Bob, about half were incurred in the fourth quarter and half were literally right at the end of the third quarter. ",25,0,0.0
+248,"That's on the natural catastrophes.
+
+Right. Right. Okay. ",9,1,0.111111
+249,That's it for me. ,5,0,0.0
+250,"Same as Peter or just or Greg I should say best of luck, Jay.
+
+Okay. Thanks, Bob. Appreciate it.
+
+Yeah.
+
+Thanks, Bob.
+
+",22,1,0.045455
+251,This concludes our question-and-answer session. ,5,0,0.0
+252,I would like to turn the conference back over to Kevin Rehnberg for any closing remarks. ,16,0,0.0
+253,"Please go ahead, sir.
+
+",4,0,0.0
+254,I would personally like to thank Jay. ,7,0,0.0
+255,"This is his last call as everybody knows, but we wish him well in his new endeavors and I appreciate the counsel and advice and partnership we've had as we work together. ",33,3,0.090909
+256,I want to use the time to welcome Scott again. ,10,0,0.0
+257,And he will be at some of the conferences that are occurring over the next couple of weeks so people get a chance to interact with him. ,27,2,0.074074
+258,"Thank you, investors, for your interest and continued support and all of our employees and all the other interested parties. ",20,0,0.0
+259,"So, thank you very much. ",5,0,0.0
+260,Have a good day.,4,0,0.0

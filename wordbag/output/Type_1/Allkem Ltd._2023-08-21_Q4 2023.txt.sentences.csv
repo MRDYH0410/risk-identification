@@ -1,0 +1,764 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I'd now like to welcome Martín Pérez de Solay, Managing Director and CEO, to begin the conference. ",20,0,0.0
+1,"Martin, over to you.
+
+",4,0,0.0
+2,"Thank you, Polly, and welcome, everybody, and thank you for joining us for Allkem's financial year 2023 full-year results briefing.
+
+On slide 4. ",24,0,0.0
+3,It is our second full year results since the successful merger of Galaxy Resources Limited and Orocobre Limited in 2021. ,20,0,0.0
+4,"Since the merger, we have remained focused on delivering our strategy of growth and downstream integration.
+
+",16,0,0.0
+5,The results for FY 2023 are outstanding and demonstrate the realization of significant value and synergies across our business and people to the benefit of our shareholders. ,27,0,0.0
+6,"It is important to understand that these results are not achieved in a single year, but are the accumulation of years of work and progress across entire organization. ",28,0,0.0
+7,"And I would like to take this opportunity to congratulate our dedicated staff and business partners on this success.
+
+",19,0,0.0
+8,"Looking back at the year, we have created value throughout our business portfolio. ",13,0,0.0
+9,"We reached a major milestone in successfully producing lithium hydroxide at Naraha, further delivering our vertical integration strategy and the diversification of our product offering.
+
+",25,0,0.0
+10,"We achieved first production at Olaroz Stage 2, proving the operational viability of the carbonation process and also demonstrating the technical expertise gained by our team over several successful operating years at Olaroz.
+
+",33,0,0.0
+11,"In parallel, we made significant advances at Sal de Vida and James Bay, and from a business perspective, we made a number of strategic acquisitions of lithium tenements at James Bay, Mt Cattlin and Olaroz, which we will discuss in more detail shortly.
+
+",43,1,0.023256
+12,"FY 2023 revenue and EBITDAIX hit new records of $1,208 million and $910 million, respectively, and were underpinned by strong operational performance and robust pricing. ",26,0,0.0
+13,"Together as a team, we delivered record production volumes of high-quality lithium carbonate products at Olaroz and successfully turned Mt Cattlin around to achieve record run rates towards the end of the year after experiencing some initial challenges. ",38,1,0.026316
+14,"As a result, we achieved record revenues at both operations and continue to significantly advance our development portfolio.
+
+",18,0,0.0
+15,"On the sustainability front, we also established our net zero plan. ",11,0,0.0
+16,The plan identified six initial projects addressing current baseline operational Scope 1 and Scope 2 emissions estimate up to 2035. ,20,0,0.0
+17,"New projects and expansion projects are being considered at the group's net zero target.
+
+",15,0,0.0
+18,"I will now hand over to Christian Cortes to cover the financial results.
+
+",13,2,0.153846
+19,"Thank you, Martin, and good morning to everyone. ",8,0,0.0
+20,I will take you through the financial results slides starting from slide 6. ,13,1,0.076923
+21,"Allkem continued to demonstrate very strong results in FY 2023, capitalizing on strong production and sustained market demand, leading to record financial performance for the year.
+
+",26,0,0.0
+22,"FY 2023 saw record production at Olaroz of more than 16,700 tonnes and a significant increase in production in Mt Cattlin in the second half of the year. ",29,0,0.0
+23,"Whilst Mt Cattlin spodumene sales volumes are lower compared to FY 2022, this has been offset by low-grade product sales and increases in prices realized during the year.
+
+",28,0,0.0
+24,This has resulted in a record revenue for the group of $1.,12,0,0.0
+25,"2 billion, which represents a 62% increase year-on-year. ",8,0,0.0
+26,Revenue was also supported by very strong market pricing in FY 2023. ,12,0,0.0
+27,"Realized prices from Olaroz were 88% higher than FY 2022, and at Mt Cattlin, they were 120% higher year-on-year.
+
+",19,0,0.0
+28,"Allkem continues to manage operational costs in a challenging environment, driven by inflationary pressure on cost for raw materials and contracted services. ",22,1,0.045455
+29,"Unit operating costs at both operations were higher than prior year.
+
+",11,0,0.0
+30,"The combination of strong pricing and operational performance resulted in Allkem in delivering a record EBITDAIX result of $910 million and net profit after-tax of $525 million, representing margins of 75% and 43%, respectively, which are materially higher than FY 2022.
+
+",41,0,0.0
+31,"At an operating segment level, unit cash cost of sales at Olaroz was $5,014 per tonne, an increase of 17% on FY 2022, mostly due to higher cost for raw materials and energy resulting from inflationary pressures. ",38,0,0.0
+32,"The removal of export incentives in Q3 also contributed to the increase in unit cost.
+
+",15,0,0.0
+33,"However, very strong realized prices meant Olaroz delivered high EBITDAIX margins of 89% during the period, increasing from 82% in FY 2022. ",22,0,0.0
+34,"Mt Cattlin's first production during the first half of the year was limited by fine-grained mineralization and lower-grade ore with associated lower recoveries and higher waste stripping activity.
+
+",29,0,0.0
+35,Contracted mining services also experienced inflationary pressure during the year. ,10,1,0.1
+36,"Consequently, Mt Cattlin's unit cash cost of production increased to $909 per dry metric tonne for the year. ",19,0,0.0
+37,"Mt Cattlin delivered strong EBITDAIX margins of 84% for the year.
+
+",11,0,0.0
+38,"Moving to slide 7, Olaroz and Mt Cattlin operations recorded combined EBITDAIX of $991 million, compared to $556 million in FY 2022. ",22,0,0.0
+39,"Starting from the left-hand side in the slide, stronger financial performance, as a result of substantial price increases for both spodumene concentrate and lithium carbonate delivered incremental profits of $551 million in FY 2023.
+
+",34,0,0.0
+40,"Allkem captured demand momentum in the industry with Olaroz's lithium carbonate average pricing of $43,981 per tonne in FY 2023. ",22,0,0.0
+41,"compared to $23,398 per tonne in FY 2022. ",9,0,0.0
+42,"Mt Cattlin's spodumene average realized pricing of $4,879 per tonne in FY 2023 compared to $2,221 per tonne for the prior period. ",25,0,0.0
+43,"This strong pricing performance was partially offset by lower spodumene concentrate sales volumes with a net impact of $196 million year-on-year, mostly due to the issues explained previously on Mt Cattlin. ",31,0,0.0
+44,"However, this was partially offset by profit on the sale of low-grade products of $89 million, with Mt Cattlin contributing $78 million and Olaroz $11 million.
+
+",26,0,0.0
+45,The increase in Mt Cattlin and Olaroz cost of $9.,10,0,0.0
+46,"2 million are mainly attributable to the higher unit costs at Olaroz and record production volumes, while total costs for Mt Cattlin were down with lower volumes, partially offset by higher unit cost of production.
+
+",35,0,0.0
+47,The $37 million in corporate and administrative costs from FY 2022 reflects a full year of the new organizational structure with the expanded Allkem Group and the $44 million profit elimination almost entirely represents deferral of profits associated with carbonate sales to the Naraha hydroxide plant. ,46,0,0.0
+48,"Such profits relate to inventories of lithium carbonate attributable to Naraha at the end of the period.
+
+",17,0,0.0
+49,Moving to cash flow on slide 8. ,7,0,0.0
+50,The group experienced strong operational cash flow of $781 million (sic) [$775 million] (00:09:53) in FY 2023 compared to $476 million in FY 2022. ,26,0,0.0
+51,"This is a reflection of the strong operational performance already discussed in previous slides.
+
+",14,0,0.0
+52,Allkem continues to pursue an extensive capital projects program across the entire portfolio. ,13,0,0.0
+53,"Total capital expenditure in FY 2023 was AUD 473 million across Olaroz, Sal de Vida, James Bay, and Mt Cattlin. ",20,0,0.0
+54,"Such amount includes growth CapEx for projects at Olaroz, including Stage 2, Sal de Vida and James Bay, as well as sustaining CapEx and exploration spend for Olaroz and Mt Cattlin.
+
+",31,0,0.0
+55,"After period-end, Allkem also signed an agreement with the International Finance Corporation to support funding for the Sal de Vida project of up to AUD 130 million. ",27,0,0.0
+56,"Allkem reported a net cash increase of AUD 230 million year-on-year from AUD 418 million at the end of last year to AUD 648 million at June 30, 2023.
+
+",29,0,0.0
+57,"To recap, Allkem achieved record revenues during the period of AUD 1.",12,0,0.0
+58,"2 billion, delivering strong EBITDAIX and net profit and after-tax results of AUD 910 million and AUD 525 million respectively. ",20,0,0.0
+59,"It has a robust balance sheet with net cash of AUD 648 million and with additional financing through the IFC, we're well positioned to fund and deliver the strong pipeline of projects in our portfolio.
+
+Thank you. ",38,0,0.0
+60,"And I will pass back to Martín for an operations update.
+
+",12,0,0.0
+61,"Thank you very much, Christian. ",5,0,0.0
+62,"Continuing on slide 10, starting with Olaroz. ",7,0,0.0
+63,"Record revenue of AUD 592 million was underpinned not only by strengthened pricing, but with record production volumes, which increased 30% from the prior year. ",25,0,0.0
+64,"We anticipate that in financial year 2024, we will produce between 22,000 and 26,000 of lithium carbonate from combined stages 1 and 2. ",25,1,0.04
+65,"These factors in strong and stable production from Olaroz Stage 1 and also a 12 to 18 months ramp-up period for Stage 2.
+
+",23,0,0.0
+66,"On slide 11, at Mt Cattlin, we also achieved record revenue of $616 million after successfully turning the operation around to achieve record run rates toward the end of the year after experiencing initial challenges. ",35,0,0.0
+67,"Cash margins of 78% remained broadly in line with the prior year.
+
+",12,0,0.0
+68,"Given the strength of operations, we anticipate we will be producing 210,000 tonnes to 230,000 tonnes of spodumene in FY 2024 at approximately $850 per dry metric ton, which reflects the higher strip ratio with the development of Stage 4.
+
+",42,0,0.0
+69,"Our drilling campaign of over 31,000 meters led to a resource and reserve update that confirms a four- to five-year mine life extension to 2027, 2028 via open pit methods. ",31,0,0.0
+70,"We're also evaluating an underground option in the form of a feasibility study, which may provide a more economical margin method and potentially extend the mine life further.
+
+",29,1,0.034483
+71,"On slide 13, project execution, moving on to our growth pipeline, from our committed projects, we will see our production base triple in the near term and our product offering expand with Naraha. ",33,0,0.0
+72,"We have already started delivering this and we have made material progress in defining the next phase of growth for the company, including a potential Olaroz Cauchari Stage 3 and Sal de Vida Stage 2.
+
+",35,0,0.0
+73,"On slide 14, as you are aware, we simply reached the milestone of first production at Olaroz Stage 2. ",19,0,0.0
+74,"This achievement demonstrates the expertise of our team, who will now focus on the completion of commissioning and ramp-up to full capacity. ",22,3,0.136364
+75,"This year, we saw the Olaroz resource increase by 27% to 20.",12,0,0.0
+76,"7 million tonnes, which includes 2.",6,0,0.0
+77,8 million tonnes from the Maria Victoria tenements that we successfully acquired late last year after we divested Borax. ,19,0,0.0
+78,"This large resource now provides us with a significant upside potential for future expansions.
+
+",14,0,0.0
+79,"On slide 15, at Naraha, we continue to prove the technology and capability of the team, converting Olaroz technical recarbonate to battery-grade hydroxide. ",23,0,0.0
+80,"Since first production was achieved in late October, we sold 1,345 tonnes of hydroxide in FY 2023. ",18,0,0.0
+81,"Recently, we have achieved stable production at 100% capacity, producing on-spec battery-grade hydroxide, which are early signs of proving up the consistent quality at scale. ",25,0,0.0
+82,"Battery-grade qualification with customers commenced last month and we have started to dispatch samples.
+
+",14,0,0.0
+83,"Sal de Vida was issued an environmental impact approval from the Catamarca government during the year, enabling the increased capacity to 15,000 tonnes per annum for Stage 1. ",29,0,0.0
+84,"A resolution was issued, permitting the construction of the solar farm and in addition, watch advisements were issued as well. ",20,4,0.2
+85,"We continue to evaluate the development of the shell and will advise of any changes once the work has been completed.
+
+",21,1,0.047619
+86,"On slide 17, engineering and permitting at James Bay are both very advanced with consultation related to provincial approval of COMEX and IBA in the final stages. ",27,2,0.074074
+87,"The logistics of holding stakeholders' meetings remain complex due to wildfires continuing to impact the region with associated road closures.
+
+",20,0,0.0
+88,"This financial year, we completed a resource extension drilling program, which led to the discovery of a new high-grade zone and a 173% increase to 110.",26,0,0.0
+89,2 million tons at 1.,5,0,0.0
+90,3% lithium rate. ,3,0,0.0
+91,"This reconfirms the Project Tier 1 status and strategic potential to vertically integrate into the North American supply chain.
+
+",19,0,0.0
+92,"On slide 18, looking more closely at the scale of James Bay, it is clearly a meaningful resource and has the potential to grow further with drilling plan to test extensions to the East and West at depth. ",38,3,0.078947
+93,"Additionally, 131 mining titles or CDC claims located to the north and south of the project were acquired during the year. ",21,1,0.047619
+94,"Total James Bay mining titles now cover 11,130 hectares and 223 claims.
+
+",13,0,0.0
+95,"On slide 19, looking beyond our current assets and how we are going to strategically continue to capture market share in a grower market, growing so rapidly. ",27,0,0.0
+96,"Slide 20, as the EV industry is becoming global, more [indiscernible] (00:17:33) continues to innovate its chemistries, customers will increasingly ask for larger scale and optionality in the product offering.
+
+",32,0,0.0
+97,Supply chains are building out in newer regions such as North America and Europe and demand is growing rapidly. ,19,0,0.0
+98,"Those who are able to offer this will have the advantage and this has been part of our company strategy to deliver enhanced scale, product diversity and vertically integrate our resources on to downstream chemicals.
+
+",35,1,0.028571
+99,"On slide 21, we have announced an all-stock merger of equals with Livent in May. ",15,1,0.066667
+100,"Together, we will create a leading global integrated lithium chemicals producer. ",11,0,0.0
+101,"This transaction is consistent with Allkem's strategy and delivers a step change in our stated objectives, which immediately increases the commercial scale with an expanded geographical footprint and a combined lithium deposit base among the largest in the world. ",40,0,0.0
+102,This is very important to remain relevant to our customers. ,10,0,0.0
+103,"It immediately enhances Allkem's downstream and vertical integration strategy, bringing together two complementary businesses and combined expertise, meaning we can be closer to our customers and have more control on our products.
+
+",33,0,0.0
+104,"The combined entity is expected to deliver faster, lower risk growth with operating synergies and capital savings. ",17,0,0.0
+105,Both companies bring compelling growth profiles to the merger. ,9,0,0.0
+106,"All-in, the combination will enable us to unlock significant value creation for shareholders [indiscernible] (00:19:07) our position within the global lithium value chain and our relevance to our global customer base. ",33,0,0.0
+107,"We will bring together the best-in-class ESG practices as we consider sustainability, central to meeting the future growth of the sector.
+
+",21,1,0.047619
+108,"On slide 22, recent progress on the transaction includes the lodgement of our preliminary registration statement on Form S-4 and progress is being made on the preparation of Allkem scheme booklet, an independent expert report. ",35,1,0.028571
+109,"Other areas of progress include the preparation of SK-1300 technical reports, which will update key metrics for each project, antitrust and foreign investment notifications and applications have now been lodged. ",30,3,0.1
+110,"And finally, the Allkem shareholders meeting is expected to be held later in the year.
+
+",15,0,0.0
+111,"Hi, I'm here now. Sorry. My apologies. ",8,0,0.0
+112,"Look, I just had one quick one on the depreciation side. ",11,0,0.0
+113,"Just the numbers for me today were a bit higher, the reported numbers versus what I had in the estimates. ",20,0,0.0
+114,So perhaps one for Christian. ,5,0,0.0
+115,"I guess some of that is starting to come in from Stage 2, is that the right way to think about it, Christian? ",23,0,0.0
+116,"And how should we think about the run rate going forward?
+
+",11,0,0.0
+117,"Hi, Rahul, thanks for your question. ",6,0,0.0
+118,"Not really, the main driver for that I guess disproportional depreciation that came through relates to the capital waste being amortized from Mt Cattlin. ",24,0,0.0
+119,"You'll remember, as we move into second Northwest, what we do is we capitalize all this pre-strip and then as we start effectively producing and selling that product, we just unwind that through the P&L. ",37,0,0.0
+120,"That's the main reason, Rahul.
+
+Okay. ",7,0,0.0
+121,"So in terms of a look forward run rate, Christian, any sort of guidance there?
+
+",15,0,0.0
+122,"Well, as we get into FY 2024, there's still a little bit of that capitalized waste to run through the P&L. ",23,0,0.0
+123,"And beyond that, the expected depreciation that you would have seen in the prior years will remain comparable from a unit cost perspective.
+
+Got you. Okay. Perfect. ",27,0,0.0
+124,And then my second question was just around pricing. ,9,1,0.111111
+125,"Perhaps a bit of an update in terms of markets, a lot of volatility that we're seeing, obviously, in not just the futures, but also EU, US, South America pricing and then also the China pricing for carbonate. ",39,1,0.025641
+126,How do we think about sort of two things? ,9,0,0.0
+127,"Firstly, in terms of the nature of the contracts going forward in terms of stability of pricing that you get for the next quarter or six months? ",27,1,0.037037
+128,And then what is the feedback that you're receiving from your customers at this point? ,16,0,0.0
+129,"Are you starting to see some pressure on that pricing side? Thanks.
+
+",12,0,0.0
+130,"Thank you, Rahul. ",3,0,0.0
+131,"I'll ask Christian Barbier to step in on this one.
+
+",11,0,0.0
+132,"Thank you for the question, Rahul. Good morning. ",8,0,0.0
+133,"Look, there's a lot of elements in the questions that you've asked. ",14,0,0.0
+134,"Firstly is the business sentiment in China, which has been affected this year by a lower GDP growth and by the state of the real estate market and you know how much this influences sentiment in China. ",37,0,0.0
+135,"However, what we've seen is that the battery supply chain and the EV industry has always historically fared better than the average economy and we still are with about 35% growth year-on-year in EV registrations in China.
+
+",38,0,0.0
+136,"In terms of pricing, as you noted, there is volatility in the price, there has been for some months. ",19,2,0.105263
+137,It is still a relatively immature industry where buyers try to put pressure on the sellers and sellers try to take advantage of the buyers whenever they can and that induces volatility. ,32,1,0.03125
+138,The price over the last – the spot price in China over the last few months has been fluctuating between probably something like AUD 25 and AUD 45 and continues to fluctuate. ,31,2,0.064516
+139,"What we see, however, is, first, a very healthy market, very healthy market fundamentals, I should say.
+
+",17,0,0.0
+140,"So a market that is growing year-on-year and steady, steady growth, despite, again, some concerns about the economy, 35% year-on-year. ",20,0,0.0
+141,"And looking in the US over 50% growth year-on-year, in Europe in a difficult economic environment still growth. ",18,1,0.055556
+142,"I also want to note that in India, EV have passed the 2.",13,0,0.0
+143,"5% market share, which for a country like India is very promising.
+
+",12,0,0.0
+144,"We also have low inventories in the supply chain in China and this is why the fundamentals remain healthy and lastly, a pretty fair level of profitability around all the steps in the supply chain. ",35,0,0.0
+145,"So to your question about contracts and what we can expect in terms of pricing, what I can say is that we expect our prices to reflect the market conditions at the time of delivery. ",35,0,0.0
+146,"But you will also have noted that over the last few quarters, we have registered a weighted average price above our peers and above the market [indiscernible] (00:26:31) quarter-on-quarter. ",31,0,0.0
+147,"So that's all I would say on prices at this stage.
+
+",12,0,0.0
+148,Just one follow-up there. ,4,0,0.0
+149,"In terms of the structure of the contracts, are we now close to – I mean, if you look at the portfolio holistically, are we now fair to assume that you're a spot plus, one month spot plus two months type of portfolio with quotational pricing in terms of delivery times into China? ",53,2,0.037736
+150,"Or do you have lagged contracts as well that are still sizable in the portfolio?
+
+",15,0,0.0
+151,"Yeah, we still have lagged contracts, but really, it's a portfolio that has various steps of formulas. ",18,0,0.0
+152,So we do have formulas that are closer to the time of delivery. ,13,0,0.0
+153,"Yeah, but we can [indiscernible] (00:27:29) that refer to these kind of shipments. ",15,0,0.0
+154,"So, quite a variety and also a variety of indices as well.
+
+Got you. Okay. ",15,0,0.0
+155,Thank you very much team. ,5,0,0.0
+156,"I'll pass it on.
+
+",5,0,0.0
+157,Your next question comes from the line of Kaan Peker from RBC. ,12,1,0.083333
+158,"Your line is open.
+
+",4,0,0.0
+159,Good morning team. ,3,0,0.0
+160,"A couple of questions on the James Bay resource update, and I see that both Mt Cattlin and James Bay use a long-term price of US$1,500 per tonne spodumene. ",31,1,0.032258
+161,Has Livent's view on that long-term spodumene price fit into this? ,12,0,0.0
+162,"And I'll circle back on the second one. Thanks.
+
+Yeah. Thank you. ",13,0,0.0
+163,This is only based on our internal views of the prices. ,11,0,0.0
+164,"It's, as you know, until the [indiscernible] (00:28:24) transaction is signed off, we remain as two independent companies. ",21,0,0.0
+165,"So it is our view on pricing.
+
+Sure. ",8,0,0.0
+166,"And just part of that, how much of that resource update has come about from the long-term price increasing?
+
+",19,0,0.0
+167,"I'll pass it on to James to address that detailed question, please. James?
+
+Yes. ",15,2,0.133333
+168,Thank you for the question. ,5,0,0.0
+169,"The resources [indiscernible] (00:28:52) by $1,500 as a conservative effort, okay. ",14,0,0.0
+170,"So we applied a revenue factor on our long-term metals price of about 75% to get us to that $1,500. ",21,0,0.0
+171,And that's to build a robust economic mine. ,9,0,0.0
+172,So let's – we're not doing our price forecast on that. ,12,0,0.0
+173,"Our sales and marketing team under Christian will provide those to us in terms of our cash flow modeling, but let's not confuse what that $1,500 is there for. ",31,0,0.0
+174,"It's to create robust long-term mines where we don't have to go restate this resource.
+
+Sure. Thanks.
+
+",19,0,0.0
+175,The important part is the largest part of decrease in reserves in resources in James Bay as a direct consequence of the drilling campaign that was performed during the year. ,30,0,0.0
+176,"It's a great asset.
+
+",5,0,0.0
+177,"Yes, it's a good outcome. ",6,0,0.0
+178,"So if I've understood that well, that $1,500 is essentially 75% of sort of a long-term price, which suggests about $2,000 a tonne spodumene.
+
+",27,0,0.0
+179,"For your asset, that's what we're doing.
+
+Okay. ",10,0,0.0
+180,"And also, just wondering on the resources sort of overall plant recoveries for James Bay expected at 71% and they sort of declined to 67%. ",25,2,0.08
+181,That's part of what was released in the resource update. ,11,0,0.0
+182,"Can you provide some detail on what's driving that decline? Thanks.
+
+",12,1,0.083333
+183,That's more a grade relationship that we've done. ,10,0,0.0
+184,You also noticed that part of our recommendations in there is to test composites below 0.,16,0,0.0
+185,5 cut of grade. ,4,0,0.0
+186,That was the lowest composite sample we had. ,8,0,0.0
+187,"So as we expand that down, we hope to improve those recoveries on, let's say, the lower grade samples and improve that recovery going forward. ",26,0,0.0
+188,"So a lot of test work for us to do, especially with this – the Northwest sector to confirm and to potentially bring more into the resource.
+
+Sure. ",27,0,0.0
+189,That's great. Appreciate it. ,5,0,0.0
+190,"I'll pass it on. Thanks.
+
+",6,0,0.0
+191,Your next question comes from the line of Kate McCutcheon from Citi. ,12,1,0.083333
+192,"Your line is open.
+
+Hi. ",5,0,0.0
+193,"Good morning, Martín. ",4,0,0.0
+194,"On Sal de Vida, when can we expect an update for capital cost expectations and timing on first production there? ",20,0,0.0
+195,"Or are we still on track for mid-calendar year 2024, I think, was the last timing you gave the market?
+
+",20,0,0.0
+196,"Kate, thank you. ",3,0,0.0
+197,Thank you very much for your question. ,7,0,0.0
+198,We're finalizing the baseline for costs and timing for the project; that should be quickly released. ,17,0,0.0
+199,We do expect that mechanical completion to approach more towards the end of the year and initial production right after that. ,21,0,0.0
+200,"But those analyses are coming together and we will be putting them out within the S-K 1300 reports that we're updating for the merger process.
+
+Okay. ",27,0,0.0
+201,"So just to be clear, mechanical completion at the end of next calendar year?
+
+Yes.
+
+Okay. ",16,0,0.0
+202,"And then secondly, if we could get some comments on the impacts of the inflation and devaluation of the peso that we've seen recently, is that ultimately a positive thing for costs?
+
+",33,2,0.060606
+203,"Well, I will let Christian Cortes expand more on this. ",10,0,0.0
+204,"The initial reaction is that when devaluation runs faster than inflation, which is what we have seen over the last two weeks, it improves our cost performance. ",27,0,0.0
+205,"As we have seen in Argentina over time, inflation regains terrain against the devaluation and it matches the situation. ",19,0,0.0
+206,"So short-term, it is positive on the cost side. ",9,0,0.0
+207,"Christian, you see is working a lot and lots of things have done last year to hedge the [indiscernible] (00:32:51) in Argentina. ",24,0,0.0
+208,"And we don't expect significant negative results from the improvement.
+
+",11,0,0.0
+209,"Christian can tell you more detail about those things, Christian, please.
+
+Hi, Kate. ",13,0,0.0
+210,"Yeah, Martín, just building up on a bit more detail to your point. ",14,0,0.0
+211,"We've, obviously, come off a two-year period where inflation at local level was running ahead the devaluation of local currency. ",21,0,0.0
+212,"So in FY 2023, we saw that arbitrage being around 10% pass on to real US dollar inflation terms for operating costs at Olaroz.
+
+",24,0,0.0
+213,"As Martín alluded to, the immediate effect that we expect is to see some level of relief on the back of having that devaluation now surpassing inflation, we don't obviously know how long that's going to go for. ",41,0,0.0
+214,"But to the extent that the currency maintains relatively stable for the next few months until the elections, it would effectively mean that we have probably a good three to four months period where we can bank some of those savings.
+
+Yeah. Perfect. Okay. ",44,2,0.045455
+215,"Thanks for the color, Christian and Martín.
+
+",8,0,0.0
+216,Your next question comes from the line of Reg Spencer from Canaccord. ,12,1,0.083333
+217,"Your line is open.
+
+Thanks. ",5,0,0.0
+218,"Morning, Martín. ",3,0,0.0
+219,First question is around Olaroz guidance. ,6,0,0.0
+220,You guys have always put forth a relatively conservative ramp up online. ,12,1,0.083333
+221,"But just looking at your guidance number for FY 2024, it feels like it does look a little conservative, knowing that you did do 5,000 tonnes in the June quarter. ",31,0,0.0
+222,"Is that a fair comment, would you agree that your guidance for – in the next 12 months is a little conservative?
+
+",21,0,0.0
+223,"Well, Reg, yes, you can look at it that way. ",10,0,0.0
+224,We always said that a ramp-up period for Olaroz Stage 2 could take between 12 to 18 months. ,18,0,0.0
+225,"And as you know, I'm cautious on the ability to ramp up that faster than the expected time horizon. ",20,0,0.0
+226,So that's a way to look into it. ,9,0,0.0
+227,And that's why it's also a wide range from 2022 to 2026. ,14,0,0.0
+228,We feel comfortable within that range given the stable production for Olaroz Stage 1 and what we can reasonably expect from Olaroz Stage 2. ,24,0,0.0
+229,"And as I said before, we've been through Olaroz Stage 1, so bear with us until we ramp it up completely.
+
+Okay. ",23,0,0.0
+230,"Can I ask Martín, is there any specific part of the process that you're most concerned about? ",19,1,0.052632
+231,"Clearly, you've got some good stocks of concentrated brine. ",10,1,0.1
+232,The front end of the carbonate plant seems to always work well or at least certainly did in Stage 1. ,20,1,0.05
+233,Are there any specific parts of the process where you're more concerned than others? ,15,0,0.0
+234,"And that's what's driving that caution?
+
+No. ",9,0,0.0
+235,"Listen, we incorporated some new improvements to the process, particularly in carbonation reaction and the filter pricing and [indiscernible] (00:36:18) work very well with initial production we got from Stage 2, it just being conservative on the issues that may happen as you ramp up volumes in a plant that operates at 4,000 [indiscernible] (00:36:32) when you have two plants in parallel.
+
+",67,3,0.044776
+236,And there are a few things that may create some potential interference between two plants. ,15,1,0.066667
+237,"It's just getting familiar with that and getting the team used to running both process in parallel, what makes us think conservative. ",23,0,0.0
+238,"We feel pretty confident with the process and we already tested the carbonation reaction filter pricing and it all goes very well Stage 2 and very good results in first attempt, we've got a good quality product.
+
+Excellent. ",39,0,0.0
+239,Thanks Martín. ,3,0,0.0
+240,"Just lastly, upcoming election. ",4,0,0.0
+241,"Based on what I can read in the media, the front-runner would appear to be, how should I describe this, [indiscernible] (00:37:24) or a little bit outside of the lanes, especially compared to the existing Baltics there. ",39,2,0.051282
+242,"If [indiscernible] (00:37:33) wins the election, do you think we could see any changes to any of the legislation or tax or royalties or anything like that? ",29,6,0.206897
+243,"What might be the – and what might the potential implications be for synergies to be developed with Livent's operations?
+
+",20,1,0.05
+244,"Quite a lot of questions in one, Reg, we'd try to answer that.
+
+",14,0,0.0
+245,Let's stick with the first one. ,7,0,0.0
+246,"Let's stick with the first one.
+
+Yes. ",8,0,0.0
+247,"First one, [indiscernible] (00:38:00) a new-comer, he was not of the – the winner of the primary elections had only a couple of representatives in the legislative power in the last election. ",33,7,0.212121
+248,"So, it has been a surprise to all politicians in Argentina the amount of support that he had had in the primary.
+
+",22,0,0.0
+249,It's also worth to mention that only two-thirds of the people that had to vote did vote. ,18,0,0.0
+250,"So, it's still an open end for the election. ",10,0,0.0
+251,"What I would consider as a positive from the results of the primary is that all three running up candidates, the most, the largest one has been around [indiscernible] (00:38:45) and the shortest part is official government with around 25%.
+
+",42,0,0.0
+252,"So, when you look at the overall offering, all three candidates have manifested their support of the lithium industry and quite supportive of Argentina continuing to export and grow in lithium. ",31,0,0.0
+253,"So, based on the results, I don't foresee problems or challenges neither for Allkem nor for the merger with Livent.
+
+",21,0,0.0
+254,"With regards to economic measures, it's bit of, I'll tell you, of confusion now of what every one of the parties would like to say – would like to do. ",31,2,0.064516
+255,But what we are seeing is more than 50% of the board have been on right-side candidates that have been announcing government of strategy measures and reaching fiscal balance and unifying the foreign exchange. ,34,0,0.0
+256,"So that, I think, it's going forward a positive news coupled with the support that all three candidates have manifested for the lithium industry.
+
+Okay. Excellent. ",27,0,0.0
+257,"Excellent, that's great. ",4,0,0.0
+258,"Thanks, Martín. ",3,0,0.0
+259,"I'll pass it on.
+
+",5,0,0.0
+260,Your next question comes from the line of Joel Jackson from BMO Capital Markets. ,14,1,0.071429
+261,"Your line is open.
+
+Good morning. ",6,0,0.0
+262,A couple of questions for me. ,6,0,0.0
+263,"First, we're seeing conversion margins really get smaller as the weeks go on here. ",15,0,0.0
+264,What are your views on that? ,6,0,0.0
+265,"And how that may impact margin pricing, lithium pricing, so what are your views on that [indiscernible] (00:40:20) impact the industry?
+
+",23,2,0.086957
+266,"Thank you, Joel. ",3,0,0.0
+267,"Christian Barbier, I think you're better positioned than me to answer that one.
+
+",14,0,0.0
+268,"Yes, good morning, Joel. ",4,0,0.0
+269,Thank you for that question. ,5,0,0.0
+270,"So look, conversion has always been a business with relatively limited constrained margins. ",13,1,0.076923
+271,You have a feedstock on you producing a chemical. ,9,0,0.0
+272,"So depending on the speed of growth of one chemical versus another, prices can fluctuate in different directions and carbonate and hydroxide can fluctuate in different productions.
+
+",27,1,0.037037
+273,"And likewise, the supply-and-demand balance between each segment in the supply chain can affect the margins, especially in the conversion process, which is probably the one that if you're not integrated is more susceptible to fluctuations in terms of margin, that's probably all I would say at this point. ",51,0,0.0
+274,"You know, there is still a need for conversion. ",9,0,0.0
+275,"There will always be a need for conversion.
+
+",8,0,0.0
+276,"Converters in China at the moment are still actually profitable, albeit from one month to another. ",16,0,0.0
+277,They are possibly at different levels of profitability. ,8,0,0.0
+278,But everyone in the supply chain is making money. ,9,0,0.0
+279,"So I'm not too concerned about this situation.
+
+Okay. ",10,0,0.0
+280,And you gave some cost guidance for Mt Cattlin for fiscal 2024. ,12,0,0.0
+281,"Can you give us an idea of maybe how Olaroz cash costs made fair in 2024 relative to fiscal 2023?
+
+",20,1,0.05
+282,"Yeah, thank you, Joel. ",4,0,0.0
+283,"Christian, he can explain the cost evolution in Olaroz.
+
+Hi, Joel. ",11,0,0.0
+284,"The challenge of providing cost guidance on Olaroz comes down to the stage of where we're at now, with effectively completing and ramping up the expansion at Stage 2. ",30,0,0.0
+285,Our estimate currently is we'll continue to see costs similar to where we closed in the previous quarter. ,19,0,0.0
+286,"However, that comes with a caveat as to, obviously, depending on how the yields are looking like from the new plant.
+
+",21,1,0.047619
+287,If I could slip one more in. ,7,1,0.142857
+288,"When we think of Québec in Canada, I mean you got, with Livent, you have two big projects you're pushing through. ",23,0,0.0
+289,"One project has some government involvement already with IQ, one doesn't.
+
+",12,0,0.0
+290,"I mean, how does James Bay, does it have to be Whabouchi and Nemaska has to go first? ",18,0,0.0
+291,"Considering the involvement with the government [indiscernible] (00:43:36) politically, we got better and James Bay has to be slowed down a bit to focus on Whabouchi first? ",29,1,0.034483
+292,"Or how do you think about that?
+
+",7,0,0.0
+293,"So we don't see any – as I said, any implication from one project into the other. ",17,0,0.0
+294,Both projects are moving forward and the expectation is to continue to move them forward at the speed that we both have planned Livent with the Whabouchi mine and not with the James Bay project. ,35,0,0.0
+295,"[indiscernible]
+
+(00:44:07) James Bay, it's a great asset, has demonstrated a great upside opportunity and we want to start developing it as quickly as we can. ",29,0,0.0
+296,We are in the final stages of the approvals. ,9,0,0.0
+297,And we don't foresee government involvement as any reason to speed up or delay one project or the other. ,20,1,0.05
+298,"It's both projects have to go in as quickly as possible because the demand in North America is going to be very large.
+
+Thank you.
+
+",26,2,0.076923
+299,Your next question comes from the line of Matthew Frydman from MST Financial. ,13,1,0.076923
+300,"Your line is open.
+
+Sure. Thanks. ",6,0,0.0
+301,"Morning, Martin and team. ",4,0,0.0
+302,"Maybe while we're talking on that point on James Bay, can you remind us exactly where you're up to in the approvals process? ",25,0,0.0
+303,"Obviously, the COMEX approvals still outstanding, and you mentioned IBA as well. ",12,0,0.0
+304,"Can you expand on that?
+
+",5,0,0.0
+305,"And also whether the resource updates that you've announced, whether that has any impact or whether you would contemplate any changes in that approval's process as a result of that growing resource? Thanks.
+
+",35,0,0.0
+306,"Thank you very much, Matthew, for your question. ",8,0,0.0
+307,"Listen, as I said before, in the month of January of this calendar year, we secured the approval from the federal government but that approval came with a series of requests to complete certain studies that have all been completed and done.
+
+",42,0,0.0
+308,With the final stages of approval with COMEX and all of the questions have been answered and COMEX is just into the final process of processing their resolution and issuing the approval. ,32,5,0.15625
+309,We expect that to happen soon. ,6,0,0.0
+310,"However, COMEX does not have a timeline as the federal government does.
+
+",12,0,0.0
+311,"With regards to the IBA, it's also in the final stages, and we have had to delay twice [ph] publicly (00:46:09) with the community of Eastmain on the IBA because of the need to evacuate the city of Eastmain as a consequence of the wildfires. ",48,0,0.0
+312,"Communities have come back to their houses over the last two weeks, and we expect to be able to complete this [ph] publicly (00:46:32) with the community on the IBA shortly with those things completed final stages of approval of IBA and COMEX clearly shouldn't be a long time until we get the final approval and go ahead on the project.
+
+",64,2,0.03125
+313,"However, as I said before, the COMEX does not have any deadline on the time they can take to approve the things. ",22,0,0.0
+314,"And I think we've seen that we secured Federal approval in January, and we're still working with COMEX on finalizing the process.
+
+",24,0,0.0
+315,With regards to whether the project will change as a consequence of [indiscernible] (00:47:09) resources announced? No. ,19,0,0.0
+316,"The project in its initial stage remains at the 40,000 tonnes per capacity and the development of these resources will be something that we'll look into after initiating the development of the first stage of James Bay. ",39,0,0.0
+317,I don't want to delay the project anymore. ,9,0,0.0
+318,"I just want to move it as quickly as possible.
+
+",10,0,0.0
+319,Thanks for that Martin. ,4,0,0.0
+320,"And sorry, can you just remind me, still your intention to, I guess, publish an update in terms of CapEx and timing and [ph] costings (00:47:45), et cetera, once you've received all those relevant approvals. ",38,0,0.0
+321,"And will that be, I guess, irrespective of the timing on the merger discussions?
+
+",14,1,0.071429
+322,"Yes, you will see an update, which we expect to come across close to the issuance of the final approvals that should be coming for the merger discussions. ",28,2,0.071429
+323,"We are updating all of our JORC NI 43-101 in S-K 1300, and that will come – I will take advantage of that to update costs and schedules for the projects as I said before with the case of Sal de Vida.
+
+Okay. ",42,1,0.02381
+324,That's very helpful. Thank you. ,6,0,0.0
+325,"Maybe just quickly, Christian gave some commentary and color before around how you're seeing pricing in terms of your products in the September quarter. ",25,1,0.04
+326,"Can I just ask, in prior quarters, you have withheld on spot sales and chosen to build inventories into a falling market or into volatile pricing environments. ",27,0,0.0
+327,"Can we expect that that's still the strategy, and you'll continue doing that where appropriate?
+
+Yes, Matthew. ",19,0,0.0
+328,This is Christian. ,3,0,0.0
+329,Thanks for the question. ,4,0,0.0
+330,"Look, we have not withheld on spodumene sales. ",8,0,0.0
+331,We had withheld on carbonate sales when the pricing wasn't attractive and demand was very soft. ,17,0,0.0
+332,And we explained that we would release tonnage as pricing conditions are better. ,13,0,0.0
+333,"And this is what we have been doing over the last couple of months.
+
+",14,0,0.0
+334,"So during the course of this quarter, you can expect to see a reduction of the level of inventory, which we expect will continue into the December quarter. ",28,0,0.0
+335,"We will always do this progressively without compromising the average selling price.
+
+",12,1,0.083333
+336,That's very clear. ,4,0,0.0
+337,"Thanks for taking my questions.
+
+",5,2,0.4
+338,Your next question comes from the line of Al Harvey from JPMorgan. ,12,1,0.083333
+339,"Your line is open.
+
+",4,0,0.0
+340,"Good morning, Martin and team. ",5,0,0.0
+341,"Just on the Olaroz guidance, just wanted to get a sense if you're able to provide the battery grade split that you're expecting in that guidance and obviously, you had a very strong final quarter, but that was with a relatively low battery grade share. ",47,0,0.0
+342,"So maybe any guidance there or if you can remind us your contractual obligations on providing battery grade spec carbonate from Olaroz?
+
+",22,1,0.045455
+343,"For the exact number of battery grade, I have to divert it to Christian Barbier. ",15,2,0.133333
+344,What I can tell you is that all of the battery grade that we are producing is what the customers are requiring and according to the contracts that we have. ,30,1,0.033333
+345,"I estimate we'll have a similar quantity as we had last year of battery grade, but Christian, you can correct me on that one?
+
+",25,0,0.0
+346,"Yeah, look Al, we are producing both battery grade and technical grade as the demand from our customers. ",18,0,0.0
+347,"But also if your question comes from the spreads between battery and technical grade in spot prices, I probably would not focus successively on this because from one contract to another, performance can change. ",34,2,0.058824
+348,"So looking at the split battery grade versus technical grade in our cells may not be necessarily a good indicator of what future price performance will be.
+
+Yes. Thanks. ",29,1,0.034483
+349,"I guess, I was just trying to get a bit more of a sense on yields. ",16,0,0.0
+350,"I mean, I guess, the primary grade spec product does tend to yield better. ",14,0,0.0
+351,So I was just trying to get a guide there. But – yeah... ,12,0,0.0
+352,"[indiscernible]
+
+(00:51:54)
+
+What I can tell you is that all of the production from Olaroz 2 is going to be technical grade. ",24,0,0.0
+353,"And so we'll continue to produce similar grade on battery from Olaroz Stage 1.
+
+Sure. Thanks, Martin.
+
+",18,0,0.0
+354,Your next question comes from the line of Mitch Ryan from Jefferies. ,12,1,0.083333
+355,"Your line is open.
+
+",4,0,0.0
+356,Morning Martin and thanks for taking my questions. ,8,2,0.25
+357,"I noted earlier this month, you announced the New TopCo Board, which has a proposed 12 members. ",17,0,0.0
+358,"If I look across and it's not exhaustive list, but I compare it to BHP at 10, [indiscernible] (00:52:27) at 10, SQM at 8 members, Pilbara at 6. ",31,0,0.0
+359,"The only company that I've seen is [ph] Real (00:52:33), 13. ",14,0,0.0
+360,So I just want to understand why that's the appropriate number of board members? ,15,0,0.0
+361,"And is it reflective of the complexity within the business that requires that sort of skilled metrics?
+
+",17,1,0.058824
+362,Thank you for your question. ,5,0,0.0
+363,"Mitch, it's – I think it's – you have to consider this in the context of a merger, it's two companies that are coming together and maximizing the expertise that it's coming from both sides. ",37,0,0.0
+364,It's important. ,3,0,0.0
+365,It's not going to be a definitive number. ,9,0,0.0
+366,"But it's something that the board will evaluate over time, what is the right number of board members that the new company will have. ",25,1,0.04
+367,"Initially, I think it is a right decision because it enables both companies to keep as much as the legacy and track record that they can have.
+
+Okay. Thank you. ",30,0,0.0
+368,"Thanks for taking my questions.
+
+",5,2,0.4
+369,Your next question comes from the line of Hugo Nicolaci from Goldman Sachs. ,13,1,0.076923
+370,"Your line is open.
+
+",4,0,0.0
+371,"Good morning, Martin and team. ",5,0,0.0
+372,Thanks for taking the questions. ,5,1,0.2
+373,Maybe just one for James and then kind of the follow-up on James Bay. ,14,2,0.142857
+374,I was just wondering if you're able to provide a bit of timing clarity just around the potential for converting the updated resource to reserve. ,26,0,0.0
+375,"I appreciate you doing another drilling campaign from November, but just when we should think about kind of getting that update in terms of timing?
+
+Yes. ",26,0,0.0
+376,"Thanks, Hugo for the question. ",5,0,0.0
+377,"We are planning in this winter season to do a lot of the conversion around the northwest sector, whilst we focus on extensions of the zones. ",26,0,0.0
+378,I'll remind you that this was discovered under cover. ,10,0,0.0
+379,And so we're pretty excited about the rest of the deformation corridor. ,13,0,0.0
+380,"So to your point, we know the spacing and angles we need to attack those [ph] fee stat (00:54:18).
+
+",21,0,0.0
+381,We are targeting this season so we can get the spacing in accordance of what's required to bring it into an indicated category. ,24,0,0.0
+382,And we look forward to bringing it to our board within the next year in 2024 itself. ,17,0,0.0
+383,"Obviously, we'll finish up drilling March, April, and then we'll get going with the resource update and potentially look at what that looks like from a reserve perspective as well, but that will be early days.
+
+Glad. ",39,1,0.025641
+384,Thanks for that. ,3,0,0.0
+385,"So [ph] just to clarify then (00:54:50), it sounds like about this time next year that we'll probably get that next sort of set of updates then?
+
+Exactly... ",31,1,0.032258
+386,"[indiscernible]
+
+(00:54:59)
+
+... northwest.
+
+Yeah. ",6,0,0.0
+387,"Hopefully, good luck. ",3,0,0.0
+388,Next one just around that then would be just around obviously James Bay and part of the kind of rationale for the merger with Livent with the ability to feed James Bay products through kind of an already permitted and in construction the hydroxide facility. ,45,1,0.022222
+389,"To the extent that James Bay is now obviously considerably larger sized resource, what are the considerations that you might contemplate in terms of feeding James Bay material through a different facility versus now maybe building something standalone for James Bay given the size? Thanks.
+
+",45,3,0.066667
+390,Those are still considerations that we're hosting internally. ,9,0,0.0
+391,We are looking at its own site versus the back and core site. ,13,0,0.0
+392,We'll carry on with these studies well and preserve the optionality going forward. ,14,0,0.0
+393,So we won't pin ourselves down into any one case. ,11,0,0.0
+394,"But yes, sites are open to us, and there are more logical sites out there.
+
+Great. ",16,0,0.0
+395,Thanks a lot. ,3,0,0.0
+396,"I will pass it on.
+
+Thank you. ",7,0,0.0
+397,Your next question comes from the line of David Feng from CICC. ,12,1,0.083333
+398,"Your line is open.
+
+Morning. ",5,0,0.0
+399,"Morning, Christian and team. ",4,0,0.0
+400,Thanks for taking my question. ,5,1,0.2
+401,So just a quick question regarding your volume guidance for Olaroz. ,11,1,0.090909
+402,Maybe have any ballpark breakdown for Stage 1 and Stage 2 volume for us just to better understand your expectations for the ramp-up? ,23,0,0.0
+403,"Also, shall we expect around like 9,500 tonnes in non-base volumes to be delivered to Naraha during FY 2024?
+
+Thank you. ",22,0,0.0
+404,"Thank you, David for your question. ",6,0,0.0
+405,A couple of things on that. ,6,0,0.0
+406,"As you know, there's some intervenes in the demand for [indiscernible] (00:56:55) from both plants. ",18,0,0.0
+407,"So giving you a pretty detailed split [indiscernible] (00:57:01) how both plants operate and work together, it's a bit difficult. ",23,0,0.0
+408,"And as I said before, we have factored in a wide variety of ramp up ranges for both Stage 2 into the guidance.
+
+",23,0,0.0
+409,"I expect a very similar and robust production as we had this year from Olaroz Stage 1, and most of the wiggle room within the range coming from Olaroz Stage 2, that's a good way to look into it. ",40,0,0.0
+410,"However, there's going to be some interference between both assets.
+
+",11,0,0.0
+411,On the other question. ,4,1,0.25
+412,"Yes, Naraha is able to produce full capacity. ",8,0,0.0
+413,"Now, the plant has been ramped up to full capacity and demonstrated its ability to produce good quality at that level. ",21,0,0.0
+414,"However, the final demand for Naraha is going to be determined by the amount of battery-grade hydroxide contracts that we signed following the qualification process that is taking place now. ",30,2,0.066667
+415,"So that is what will finally determine total demand from the Naraha plant.
+
+Okay. ",14,2,0.142857
+416,"Thanks for the color, Martin. ",5,0,0.0
+417,That's really helpful. ,4,0,0.0
+418,"I will pass it on.
+
+",5,0,0.0
+419,"As we are approaching the end of the session, our next question will be our final question. ",17,2,0.117647
+420,"If you do have any further questions, please don't hesitate to reach out to the Investor Relations team. ",19,1,0.052632
+421,And your final question comes from the line of Ben Lyons from Jarden Securities. ,14,0,0.0
+422,"Your line is open.
+
+Thanks. ",5,0,0.0
+423,"Good morning, everyone. ",3,0,0.0
+424,"Just one question on the mining physicals at Mt Cattlin, please. ",11,0,0.0
+425,"Noting on this call last year, it was indicated that, that elevated strip ratio that we've been observing is pretty close to 13:1, would revert back to a number much closer to 1:1. ",36,0,0.0
+426,"Now obviously, acknowledging that mine plans are organic base. ",9,0,0.0
+427,Just note the comment on the guidance slide that we should now expect a higher strip ratio profile due to that Stage 4 cutback coming into the mine plan. ,29,1,0.034483
+428,So can you please confirm what strip ratio is embedded in the unit cost guidance of $850 for this year? ,20,0,0.0
+429,"And how that strip ratio profile performs over the remaining four to five-year life of mine for the open pit operations? Thank you.
+
+",23,0,0.0
+430,"Thank you, Ben for your question. ",6,0,0.0
+431,"Liam will answer that in detail to you, but strip ratio analysis in line with what we announced for the open pit for Stage 4. Liam, please. ",27,2,0.074074
+432,"Liam, you are silent, we can't hear you.
+
+",9,0,0.0
+433,"It is not available, Martin. ",5,0,0.0
+434,"I can follow it up post the call.
+
+",8,0,0.0
+435,"Yes, we'll follow up. ",5,0,0.0
+436,I'll ask Liam to give you a detailed call on that one. ,13,0,0.0
+437,"But this strip ratio that you are seeing on the cost is pretty much in line with the strip ratio that we are foreseeing for Stage 4.
+
+Okay. Got it. Thank you.
+
+",32,0,0.0
+438,"Thank you, very much Ben.
+
+",5,0,0.0
+439,"Thank you very much, Polly. ",5,0,0.0
+440,"As I said, our achievements today demonstrate the commitment of our team to deliver sustainable production and development across our global portfolio. ",22,0,0.0
+441,We remain dedicated to keeping this momentum in the future. ,10,0,0.0
+442,"If you have any further questions, please contact our Investor Relations team. Thank you.
+
+",14,0,0.0
+443,This does conclude the conference call. ,6,0,0.0
+444,You may now disconnect.,4,1,0.25

@@ -1,0 +1,189 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Please stand by, we're about to begin. ",8,0,0.0
+1,Good day and welcome to the BSQUARE Corporation Third Quarter 2021 Financial Results Call. ,14,0,0.0
+2,"This conference is being recorded.
+
+",5,0,0.0
+3,"At this time, I would like to turn the conference over to Mr. ",13,0,0.0
+4,"Steven Gottlieb, Vice President, Corporate Affairs. ",6,0,0.0
+5,"Please go ahead, sir.
+
+",4,0,0.0
+6,"Now, I'd like to turn the call over to Ralph Derrickson, BSQUARE President and CEO.
+
+",16,0,0.0
+7,"Thank you, Steven. ",3,0,0.0
+8,"Good afternoon, investors, and welcome to the Q3 2021 BSQUARE quarterly earnings call. ",13,0,0.0
+9,"As a reminder for anyone who would like to arrange a follow up conversation, please contact Steven Gottlieb, VP of Corporate Affairs, who is responsible for investor relations. ",28,0,0.0
+10,You can read Steven by email at investorrelations@bsquare.com. ,10,0,0.0
+11,"This email address is monitored for inquiries, and you will get a response within one business day. ",17,3,0.176471
+12,"We did recently discover a problem with the forwarding of messages sent to this address, but this has been corrected.
+
+Okay. ",21,5,0.238095
+13,Let's get started. ,4,0,0.0
+14,"Joining me on today's call is fellow entrepreneur Chris Wheaton, BSQUARE's CFO and COO. ",16,0,0.0
+15,Chris and I appreciate your interest in BSQUARE and thank you for taking the time to be with us this afternoon. ,21,0,0.0
+16,"If this is your first call, welcome, we're glad to have you. ",13,0,0.0
+17,"If you've been following us for any length of time, today's call is going to be a little different. ",21,0,0.0
+18,"As you well know, Chris and I have been heavily engaged in business building over the last two years. ",19,0,0.0
+19,It's been an unglamorous period of time during which we've been internally focused on business fundamentals. ,18,0,0.0
+20,"The work, however, is paying off and I am pleased with our progress. ",13,0,0.0
+21,"Today, we are a substantially smaller and more entrepreneurial team with a rational and stable expense structure. ",17,0,0.0
+22,"Additionally, we worked hard to restore our reputation with our customers and partners. ",13,0,0.0
+23,"Through that work, we've learned a lot about our customers and their needs. ",14,0,0.0
+24,These critical insights are driving our strategy and plans for a return to growth. ,14,0,0.0
+25,"I will share more about those plans today.
+
+",8,0,0.0
+26,"But before I go there, let me turn things over to Chris to take us through the details of our third quarter results. ",23,0,0.0
+27,"Chris, over to you.
+
+",4,0,0.0
+28,"Thank you, Ralph, and good afternoon, investors. ",7,0,0.0
+29,Today's call is something I've been looking forward to as it represents an important inflection point for BSQUARE. ,20,0,0.0
+30,"We're openly sharing plans for growth, which we've been investing in for some time now. ",17,0,0.0
+31,"Ralph will go even further into that after my remarks.
+
+",10,0,0.0
+32,But let me start by looking at where we've been. ,11,0,0.0
+33,The third quarter of 2021 marked the sixth full quarter since the effects of the pandemic on our business became apparent. ,21,1,0.047619
+34,"Over those six quarters, we've seen soft demand for our Partner Solutions products in important verticals such as hospitality, gaming and point of sale systems. ",26,0,0.0
+35,"Supply chain disruptions have continued to hamper our customers' plans and alter their buying behaviors.
+
+",15,2,0.133333
+36,As is the case for many companies we've been forced to adapt to new ways of doing business and to find new ways to grow. ,26,2,0.076923
+37,"And yet throughout this period, our financial results have shown steady, [ph] building (00:04:10) consistent improvement. ",18,0,0.0
+38,Q3's total revenue of $10.,6,0,0.0
+39,6 million represents a 3.,5,0,0.0
+40,"6% compounded quarterly growth rate since Q2 2020, when the effects of the pandemic really took hold.
+
+",17,0,0.0
+41,"Our third quarter operating results improved by more than $400,000 over the second quarter of 2021. ",17,0,0.0
+42,"We kept expenses under control with a quarter-over-quarter decrease of 17% in selling, general and administrative costs. ",17,0,0.0
+43,"And early in Q3, we raised a significant amount of cash through our previously announced at the market or ATM Common Stock Selling Program. ",24,0,0.0
+44,"This cash puts BSQUARE in a stronger financial position now than we've been in years.
+
+",16,0,0.0
+45,Let's take a closer look at the details behind these results. ,12,0,0.0
+46,The third quarter's $10.,5,0,0.0
+47,6 million in revenue is in line with the second quarter's results. ,13,0,0.0
+48,"Edge to Cloud revenue was up $300,000 or 42%, driven by the completion of a device management project for one of our larger customers. ",25,0,0.0
+49,"This increase was offset by a $300,000 or 3% decrease in Partner Solutions revenue.
+
+",15,0,0.0
+50,"Despite the small decrease, the $9.",6,0,0.0
+51,6 million in total revenue for the Partner Solutions segment was the second highest quarterly results since the onset of the pandemic. ,22,2,0.090909
+52,"While Partner Solutions revenue is generally trending upward, our customers' ordering patterns remain unpredictable as they continue to be affected to varying degrees by both COVID and global supply chain issues.
+
+",31,1,0.032258
+53,"Moving to gross profit, third quarter Partner Solutions gross profit decreased from the second quarter by about $200,000. ",19,0,0.0
+54,"Less than $100,000 of the decrease was due to lower sales volume, while the balance of the decline was driven by shifts in customer mix and product mix and a reduction in rebates from Microsoft. ",36,1,0.027778
+55,"As a reminder, Microsoft makes these rebates available to distributors according to achievement of certain volume and product mix targets, and then partially recorded as an offset to our cost of goods sold. ",33,0,0.0
+56,"Edge-to-Cloud gross profit increased $400,000 compared to Q2 2021 as our labor expenses, which is the dominant factor in this segment's gross profit, were favorable across periods. ",29,0,0.0
+57,"With this favorability and an increase in recognized revenue for the segment, both gross profit and gross margin rate improved. ",20,0,0.0
+58,"Selling, general and administrative expenses decreased $400,000 quarter over quarter. ",11,0,0.0
+59,About a third of this decrease was due to the capitalization of previously expensed stock issuance costs related to our ATM program. ,22,0,0.0
+60,The rest of the decrease was driven by a reduction in personnel costs and professional services fees. ,17,0,0.0
+61,"Our efforts to align our SG&A expenses with the overall performance of the business were largely successful.
+
+",18,0,0.0
+62,Research and development expenses were up slightly in the third quarter of 2021 compared to Q2 2021. ,17,0,0.0
+63,Variations in this P&L line item are driven by the rate at which labor costs are capitalized for product development and the portion of our engineering team resources that we point to R&D efforts rather than to current customer projects. ,42,3,0.071429
+64,"As you'll hear from Ralph shortly, we've made advances in product development and we're in a position to begin to show progress from our investment in this area. ",31,0,0.0
+65,"We've done this work without expanding our engineering head count, which is something we expect to remain true in the near term. ",23,0,0.0
+66,"Overall, our third quarter loss from operations was $900,000 compared to a loss of $1.",16,0,0.0
+67,"3 million in the second quarter.
+
+",6,0,0.0
+68,Moving to the balance sheet. ,5,0,0.0
+69,"The dominant story here is our available cash and restricted cash, which totaled $41.",14,1,0.071429
+70,"4 million on September 30, 2021. ",6,0,0.0
+71,This is an increase of $32.,6,0,0.0
+72,1 million over the June 30 balance of $9.2 million. ,11,0,0.0
+73,The majority of this increase or $31.,7,0,0.0
+74,6 million was driven by the July sales of 6.,10,0,0.0
+75,8 million shares of the company's common stock through our ATM program. ,13,0,0.0
+76,"This important cash inflow was supplemented by $500,000 in cash from operations, which resulted primarily from strong customer collections during the third quarter. ",24,0,0.0
+77,The ATM proceeds have created an important turning point for BSQUARE. ,11,0,0.0
+78,"At the same moment in our history where we've stabilized our business after a long period of decline, we have ready access to capital that can help us grow and in due course, return us to profitability. ",38,1,0.026316
+79,"We have entered the phase of BSQUARE's turnaround that will require thoughtful and measured investments, and we now have the means to make those investments. ",26,2,0.076923
+80,We'll seek new opportunities while continuing to drive efficiency in operations. ,12,0,0.0
+81,"Let me now turn things back over to Ralph to provide additional perspective on where those opportunities lie and how we will go after them.
+
+",25,0,0.0
+82,"Thank you, Chris. ",3,0,0.0
+83,Q3 was another example of the disciplined and deliberate approach that Chris and I utilize in our management of BSQUARE. ,20,1,0.05
+84,Let's switch gears now and turn our attention to our plans for growth. ,14,0,0.0
+85,I'd like to start with a discussion of our customers. ,11,0,0.0
+86,"BSQUARE's customers generally fall into two categories, businesses that design and sell purpose-built devices and businesses that rely on a system of devices.
+
+",24,0,0.0
+87,First category of customers we refer to as device makers. ,10,0,0.0
+88,"Historically, our work with device makers has been limited to selling the Microsoft Operating System licenses for their devices. ",19,0,0.0
+89,Our revenue has been a function of their success. ,9,0,0.0
+90,"If they sell more devices, they need more licenses and our revenue grows. ",13,0,0.0
+91,"However, as we've seen with the pandemic, if they sell less devices, they need less licenses and our revenue slows. ",21,0,0.0
+92,Our other set of customers are what we call system builders. ,11,0,0.0
+93,They rely on a collection of devices to run their business. ,11,0,0.0
+94,"Historically, we've engaged with them to develop custom software to build the glue between existing systems and to manage and operate their business systems.
+
+",25,0,0.0
+95,Our dealings with these customers have helped us to develop a deep expertise in the IoT space. ,17,0,0.0
+96,But revenue growth has been constrained given the custom nature of that work. ,13,1,0.076923
+97,It is clear to us that the way we currently interact with and serve device makers and system builders does not provide the profitability or scalability that will drive a healthy growing business. ,33,2,0.060606
+98,"So our focus has become how do we leverage the knowledge and expertise that we possess to provide new and different value to our customers?
+
+",25,0,0.0
+99,"All our customers operate in a world where value is created from the technology enabled connections between people, devices, organizations and ideas. ",22,0,0.0
+100,"However, the number of connections, the speed of their operation and the complexity of these connected systems are challenging traditional people-centric approaches to building, deploying and operating these systems and devices. ",31,3,0.096774
+101,"The fact is, the devices themselves have to participate in the management and security of the system and that is where BSQUARE has been focused.
+
+",25,0,0.0
+102,"Moving forward, our Product Solutions will be based on a set of five pillars or requirements that were derived from work with our customers. ",24,1,0.041667
+103,They also capture the opportunities we've identified to use technology to create unique and compelling solutions. ,17,1,0.058824
+104,"At the core of these pillars is the concept that devices can and must be part of the solution, not the problem. ",22,1,0.045455
+105,"Today's security and management challenges require a new approach that is captured in our pillars of scale, speed, always-on, always-learning and shared intelligence. ",24,4,0.166667
+106,"That is to say, the solutions need to scale effortlessly. ",10,0,0.0
+107,They must operate at the speed of the devices. ,9,0,0.0
+108,They must always be on. ,5,1,0.2
+109,They must always be learning and adapting. ,7,2,0.285714
+110,And they need to share information such that the intelligence of the many informs the individual and the intelligence of the individual informs the many. ,25,0,0.0
+111,"This month, we will introduce two solutions that meet the critical requirements outlined in these pillars.
+
+",16,0,0.0
+112,"The first is SquareOne, a system for developing, operating and managing systems of devices. ",14,0,0.0
+113,"SquareOne's capabilities grew out of our experience, successfully building and operating large IoT systems. ",15,0,0.0
+114,We'll be starting with an early adopter program or EAP. ,11,0,0.0
+115,"The EAP is an opportunity for system builders to evaluate the product before it is widely available and for us to get feedback on SquareOne's initial feature set.
+
+",29,0,0.0
+116,"Later this month, we'll introduce a system hardening solution for device makers that will ensure the operating system is configured securely and is recoverable in the event of a hardware failure or breach. ",34,2,0.058824
+117,"Like SquareOne, our system hardening solution is rooted in the expertise gained through our previous work with customers. ",18,0,0.0
+118,"One important note about both of these products, our customers have shared that running in multi OS environments is critical. ",20,0,0.0
+119,"As a result, both SquareOne and our system hardening solution will support any combination of Windows, Linux, and Android devices.
+
+",20,3,0.15
+120,We believe these solution pillars and related products that we discussed today form the basis for growing our business and returning BSQUARE to relevance in the rapidly evolving technology market. ,30,0,0.0
+121,The products we've described derive from our experience serving customers. ,11,0,0.0
+122,"They play to our core engineering competencies, they create cross-selling opportunities that can expand our relationships with current customers, and they are relevant to new customers. ",26,0,0.0
+123,Taking these products to market will require investing in sales and marketing at higher levels than we have recently. ,19,2,0.105263
+124,"That said, we will continue to manage our expense structure carefully, making rational investments as necessary to grow the business. ",20,0,0.0
+125,"We will manage our cash prudently, tapping into our reserves if and when opportunities arise to substantially accelerate or bend our growth curve. ",23,1,0.043478
+126,We are anxious to begin executing our plans. ,8,0,0.0
+127,We have products that are relevant for our customers today and in the future. ,14,0,0.0
+128,"We have a strong, entrepreneurial and disciplined leadership team. ",9,0,0.0
+129,We have the financial resources to succeed. ,7,0,0.0
+130,"Like a coach on Sunday morning, we can't predict the score of the game, but we have a plan and the confidence that we can win. ",27,2,0.074074
+131,Chris and I look forward to sharing more with you as we move forward. ,14,0,0.0
+132,"Thank you for your time today.
+
+",6,0,0.0
+133,"Operator, would you please open the line for questions? ",9,1,0.111111
+134,"And while that is happening, let me remind you that if you'd like to arrange a follow up discussion with Chris and me, please contact Steven Gottlieb. Thank you.
+
+",30,0,0.0
+135,"No additional remarks, just to remind people that if would like to arrange a conversation, please email investor relations at bsquare.",21,0,0.0
+136,"com, and I'd like to thank everybody for their time and their attention today.
+
+Thank you. ",17,0,0.0
+137,"That does conclude today's conference, we do thank you all for your participation and you may now disconnect.",19,2,0.105263

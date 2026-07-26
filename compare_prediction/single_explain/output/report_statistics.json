@@ -1,0 +1,52 @@
+{
+  "splits": 30,
+  "modality": {
+    "Financial": {
+      "mean": 0.13410271081163988,
+      "std": 0.049046770190677116
+    },
+    "Textual": {
+      "mean": 0.10969615905130922,
+      "std": 0.06993540409947496
+    }
+  },
+  "top_financial": [
+    {
+      "group": "tb3ms_decimal",
+      "mean": 0.052298206450802805
+    },
+    {
+      "group": "market_dd_proxy",
+      "mean": 0.027540077153534223
+    },
+    {
+      "group": "firm_return_1y",
+      "mean": 0.013827608619851424
+    },
+    {
+      "group": "market_equity_m",
+      "mean": 0.01351668740147571
+    },
+    {
+      "group": "free_cash_flow_margin",
+      "mean": 0.00902733456014076
+    }
+  ],
+  "top_role": {
+    "group": "Analyst",
+    "mean": 0.03687776783977052
+  },
+  "top_theme": {
+    "group": "risk_legal",
+    "mean": 0.021248198055071717
+  },
+  "top_role_theme": {
+    "group": "Analyst|risk_legal",
+    "mean": 0.02115475760112563
+  },
+  "top_joint": {
+    "financial": "tb3ms_decimal",
+    "textual": "Analyst|risk_legal",
+    "score": 1.0
+  }
+}

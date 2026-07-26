@@ -1,0 +1,369 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now turn the conference over to Paul Flanders, Chief Financial Officer. ",13,0,0.0
+1,"Please go ahead, sir.
+
+Good morning. ",6,0,0.0
+2,"By now you should have access to our earnings announcement released earlier this morning, which is available on our website at www.carrols.",23,0,0.0
+3,"com under the Investor Relations section.
+
+",6,0,0.0
+4,"Please note that with the start of 2018, we no longer plan to separately break out our more recently acquired restaurants since this has become less meaningful as we've grown larger. ",32,1,0.03125
+5,"We will, however, continue to provide commentary for any meaningful impacts from the acquired restaurants that may be noteworthy.
+
+",19,1,0.052632
+6,"And with that, I'll now turn the call over to President and CEO of Carrols Restaurant Group, Dan Accordino.
+
+",20,0,0.0
+7,"Thank you, Paul. ",3,0,0.0
+8,"Good morning, everyone. ",3,0,0.0
+9,"As you can see from our earnings release, we are off to a solid start in 2018 from a sales and profitability standpoint and are increasingly confident in achieving our full year guidance as updated in today's release. ",39,0,0.0
+10,"We generated double-digit sales growth in the first quarter, including a robust 6.",13,0,0.0
+11,"2% increase in comparable restaurant sales with momentum across all day parts.
+
+",12,0,0.0
+12,"This is a testament to the [Technical Difficulty] (00:02:34) BURGER KING's marketing and it's barbell menu strategy, which balances premium, value and limited time products that continue to resonate well with [Technical Difficulty] (00:02:43). ",40,2,0.05
+13,"We also posted a strong improvement in both restaurant-level EBITDA and adjusted EBITDA, as we successfully leveraged our strong sales performance against nearly all operating costs.
+
+",26,0,0.0
+14,"Restaurant-level EBITDA grew nearly 20% on an absolute basis, resulted in 60 basis points of margin improvement compared to the prior year period. ",23,1,0.043478
+15,"Adjusted EBITDA grew nearly 37% and resulted in a 118 basis points of margin improvement.
+
+",15,2,0.133333
+16,"And on the promotional front, BURGER KING continues to enhance its 2 for $6 platform that was introduced last year. ",20,0,0.0
+17,"In the first quarter, the Crispy Chicken Sandwich and then the [Technical Difficulty] (00:03:24) Crispy Chicken Sandwich were added as options for the 2 for $6 WHOPPER promotion. ",30,2,0.066667
+18,"These product additions have bolstered the platform's variety, popularity and unit sales.
+
+",13,0,0.0
+19,Other value drivers during the quarter included the 2 cheeseburger meal for $3.,13,0,0.0
+20,49 as well as 10-piece regular or spicy Chicken Nuggets for $1.69. ,13,0,0.0
+21,"Premium offerings include additions to the KING Sandwich line, DOUBLE KING QUARTER POUNDER (sic) [DOUBLE QUARTER POUND KING] (00:03:50), the RODEO KING and the BACON KING Jr. ",29,0,0.0
+22,"Toward the end of the first quarter, BURGER KING also introduced the SOURDOUGH KING as an addition to the KING platform. ",21,0,0.0
+23,"All of these new products have been well received by customers.
+
+",11,0,0.0
+24,"The breakfast day part continues to grow with 2 for $4 Mix & Match breakfast sandwich offering, the $0.",18,0,0.0
+25,"79 Sausage Biscuits and most recently with the now – with the new breakfast SOURDOUGH KING products.
+
+",16,0,0.0
+26,"With respect to acquisitions, we closed one store transaction during the quarter and we have two small transactions expected to close in the next few week. ",26,0,0.0
+27,"And while we are not currently in a position to disclose any other transactions at this time, we are evaluating a number of potential opportunities and we'll [Technical Difficulty] (00:04:37) these develop.
+
+",35,1,0.028571
+28,"So as you can see, Carrols is benefiting from BURGER KING's product and marketing strategy as the brand increases market share within the QSR category. ",26,0,0.0
+29,We have also demonstrated our ability to leverage the related growth in sales and to improve overall profitability. ,18,0,0.0
+30,"Given our results [Technical Difficulty] (00:04:57) quarter, we have updated our annual guidance as we are increasingly confident that 2018 will be a solid year for our company.
+
+",30,0,0.0
+31,"With that, I will now turn the call over to Paul for our financial review.
+
+Thanks, Dan. ",17,0,0.0
+32,Restaurant sales for the first quarter increased 13.,8,0,0.0
+33,2% compared to prior year period to $271.6 million. ,10,0,0.0
+34,Comparable restaurant sales increased 6.,5,0,0.0
+35,"2%, reflecting a 5.",4,0,0.0
+36,9% increase in the average check and a 0.,9,0,0.0
+37,3% increase in customer traffic. ,5,0,0.0
+38,The increase in average check included 3.,7,0,0.0
+39,"3% of menu pricing, along with favorable sales mix shifts. ",10,0,0.0
+40,Adjusted EBITDA increased 36.3% to $18.,7,0,0.0
+41,9 million in the first quarter from $13.,8,0,0.0
+42,"9 million in the prior year period, while adjusted EBITDA margin increased to 118 basis points to 7% of restaurant sales.
+
+",21,0,0.0
+43,Restaurant-level EBITDA increased 19.8% to $33.,7,0,0.0
+44,4 million in the quarter from $27.,7,0,0.0
+45,9 million in the first quarter of 2017. ,8,0,0.0
+46,Restaurant-level EBITDA margin was 12.,5,0,0.0
+47,"3% of restaurant sales and 67 basis points higher than the prior year period.
+
+",14,0,0.0
+48,"As Dan mentioned, we favorably leveraged our strong first quarter sales performance against most operating costs. ",16,0,0.0
+49,"Cost of sales, however, increased slightly by 10 basis points as a percentage of sales compared to the prior year period. ",21,0,0.0
+50,"This reflected higher ground beef prices, which averaged $2.",9,0,0.0
+51,"04 per pound in the quarter, or approximately 6.",9,1,0.111111
+52,"3% higher than the first quarter of 2017, our low point in 2017.
+
+",13,0,0.0
+53,We were able to offset the higher beef cost and slightly higher promotional levels versus the prior year quarter with modest menu price increases and improved operating performance including improvements at recently acquired restaurants. ,34,0,0.0
+54,"As you may recall, beef costs were at elevated levels in the second and third quarters last year. ",18,2,0.111111
+55,"Our updated guidance, which I will give to in a moment reflects our current outlook that beef cost should remain lower than last year over the next few quarters.
+
+",29,1,0.034483
+56,Restaurant labor expense decreased 24 basis points to 33.,9,0,0.0
+57,"6% of restaurant sales compared to the prior year quarters, as we were able to leverage restaurant labor costs due to the robust increase in sales. ",26,0,0.0
+58,"Although our restaurant hourly wage rate inflation did increase, we were able to offset this as we improved productivity and leveraged our fixed costs, particularly management lever. ",27,0,0.0
+59,"We also favorably leveraged other restaurant operating expenses by 57 basis points as a percentage of sales and leveraged general and administrative expenses by 55 basis points.
+
+",27,0,0.0
+60,"Our net loss in the first quarter of 2018, which reflects seasonably lower revenues in the first quarter was $3.",20,0,0.0
+61,1 million or $0.,4,0,0.0
+62,09 per diluted share. ,4,0,0.0
+63,This improved notably from the prior-year periods net loss of $5.,11,0,0.0
+64,6 million or $0.,4,0,0.0
+65,16 per diluted share. ,4,0,0.0
+66,The net loss in the first quarter of 2018 included $0.,11,0,0.0
+67,3 million of impairment and other leased charges and $0.,10,0,0.0
+68,1 million of acquisition expenses. ,5,0,0.0
+69,"For the same period last year, the net loss included $0.",11,0,0.0
+70,5 of impairment and other lease charges and $0.,9,0,0.0
+71,"7 million of acquisition expenses.
+
+",5,0,0.0
+72,The adjusted net loss was $2.,6,0,0.0
+73,8 million or $0.,4,0,0.0
+74,08 per diluted share compared to an adjusted net loss of $4.,12,0,0.0
+75,8 million or $0.,4,0,0.0
+76,14 per diluted share in the prior-year period. ,8,0,0.0
+77,A reconciliation of the net loss under GAAP to the adjusted net loss and which is a non-GAAP measure is provided in the supplemental tables included with today's release. ,30,4,0.133333
+78,Total capital expenditures excluding acquisitions were $17.,7,0,0.0
+79,9 million in the first quarter of 2018. ,8,0,0.0
+80,"At the end of the quarter, our cash balances were $34.",11,0,0.0
+81,5 million and total outstanding debt was $285.,8,0,0.0
+82,"9 million, including $4.",4,0,0.0
+83,"5 million outstanding on our revolving credit facility.
+
+",8,0,0.0
+84,"With that, let me review or updated guidance for 2018. ",10,0,0.0
+85,"As a reminder, our guidance does not include any impact from potential acquisitions that we may complete during the year. ",20,1,0.05
+86,We expect total restaurant sales of $1.,7,0,0.0
+87,15 billion to $1.,4,0,0.0
+88,"17 billion, previously $1.",4,0,0.0
+89,14 billion to $1.,4,0,0.0
+90,"17 billion, including an estimated 3% to 5% growth in comparable restaurant sales. ",13,0,0.0
+91,"Commodity costs are expected to increase 1% to 2%, previously 2% to 3%, including a 2% to 3% increase in beef costs, which were previously estimated at 3% to 5%.
+
+",30,0,0.0
+92,"General and administrative expenses are still expected to be $58 million to $60 million, excluding stock compensation and potential acquisition-related costs. ",21,0,0.0
+93,"Adjusted EBITDA is expected to be $95 million to $102 million, previously $93 million to $100 million. ",17,0,0.0
+94,"Our effective income tax rate is estimated to be 0% to 5%, capital expenditures before discretionary growth-related expenditures are expected to be $50 million to $60 million, which was previously $45 million to $50 million.
+
+",35,0,0.0
+95,"In addition, expenditures for the construction of 10 to 15 new restaurants and remaining cost from our 2017 construction late last year are expected to be $15 to $25 million. ",30,0,0.0
+96,We expect to complete sale/leasebacks of the restaurant properties for $10 million to $15 million in expected proceeds. ,19,0,0.0
+97,"And lastly, we expect to close 20 to 25 restaurants in 2018, three of which were closed in the first quarter.
+
+Yeah. Thanks, guys. ",24,0,0.0
+98,I wonder if you could talk a little bit more about the trends throughout the quarter. ,16,0,0.0
+99,I know you said you were trending kind of solidly mid-singles quarter-to-date and then we actually had some rough winter weather in the Northeast into March. ,26,0,0.0
+100,"So, curious if that winter weather had any real impact on your traffic or your results overall? ",17,0,0.0
+101,"And also any color on how things have been trending through kind of April and May would be helpful as well as if you would want to speaking to that?
+
+Sure. Hey, Will. ",33,1,0.030303
+102,This is Paul. ,3,0,0.0
+103,"Yeah, I mean, sequentially through the quarter, probably our strongest month was January. ",13,0,0.0
+104,"If you recall in 2017, we get out to a little slow start, given the nature of the promotions early in January, so this year we [Technical Difficulty] (00:12:28) the strongest in that month and we were – I would say, February and March were equally – all of those two months, we're in about the same in terms of [indiscernible] (00:12:37). ",65,1,0.015385
+105,"And I think with respect to the weather, yeah, it's always hard to quantify the weather. ",17,0,0.0
+106,"I think our sense is that we're overly impacted by a lot of the storms, which seem to hit the East Coast, but further east and where most of our markets are.
+
+",33,0,0.0
+107,"And I think – then lastly, I think as we go into April, we continued those trends which are – were mid single-digits, but I mean, I will note that the two-year trends have improved certainly as we moved into the second quarter.
+
+",41,1,0.02439
+108,Great to hear. ,3,0,0.0
+109,"And also, just curious on wage inflation, you mentioned that was again a headwind, but that was, I think if I'm looking at the numbers right, probably even a bigger headwind last year. ",34,0,0.0
+110,"So, can you talk about what that wage inflation number was for you in 1Q and how that compared to what you saw last year?
+
+Yeah. ",26,0,0.0
+111,We can expect wages to continue to go up this year with – albeit a little bit lower rate. ,18,0,0.0
+112,"I would say that in the first quarter, our rates were up between 5% and 6%, so they come down slightly where we were running over 6% last year, as you may recall. ",33,0,0.0
+113,"The offset was the fact that we were more productive relative to our labor formulas in the restaurants and given the sales increase, we obviously leveraged the fixed cost as well.
+
+Got it. ",33,0,0.0
+114,"Thank you, Paul.
+
+",3,0,0.0
+115,We will now move to Greg Badishkanian from Citi. ,9,0,0.0
+116,"Please go ahead.
+
+Hey, guys. ",5,0,0.0
+117,It's actually Fred Wightman on for Greg. ,8,0,0.0
+118,"If we look at that full year comp guidance, I think last quarter you'd said, given the strong 2017 you could be at the low-to-mid point of that range, is that still on the table, or I mean have you sort of moved within that range?
+
+",47,1,0.021277
+119,This is Paul. ,3,0,0.0
+120,"I – yeah, I think we're still cautious in terms of range, our sense was it's a little early to retract guidance, but I think we are caution than last quarter and I think we will probably carry that forward, as to think a little bit lower in the range. ",51,4,0.078431
+121,"And I think – and the reason we're saying that is, it's primarily because we've got some strong comps in the back half of the year, particularly in the fourth quarter, so we're coming up against [Technical Difficulty] (00:15:14). ",44,0,0.0
+122,"Clearly, if the trends continue, we'll feel better as the year moves on. ",14,0,0.0
+123,"But I think, for the moment, we're going to remain somewhat cautious in that sense.
+
+",16,1,0.0625
+124,"This is Dan, excuse me. ",5,0,0.0
+125,"No, not really. ",3,0,0.0
+126,"I think the – what the competitors are doing is pretty similar to the competition that we experienced for the last several months.
+
+Okay, great. ",24,0,0.0
+127,"And then the last one, can you just sort of walk through what changed in the CapEx outlook versus last quarter, it looks like it's up a decent amount?
+
+Yeah. ",31,0,0.0
+128,"And the major change was that, our plans called for remodeling, say, 30 or 35 restaurants this year and we've shifted, or we actually increased the number that we're actually going to scrape and rebuild versus a more traditional remodel. ",42,0,0.0
+129,"We haven't changed the overall number of restaurants that we're reinvesting in that we're spending – going to spend a little more to scrape and rebuild them, commensurately we'll see – should see higher returns out of that capital.
+
+Great. Thank you.
+
+",44,0,0.0
+130,"We'll take our next question from Jeremy Hamblin from Dougherty & Company.
+
+Hey, guys. ",14,1,0.071429
+131,Congratulations on the strong results. ,5,0,0.0
+132,"Paul, I wanted to follow-up on that last point on the CapEx and the remodels versus the scrape and builds. ",20,0,0.0
+133,"What is the average cost at this point, when you're doing a scrape and rebuild versus the average cost of remodel? ",22,0,0.0
+134,"And then, what is the typical sales lift that you're seeing on the remodels versus the scrape and rebuilds?
+
+",20,0,0.0
+135,The cost on the scrapes is twice what we're spending on a remodel. ,14,0,0.0
+136,"The remodels are running let's say, $650,000, so the scrape and rebuild is going to be about $1.",20,0,0.0
+137,1 million or $1.,4,0,0.0
+138,"2 million, so then we would had quite twice. ",9,0,0.0
+139,That is [indiscernible] (00:17:51) so much greater. ,9,0,0.0
+140,"I mean, they can be all over the board, but I would say, if not [Technical Difficulty] (00:17:58) to see 20% to 30% increase in sales of some of these scrape and rebuilds. ",35,0,0.0
+141,"I don't know if you want to add anything, Dan.
+
+Yeah. ",12,0,0.0
+142,"The way we look at it, Will, is – or Jeremy, is you look at the cost of the remodel, the age of the asset and also where the asset is located on the lot. ",34,1,0.029412
+143,"Most of these scrapes are repositioning the building, so that we can add a double drive through, which as Paul said is giving us a lift in sales.
+
+Okay, got it. ",31,0,0.0
+144,Thanks for that color. ,4,0,0.0
+145,"And then, I also wanted to follow-up on the labor point. ",11,0,0.0
+146,I know you've run some really strong comps here now for several quarters. ,14,0,0.0
+147,"It is notable to see this is two quarters in a row where your labor has actually leveraged, and there aren't that many restaurants out there seeing that with wage rates up over 5%.
+
+",35,0,0.0
+148,What's – can you just provide any additional color on – you had a 7.,14,0,0.0
+149,"5% comp in Q3 a year ago, but you had 40 bps of deleverage. ",14,0,0.0
+150,"Now you're kind of even a little bit lower than that on your comp, still very strong, but you saw 20 basis points – almost 25 basis points of leverage here in Q1. ",33,1,0.030303
+151,"Is there something that you're adapting, either in your food prep stations or in how you're running those labor matrices to get that leverage and how should I be thinking about that for the remainder of the year?
+
+This is Dan. ",43,0,0.0
+152,[indiscernible] (00:19:39) you can assume that the leverage is going to continue to be favorable for the balance of the year. ,23,0,0.0
+153,A lot of this frankly is driven by the BURGER KING promotional strategy. ,13,0,0.0
+154,"If we're doing a $2 for Chicken deal or a $2 for WHOPPER deal, actually the labor efficiencies associated with that are quite good. ",25,0,0.0
+155,"But beyond that the kitchen layouts and that sort of thing, really we haven't done anything with and we haven't added any additional equipment. ",26,0,0.0
+156,"But it's primarily the training that we've done in the restaurants, as well as the items that are being sold under the various promotional opportunities.
+
+",27,0,0.0
+157,"Because they're gravitating to these two – a lot of sales of these fewer number of items?
+
+",17,0,0.0
+158,That's right. ,3,0,0.0
+159,"Yeah, we're selling a lot of the $2-for items, yeah.
+
+Got you. Okay. ",14,0,0.0
+160,"And then, I also wanted to ask just on the line items, rent expense was flat despite the 6% comp, are you seeing anything there in terms of thinking about how that's going to play out over the rest of the year, presumably comps are going to slow a little bit, considering what you're lapping? ",57,1,0.017544
+161,"Are we just seeing higher rent costs, that have something to do with kind of the new units you're building, any color that you could provide on rent?
+
+",29,1,0.034483
+162,"Well, rent – yeah, as you said, rent was flat. ",9,0,0.0
+163,"I think the – if you recall, we had an increase in the – on the rent from the stores we bought from BURGER KING by the middle of last year. ",29,0,0.0
+164,The rent went up. ,4,0,0.0
+165,"We've owned the stores five years beginning in June – well, at the end of May, I guess. ",18,0,0.0
+166,"And so, those rents increased a little bit, and which was an explanation for where we had a little bit of de-leveraging back half of the last year.
+
+",28,0,0.0
+167,"And so, all you're seeing here is, we're just lapping those increases in the first part of the year here. ",22,0,0.0
+168,"Other thing is, as we go through the year, there's no reason to think for full year, we're not going to – we shouldn't leverage the red line.
+
+Okay. ",31,0,0.0
+169,"So, that – and then that switch would happen maybe about in Q3?
+
+Yeah. ",13,0,0.0
+170,"Exactly second half.
+
+Okay. Okay. ",5,0,0.0
+171,"And then the company has been very successful, obviously with its promotional strategies. ",13,0,0.0
+172,"As we're looking forward, you guys often times have some pretty good insight into the pipeline. ",17,0,0.0
+173,"Can you give us any color on directionally where they might be looking, continuing to build out on the KING series. ",21,0,0.0
+174,"Are there other kind of dynamic product launches that are outside the box that you have visibility on at this point, without getting into specific?
+
+",25,0,0.0
+175,"We are – we're very excited about the promotional calendar for the second half of this year.
+
+Okay. ",18,0,0.0
+176,"And then, last one. ",4,0,0.0
+177,"The unit acquisition pipeline, you mentioned that you only closed one. ",11,0,0.0
+178,"You have two active deals, but they are small. ",9,0,0.0
+179,"Is there anything out there in terms of the franchisees that are currently in the system, that's changed. ",19,0,0.0
+180,It does seem like the pipeline of deals has slowed just a little bit. ,14,1,0.071429
+181,Any color that you can share on why that might be? ,11,0,0.0
+182,Is price a factor? ,4,0,0.0
+183,"Are there other factors that we're not seeing there?
+
+",10,0,0.0
+184,The deal – this is Dan. ,5,0,0.0
+185,The deal flow tends to ebb and flow. ,8,0,0.0
+186,"And what we're seeing now is, we are looking at a fair number of deals currently, more so than what we were evaluating in the fourth quarter or the first quarter. ",32,0,0.0
+187,"So, I don't really think that the dynamic has changed terribly much. ",13,0,0.0
+188,"And I think it's simply a function of timing and the flow of these and there are some reasonably good-sized opportunities that we're currently looking at.
+
+>: Great. ",29,0,0.0
+189,"Thanks for the color and best of luck, guys.
+
+",9,1,0.111111
+190,We'll take our next question from Brian Vaccaro from Raymond James. ,12,1,0.083333
+191,"Please go ahead.
+
+Good morning. ",5,0,0.0
+192,"Well, I appreciate you no longer breaking out the details of the legacy versus acquired units. ",16,0,0.0
+193,"But could you just give us some high level color on how each cohort performed year-on-year and maybe quantify the COGS improvement that you referenced in the acquired units?
+
+Yeah. ",30,1,0.033333
+194,"I'm not prepared to give a lot of detail, but I mean, I would say it's fair to say that the margins have continued to improve at the stores that we acquired and while the effect gets lost a little bit, given the relative size to the whole, individually I would say that we've been pretty significant. ",60,3,0.05
+195,"By example, I think if we look at cost of sales, I would say that overall cost of sales on the groups of stores we acquired at least in the last – say, the last couple of years, year-over-year improved probably 70 basis points or 80 basis points in the quarter and margins at the restaurant-level, EBITDA margins more than that, probably 100 basis points to 120 basis points. ",68,0,0.0
+196,"So, they clearly – we can clearly continue to make progress as we integrate those stores and they're are positively contributing to both EBITDA and margins.
+
+Okay. Thank you. ",29,1,0.034483
+197,"And on the COGS outlook, I just wanted to make sure I understood your comments there. ",16,0,0.0
+198,"So, you expect year-on-year deflation on the overall basket led by lower beef in the second quarter and third quarter and then maybe a return to slight inflation in the fourth quarter. ",32,1,0.03125
+199,"Did I interpret that correctly?
+
+",5,0,0.0
+200,"Yeah, I think that's fair. ",6,0,0.0
+201,"I mean, the beef costs were very high. ",8,0,0.0
+202,"It's been throughout the third and fourth quarters and we anticipate they should be relatively stable for the balance of the year, at least that's our current view. ",30,1,0.033333
+203,"So, yes, the beef would be [indiscernible] (00:26:49) inflationary over the next couple of quarters.
+
+Okay great. ",19,0,0.0
+204,"And shifting gears to the acquisition pipeline, if I could. ",10,1,0.1
+205,"I know they were small, but how many units were acquired in the quarter and how many are expected to close in the next few weeks that you referenced in the release?
+
+Yeah. ",33,0,0.0
+206,"What we said was we closed one – it was [ph] one to one store (00:27:11) transaction...
+
+Okay.
+
+...",19,0,0.0
+207,"that was closed and we got a couple transactions for a couple of stores each.
+
+Okay. ",16,0,0.0
+208,It's encouraging to hear that there are some facilities with some size to them. ,15,0,0.0
+209,"[Technical Difficulty] (00:27:29) is there the potential or a reasonable expectation would be that the pace of acquisitions could be 40 or 50 this year, if the cards play out correctly or as you [Technical Difficulty] (00:27:42).
+
+",41,4,0.097561
+210,"I think that's fair...
+
+",5,0,0.0
+211,"Yeah, I think...
+
+",3,0,0.0
+212,"I think that's a reasonable expectation.
+
+Okay. All right. ",10,0,0.0
+213,"And then just last one on the balance sheet, Paul, with the first call option now upon us, what's your latest thinking around the potential on interest rate and potentially restructuring the debt at this point?
+
+Yeah. ",38,0,0.0
+214,"We'll make any decisions definitively one way or the other at this point.
+
+All right. Thank you.
+
+",18,1,0.055556
+215,It appears there are no further questions at this time. ,10,0,0.0
+216,I would like to turn the call back over to Mr. ,11,0,0.0
+217,"Flanders for any additional or closing remarks.
+
+",7,0,0.0
+218,"No, we have no more comments today other than to thank you for your time and we look forward to updating you in another three months or so. ",28,0,0.0
+219,"Have a good day.
+
+",4,0,0.0
+220,That will conclude today's conference. ,6,2,0.333333
+221,Thank you for your participation and have a good day.,10,0,0.0

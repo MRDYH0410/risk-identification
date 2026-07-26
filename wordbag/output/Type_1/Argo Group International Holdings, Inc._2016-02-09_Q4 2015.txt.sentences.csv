@@ -1,0 +1,540 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to Susan Spivak Bernstein, Senior Vice President, Investor Relations. ",18,0,0.0
+1,"Please go ahead.
+
+",3,0,0.0
+2,Thank you and good morning. ,5,0,0.0
+3,Welcome to Argo Group's conference call for the fourth quarter and calendar 2015 results. ,15,0,0.0
+4,"Last night, we issued a press release on earnings, which is available in the Investors section of our web site at www.argolimited.com.
+
+",24,0,0.0
+5,"Presenting on the call today is Mark Watson, Chief Executive Officer; and Jay Bullock, Chief Financial Officer. ",17,0,0.0
+6,"Also with them, is Axel Schmidt, Argo Group's Chief Underwriting Officer.
+
+",12,0,0.0
+7,"We are pleased to review the company's results for the quarter, as well as provide you with management's perspective on the business. ",24,0,0.0
+8,"As the operator mentioned, this conference call is being recorded. ",10,0,0.0
+9,"Following management's opening remarks, you will receive instructions on how to queue in to ask questions.
+
+",17,1,0.058824
+10,"With that, I'll turn the call over to Mark Watson, Chief Executive Officer of Argo Group. Mark?
+
+",18,0,0.0
+11,"Thank you, Susan, and good morning everyone. ",7,0,0.0
+12,"I'd also like to welcome everyone to our fourth quarter and year-end 2015 earnings conference call.
+
+",17,0,0.0
+13,"After the market close yesterday, we reported 18.",8,0,0.0
+14,4% growth in operating earnings to $0.,7,0,0.0
+15,"90 per share in the fourth quarter of 2015, compared to the fourth quarter of 2014, and 15% growth for the year to $3.",24,0,0.0
+16,"70 per share for the calendar year 2015 versus the prior year.
+
+",12,0,0.0
+17,"We remain encouraged by our results, especially given the increasingly competitive landscape. ",12,0,0.0
+18,"Throughout the year, our focus has been on clearly identifying areas of business, with the most significant opportunities for profitable growth and focusing our time and attention on realizing that potential. ",31,0,0.0
+19,"At the same time, we focused on simplifying the business and investing in technology. ",14,0,0.0
+20,"These combined efforts are contributing to our stronger underwriting results.
+
+",10,0,0.0
+21,"During the year, underwriting income improved 28.5% to $66.",10,0,0.0
+22,2 million from $51.,4,0,0.0
+23,"5 million in 2014, and a record level for our organization. ",11,0,0.0
+24,"In the fourth quarter of 2015, our underwriting profit increased 45% to $15.",13,0,0.0
+25,8 million from $10.,4,0,0.0
+26,"9 million in the same period of 2015, despite the higher level of larger losses in certain businesses. ",18,1,0.055556
+27,"Jay will provide some further details in his commentary on some of those things that happened in the fourth quarter.
+
+",20,0,0.0
+28,"As I mentioned last quarter, we are focused on simplifying how we run our business. ",15,0,0.0
+29,"The outcome of this should be increased efficiency, reduced expenses, and hopefully if we get it right, scalability. ",18,0,0.0
+30,"Part of that effort involves some tough decisions, which reduced head count in certain areas, and another area of focus has been our ongoing investment in technology.
+
+",27,0,0.0
+31,"As I mentioned on our last call, we improved the way we provide service to our clients, and in our E&S business for some classes of business that's resulted in growth of more than 20% year-over-year.
+
+",38,0,0.0
+32,"For the year 2015, we posted a combined ratio of 95.2%. ",12,0,0.0
+33,"Not only was this a one point improvement over the 2014 results, it was the achievement of our often-stated goal of delivering five points of underwriting margin in 2015.
+
+",29,0,0.0
+34,"Continuing with the improvement in margin, and consistent with my comments a moment ago, the expense ratio component of the underwriting result is showing favorable year-over-year comparisons. ",27,0,0.0
+35,"This improvement was achieved despite the impact that certain equity compensation has on the expense line, related to the very strong performance of our stock in 2015.
+
+",27,0,0.0
+36,Another favorable trend for 2015 was the continued strength we see in our reserving process. ,15,0,0.0
+37,"For the 19th consecutive quarter, and the 11th consecutive year, we have seen positive reserve development, this quarter, in each of our ongoing operating segments.
+
+",25,0,0.0
+38,"Overall, from a growth standpoint, our top line was up 5% in the fourth quarter, and up 5.",18,0,0.0
+39,6% for the year. ,4,0,0.0
+40,"This result reflects the market we find ourselves in, but as in past periods, matched the progress we are making in certain of our better businesses, including our E&S platform, new lines added in recent years to the Syndicate, and parts of Commercial Specialty.
+
+",45,0,0.0
+41,The top line result also reflects the challenging rate environment. ,10,1,0.1
+42,"In this environment, we continue to benefit from our specialization, deep market knowledge and account size selection.
+
+",17,0,0.0
+43,"Now let me briefly comment on each of our operating segments; in our Excess and Surplus Lines business, gross written premium was up 9.",24,0,0.0
+44,"2% in the fourth quarter, and 11.",7,0,0.0
+45,9% for the year. ,4,0,0.0
+46,"We are achieving growth in our casualty units, our largest business by volume within E&S, and up nearly 20% as I mentioned a minute ago. ",26,1,0.038462
+47,"And again, this reflects the benefit from our investment and technology, and overall process improvement as well.
+
+",17,0,0.0
+48,"We also benefited from growth initiatives in our professional lines business, an area we've been focusing on for the last few years. ",23,0,0.0
+49,"On average, rates were modestly down across the segment, other than property.
+
+",12,0,0.0
+50,2015 was a year of improvement in most businesses within our Commercial Specialty segment. ,14,0,0.0
+51,"Overall, premium was up 5.",5,0,0.0
+52,"7% in the quarter, and 5.",6,0,0.0
+53,8% in the calendar year 2015. ,6,0,0.0
+54,"Growth was driven by our program and public entity businesses.
+
+",10,0,0.0
+55,"While we continue to see an improvement in our underwriting results, it's getting more challenging to achieve rate increases due to competition. ",23,1,0.043478
+56,As we have across much of our business in the U.S.,12,0,0.0
+57,", we will continue to focus on profitable relationships in these areas and driving results through deeper and more engaged relationships.
+
+",20,0,0.0
+58,Turning to Syndicate 1200; pricing and competition remain robust across all the Lloyd's market. ,15,0,0.0
+59,"As a result, we only grew modestly, with our gross written premiums up 1.",14,0,0.0
+60,"3% in the fourth quarter, and 3.",7,0,0.0
+61,8% for the year. ,4,0,0.0
+62,"Most of the growth is being driven by the North American binder business and new classes of risk that we've added in recent years, such as our international casualty and the launch of our platform in Asia. ",38,1,0.026316
+63,The growth in these areas is offset by competition in nearly all other lines. ,14,1,0.071429
+64,"In addition, the top line for this segment is affected by our slight decrease in the participation on Syndicate 1200 during 2015 versus 2014.
+
+",24,0,0.0
+65,"Lastly, gross written premium in our International Specialty segment was relatively flat in the fourth quarter and declined 3.",19,1,0.052632
+66,9% in the yearly comparison with 2014. ,7,0,0.0
+67,"The decline in the quarter reflects a decline in Brazil, not surprising, given the more challenging economic environment and weakness in the local currency.
+
+",24,1,0.041667
+68,"In response to market conditions and any business that was a startup just a few years ago, we made selective changes to the business, and are beginning to see positive results. ",31,0,0.0
+69,"As such, we continue to believe this business is positioned for growth towards a scaled platform in 2016.
+
+",18,0,0.0
+70,"In our Bermuda insurance businesses, we still see new business flow and high renewal retention. ",15,0,0.0
+71,"However, rates are up modest single digits across the book. ",10,0,0.0
+72,"At Argo Re, our profitability remains strong, and we're happy with our renewal book on the 1st of January, 2016.
+
+",21,0,0.0
+73,"Turning to investments, while the fourth quarter started off with a strong U.S. ",14,0,0.0
+74,"equity markets up more than 8% in October, the positive sentiment was temporary. ",13,0,0.0
+75,"In both November and December, markets refocused and things went back the other way.
+
+",14,0,0.0
+76,Moving a lot of that was geopolitical tensions and global events all weighed on risk sentiments. ,16,1,0.0625
+77,"In December, coincident with the continued decline in oil prices, the equity markets sold off, and we had some impacts to our portfolio. ",23,0,0.0
+78,"In fact specifically, weakness in the bonds and energy stocks have weighed on our relative performance.
+
+",16,1,0.0625
+79,"As you know, U.S. ",5,0,0.0
+80,energy stocks within the S&P closed down 21% for the full year of 2015. ,15,0,0.0
+81,"Having said that, our exposure to high yield energy bonds remain small, and our exposure to energy equities is predominantly in large multinational companies. ",24,3,0.125
+82,Our portfolio was down 0.,5,0,0.0
+83,"6% or $24 million in 2015, including foreign exchange, given the strengthening of the U.S. dollar.
+
+",17,0,0.0
+84,Our net investment income for the quarter was $21.,9,0,0.0
+85,"7 million, bringing full year net investment income to $85.",10,0,0.0
+86,"6 million, down roughly 1.",5,0,0.0
+87,2% versus the prior year. ,5,0,0.0
+88,"Remember, the prior year comparison was impacted by the sale of a private property in 2014 that generated significant rental income.
+
+",21,0,0.0
+89,"Opportunistically, we've added some income for higher yielding corporate bonds to augment our book yield. ",16,0,0.0
+90,"The good news is that our investment income from our fixed income portfolio continues to grow, and it is overtaking all other items in net investment income, supporting growth in 2016.
+
+",31,0,0.0
+91,"Moving on to capital management, our philosophy has not changed, and it is not likely to. ",16,0,0.0
+92,Our first use of capital is to support the balance sheet. ,11,0,0.0
+93,"Second is to have capital available for opportunities as they arise, and third is to actively return excess capital to our shareholders in an effective manner.
+
+",26,0,0.0
+94,"In 2015, we repurchased 575,000 shares of stock for $29.",11,0,0.0
+95,7 million at an average price of $51.,8,0,0.0
+96,58 per share. ,3,0,0.0
+97,"In total, over the last six years, we've returned more than $427 million or 25% of the shares outstanding to shareholders with $331 million returned through share repurchases, and $96 million paid in cash dividends. ",36,0,0.0
+98,"We will continue to balance the return of capital to shareholders with our priority of building the Argo franchise and shareholder value in the long run.
+
+",26,0,0.0
+99,"In summary, our 2015 results demonstrate our focus on driving efficiency and improving performance through our platforms. ",17,0,0.0
+100,"The underwriting environment remains challenging, but with our focus of specialty niches, profitable lines and profitable relationships, we're producing improved and more consistent results that will generate more stable returns for our shareholders.
+
+",34,1,0.029412
+101,"With that, I will turn the call over to our CFO, Jay Bullock. Jay?
+
+",14,0,0.0
+102,"Echoing some of Mark's comments, 2015 represented a record top line result for the company, but more importantly, a record underwriting result as well. ",25,0,0.0
+103,"We achieved the key margin target we've discussed often, five points of underwriting margin, despite the challenges of the marketplace. ",21,3,0.142857
+104,"In addition, we furthered the groundwork in 2015 for continued improvement.
+
+",11,0,0.0
+105,"As it relates to revenue, a couple of items to note: as Mark mentioned, we reduced our participation on Syndicate 1200, which has the effect, all other things being equal, of reducing the amount of premium we report in this segment. ",41,0,0.0
+106,"This was achieved through the expansion of the strategic relationships we have with our Syndicate trade capital providers, we believe these relationships are an important long-term element of our strategy in this segment.
+
+",33,0,0.0
+107,"Second, our business in Brazil was up year-over-year, but the growth in dollars is masked by the devaluation of the local currency during the year. ",25,0,0.0
+108,"Of note, related to loss trends, the fourth quarter and calendar year 2015 continued to demonstrate overall favorable reserve development from prior accident years. ",24,0,0.0
+109,"For the quarter, we experienced net favorable development of $17.",10,0,0.0
+110,"1 million, compared to $11.",5,0,0.0
+111,"3 million reported in the fourth quarter of 2014.
+
+",9,0,0.0
+112,"In the 2015 fourth quarter, we had favorable development in all of our ongoing business segments. ",16,0,0.0
+113,The largest component of this quarter's positive development were from our Syndicate and E&S businesses. ,17,0,0.0
+114,"For calendar year 2015, favorable development in total was $32.",10,0,0.0
+115,"4 million, compared to $37.",5,0,0.0
+116,7 million in 2014. ,4,0,0.0
+117,"As always, all the relevant figures on loss development are displayed in the table in the press release.
+
+",18,2,0.111111
+118,"In addition to that continued trend and positive reserve development, and as significant, we saw an improvement in our current accident year non-cat loss ratio, from 56.4% to 57.3% in 2014. ",33,3,0.090909
+119,"This result was achieved, despite the impact in the fourth quarter, of a few large losses impacting both our E&S and Syndicate 1200 segments. ",25,2,0.08
+120,"Such losses totaled $4 million and $9 million respectively by segment, and were the main contributors to the modest increase in the current accident year loss ratio for the quarter. ",30,2,0.066667
+121,"The E&S loss was in our property business, and the losses in the Syndicate stem from energy-related losses.
+
+",19,0,0.0
+122,Catastrophe losses that impacted our business for the quarter were $5.,11,0,0.0
+123,"2 million, compared to $3.",5,0,0.0
+124,8 million in the fourth quarter of 2014. ,8,0,0.0
+125,"The quarter's cat losses were primarily due to U.S. storm activity.
+
+",13,0,0.0
+126,"For the year 2015, cat losses were $23.",8,0,0.0
+127,7 million versus $17.,4,0,0.0
+128,7 million in 2014. ,4,0,0.0
+129,Losses for the 2015 year stem largely from U.S. ,10,0,0.0
+130,"storms, the Tianjin explosion and several smaller international events.
+
+",9,0,0.0
+131,"Of note related to expenses, for the year, the trend in our expense ratios continued to show improvement. ",18,0,0.0
+132,"As mentioned in the quarter, expenses were once again impacted by the effect of the increase in the stock price on certain equity related compensation. ",25,0,0.0
+133,"Such effect accounted for approximately $7 million of expense, above what would have been expected in the quarter. ",18,1,0.055556
+134,"We've made certain changes to our equity compensation program that should have the effect of lessening the volatility related to movements in the stock price in the future.
+
+",29,1,0.034483
+135,"Two other items of note, realized gains in the quarter were modest, reflective of the turbulent conditions in the investment markets. ",21,0,0.0
+136,You will recall last year's quarterly results included a significant gain from the sale of the investment property in California. ,21,0,0.0
+137,"In addition, currency gains for the year are reflective of the significant increase in the value of the dollar, relative to the British pound, Euro and Canadian dollar. ",28,0,0.0
+138,"Generally speaking, there is an equal decline in the value, impacting our equity account, related to investments held in such currencies.
+
+",21,0,0.0
+139,"For the fourth quarter of 2015, the effective tax rate for the group was 6.",15,0,0.0
+140,"8%, lower than our assumption of 20%. ",7,0,0.0
+141,"In the quarter, the lower tax rate reflects foreign exchange translation adjustments at the Syndicate that are not recognized locally and not taxed in the UK. ",26,0,0.0
+142,"For the year, the tax rate was 8.1%. ",9,0,0.0
+143,"In addition to the non-taxable foreign exchange items in the UK, the lower effective rate was impacted by certain foreign tax credits as state tax refund in the first quarter and to a larger portion of our earnings in 2015, attributable to the Bermuda platform.
+
+",45,0,0.0
+144,"Finally on the balance sheet, we ended the quarter with a pre-tax unrealized embedded gain of $84 million, down from $100 million at September 30, 2015. ",26,0,0.0
+145,This decline was largely related to wider spreads in U.S. ,11,1,0.090909
+146,"corporates and municipals, movements in foreign exchange, related to certain currency derivatives, and the realization of previously unrealized gains from the sales and equity position.
+
+. ",25,0,0.0
+147,The first question comes from Greg Peters with Raymond James. ,10,0,0.0
+148,"Please go ahead.
+
+Good morning. ",5,0,0.0
+149,Congratulations on your year. ,4,0,0.0
+150,"Jay, in your comments, you spoke about the tax rate, and I think this is the second or third year, where the tax rate for the full year has come in below, sort of the bogey we've used in our model, which is 20%. ",45,0,0.0
+151,"And I am wondering if you are prepared to – as we look to 2016 and 2017, if you are prepared to lower that assumption from 20% to something less than that.
+
+",31,0,0.0
+152,"Greg, we look at this often, and do consider if the model is changing. ",14,0,0.0
+153,"But there have been some one-offs in the last two years, and I think we'll stick with our 20% assumption for now, and you kind of look at the math across the platform, it still seems to be a reasonable position to come out.
+
+Yes.
+
+Okay.
+
+",47,1,0.021277
+154,"If I can just add to that, I think that a lot of it will also have to do from where growth comes prospectively. ",24,0,0.0
+155,If you see our business growing more rapidly outside of the U.S.,13,0,0.0
+156,", so in the Syndicate and/or International Specialty in particular, then that might impact the tax rate. ",17,1,0.058824
+157,"But right now, I think growth is pretty balanced across the whole group. ",13,0,0.0
+158,"So I think 20% is probably still the right number.
+
+",10,0,0.0
+159,Thanks for the clarity there. ,5,0,0.0
+160,"You mentioned some energy investments, I guess, minimal exposure in the high yield component for energy, and then some energy equities. ",21,2,0.095238
+161,"I suppose, when you add those two components up, still your energy exposure is immaterial relative to the total portfolio.
+
+",20,0,0.0
+162,"Yes, I mean look, we invest in large cap companies, some of which are energy companies. ",16,0,0.0
+163,"We are slightly overweight energy and have been for several years, and so that's the only reason that we mentioned it. ",22,0,0.0
+164,"But when you add it all up, it is immaterial relative to the entire portfolio.
+
+",15,0,0.0
+165,"Mark, maybe can you spend a minute and just talk about the other side of the energy business, which would be bad on your insurance book? ",26,0,0.0
+166,"Where you might have some exposures or premium coming from energy related coverages, and how that might be affected as we think about 2016?
+
+",24,0,0.0
+167,"Well, I think the primary exposure is just an unwillingness on our part to ensure, this is where the rate continues to decline. ",23,1,0.043478
+168,We are comfortable with how the businesses that we insure are performing; it's just that the market has gotten very soft. ,22,0,0.0
+169,So we haven't really added much energy exposure. ,9,1,0.111111
+170,"Perhaps, there are a couple of accounts in London. ",9,0,0.0
+171,"But for the most part, our exposure has been flat to down because of market competition.
+
+",16,2,0.125
+172,"The only place that I can think of and Jay can comment more about this is, is surety. ",18,1,0.055556
+173,"But we just got through going back through the entire portfolio again, and I think we are all pretty comfortable with the accounts that we insure there as well.
+
+",29,0,0.0
+174,"I think that's right, Mark. ",6,0,0.0
+175,"I mean, that's been a focus of our surety team for over the last 18 months. ",17,0,0.0
+176,"And I think that speaking – on behalf of the team, I think they recognize this pretty smart group of people when it comes to that business relative to sureties.
+
+Yes. ",30,1,0.033333
+177,"And in fact, if I had to pick the one place where I think we will grow our energy exposure this year, it probably is the surety business. ",28,1,0.035714
+178,"And as Jay said, that's an large part, because we have such a good team.
+
+",16,0,0.0
+179,"And Mark, just to follow-up on that, when I think about that component of your business relative to the total premium, are we talking single digits, or is there something bigger than that in terms of percentage?
+
+",37,0,0.0
+180,"Sorry, Greg, are you referring to the entire organization?
+
+Yes. ",10,0,0.0
+181,"I mean, we have four business segments. ",7,0,0.0
+182,"I assume you have some energy running through excess and surplus, the surety business, I believe we are on to specialty, yes-
+
+Yes. ",23,3,0.130435
+183,"When you add it all up, it's less than 10% of our premium.
+
+",14,0,0.0
+184,"Yes, that's what I imagined. ",6,0,0.0
+185,So you now generated some very strong results improvement year-over-year for a couple of years now. ,16,0,0.0
+186,"So Mark, maybe you can spend a minute, outlining what kind of objectives we should use as a benchmark of your performance, whether it's in terms of combined ratio improvement or ROE improvement, as we think about 2016.
+
+Yes. ",40,1,0.025
+187,So we've improved our underwriting results and our operating results for the last four years in a row. ,19,0,0.0
+188,"At the beginning of 2015, our target was to get to a combined ratio of 95%, and both Jay and I were very particular about saying that, we weren't going to focus on just expense ratio improvement, but we wanted to see underwriting improvement as well. ",47,0,0.0
+189,"And if you look at our loss ratio for 2015, ex cats and prior year development, I believe it was 100 basis points better than the year before. ",28,1,0.035714
+190,"So we actually did see improvement in both the expense ratio and the loss ratio on an accident year basis.
+
+",20,1,0.05
+191,"I think that as I said in my remarks earlier that a lot of the investments that we've been making over the last few years are now starting to pay off both in terms of product development, how we run our business, the technology supporting our business. ",48,0,0.0
+192,"And so, we believe that we've got a better product set today than we had a year ago or three years ago. ",23,1,0.043478
+193,We certainly have a better team today than we did three years ago. ,13,0,0.0
+194,We have better systems to support the teams and the products. ,11,0,0.0
+195,"And given that a lot of what we do, particularly the investments that we've made recently have been focused on smaller accounts that are less price sensitive. ",28,0,0.0
+196,We think that we are in a really good spot to keep moving ahead and improving our margin. ,18,0,0.0
+197,"So we'd like to think we can get another 100 basis improvement in combined ratio year-over-year between 2015 and 2016 in the market that we are in today.
+
+",29,0,0.0
+198,"And so, we think there is an opportunity to keep improving margin. ",12,0,0.0
+199,"We think we can grow the top line in places where we want in 2016, and I am actually – I am in a better frame of mind today than I have been in the last five or six years.
+
+",39,0,0.0
+200,"Thank you very much for the call and for the answers.
+
+Thank you.
+
+",13,0,0.0
+201,The next question comes from Dan Farrell with Piper Jaffray. ,10,1,0.1
+202,"Please go ahead.
+
+",3,0,0.0
+203,"Hi, and good morning. ",4,0,0.0
+204,"Jay, I missed it in your comments; I think you highlighted some large loss activity in the quarter. ",18,1,0.055556
+205,I couldn't hear if you had quantified what that impact might have been relative to a normalized [indiscernible] (26:07) year ago. ,23,0,0.0
+206,"Is that something [indiscernible] (26:09)
+
+Well yes, I did say that the large losses in E&S were about $4 million and the large losses in Syndicate 1200 were about $9 million. ",33,1,0.030303
+207,"The first was property related, the second was energy related. ",10,0,0.0
+208,"So that was part of what drove the change in the current quarter, but we had some improvement in some other areas.
+
+",22,0,0.0
+209,"So, relative to last year, it was a smaller component of large losses – sorry, a larger component of large losses this calendar year than last year, but not really that significant for the overall year. ",35,0,0.0
+210,"I think the more important thing to focus on is the improvement over 12 months, which as Mark pointed out was 100 basis points for the year. ",27,0,0.0
+211,"Large losses are going to happen when they happen, and for the year, obviously came in line with our expectations; otherwise, we wouldn't have seen that improvement in the current accident year.
+
+Okay, great. ",35,1,0.028571
+212,"And then also if you could expand a little bit more on some of the efficiency effort that you made, [ph] probably so you've been (27:19) spending stuff on talent and also people as well, actually. ",38,0,0.0
+213,How should those benefits flow through the results? ,8,0,0.0
+214,Do we start to see it as any further expense improvement; does it impact loss ratio through lower loss adjustment expense? ,21,1,0.047619
+215,"How should that be flowing through the benefits of all those things that you've been doing?
+
+",17,0,0.0
+216,"So, it's a combination of things. ",7,0,0.0
+217,We've made it easier for our clients to do business with us. ,13,0,0.0
+218,So that's increasing the top line. ,7,0,0.0
+219,We have a much better line of sight today on risk selection. ,12,0,0.0
+220,"So that's improving pricing, where we – to say differently, I think we are more accurately pricing our risk today than we were a few years ago. ",27,2,0.074074
+221,"So I think that shows up in a better loss ratio, both in terms of price and risk selection, and also portfolio mix.
+
+",23,1,0.043478
+222,It doesn't take as much resource to run our business today as it did before. ,16,0,0.0
+223,So that's a benefit to the expense ratio. ,9,0,0.0
+224,"And I think we have started to see some of these things play out in 2015, and I think we'll see a little more of that in 2016. ",29,0,0.0
+225,"So in summary, I think we'll have an improvement in top line percent businesses. ",15,0,0.0
+226,"I think we'll have an improvement in both the loss ratio and the expense ratio as we continue to do a better job of selecting risk and do it more efficiently.
+
+Great. Thank you. ",35,2,0.057143
+227,"And just one last sort of numbers question: fixed income [indiscernible] (29:15) seems to have stabilized, improving slightly. ",19,0,0.0
+228,"I wonder if you could just talk about new money level, how you think about the trajectory of outline as we head forward.
+
+",23,0,0.0
+229,"Yes, well, you're right; it has stabilized, and I was thinking about this yesterday, if I hadn't pulled up the screen, and seen the 10 year at 1.",30,0,0.0
+230,"75%, I would have said it's stabilized and starting to move up. ",13,0,0.0
+231,"It should start to move up incrementally, based on an increase in investment balances. ",14,0,0.0
+232,"But you tell me what yields are going to do; they seem to be retreating back to crazy low levels.
+
+",20,0,0.0
+233,"So I think you'll see it – I expect to see it maintain sort of a flat level for now, with very modest increases as we start to see investment balances. ",31,0,0.0
+234,"As Mark mentioned in his comments, there have been some efforts to put some higher yielding, and not necessarily that much lower and credit quality higher yielding investments into the portfolio, but in very modest amounts, relative to the overall size of the portfolio.
+
+Okay, great. ",46,0,0.0
+235,"Thank you very much guys.
+
+",5,0,0.0
+236,The next question comes from Meyer Shields with KBW. ,9,1,0.111111
+237,"Please go ahead.
+
+Thanks. Good morning. ",6,0,0.0
+238,"Can I start in the Syndicate, where underwriting expenses sort of jumped up sequentially, despite the fact that there were the large general fee losses and for a higher loss ratio, so can you clarify that a little?
+
+",38,3,0.078947
+239,Well the energy losses and the expense ratio aren't related. ,11,0,0.0
+240,"The energy losses were just a frequency of large events, more than we would normally expect. ",16,1,0.0625
+241,"And as you know, things can be lumpy from one quarter to the next at Lloyd's and in our Syndicate.
+
+",21,0,0.0
+242,"The expense ratio was higher, because we have a different mix of business this year than we did a year ago. ",21,0,0.0
+243,We have – so we are paying more acquisition expense. ,9,0,0.0
+244,"We have a little less open market brokerage, and which comes at a lower acquisition expense. ",16,0,0.0
+245,You are correct in assuming that we should expect to correspondingly lower loss ratio. ,14,2,0.142857
+246,"But with the preponderance of large losses in the quarter, it went the other way.
+
+",15,1,0.066667
+247,"Jay, do you want to add anything?
+
+Okay.
+
+No. ",9,0,0.0
+248,"The other thing I'd add is that, expenses in the Syndicate can be a little lumpy, because-
+
+Yes.
+
+",19,0,0.0
+249,"-the timing of certain Lloyd's cost is – I want to call it unpredictable, but it can come in different quarters, and there was a bit of that effect in the fourth quarter as well.
+
+Okay. ",36,0,0.0
+250,But there was no incentive comp impact from the higher large losses? ,12,0,0.0
+251,"I guess that's what I was alluding to early on.
+
+",11,0,0.0
+252,"Well, the incentive comp relative to large losses – the incentive comp is related to share price, not large losses. ",19,3,0.157895
+253,"And yes, there was more equity compensation expense this year than a year ago both for the quarter and for the year. ",22,0,0.0
+254,"That's a good point.
+
+Okay. ",6,0,0.0
+255,"And if you take a step back, obviously, you've had very, very strong underwriting equipment for a few years. ",20,0,0.0
+256,"How is that impacting required capital?
+
+",6,0,0.0
+257,"Well, my esteemed colleague is sitting beside me, and I always have a different point of view. ",17,0,0.0
+258,"If you look at our capital model, our internal capital models, I didn't mention the use of capital as an efficiency, but actually, we've been able to grow our portfolio, and not really need any more capital, which is why we've been giving back capital over the last few years.
+
+",53,0,0.0
+259,I think we've done a very good job of efficiently using our capital for underwriting purposes. ,17,0,0.0
+260,"And I didn't mention this earlier, but in my opening remarks, I talked about how much capital we'd given back, but I didn't actually talk about return on capital.
+
+",32,0,0.0
+261,"In 2013, our return on capital was 9%. ",8,0,0.0
+262,"Last year, it was 11.",5,0,0.0
+263,"5%, and this year, it was just shy of 10%. ",10,0,0.0
+264,"So, I think that we have a little excess capital, and so now we will figure out what to do with it.
+
+Okay. ",23,0,0.0
+265,"And then, a final question for Jay if I can; I know it's very complicated, but in the past, you provided rule of thumb relating change in the share price compensation expense. ",33,1,0.030303
+266,"Is there an updated number based on the changes that you've made?
+
+",13,0,0.0
+267,So my rule of thumb in the past have been every dollar yields $1.,14,0,0.0
+268,5 million to $2.,4,0,0.0
+269,5 million of additional expense in a quarter. ,8,0,0.0
+270,And we sort of had always anticipated the stock going up by 2% to 2.,15,2,0.133333
+271,"5% a quarter from a planning standpoint.
+
+",7,0,0.0
+272,"The changes will be incremental over time, but what I would expect is that we'll land sort of at levels that looked kind of like less than the $9 million that we saw on the quarter, but more than what was planned kind of somewhere in the middle, relative to the changes that we've made.
+
+",57,1,0.017544
+273,"So, that's the dampening of the affect. ",8,0,0.0
+274,Obviously the expense doesn't go away. ,7,0,0.0
+275,It's important to point out as well that there's no economic impact to the ultimate recipient of the securities. ,21,0,0.0
+276,"It's just, we have changed some of the structure that allows us to account for it differently, and that should give us more of a middle of the road kind of outcome.
+
+Yes. ",34,0,0.0
+277,"I think at the end of the first quarter, we can give you more visibility on what that number is really going to look like. ",25,0,0.0
+278,"But let's say, it's half of what it was in 2015.
+
+Okay, fantastic. ",15,0,0.0
+279,"Thanks very much for everything.
+
+. ",5,0,0.0
+280,The next question comes from Jeff Schmitt with William Blair. ,10,1,0.1
+281,"Please go ahead.
+
+Hi. ",4,0,0.0
+282,"Good morning everyone.
+
+Good morning.
+
+",5,0,0.0
+283,The E&S segment obviously showed a lot of good growth. ,11,0,0.0
+284,"Are you seeing any drop off in the first part of the year from lower economic activity or construction activity?
+
+",20,0,0.0
+285,"We're not seeing any drop off – sorry, let me answer that in two ways. ",15,0,0.0
+286,Our E&S segment continues to grow. ,7,0,0.0
+287,It continues to grow in the segments where we've been focused. ,12,0,0.0
+288,And actually one of them is construction. ,7,0,0.0
+289,"But I think that has more to do with our team and how they approach the market rather than the economic conditions.
+
+",22,0,0.0
+290,"As I mentioned earlier, I think the energy business is the biggest place where we are not seeing growth. ",19,0,0.0
+291,"If I kind of move away from E&S and think about Brazil or the Syndicate, then the economy, and engineering and construction in particular, are declining portfolios for us by choice.
+
+Okay. ",33,1,0.030303
+292,And the Commercial Specialty segment obviously shown a lot of improvement over the last couple of years. ,17,0,0.0
+293,"The expense ratio down 350 basis points; is that – to 32% – is that a sustainable level was last year just high for some reason?
+
+",24,0,0.0
+294,I would say that there was a one-time tax benefit that we had in Commercial Specialty during the year. ,19,0,0.0
+295,"I think that for 2016, our expense ratio for the year will be a bit better than it was in 2015. ",21,0,0.0
+296,"But I don't think we should expect it to be as good as the fourth quarter, because we had a one-time tax benefit that helped the expense ratio.
+
+",29,0,0.0
+297,"One other item that's been affecting Commercial Specialty, that is where our surety sits.
+
+Yes.
+
+",16,0,0.0
+298,"Surety, as a rule of thumb, is going to run up expense ratio of somewhere between 55 and 60-
+
+Correct.
+
+",20,1,0.05
+299,-a loss ratio of 20 to 30. ,7,1,0.142857
+300,And so as that becomes a larger component that would creep up. ,12,0,0.0
+301,"All other things being equal, we're going to generate more underwriting income, which is what we're really focused on.
+
+Okay. Thank you.
+
+",24,0,0.0
+302,This concludes the question-and-answer session. ,5,0,0.0
+303,"I would like to turn the conference back over to Mark Watson for any closing remarks.
+
+Thank you. ",18,0,0.0
+304,"I would just in closing, like to thank all of my colleagues at Argo for 2015. ",16,0,0.0
+305,They put in a lot of hard work and it's starting to pay off in certain parts of our company. ,21,0,0.0
+306,"And I'd like to encourage them to keep moving on, and if we can show the same progress in 2016 than we did in 2015, I think we will have built a terrific company. ",35,1,0.028571
+307,"And I look forward to talking with you all at the end of the first quarter about our progress in 2016.
+
+",21,0,0.0
+308,Operator that concludes my remarks.,5,0,0.0

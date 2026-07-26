@@ -1,0 +1,704 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Now, let me turn the call over to Whit Rappole, VP of Investor Relations.
+
+",14,0,0.0
+1,"Thank you, Karina. ",3,0,0.0
+2,"Good afternoon, everyone, and thank you for joining us today for Avid Technology's fourth quarter and full year 2020 earnings call for the period ending December 31, 2020.
+
+",29,0,0.0
+3,"With that, let me turn the call over to our CEO and President, Jeff Rosica, for his remarks.
+
+",18,0,0.0
+4,"Well, thanks, Whit. ",3,0,0.0
+5,And thanks to everyone for joining us to review Avid's fourth quarter and full year 2020 results. ,18,0,0.0
+6,"I'm here with our CFO, Ken Gayron; and we're happy to have this time with listeners to look back on Avid's performance.
+
+",25,0,0.0
+7,"Overall, we're quite pleased with our progress and our execution through the difficult environment of 2020. ",17,1,0.058824
+8,"Driven by our ongoing transition to a subscription focused business and our focus on profitability, this year we turned the corner to being a growing free cash flow story. ",29,0,0.0
+9,"Given the improving profitability and free cash flow that Avid accomplished in the face of all the unforeseen difficulties, I would characterize Avid's rapid pivot and successes as a remarkable outcome.
+
+",32,1,0.03125
+10,"At this point, we remain cautiously optimistic in our outlook for 2021. ",12,0,0.0
+11,"While nobody can predict when the world will completely return to normal, we do see lots of upside opportunity for our business. ",22,0,0.0
+12,We're now even more confident in our industry's eventual recovery and we believe we have the ability to emerge stronger than ever in pursuit of the opportunities ahead of us. ,32,4,0.125
+13,"As the business climate normalizes, we expect we will continue to revisit our outlook and guidance for the full year.
+
+",20,0,0.0
+14,"Our decisiveness throughout 2020 has demonstrated the strength of Avid and our customer relationships as we quickly responded to the onset of COVID-19 by adjusting our spending outlook, helping our customers to overcome the adversities they were facing and continuing to bring to market significant software updates and new products that contributed to our Q4 and full year 2020 results.
+
+Okay. ",61,2,0.032787
+15,"So, there's a lot we want to share with all of you today. ",14,0,0.0
+16,"So, during the fourth quarter, we have seen continued strengthening in the end markets for our products and solutions and we are assisting our customers as they adopt more distributed and flexible workforces and workflows. ",35,0,0.0
+17,"First up is the continuing growth in subscription revenue, including strong performance across our tools for creative individuals and further helped by the initial success we're seeing with the enterprise subscriptions for both our creative tools and our MediaCentral platform, one of the key subscription growth categories we'll discuss during the call. ",54,0,0.0
+18,"The growth in subscription revenue, together with sequential growth in maintenance revenue, resulted in significant improvement in annual contract value.
+
+",20,0,0.0
+19,"Second, we are very pleased to report another quarter of sequential growth in our non-recurring product revenue from integrated solutions, largely from new product introductions in our audio hardware and studio work as well as modest contributions from our media storage and graphics lines as those markets continue to recover gradually.
+
+",51,0,0.0
+20,"And third, among these performance trends, we finished 2020 with strong profitability and record free cash flow resulting from stable gross margin, reduced operating expenses year-over-year and improved working capital trends. ",31,0,0.0
+21,"As we exited 2020, many of the important indicators of the health of our company and the validity of our long-term strategy were positive. ",24,0,0.0
+22,"As a result, our growth continued sequentially in the last quarter and so did our profitability, producing Avid's strongest free cash flow in more than a decade.
+
+",28,0,0.0
+23,"Now I'll take us through the key financial metrics for Q4, each underscoring Avid's overall performance and the success of our ongoing strategy and execution. ",27,0,0.0
+24,"We saw continued growth in recurring revenue and we also benefited from sequential recovery in non-recurring revenue from integrated solutions, which contributed strongly to quarterly performance.
+
+",26,0,0.0
+25,Subscription revenue was up nearly 55% year-over-year. ,7,0,0.0
+26,"Total paid subscriptions for our creative tools continued to deliver strong growth, aided by our ongoing stream of product releases and enhancements. ",22,0,0.0
+27,"In Q4, we added 27,000 paid subscriptions, putting us just shy of 300,000 total paid subscriptions. ",18,0,0.0
+28,"Growth in subscription revenue in Q4 also reflects the uptake in subscriptions by our enterprise customers.
+
+",16,0,0.0
+29,"Our maintenance revenue increased on a sequential basis in Q4 and, along with the strong subscription revenue growth, we saw combined subscription plus maintenance revenue growth of 12.7% year-over-year. ",30,0,0.0
+30,Our eCommerce business continued to deliver good growth in Q4. ,10,0,0.0
+31,We are continuing to enhance our digital marketing programs to ensure consistent growth of our web store as a profitable commercial engine for subscription sales and other offerings. ,28,0,0.0
+32,"We are also, though, seeing more significant contribution from the channel and the direct sales efforts towards our subscription growth.
+
+",20,0,0.0
+33,"Throughout Q4, we maintained our cost discipline and operational rigor, which helped to contribute to a robust free cash flow of more than $40 million in the fourth quarter and we believe will contribute to continued strong free cash flow looking forward.
+
+",42,3,0.071429
+34,"For the full year, Avid's solid execution across a wide range of strategic fronts went a long way towards offsetting the overall market headwinds from the pandemic, which was the driving factor in the revenue decrease year-over-year for full year 2020. ",42,0,0.0
+35,"Nevertheless, subscription revenue grew 61% in 2020, surpassing 20% of total revenue. ",12,0,0.0
+36,"During 2020, gross margin increased from a higher mix of software and subscription sales, and operating expense decreased from cost savings activities undertaken during the year, which together resulted in healthy adjusted EBITDA for 2020 and strong free cash flow, which for 2020 was up 172% over 2019.
+
+",48,0,0.0
+37,Now let me highlight a few of our accomplishments that contributed to overcoming the extraordinary conditions of the business year. ,20,3,0.15
+38,"In our largest annual increase to-date, we added over 108,000 new paid subscriptions to Pro Tools, Media Composer and Sibelius during 2020, representing the continued influx of new subscribers. ",30,0,0.0
+39,"Increasingly, our enterprise customers are seeing the clear cost performance advantages of moving their teams over to more flexible subscription-based offerings for both our creative tools and now our MediaCentral enterprise solutions. ",32,0,0.0
+40,"This additional leg of our subscription growth strategy resulted in a number of new enterprise subscription agreements in the third and fourth quarters.
+
+",23,0,0.0
+41,"We are extremely proud of the accomplishments of our development teams who delivered numerous new software releases and major new product introductions throughout the year in spite of the challenges brought on by the pandemic.
+
+",35,1,0.028571
+42,"During Q4, we reshaped our executive leadership team to drive the next phase of our strategic growth by hiring top business and technology talent with strong cloud and SaaS expertise. ",30,0,0.0
+43,"We sharpened our focus on our core audio and video business areas and realigned our customer-facing functions to elevate go-to-market performance and ensure success for every customer.
+
+",27,0,0.0
+44,"In early 2020, at the onset of COVID-19, we moved quickly to enact cost saving measures to successfully reduce operating expenses by $27 million compared to 2019 and we focused our strategy and adjusted our spending and R&D investment priorities to make many of these savings continue into 2021. ",50,0,0.0
+45,"And all of these accomplishments contributed to a successful debt refinancing that we executed in the very first few days of 2021.
+
+",22,0,0.0
+46,"Now with the continued strong growth in Avid's subscription business that has occurred over the past couple of years, including the substantial growth during 2020, it's important to understand the significant opportunity we still have ahead of us and the efforts we are making to continue to drive growth in our creative tools business. ",56,0,0.0
+47,"From continuing our freemium efforts with the first versions of our creative tools to monetizing legacy users who are no longer paying us for maintenance, from converting our enterprise customers to subscription offerings to expanding our efforts in education, including a stronger focus on K-12, and also from going after next-generation creators with enhanced solutions for professional video to pursuing a larger share of the music creation category. ",68,0,0.0
+48,"Taken together, we see a large addressable market for Avid's creative tools and enterprise software solutions with millions of potential new users still to be tapped.
+
+",27,0,0.0
+49,The sequential recovery that started back in the third quarter and continued through the fourth quarter makes us confident in our trajectory and position as we enter 2021. ,28,0,0.0
+50,"We expect subscriptions to continue to grow in 2021, as additional creative professionals adopt our solutions and are able to create high-quality video and audio content using our creative tools. ",30,0,0.0
+51,"Further, we expect many more enterprises to elect subscription licensing as many customers are looking for the increased flexibility and the added features that these subscription offerings bring. ",28,0,0.0
+52,"And we have initial proof points that we can get a revenue uplift from these conversions of our enterprise customers to subscriptions.
+
+",22,0,0.0
+53,"We had strong bookings and billings across all of our products in Q4, and we are starting the year with a healthy revenue backlog, positioning us well for the year ahead. ",31,0,0.0
+54,We also started 2021 with a streamlined cost structure as we've taken the actions to ensure that about 60% or about $18 million of the cost savings achieved in 2020 will continue. ,33,1,0.030303
+55,We continue to focus our spending on the areas that best support our customers and allow us to deliver the new innovations to support profitable growth in 2021 and beyond. ,30,5,0.166667
+56,"And the refinancing that we completed in January is expected to significantly reduce our interest expense, which should support free cash flow growth and provide us additional flexibility as we plan for growth and focus on delivering shareholder value.
+
+",39,0,0.0
+57,Now turning back to our innovation efforts. ,7,0,0.0
+58,We're expecting continued benefits from our stream of new product innovations to drive both recurring and non-recurring revenue growth. ,20,0,0.0
+59,"From a full-year contribution by the solutions we introduced in 2020, including MediaCentral Collaborate, Adobe integration with our MediaCentral platform, and Pro Tools Carbon. ",24,0,0.0
+60,"And from the new releases already during 2020, including our fully cloud-based Avid Edit On Demand released just this week, our MediaCentral Stream content ingest solution, and a significant update to our software for Avid's VENUE live sound systems for when the live performance market returns, and from the many more innovations planned for 2021. ",56,0,0.0
+61,"So, stay tuned.
+
+",3,0,0.0
+62,And now I'll turn it over to Ken to review more details. ,13,0,0.0
+63,"So, go ahead, Ken.
+
+",4,0,0.0
+64,"Thank you, Jeff, and good afternoon, everyone.
+
+",7,0,0.0
+65,"Overall, we are very pleased with our business and financial results as we exit 2020 as the gradual recovery that started during the third quarter continued through the fourth quarter. ",30,0,0.0
+66,All of our product areas saw sequential improvement during the quarter. ,11,0,0.0
+67,Recurring revenue continued to show strength with strong subscription growth and growing ACV. ,13,0,0.0
+68,Non-recurring revenue from integrated solutions had strong sequential growth. ,9,0,0.0
+69,"These areas, combined with a significant year-over-year reduction in operating expenses and improved working capital trends, resulted in Avid generating strong profitability and exceptional free cash flow in the fourth quarter.
+
+",31,0,0.0
+70,"Our focus in 2021 will be to drive our subscription business, our high-quality recurring revenue streams and improve the non-recurring portions of the business related to integrated solutions. ",28,0,0.0
+71,"We expect these efforts to result in continued improvement in our key financial metrics, including stronger profitability and free cash flow in 2021 and subsequent years.
+
+",26,0,0.0
+72,"With that, let's now turn to the details of our financial results. ",13,0,0.0
+73,"We are encouraged by the continued resilience in growth of our subscription base, which reached a new high in paid subscriptions. ",21,0,0.0
+74,"In the fourth quarter, we added roughly 27,000 net new subscriptions for our creative software tools. ",17,0,0.0
+75,"Our total subscription count reached approximately 296,000 at year-end, an increase of 58% year-over-year. ",15,0,0.0
+76,Subscriptions growth was strong for all of our creative tools with Pro Tools up 66% year-over-year and Media Composer and Sibelius each up 44% year-over-year. ,25,0,0.0
+77,"Annual paid upfront subscriptions grew 169% year-over-year in the fourth quarter and now represent 26% of our total subscriptions, up from 15% a year ago.
+
+",25,0,0.0
+78,"When we look at our total users, both paid subscriptions and active maintenance agreements, the total number grew 26% year-over-year to approximately 468,000 at the end of 2020, as the growth in paid subscriptions far exceeds decline in active maintenance contracts.
+
+",42,2,0.047619
+79,"During February 2021, we surpassed 3 million cumulative downloads of premium versions of our creative tools with the third million occurring in just the last 11 months versus 18 months for the second million, as premium users continue to be a source of growth for our subscription business.
+
+",48,0,0.0
+80,"Also during the quarter, several of our enterprise customers signed enterprise subscription agreements, resulting in several million dollars of revenue in the quarter. ",23,0,0.0
+81,These agreements include our creative software solutions as well as our MediaCentral and NEXIS cloud storage. ,16,0,0.0
+82,"We believe that the addition of enterprise customers selecting our subscription offerings will provide another leg of growth as we move into 2021.
+
+",23,1,0.043478
+83,Now moving to the composition of our revenues. ,8,0,0.0
+84,"The continued growth in the number of paid subscriptions for our creative tools, as well as new revenue from enterprise subscription and cloud, drove continued growth in subscription revenue during the fourth quarter, reaching $24.",35,0,0.0
+85,"5 million, an increase of 55% year-over-year. ",7,0,0.0
+86,"We do note that in the fourth quarter of 2019, we had a large beneficial true-up to our subscription revenue reserve at year-end than we had in the fourth quarter of 2020, causing a $700,000 unfavorable revenue variance for the fourth quarter of 2020. ",45,1,0.022222
+87,"Normalizing for this reserve true-up difference, Q4 2020 subscription revenue growth was 63% year-over-year. ",14,0,0.0
+88,"For the full year, subscription revenue was $72.",8,0,0.0
+89,"8 million, up 61% year-over-year.
+
+",5,0,0.0
+90,Maintenance revenue continue to also be a strong part of the business and it stabilized during 2020. ,17,0,0.0
+91,"Maintenance revenue was $31 million during the fourth quarter, down 7.",11,0,0.0
+92,"3% year-over-year due to the transition of the model to subscription, but up 0.",14,0,0.0
+93,5% sequentially as a result of improved renewal rates and stronger product sales in the second half of the year. ,20,0,0.0
+94,"For the full year, maintenance revenue was $124.",8,0,0.0
+95,"2 million, down 4.",4,0,0.0
+96,"8% year-over-year due to the transition of the business to subscription and was roughly $31 million in each of the quarters of 2020.
+
+",23,1,0.043478
+97,Total subscription and maintenance revenue increased year-over-year by 12.,9,0,0.0
+98,7% in the fourth quarter and by 12.,8,0,0.0
+99,"2% in the full year 2020, as the subscription revenue growth exceeded the maintenance revenue decline. ",16,1,0.0625
+100,Perpetual license revenue was down 29.,6,0,0.0
+101,7% year-over-year in the fourth quarter and down 20.,9,0,0.0
+102,3% for the full year. ,5,0,0.0
+103,Perpetual license revenue was negatively impacted in the fourth quarter by the adoption of subscription offerings by some of our enterprise customers in the fourth quarter and also by reduced demand during the COVID-19 crisis. ,35,0,0.0
+104,Total software revenue from subscriptions and perpetual licenses increased year-over-year by 23.,12,0,0.0
+105,1% in the fourth quarter and by 25.,8,0,0.0
+106,"7% in full-year 2020 as the subscription revenue growth exceeded the perpetual revenue decline.
+
+",14,2,0.142857
+107,"Finally, when looking at our revenue backlog, which is comprised of deferred revenue and other unbilled committed backlog, the total revenue backlog that is expected to convert to revenue in the next year stood at $231 million at the end of 2020, up 16% from the end of 2019, benefiting from strong bookings and growing deferred revenue from subscriptions and maintenance. ",61,0,0.0
+108,"The higher opening revenue backlog expected to be realized in 2021 provides us confidence that Avid should return to favorable revenue growth in fiscal year 2021.
+
+",26,0,0.0
+109,Now moving to recurring revenue and annual contract value. ,9,0,0.0
+110,"In 2020, recurring revenue was 74% of total revenue, up from 62% in 2019. ",14,0,0.0
+111,The percentage of recurring revenue increased due to higher subscription revenue and lower non-recurring revenue in 2020. ,17,0,0.0
+112,"While we expect the recurring revenue portion of our business to continue to grow, we believe the percentage of recurring revenue has been elevated in the last few quarters due to the impact of COVID-19, which has caused volatility in certain non-recurring revenue streams. ",44,0,0.0
+113,"As such, the recurring revenue percentage could be uneven during the next few quarters as those non-recurring revenue streams continue to recover.
+
+",22,0,0.0
+114,Annual contract value was $300.,5,0,0.0
+115,"6 million at the end of 2020, up 7.",9,0,0.0
+116,"4% year-over-year and was seasonally high due to the impact of strong enterprise subscription revenue during the fourth quarter, which contributed disproportionately to fourth quarter ACV. ",26,0,0.0
+117,"While we expect enterprise subscription sales to continue to grow overall, the greatest opportunity for conversion of existing customers to subscription is during the fourth quarter when many of our maintenance contracts come up for renewal.
+
+",36,1,0.027778
+118,"During the fourth quarter, we successfully renewed 10 of 12 long-term agreements and we added 4 new long-term agreements. ",19,0,0.0
+119,One of the non-renewals was with a channel partner who serve the live sound market. ,15,0,0.0
+120,"The largest new addition was a multi-year SPA with Adistec who is named our sole master distributor for the Latin American region.
+
+",22,0,0.0
+121,Now let's look at our results for the fourth quarter. ,11,0,0.0
+122,Revenue was $104.,3,0,0.0
+123,"3 million during the fourth quarter, down 10.",8,0,0.0
+124,"3% year-over-year, but up 15.3% sequentially. ",7,0,0.0
+125,Combined subscription and maintenance revenue was $55.,7,0,0.0
+126,"5 million, up 12.7% year-over-year. ",6,0,0.0
+127,"Hardware and integrated software, or integrated solutions, continued their gradual recovery that started in the third quarter, but remained below 2019 levels. ",22,0,0.0
+128,Integrated solutions revenue was $35.,5,0,0.0
+129,"9 million in the fourth quarter, up 34.",8,0,0.0
+130,"1% sequentially, as demand continued to recover, but was down 28.",11,0,0.0
+131,"5% as these markets still haven't fully recovered.
+
+",9,0,0.0
+132,The balance of our revenue comes from our professional services business. ,11,0,0.0
+133,Professional services revenue was $6.,5,0,0.0
+134,"1 million in the fourth quarter, sequentially higher as we continue to improve our ability to complete services delivery in the current environment, but down 15.",26,0,0.0
+135,"1% year-over-year as certain projects continue to be pushed out.
+
+",10,0,0.0
+136,Gross margin was healthy at 63.,6,0,0.0
+137,"1% for the quarter, in line with year-over-year performance. ",9,0,0.0
+138,"Gross margin from software subscription, perpetual and maintenance was 84.",10,0,0.0
+139,2% for the fourth quarter. ,5,0,0.0
+140,"Gross margin for integrated solutions was negatively impacted by lower volume shipments during the year, but is recovering as volumes picked up during the second half of the year. ",29,1,0.034483
+141,"In the fourth quarter, integrated solutions gross margin was 34.",10,0,0.0
+142,"2%, a decrease of 890 basis points year-over-year, but increasing 390 basis points sequentially. ",14,0,0.0
+143,Gross margin on professional services was 18.,7,0,0.0
+144,"5% in the fourth quarter, down 30 basis points year-over-year as we've adjusted our resources to bring utilization back to target levels and keeping gross margins above historical levels.
+
+",30,0,0.0
+145,Operating expenses for the quarter were $46.,7,0,0.0
+146,"3 million, an $8.",4,0,0.0
+147,1 million improvement. ,3,0,0.0
+148,The year-over-year decrease in operating expenses was due to benefits from our cost savings efforts during 2020. ,17,0,0.0
+149,"However, operating expenses were sequentially higher due to the end of temporary furloughs at the end of the third quarter and a higher bonus accrual in the fourth quarter.
+
+",29,0,0.0
+150,Adjusted EBITDA was $21.,4,0,0.0
+151,"6 million in the fourth quarter, up 2% or $400,000 year-over-year due to lower operating expenses, offset in part by lower gross profit dollars on reduced revenue. ",28,0,0.0
+152,Adjusted EBITDA margin was strong at 20.,7,0,0.0
+153,"7% in the fourth quarter, an improvement of 250 basis points from the prior year period.
+
+",16,0,0.0
+154,Net income per share was $0.,6,0,0.0
+155,"33 for the fourth quarter, up $0.",7,0,0.0
+156,"05 year-over-year, reflecting the increase in operating income. ",8,0,0.0
+157,"Please recall that the fourth quarter of 2019 included a one-time tax benefit of $0.14.
+
+",16,0,0.0
+158,Free cash flow was healthy at $30.,7,0,0.0
+159,"6 million in the quarter, up $13.",7,0,0.0
+160,7 million year-over-year due to lower cash interest expense and improved working capital trends. ,14,0,0.0
+161,Working capital was a source of cash of $13.,9,0,0.0
+162,1 million in the quarter due to seasonality with accounts payable and deferred revenue. ,14,0,0.0
+163,"We are continuing to see improvement in Avid's working capital cycle as our business moves to more software and annual paid upfront subscriptions.
+
+",24,0,0.0
+164,Now let's turn to fiscal 2020 results. ,8,0,0.0
+165,Revenue was $360.,3,0,0.0
+166,"5 million in fiscal year 2020, down 12.",8,0,0.0
+167,"5% year-over-year as strong growth in subscriptions was offset by declines in other categories, primarily integrated solutions due to COVID-19. ",20,0,0.0
+168,"On a constant currency basis, revenue in 2020 was down 12.6% year-over-year.
+
+",13,0,0.0
+169,"Combined subscription and maintenance revenue was $197 million, up 12.",10,0,0.0
+170,"2% year-over-year, as the benefit from strong growth in subscription revenue exceeded the impact of a decline in maintenance revenue. ",20,1,0.05
+171,"For the full year, integrated solutions revenue was $112.",9,0,0.0
+172,"9 million in 2020, down 34% year-over-year, but improving in the second half of the year. ",16,0,0.0
+173,Professional service revenue was $22.,5,0,0.0
+174,"7 million in 2020, down $6 million year-over-year due to the impact of COVID-19. ",14,0,0.0
+175,Gross margin was healthy at 63.,6,0,0.0
+176,"7% for the year, up 220 basis points due to higher mix of higher margin subscription revenues, offset in part by lower integrated solutions gross margin.
+
+",26,0,0.0
+177,Operating expenses for the year were $179.,7,0,0.0
+178,"5 million, $27.",3,0,0.0
+179,1 million lower than 2019. ,5,0,0.0
+180,The year-over-year decrease in operating expenses was due to the benefits from our cost savings efforts we put in place in April at the start of the pandemic. ,28,0,0.0
+181,"We embarked on restructuring actions in the fourth quarter so we can realize approximately 60% or roughly $18 million of these savings in 2021, consistent with our prior comments on expected permanent cost savings for next year.
+
+",37,1,0.027027
+182,Adjusted EBITDA was $58.,4,0,0.0
+183,"6 million for the year, up 4.7%. ",8,0,0.0
+184,Adjusted EBITDA increased as the benefits from higher gross margin and lower operating expenses more than offset the impact from lower revenue year-over-year. ,23,0,0.0
+185,Net income per share was $0.,6,0,0.0
+186,"65 for the year, up 27.",6,0,0.0
+187,"3% as the improvements in operating expenses benefited our non-GAAP net income.
+
+",12,0,0.0
+188,Now let's turn to free cash flow where you can see that Avid has now delivered three consecutive years of improved free cash flow and significant improvement in the conversion of adjusted EBITDA to free cash flow. ,38,0,0.0
+189,"Our strategy of driving higher quality recurring revenue, together with effective cost controls, favorable working capital trends and reduced interest expense, continued the trend of growing free cash flow. The $33.",31,0,0.0
+190,9 million in free cash flow in 2020 is the highest annual free cash flow for the company since 2007 and was up from $12.,25,0,0.0
+191,5 million in 2019 and $5.,6,0,0.0
+192,9 million in 2018. ,4,0,0.0
+193,"Additionally, during the year, Avid repaid $18 million of accounts payable and could have reported much higher free cash flow in 2020 if we had a lower payable position at the beginning of the year.
+
+",35,0,0.0
+194,Free cash flow conversion from adjusted EBITDA reached 57.,9,0,0.0
+195,"8% in 2020, up from 22% in 2019 and 12.4% in 2018. ",13,0,0.0
+196,"Looking forward, we believe Avid is well-positioned to drive further improvement in free cash flow in the conversion rate of adjusted EBITDA to free cash flow due to the shift in our business to more predictable and higher margin recurring revenue streams, the reduced interest expense following our January 2021 refinancing, a more favorable working capital position and effective management of the business.
+
+",63,0,0.0
+197,Now let's turn to the balance sheet. ,8,0,0.0
+198,The company ended the fourth quarter with $79.,8,0,0.0
+199,9 million in cash due to the strong free cash flow during the year. ,14,0,0.0
+200,Accounts receivable was up $4.,5,0,0.0
+201,8 million year-over-year on increased sequential billings in the fourth quarter that should benefit collections in the first quarter of 2021. ,21,0,0.0
+202,Net inventory was down $2.,5,0,0.0
+203,6 million year-over-year at the end of 2020 as we continue to see the benefits from the transition in manufacturing supply chain vendors completed in 2019. ,26,0,0.0
+204,Accounts payable was down $18.,5,0,0.0
+205,1 million year-over-year at the end of 2020. ,8,0,0.0
+206,"With the lower accounts payable balance, we are seeing improved pricing from our vendors that will allow for continued improvement in profitability. ",22,0,0.0
+207,Deferred revenue was $99.,4,0,0.0
+208,"3 million at the end of the fourth quarter, an increase of $1.",13,0,0.0
+209,"4 million year-over-year, reflecting the increase in paid upfront subscriptions.
+
+",10,0,0.0
+210,Now let's move forward with respect to our JPMorgan credit facility in our credit metrics. ,16,0,0.0
+211,"In early January, we capitalized on the recent success in our business by refinancing our bank debt in order to decrease our total debt outstanding and significantly reduced our cost of debt, extend our maturities and provide additional financial flexibility and liquidity.
+
+",42,0,0.0
+212,The new JPMorgan-led facility consists of $180 million term loan and a $70 million unfunded revolving credit facility. ,18,1,0.055556
+213,"The new facility improves our capital structure, building upon the retirement of our convertible notes in June 2020, and further reduces our outstanding debt by $21 million. ",27,0,0.0
+214,"In addition, it provides a significant reduction from our prior interest rate. ",12,0,0.0
+215,And with the initial effective interest rate of 3.,9,0,0.0
+216,"25%, we expect our annual interest expense to be approximately $10 million lower in 2021 than in 2020.
+
+",18,1,0.055556
+217,The strong free cash flow and year-over-year growth in adjusted EBITDA in the fourth quarter resulted in a decrease in our total leverage to 3.,25,0,0.0
+218,2 times and our net leverage to 2.,8,0,0.0
+219,"3 times, both as of December 2020 and pro forma for the new facility. ",14,0,0.0
+220,"Overall, we are pleased with the improvement in the health of our balance sheet as the $43 million reduction in total debt during 2020 pro forma for the new facility should provide the company more flexibility to operate its business.
+
+",40,0,0.0
+221,Now let's turn to guidance. ,6,0,0.0
+222,"As Jeff said, we are confident in the underlying strength in our business as we enter 2021. ",17,0,0.0
+223,We are providing guidance for the first quarter of 2021 and limited guidance for full year 2021. ,17,0,0.0
+224,We expect continued growth in our subscription revenue from both additional paid subscriptions to our creative tools and year-over-year growth in enterprise subscription and cloud revenues. ,26,0,0.0
+225,"In addition, we expect continued gradual improvement in non-recurring integrated solutions revenue. ",12,0,0.0
+226,"Also, we expect 60% of the cost savings in fiscal year 2020 to continue into 2021 as we have realigned our cost structure so that Avid exits the pandemic a stronger company that is well-positioned to generate sustained improvement and profitability and free cash flow.
+
+",45,0,0.0
+227,"Given this, for the first quarter of 2021, we are providing total revenue guidance of $88 million to $94 million, a range which would represent a return to year-over-year quarterly revenue growth. ",32,0,0.0
+228,Subscription plus maintenance revenue guidance for the first quarter of 2021 is $50 million to $53 million. ,17,0,0.0
+229,Adjusted EBITDA guidance for the first quarter of 2021 is $12.,11,0,0.0
+230,2 million to $15.,4,0,0.0
+231,"8 million, a range that would result in LTM adjusted EBITDA at the end of March of $66.",18,0,0.0
+232,7 million to $70.3 million. ,6,0,0.0
+233,Non-GAAP net income per share guidance for the first quarter of 2021 is $0.17 to $0.,17,0,0.0
+234,"24, assuming 44.",3,0,0.0
+235,"9 million shares outstanding.
+
+",4,0,0.0
+236,"At this time, for the full year 2021, Avid is providing guidance for subscription and maintenance revenue and free cash flow. ",21,0,0.0
+237,"Our 2021 subscriptions plus maintenance guidance is $214 million to $221 million, and our 2021 free cash flow guidance is $45 million to $52 million.
+
+",25,0,0.0
+238,We are planning to host an Investor Day in May following our first quarter earnings release. ,16,0,0.0
+239,"At the end of the Investor Day, we expect to provide further detail on the evolution of our strategy, our longer-term outlook, and we currently provide additional guidance on full-year 2021.
+
+",31,0,0.0
+240,"With that, I'd like to turn the call back over to Whit.
+
+Hi. Good afternoon. ",16,0,0.0
+241,Good to see the strong finish to 2020. ,8,0,0.0
+242,"Maybe first, Jeff, just as I think about the commentary around enterprise subscription traction, can you help us understand maybe what's helping that inflect? ",25,0,0.0
+243,It seems each of the last several quarters there's been more and more traction for larger organizations moving over to subscription. ,22,1,0.045455
+244,Is it more innovation? ,4,0,0.0
+245,Is it on the cost side? ,6,0,0.0
+246,"Just help us understand what's driving those gains.
+
+Yeah. ",10,0,0.0
+247,"It's a good question, Samad. ",6,1,0.166667
+248,"So, thanks, and good to hear you. ",7,0,0.0
+249,"So, yeah, if you remember, we talked about that we were going to gradually roll out enterprise subscriptions over the course of 2020 as new capabilities came online and as we expanded the portfolio. ",34,0,0.0
+250,"For creative individuals, it's Pro Tools, Media Composer and Sibelius. ",11,0,0.0
+251,"For enterprises, it also includes a number of subscription offerings from our MediaCentral product line, which is our enterprise class software platform.
+
+",22,0,0.0
+252,"So, as we started to roll those out and as the Media Composer enterprise product, which is a very subscription-based enterprise-focused product, as those rolled out and were made available in the second half of the year and as we really started to bring up our go-to-market machine, I think we saw then obviously continued strength and building strength as we went through Q3 and Q4.
+
+Great. ",67,0,0.0
+253,"And then, Ken, maybe a follow-up in that vein. ",9,0,0.0
+254,If I think about the – it's good to see the full-year guidance for subscription and maintenance combined as a signal of visibility. ,23,0,0.0
+255,"Is it fair to assume that maintenance kind of continues historical trends, which would maybe imply, call it, like 30-percent-plus growth for subscription services, or just maybe how should we think about those two lines given the stark difference in their growth rates?
+
+Yeah. ",44,2,0.045455
+256,"So I would say, obviously, maintenance will gradually come down as we move to subscription. ",15,1,0.066667
+257,"In our model, we believe that the subscription growth will be higher than 30%, which is the number you mentioned. ",20,0,0.0
+258,"Not only are we growing our creative users but, as Jeff pointed out, the enterprise subscription offering is being well-received. ",20,0,0.0
+259,"So, we believe that that will be a healthier growth rate on the subscription side with maintenance coming down. ",19,0,0.0
+260,"And if obviously the subscription business does better, maintenance may come down at a slightly more aggressive rate than our model, but we're very confident that we'll continue to have double-digit growth in subscription and maintenance, which is a real driver of higher gross profit and higher profitability for the business.
+
+Great. ",54,2,0.037037
+261,And then maybe just a couple more questions. ,8,0,0.0
+262,"So, as I think about the sub adds, it was really robust in 2020. ",14,0,0.0
+263,"Maybe just how should we think about net adds in 2021 and just maybe how that presses up against maybe the CTAM?
+
+Yeah. ",23,0,0.0
+264,"So, we expect to continue to have strong net new adds in terms of the trajectory that we're on. ",20,0,0.0
+265,"We also believe that there's a lot of room to grow because the TAM, the addressable market is substantial across both audio, video and cloud. ",26,1,0.038462
+266,And we're talking about a TAM that's tens of millions. ,12,0,0.0
+267,"So, although we're proud about growing 108,000 this past year and we're over 300,000 paid subscriptions and we've got 3 million downloads, I would say that we have a lot more opportunity to grow this revenue stream as we look forward in our model.
+
+Great. ",50,0,0.0
+268,Last one for me. ,4,0,0.0
+269,I think this could be for either of you. ,9,0,0.0
+270,"But the company is you mentioned significantly improving the balance sheet, generating healthy free cash flow and the outlook for 2021 is even better. ",24,0,0.0
+271,"I guess, thoughts on capital management as far as either a buyback or maybe where you plan to use that strong free cash flow that you'll generate going forward.
+
+Yeah. Great question. ",33,2,0.060606
+272,"So, really our focus is really driving shareholder value for Avid. ",11,0,0.0
+273,"As we generate excess free cash flow, we're going to look at the options, whether it's to drive share repurchases or tuck-in M&A or other forms to drive the best returns for shareholders. ",36,2,0.055556
+274,"I would say, at this time, Avid management, we have a great partnership with our board that's very experienced financially and operationally and we're clearly focused on driving the right capital allocations to drive shareholder value. ",38,2,0.052632
+275,"So, we're confident we'll make the right decisions to drive the best returns for our shareholders.
+
+Great. Really helpful. ",21,2,0.095238
+276,I'll hop out of the line. ,7,0,0.0
+277,"But thanks again for taking my questions.
+
+Thanks, Samad.
+
+",9,2,0.222222
+278,And we'll go ahead and take our next question from Steven Frankel with Colliers. ,15,1,0.066667
+279,"Please go ahead.
+
+",3,0,0.0
+280,Good afternoon and thanks for the opportunity. ,7,0,0.0
+281,"Keeping on the same vein of the last question, so if I'm an enterprise customer, give me a feel for what happens to my average deal size when I go from perpetual to enterprise SaaS – we're talking about Media Composer, for example.
+
+",44,2,0.045455
+282,"And is there a risk as you migrate customers this way that it begins to eat into your storage business as they move to cloud storage along with cloud software?
+
+No, I don't. ",34,0,0.0
+283,"For those that are moving to a SaaS offering that, again, we're still in the very early days of that. ",21,0,0.0
+284,"I think we've talked about this before, but I'll reiterate. ",12,0,0.0
+285,Today our on-prem NEXIS product is really in high performance production storage for editorial and other types of production applications. ,20,0,0.0
+286,"So, we're in a very specific market. ",8,0,0.0
+287,We don't really have an offering for nearline storage or colder archive storage. ,14,0,0.0
+288,"As we go to the cloud, one of the advantages of NEXIS because we actually have a product called NEXIS Cloud that is on Microsoft Azure that is actually a multi-tier offering. ",32,0,0.0
+289,"So, that is not just high performance. ",7,0,0.0
+290,We also have super high performance with Azure and we also have nearline and a very colder archival storage. ,19,0,0.0
+291,"So, as we move people to subscription, obviously, we're moving them into an upfront model to a subscription model, but there is a very significant – we've seen already a very significant expansion of the opportunity with those customers because we're taking them to more than just high performance storage, we're taking them to multiple tiers of storage.
+
+",61,0,0.0
+292,"So, even though we are obviously cannibalizing partially that storage, we're moving them to a high margin recurring revenue stream that's got real long-term value to it. ",29,0,0.0
+293,"Also I think, Steve, we're seeing people really go in pieces. ",12,0,0.0
+294,They're not really going overnight. ,6,0,0.0
+295,It's not like they're just stopping their on-prem storage and going all the way to cloud. ,18,1,0.055556
+296,It's an evolution that will happen over many years for many customers. ,13,2,0.153846
+297,"So, we're going to be able to transition this I think in a very orderly, but more important very profitable way.
+
+Okay. Great. ",24,0,0.0
+298,"And then in terms of the overall subscription business, what's the churn dynamic that's happening here? ",18,0,0.0
+299,You're adding about the same number of subscribers the last few quarters while you're rolling out enterprises which one would assume are fairly large numbers of users that are getting rolled into there. ,35,3,0.085714
+300,"So, what's happening with the kind of Tier 2, Tier 3 customer base relative to churn in those that that are on annual?
+
+Yeah. ",25,0,0.0
+301,So I would say our retention rates are solid. ,9,0,0.0
+302,"That said, we continue to look to invest in certain areas of customer care to improve our retention and reduce our churn. ",22,0,0.0
+303,"And as you mentioned, the enterprise subscription is really taking shape really the second half of 2021. ",17,0,0.0
+304,"So, as we talk about Investor Day, we'll be adding more metrics related to enterprise as part of our subscription business.
+
+Okay. Great. Thank you.
+
+",26,0,0.0
+305,"You're welcome.
+
+",3,0,0.0
+306,And we'll go ahead and take our next question from Josh Nichols with B. Riley. ,16,1,0.0625
+307,"Please go ahead.
+
+Yeah. ",4,0,0.0
+308,Thanks for taking my question. ,5,1,0.2
+309,Great to see the really strong cash flow coming out of this quarter and the expectation that that's going to continue into 2021. ,24,0,0.0
+310,I think a lot of people have hit on the enterprise business and it's pretty clear the subscription business is kind of firing on all cylinders here. ,28,1,0.035714
+311,"One thing I did want to touch on, what do you have in terms of visibility on the product side of the business? ",23,0,0.0
+312,I know that there's some opportunity for significant improvements in the second half with the vaccine rollouts and whatnot as we think of things like live music. ,28,0,0.0
+313,"And could you elaborate on kind of the expectations as we move through the year or is that something you're going to update a little bit more on at the Investor Day?
+
+",33,1,0.030303
+314,I think both. ,3,0,0.0
+315,I can add a little -hi Josh. ,7,0,0.0
+316,This is Jeff. ,3,0,0.0
+317,"I can add a little color here, but also you're right, we'll probably continue to add color as we get to Investor Day. ",25,0,0.0
+318,"As Ken and I both said, we're optimistic, but we're also going to be cautious especially in the first half of the year just as the markets are, as we said, are recovering. ",35,0,0.0
+319,We're starting to see recovery. ,6,0,0.0
+320,We saw a good sequential recovery in Q3. ,8,0,0.0
+321,We saw again in Q4. ,5,0,0.0
+322,We like what we're seeing so far as we look into 2021. ,13,0,0.0
+323,"But in some markets, it will be gradual as things come together. ",12,2,0.166667
+324,"But we are seeing all the indicators we see around, as we talked about, the bookings and billings were very strong in Q4, even though not all of that turned to revenue in Q4, it did turn to revenue backlog. ",40,0,0.0
+325,"And as Ken said, our opening revenue backlog this year is I think 16% higher than last year. ",18,0,0.0
+326,"And remember last year was pre-COVID, it was before COVID hit. ",11,0,0.0
+327,"So, it's really a comparable comp. ",7,0,0.0
+328,"And so, to see that kind of strength, on top of the strength we saw in the revenues and EBITDA and cash flow in Q4, we did see this real strong billings and bookings revenues, which is giving us nice visibility across or better visibility across 2021.
+
+",47,0,0.0
+329,"So, I think the markets are continuing to recover. ",9,0,0.0
+330,"As Ken and I've said all along, it's going to be a gradual recovery into the first half of 2021. ",22,0,0.0
+331,Live sound hopefully will start to come back also maybe this summer. ,12,0,0.0
+332,"I don't know, fingers crossed, we'll see, but we're being careful right now. ",16,0,0.0
+333,"But as I said in my remarks, we'll continue to keep an eye on things. ",16,0,0.0
+334,"We'll continue to revisit and look at where we – our outlook and what we look at and I'm sure Ken and I will give some updates during Investor Day in May.
+
+",33,0,0.0
+335,"Did I lose you, Josh?
+
+Yes. ",6,0,0.0
+336,I believe Josh has stepped away. ,6,0,0.0
+337,"So, we'll go ahead and take our next question.
+
+Okay.
+
+",11,1,0.090909
+338,We'll take our next question from Nehal Chokshi with Northland Capital Markets. ,13,1,0.076923
+339,"Please go ahead.
+
+",3,0,0.0
+340,Thank you and congrats on a blowout free cash flow quarter. ,11,0,0.0
+341,"Nice subscriptions results, that's even more impressive in the context of the guidance that you're providing for the full year. ",22,0,0.0
+342,"So, really congratulations, that's pretty awesome.
+
+Thanks Nehal.
+
+",9,0,0.0
+343,"So, within the 12% year-over-year guide growth for subscription plus maintenance for the quarter and then it looks like you have a slight tapering off of that in growth as the year continues, given the about 10% year-over-year growth for the full year, which is consistent with what we've seen over the past year, but that's all sort of a much, much tougher year-ago comps. ",67,0,0.0
+344,And I presume the tapering is slightly because of the tougher year-ago comps. ,13,0,0.0
+345,"But, I mean, it's still a really impressive growth that you're implicitly guiding to in the back half on the subscription off of really tough comp. ",28,0,0.0
+346,"So, what gives you the confidence to provide that implied strength in the back half on the subscription business?
+
+",19,0,0.0
+347,"Well, thanks, Nehal, for the question. ",6,0,0.0
+348,"I'll let Ken answer maybe more specifically, but I'll say broadly, obviously, we've got good visibility with that element of our revenue stream. ",26,2,0.076923
+349,"And so, there's a lot of metrics and indicators that we look at to determine that. ",17,0,0.0
+350,And we do see a solid growth of our enterprise business. ,11,0,0.0
+351,We've been able to look closely what our enterprise opportunity is. ,12,0,0.0
+352,"As we look out at that over the year, we feel good about how that's going to progress. ",19,0,0.0
+353,"Ken, I don't know if you want to add any color financially on that.
+
+",15,0,0.0
+354,"So, I would say first, as we think about the business, it's improving, it continues to gradually improve. ",19,0,0.0
+355,"As we think about guidance, we're cautiously approaching it. ",10,0,0.0
+356,"And when we think about our guidance for subscription plus maintenance, last year we guided roughly 8% and we did over 12%. ",22,0,0.0
+357,We're guiding here a little over 10% subscription and maintenance for 2021. ,13,0,0.0
+358,"In terms of the license growth so far this year, we feel good about that that we're seeing in terms of that pattern. ",24,0,0.0
+359,"We believe that the creative tools, granted we have higher base, we see continued improvement in that area. ",18,0,0.0
+360,"We have new features and functionality coming out in different areas, whether it be Pro Tools, Sibelius or Media Composer. ",20,0,0.0
+361,"And we think there's a real strong opportunity to continue to grow the creatives at very aggressive growth rates in those areas and really we think we'll see that through Q2, Q3 and Q4 throughout the whole – all four quarters. ",42,0,0.0
+362,"And then the enterprise subscription, as Jeff pointed out earlier, we're just getting started and we're seeing nice uplifts as we move those customers. ",26,0,0.0
+363,"So, we feel very comfortable that we will achieve, if not exceed, the guidance that we provided on subscription and maintenance.
+
+Okay. Great. ",23,0,0.0
+364,"And then why aren't you providing a non-GAAP net income guidance, but you have confidence to provide free cash flow guidance? ",22,0,0.0
+365,"Can you explain to me this bridge on why you have confidence in free cash flow, but not non-GAAP net income?
+
+Okay. ",22,0,0.0
+366,"And then in terms of this free cash flow guidance, which is 30-plus percent year-over-year growth, how much of that is due to favorable working capital dynamics, most specifically probably days payables continuing to go up? ",36,0,0.0
+367,"How much of that is driving that year-over-year growth there in the free cash flow?
+
+Yeah. ",16,0,0.0
+368,"No, we'll get some benefit of working capital and free cash flow, but really it's – we're going to improve profitability, there will be some savings on interest expense obviously from what has occurred. ",36,0,0.0
+369,"So, those are really going to be the two drivers. ",10,0,0.0
+370,"We should get some benefit on working capital, but we're also going to be investing in the business and likely have a little bit more capital expenditures as we look to invest to support our rapidly growing subscription business. ",40,0,0.0
+371,"So, those are the areas that we're investing. ",9,0,0.0
+372,"Working capital will become a source of cash, but it's not a huge source that's driving the improvement. ",20,0,0.0
+373,"It's really profitability that's going to be driving the improvement.
+
+Okay. Great. ",14,0,0.0
+374,"I'll cede the floor. Thank you.
+
+Thanks, Nehal.
+
+",9,0,0.0
+375,We'll go ahead and take our last question from Jack Vander Aarde with Maxim Group. ,16,0,0.0
+376,"Please go ahead.
+
+Great. Hello, gentlemen. ",6,0,0.0
+377,"Thanks for taking my questions.
+
+Hi, Jack.
+
+",7,2,0.285714
+378,"By the way, very impressive free cash flow and subscription growth momentum, which is great to see. ",17,0,0.0
+379,"So, I'll start just with the question for Jeff. ",10,0,0.0
+380,"I'm hoping you can speak – and you've kind of touched upon this already a little bit, but hoping you could speak to any interesting kind of changes in the sentiments and overall tone of maybe what you're hearing from your customer discussions of the non-recurring product categories, which were under pressure in 2020, but gradually improving. ",59,3,0.050847
+381,"So maybe as it relates to storage, live events and graphics and servers. ",13,0,0.0
+382,Are you surprised by any of these categories and customer discussions that more positive in sentiment over the last three months relative to today? ,24,0,0.0
+383,"Anything of note there?
+
+Yeah. ",5,0,0.0
+384,"It's a good question, Jack. ",6,1,0.166667
+385,"I think that, look, overall, I think we're seeing, customers are still being a little bit cautious, but they're all pretty optimistic on also their investment plans for the upcoming year, for this year and, quite frankly, for the next couple years. ",44,0,0.0
+386,"And so, I think, look, there is a bit of pent-up demand in that people didn't execute on projects or on plans so that there will be some benefit from that. ",32,0,0.0
+387,"[indiscernible] (00:52:44) the floodgates are going to open, but I think it's going to help really bring some strength to the business.
+
+",25,0,0.0
+388,Nobody has really put aside plans completely. ,7,0,0.0
+389,I think a lot of people have updated their plans. ,10,0,0.0
+390,And what we're generally seeing from people is that they do see continued strength in the markets. ,18,0,0.0
+391,I'll address live sound separately. ,6,0,0.0
+392,"But in general, whether you're talking about storage or graphics or servers or even the audio consoles for the larger studios, we're seeing those markets continue to strengthen. ",30,0,0.0
+393,We're seeing that as we look into the early part of this year too. ,15,0,0.0
+394,"So, again, we're being cautious, but we're optimistic on what we see. ",14,0,0.0
+395,And the sentiment we're seeing from customers is quite good. ,11,0,0.0
+396,There is some change in how they're going to spend. ,11,0,0.0
+397,"There are people who are going to make big on-prem investments, now they are looking for more kind of hybrid environments where they still have to make investments on-prem, but they're also looking for cloud-based solutions to create a more adaptable workforce that is more work-from-anywhere and is more flexible. ",51,0,0.0
+398,"So I think there's definitely different conversations, but great conversations and they're going well and the funnel that we see looks very good. ",25,2,0.08
+399,"The funnel is stronger this year than when I was looking at last year.
+
+",14,0,0.0
+400,"As far as the live sound market, clearly, it's predicated on the return of events and not just big events, but also the return of people in churches and in other types of venues. ",35,0,0.0
+401,"I will say this, we did see a nice improvement in Q4. ",12,0,0.0
+402,We didn't expect any improvement in the live sound sequentially. ,11,0,0.0
+403,We did see a bit of an improvement in Q4. ,10,0,0.0
+404,"And again, as vaccines get out there and as people get more comfortable and people start reopening, we'll start to see small and medium-sized venues open up and there is some benefit in that for us, including churches, and then obviously the larger concert tours will take a little bit longer to come live again, but we do see them starting to plan and we're even seen some festivals in Europe start to talk about opening up in July and August. ",83,2,0.024096
+405,"So, again, we're optimistic, but we're going to – Ken and I will plan carefully.
+
+Great. ",17,1,0.058824
+406,Thank you for that. ,4,0,0.0
+407,That's a great answer. ,5,0,0.0
+408,And then maybe I'll just follow up with a question for Ken. ,13,0,0.0
+409,"The 2021 guidance for subscription and maintenance revenue, $214 million to $221 million, that was ahead of my forecast at least and so clearly a positive, as I view it. ",30,1,0.033333
+410,Can you maybe provide some additional color on what's embedded in that guide of the subscription portion? ,18,3,0.166667
+411,Maybe like how much of a role does yesterday's latest enterprise subscription product offering play into that? ,18,1,0.055556
+412,"And any other factors, I guess, as it relates to the subscription between enterprises and creatives?
+
+",16,0,0.0
+413,"I would say that, hey, I think in general, the growth will continue to be very strong as we think about the subscription business. ",24,0,0.0
+414,I think our creative base is higher than enterprise. ,9,0,0.0
+415,"So, just the growth rates will look lower on the creatives because the base is so much higher, but we expect the dollar growth to be very, very solid across all segments – Pro Tools, Media Composer and Sibelius for the creatives as we're adding product functionality and those will be in excess of in aggregate the 30% that one of the analysts indicated earlier. ",65,2,0.030769
+416,"So, we expect that to be more solid. ",8,0,0.0
+417,And then really the enterprise will have stronger growth rate just because of the base and we expect that to be a significant contributor to the total subscription revenue. ,29,1,0.034483
+418,"So, we believe we outperformed our strategic revenue guidance last year. ",11,0,0.0
+419,"We believe these numbers, although they're attractive, we think that we continue to execute this potential for outperformance. ",19,0,0.0
+420,"But at this point, this is what we feel comfortable in guiding. ",12,0,0.0
+421,"We think we'll have solid double-digit strategic revenue performance with subscription being the leading category driving that.
+
+Got it. Great. ",21,0,0.0
+422,"Well, I wish you guys the best and I appreciate the time. Thank you.
+
+Thanks, Jack.
+
+Thank you.
+
+",18,1,0.055556
+423,We do have a follow-up question. ,6,0,0.0
+424,We'll go ahead and take that with Nehal Chokshi with Northland Capital Markets. ,14,0,0.0
+425,"Please go ahead with your follow-up question.
+
+Yeah. Thank you. ",10,0,0.0
+426,"So, you guys had a press release I think about a month ago where you said that you had 3 million freemium downloads and 1 million of them had occurred over the last 12 months. ",35,0,0.0
+427,"I believe that works out to about 10% conversion rate freemium to pay both cumulatively as well as over the past year, which seems pretty good. ",26,2,0.076923
+428,"Do you believe that there is room for improving that?
+
+",10,1,0.1
+429,"So, Nehal, let me say, so, yes, it was actually – just to be precise, 3 million was announced and it was 11 months to get that third million going. ",29,0,0.0
+430,"So, with first, we've seen acceleration of that product and that is a very successful product for us. ",19,0,0.0
+431,"Now, I will say this. ",5,0,0.0
+432,Not all of our subscriptions come from the freemium conversion. ,10,0,0.0
+433,"So, I would say, our conversion rate is not at that 10%, but I will say that our conversion rate is at very – it depends on the market you're talking about. ",32,0,0.0
+434,But I would say they are very much in line with what people see at the high end of what people see in conversions for software products like this. ,29,0,0.0
+435,"So, our conversions are very strong there, but it's not the only source of conversions.
+
+",16,0,0.0
+436,"That said, we're getting better and better at that conversion and in fact, as Ken mentioned, there is some capital expenditure that actually even made in late 2020 and we're going to be making in 2021 to continue to put more strengthen in our internal machines, if I can call them that, to be able to really drive conversions and drive that revenue. ",65,0,0.0
+437,"So, it's a very strong element of our growth, but it's not the only part of our growth.
+
+Okay. Great. ",22,0,0.0
+438,And then how big do you think is the user TAM for the creatives here? ,15,0,0.0
+439,"I mean, how many more freemium downloads do you think you can drive over the course of, say, like 5 or 10 years?
+
+",23,0,0.0
+440,"Well, I'll say this. ",5,0,0.0
+441,I don't want to steal the news from the Investor Day. ,12,0,0.0
+442,We are going to go with this in some detail with market data during Investor Day. ,16,0,0.0
+443,"But I'll say this, Nehal, it is tens of millions of creative users between audio and video that are out there and we've only really scratched the surface I think and the opportunity we see. ",37,0,0.0
+444,"As you saw in my remarks and the slide we put in there, that's simply a little bit to what we want to talk about Investor Day, but we see a really large TAM here. ",36,0,0.0
+445,"And as we look at our strategy and we look at our innovation plans, we see an opportunity to really go after a lot there from a market opportunity.
+
+Okay. Great. ",31,0,0.0
+446,"Thank you very much. Congratulations.
+
+Yeah. Thanks, Nehal. Appreciate it.
+
+",10,0,0.0
+447,"And with that, I'd like to turn the call back over to Mr. ",14,0,0.0
+448,"Rosica for any additional or closing remarks.
+
+Okay. ",8,0,0.0
+449,"Thank you, operator. ",3,0,0.0
+450,So I'll close by saying that Avid is today a much stronger company than we were at the start of 2020. ,22,0,0.0
+451,"Our intention on this call has been to give our investors and others ample additional insights that proves Avid's ability to skillfully navigate the future, keep growing and remain consistently profitable. ",32,0,0.0
+452,"We look forward to engaging with you again during Avid's annual Investor Day, which we expect will take place virtually during May. ",23,0,0.0
+453,"Today, we only touched briefly on the widening horizon of Avid's total market opportunity. ",15,0,0.0
+454,We'll continue to explore this in detail during that event. ,11,0,0.0
+455,So I hope you can join us. ,7,0,0.0
+456,"As Ken had pointed out earlier, Investor Day details are coming soon.
+
+",12,0,0.0
+457,"So, on behalf of everyone and Avid, I extend our best wishes for the continued safety and health of everyone who follows and collaborates with us. ",26,1,0.038462
+458,We are deeply grateful for your support throughout this very challenging past year. ,13,2,0.153846
+459,"Good bye for now. Talk soon.
+
+",6,0,0.0
+460,"Once again, that does conclude our conference.",7,0,0.0

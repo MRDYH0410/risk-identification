@@ -1,0 +1,274 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"raw transcript
+
+CIRCOR International, Inc
+
+Q1 2005 Earnings Call
+
+Apr. ",10,0,0.0
+1,"28, 2005
+
+Company
+
+
+Ticker
+
+
+Event Type
+
+
+Date
+
+
+www .",8,0,0.0
+2,"Ca ll St r eet . com
+
+•
+
+21 2. 9 31 . ",10,0,0.0
+3,"65 1 5 •
+
+C op yr i g ht © 20 0 5 C a ll S tr ee t
+
+1
+
+Operator: Good day, ladies and gentlemen. ",26,0,0.0
+4,"Welcome to CIRCOR International's first quarter
+
+turn the conference over to your host, Mr. ",15,0,0.0
+5,"Curran McKeon from the company's Investor Relations
+
+firm. ",9,0,0.0
+6,"Please go ahead, sir.
+
+",4,0,0.0
+7,"Curran McKeon, Host
+
+Thank you very much and good morning, and welcome to our first quarter earnings call. ",18,0,0.0
+8,"Our
+
+objectives today are to review the company's recent performance and provide its updated outlook
+
+on 2005, with David Bloss, the Chairman and CEO of Circor; Ken Smith, the company's Chief
+
+Financial Officer; and Bill Higgins, the company's executive vice president and COO. ",46,0,0.0
+9,"After their
+
+Before we start, though, two administrative notes. ",9,0,0.0
+10,"First, the slides we will be referring to today are
+
+available on CIRCOR's website at www.circor.",18,0,0.0
+11,"com, under the link Quarterly Earnings from the
+
+our future expectations. ",11,0,0.0
+12,"These expectations are subject to known and unknown risks, uncertainties
+
+and other factors. ",13,0,0.0
+13,"For a full discussion of these factors we advise you to read about them in the
+
+company's 2004 Form-10K, which also can be viewed on the company's website. ",30,0,0.0
+14,"Of course, the
+
+actual results could differ materially from those anticipated or implied from today's remarks.
+
+",17,2,0.117647
+15,"Now, let me turn the call over to CIRCOR's Chairman, David Bloss.
+
+",13,0,0.0
+16,"David Bloss, CEO
+
+Good morning, everyone. Thank you.
+
+",8,0,0.0
+17,"Well, as you can see from our first quarter earnings release, we're off to a good start in 2005. ",20,0,0.0
+18,"Our
+
+markets appear to be in pretty good shape and, judging from our increase in revenues, orders and
+
+backlog that we've reported.
+
+",23,1,0.043478
+19,"Within our energy products segment, the North American petrochemical and chemical processing
+
+spending activity has moved upward, although Canada is not as strong as we would like, but it has
+
+improved as well. ",33,0,0.0
+20,"On the international project front, quotations remain very active, although our
+
+shipments this quarter from our Pibiviesse operation was a lower percentage of the company's
+
+overall total.
+
+",28,0,0.0
+21,"At Pibiviesse we've been working on some rather unique products for an Exxon Mobil project.
+
+",16,0,0.0
+22,"These products are the first of their kind, and their high-pressure, large-bore ball valves for
+
+gathering and transmission lines for high pressure natural gas applications in the Persian Gulf.
+
+",29,0,0.0
+23,"Just to give you an idea of what I'm speaking about, here, the most difficult of these values was a
+
+28-inch 7000 PSI ball valve – that's 28-inch diameter – 7000 ball valve – that ended up weighing
+
+over 58 tons. ",40,0,0.0
+24,It is made of stainless steel with Inconel overlays. ,9,0,0.0
+25,"These products took a lot of time
+
+and effort and cost for us to develop because they're unique, and we expect them to have far-
+
+ranging applications going forward in this region. ",33,0,0.0
+26,"However, it delayed our ability to finish and ship
+
+other orders, which are now sitting in backlog, and which we hope to flesh out over the next two
+
+quarters, therefore the mix of higher-margin products out of this operation, as a percentage of our
+
+total energy products segment was lower than recent levels during this first quarter of 2005, but it's
+raw transcript
+
+CIRCOR International, Inc
+
+Q1 2005 Earnings Call
+
+Apr. ",72,0,0.0
+27,"28, 2005
+
+Company
+
+
+Ticker
+
+
+Event Type
+
+
+Date
+
+
+www .",8,0,0.0
+28,"Ca ll St r eet . com
+
+•
+
+21 2. 9 31 . ",10,0,0.0
+29,"65 1 5 •
+
+C op yr i g ht © 20 0 4 C a ll S tr ee t
+
+2
+
+project backlog and activities remain very strong, and we expect margins to balance out during this
+
+year, as indicated in our projections.
+
+",42,0,0.0
+30,"Within our instrumentation and thermal fluids control segment, the general instrumentation markets
+
+have improved in North America and continue to be strong in Europe. ",24,0,0.0
+31,"Our steam markets are up
+
+slightly as we've been able to secure U.S. ",15,0,0.0
+32,"Navy engineering contracts to help offset the decline in
+
+product sales to this particular application. ",15,1,0.066667
+33,"In addition, the other steam markets, including HVAC
+
+and Powergen are showing some improved strength.
+
+",15,0,0.0
+34,"Within our aerospace operations, commercial activity is moving up, offsetting the decline in the
+
+military switch revenues, which was better last year, due to the Middle East conflict. ",28,2,0.071429
+35,"Also, all
+
+results include the positive effect of the Loud acquisition for 2.",13,0,0.0
+36,5 months of the quarter. ,5,0,0.0
+37,"Loud
+
+contributed to our bottom line, and its shipments are expected to increase in the second quarter.
+
+",17,0,0.0
+38,"Profitability for our instrumentation and thermal fluid control segments showed some strong
+
+incremental earnings on revenue growth, and a favorable mix, as well as the realization of price
+
+increases implemented in mid-to-late 2004. ",33,0,0.0
+39,"We're expecting that margins in this segment will
+
+bounce around a little bit this year due to the mix of shipments and some additional cost increases,
+
+but overall they should have a good year.
+
+",35,0,0.0
+40,"On a consolidated basis, we've had to continually absorb the high cost of compliance Sarbanes-
+
+Oxley 404, which Ken will speak to in a few minutes. ",27,3,0.111111
+41,"From a cashflow standpoint, we did use toms
+
+cash this quarter. ",11,0,0.0
+42,"Besides acquiring Loud, we had to bring in more inventory to match our rising
+
+backlog and order rates. ",18,0,0.0
+43,"Particularly our Pibiviesse operation had an increase in inventories, due
+
+to a buildup of backlog – and a refer you back to my previous comments on our delayed shipments.
+
+",28,0,0.0
+44,"We expect that these inventories will be brought down as the shipments are made in the next few
+
+quarters.
+
+",19,0,0.0
+45,"Our Lean initiatives are targeted to prevent inventory increases from happening, and to reduce our
+
+obvious our overall inventory requirements in the long run, but, as you know, we're just getting
+
+started on Lean transition, which Bill Higgins, our COO, is leading, so we expect decreases in
+
+inventory going forward as we ship our backlogs and implement new processing systems.
+
+",61,2,0.032787
+46,"At this point I'll let Ken and Bill take you through the details of our first quarter results. Ken?
+
+",20,0,0.0
+47,"Ken Smith, CFO
+
+Thanks David, and I'll start with slide number 3. ",13,0,0.0
+48,"As David pointed out, we had a very solid quarter
+
+[audio gap] double-digit order revenue growth versus first quarter 2004. ",20,0,0.0
+49,"After revenues, David
+
+cited the major factors, including favorable market conditions and the customer price increases
+
+instituted in mid-2004. ",19,0,0.0
+50,"Our only noteworthy revenue decline was the lower shipments to Middle
+
+East oil and gas project that they described.
+
+",19,2,0.105263
+51,"An overall profitability increase, benefiting from the factors listed on the slide. ",12,0,0.0
+52,"On free cash flow,
+
+we had invested in inventory to help support our record backlog, and in CapEx, we completed the
+
+purchase of a new facility in the Netherlands for nearly $3 million, and into which we plan to
+
+consolidate certain of our smaller European instrumentation businesses in late 2005, and then in
+
+2006.
+
+",54,3,0.055556
+53,"Now turning to slide number 4, the Q1 change in segment operating income showed nearly a 25%
+
+earnings increase on incremental revenue of $12 million. ",25,0,0.0
+54,"Regarding corporate expenses, the
+
+change reflects the considerable cost to comply with section 404 of the SOX, which involved testing
+
+of internal controls at 9 of our business units. ",29,1,0.034483
+55,"We learned a lot from the first year of compliance,
+
+and I will most certainly be personally focused on reducing our cost of compliance in 2005.",26,7,0.269231

@@ -1,0 +1,892 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to your host, Mr. ",13,0,0.0
+1,"James Culligan, Director of Investor Relations at CTG. ",8,0,0.0
+2,"Please go ahead.
+
+",3,0,0.0
+3,"With that, I'd like to turn it over to Jim to begin the discussion.
+
+",15,0,0.0
+4,"Thanks, Jim, and good morning, everyone. ",6,0,0.0
+5,This is Jim Boldt. ,4,0,0.0
+6,"I want to thank you for joining us this morning for our fourth quarter earnings conference call.
+
+",17,0,0.0
+7,"You saw in our news release, our revenue decreased when compared to last year as we continue to experience delays in healthcare project starts, as hospitals deal with low reimbursements from the government and as we experienced a reduction in spending from a significant staffing customer. ",46,1,0.021739
+8,"Our focus on expense control partially offset the impact from lower than forecasted sales revenue in the quarter, the net of which caused our earnings per share to come in at the low end of our guidance.
+
+",37,0,0.0
+9,"I'm going to talk more about our results and what we see for the 2014 first quarter and full year, but first I'm going to ask Brendan to start off with a review of our 2013 fourth quarter and full year financial results. Brendan?
+
+Thanks, Jim. ",48,0,0.0
+10,"Good morning, everyone. ",3,0,0.0
+11,"For the fourth quarter of 2013, CTG's revenue was $102.",11,0,0.0
+12,"7 million, a decrease of $5.",6,0,0.0
+13,2 million compared with the fourth quarter of 2012. ,9,0,0.0
+14,"Fourth quarter 2013 had 65 billing days, one more than the fourth quarter of 2012. ",15,0,0.0
+15,Solutions revenue in the fourth quarter of 2013 totaled $40.,10,0,0.0
+16,"4 million, a decrease of $4.",6,0,0.0
+17,9 million or 10.,4,0,0.0
+18,"7% compared to the fourth quarter of 2012, primarily due to lower revenue from Electronic Medical Record project.
+
+",18,0,0.0
+19,"As a percentage of total revenue, Solutions revenue was 39% compared to 42% a year ago. ",16,0,0.0
+20,Staffing revenue in the quarter decreased by $0.,8,0,0.0
+21,3 million or 0.5% to $62.,7,0,0.0
+22,"3 million, reflecting reductions in staffing from a large client offset by higher demand for technical resources from several other clients.
+
+",21,0,0.0
+23,"Fourth quarter revenue from IBM, our largest customer was $22.",10,0,0.0
+24,4 million compared with $27.,5,0,0.0
+25,9 million in fourth quarter 2012. ,6,0,0.0
+26,"As a percent of total revenue, revenue from IBM decreased to 21.",12,0,0.0
+27,8% in the 2013 fourth quarter compared with 25.,9,0,0.0
+28,"8% of total revenue in the 2012 fourth quarter.
+
+",9,0,0.0
+29,Revenue from our European operations was $20.,7,0,0.0
+30,"9 million, a 14% increase from $18.",7,0,0.0
+31,3 million recorded in last year's fourth quarter. ,9,0,0.0
+32,"The effect of foreign currency fluctuations during the fourth quarter of 2013 increased consolidated revenue by approximately $900,000.
+
+",19,1,0.052632
+33,"On a local currency basis, our European revenue increased by 8.",11,0,0.0
+34,7% compared with the 2012 fourth quarter. ,7,0,0.0
+35,"Excluding the effect of the etrinity acquisition that we closed in February 2013, European revenue increased by 10.4% in U.S. ",22,0,0.0
+36,dollars or 5.,3,0,0.0
+37,"4% in constant currency.
+
+",4,0,0.0
+38,Direct costs as a percentage of revenue were 78.,9,0,0.0
+39,"3% in the fourth quarter, the same as in the fourth quarter 2012. ",13,0,0.0
+40,"SG&A expenses decreased approximately $900,000 from the fourth quarter of 2012 and remained at 15.",17,1,0.058824
+41,"8% of revenue, primarily as a result of fewer non-billable personnel and lower incentive compensation expenses.
+
+",16,0,0.0
+42,The billable travel expenses included in the fourth quarter 2013 revenue and direct costs were $2.8 million. ,18,0,0.0
+43,The billable travel expenses for the fourth quarter of 2012 totaled $3.2 million. ,14,0,0.0
+44,Fourth quarter operating income was $6.,6,0,0.0
+45,"1 million, a decrease of approximately $300,000 or 4.8% year-over-year. ",12,0,0.0
+46,Operating margin in the fourth quarter was 5.,8,0,0.0
+47,"9% of revenue, the same as last year.
+
+",8,0,0.0
+48,"The year-over-year decrease in our operating income was due primarily to decreases in our health solutions revenue, offset by the lower SG&A expenses. ",24,0,0.0
+49,Net income in the fourth quarter was $3.,8,0,0.0
+50,"7 million, a decrease of $320,000 or 8% compared to the fourth quarter 2012 excluding a gain from life insurance proceeds recorded in the fourth quarter of 2012. ",29,0,0.0
+51,"On a per diluted share basis, net income was $0.",10,0,0.0
+52,"22 for the quarter, a $0.",6,0,0.0
+53,"02 decrease compared to the fourth quarter of 2012, after excluding the gain from life insurance proceeds.
+
+",17,0,0.0
+54,A decrease in the earnings per share is due to lower operating income and a higher income tax rate in the fourth quarter of 2013. ,25,0,0.0
+55,The tax rate for the 2013 fourth quarter was 38.,10,0,0.0
+56,4% compared to 35.,4,0,0.0
+57,"8% in the 2012 fourth quarter, excluding the effect of the life insurance proceeds. ",14,0,0.0
+58,"This lower rate in the fourth quarter 2012 was primarily the result of the reversal of certain tax reserves that did not occur in the fourth quarter of 2013.
+
+",29,0,0.0
+59,We expect the tax rate in the first quarter 2014 to be between 39% and 41%. ,16,0,0.0
+60,The higher estimated rate in the first quarter is a result of certain federal tax credit laws not yet being extended for 2014. ,23,0,0.0
+61,"We expect the tax rate for the full year 2014 to be between 38% and 40% compared to 35.6% for 2013.
+
+",22,0,0.0
+62,"The higher estimated rate in 2014 is a result of certain federal tax credits related to 2012, which were recorded in 2013 because the legislation relating to those 2012 tax credits was not passed until January 2013.
+
+",37,2,0.054054
+63,The 2013 fourth quarter results include equity compensation expense of approximately $0.,12,0,0.0
+64,"03 per diluted share, net of tax, while the fourth quarter 2012 included equity compensation expense of $0.",18,0,0.0
+65,"02 per diluted share, net of tax.
+
+",7,0,0.0
+66,"Our head count at the end of the fourth quarter was 3,700, a decrease of 100 people or 2.",20,0,0.0
+67,"6% compared to the end of the third quarter 2013, and 200 fewer than at the end of the fourth quarter 2012. ",22,0,0.0
+68,"Of the 3,700 employees at the end of the fourth quarter 2013, 91% were billable resources.
+
+",17,0,0.0
+69,"At the end of the fourth quarter 2013, we had no debt and $46.",14,0,0.0
+70,2 million of cash on the balance sheet compared to no debt and $40.,14,0,0.0
+71,6 million of cash at the end of fourth quarter 2012. ,11,0,0.0
+72,Both the fourth quarter of 2013 and 2012 ended between U.S. ,12,0,0.0
+73,"biweekly payroll dates.
+
+",3,0,0.0
+74,"Our days sales outstanding were 62 days at the end of the fourth quarter of 2013, compared with 68 at the end of the third quarter 2013. ",27,0,0.0
+75,The decrease in DSO was due to the timing of the cash proceeds received at the end of the comparative quarters. ,21,0,0.0
+76,Our cash provided from operations in the fourth quarter of 2013 was approximately $18.,14,0,0.0
+77,"2 million, as compared with $11.",6,0,0.0
+78,"4 million in the fourth quarter of 2012, related primarily to changes in working capital. ",15,0,0.0
+79,"In the quarter, we had $1.",6,0,0.0
+80,"1 million in capital expenditures and recorded depreciation expense of $820,000.
+
+",12,0,0.0
+81,"We repurchased 116,000 shares of CTG common stock during the fourth quarter of 2013 and 59,000 shares in the first quarter of 2014. ",25,0,0.0
+82,Our current repurchase authorization is for approximately 1.,8,0,0.0
+83,1 million shares. ,3,0,0.0
+84,"As it remains accretive to our earnings, we intend to continue our repurchase program during the remainder of 2014. Jim?
+
+Thanks, Brendan. ",22,0,0.0
+85,"In aggregate, revenue declined by 5% in the 2013 fourth quarter with our Solutions business decreasing 11% to 39% of our total revenue. ",23,0,0.0
+86,"The decline in Solutions business came from our healthcare vertical where our hospital clients faced with a reduction in income and cash flow due to the sequester cuts to Medicare as well as other reductions in government reimbursements have reduced spending.
+
+",41,1,0.02439
+87,"On our conference call at the end of October, we mentioned we had received two RFPs for Electronic Medical Record projects for which the hospitals had not decided what IT services firms will be awarded those projects. ",37,0,0.0
+88,We received one new RFP for an EMR project since that call. ,12,0,0.0
+89,"We've won one project, which will start up in the first quarter of 2014 and are still waiting a decision on the other two RFPs as to what IT services firm will be chosen for those projects. ",38,3,0.078947
+90,"When we started the fourth quarter of 2013, we had 15 active EMR projects. ",14,0,0.0
+91,"During the fourth quarter, there were no projects that started or ended. ",12,0,0.0
+92,"Therefore, at the end of the fourth quarter 2013, we had 15 active EMR projects.
+
+",15,0,0.0
+93,"In the short-term, we believe that our EMR business growth will be constrained due to hospitals having to deal with the reimbursement cuts that have occurred. ",26,1,0.038462
+94,We've seen hospitals go through cycles like this before where they had to delay capital spending. ,17,0,0.0
+95,It occurred in 1998 when the U.S. ,8,0,0.0
+96,government balanced the federal budget by reducing Medicare and Medicaid payments. ,11,0,0.0
+97,"After a period of time, the government realized it was beginning to bankrupt smaller hospitals and increased reimbursements.
+
+",18,0,0.0
+98,"Again, in the first half of 2009, hospitals stopped launching new projects as the tax-exempt bond market where most hospitals finance their long-term capital needs virtually disappeared. ",27,1,0.037037
+99,"When this credit crunch eased, CTG's business recovered. ",9,0,0.0
+100,So the markets again constrained in the short-term. ,8,1,0.125
+101,"Long-term, we still think there's a significant opportunity for growth in our EMR business.
+
+",15,0,0.0
+102,"There are many hospitals that do not currently have EMR application, and others that have applications that will not meet the more stringent standards that are about to be imposed. ",30,3,0.1
+103,"There'll also be a lot of work required for hospitals that have met the requirements of meaningful use Stage 1 to meet the requirements of meaningful use stages 2 and 3.
+
+",32,3,0.09375
+104,"The health information exchanges will have to be built to facilitate the exchange of records, and we're positioned in Europe to participate in their adoption of EMR when it occurs. ",31,2,0.064516
+105,"Given the work that needs to be done, we're optimistic in the long-term about our EMR business. ",18,0,0.0
+106,"Fortunately for CTG, EMRs are not our only healthcare offerings and the acquisition of etrinity and our other healthcare offerings continue to have a positive impact on our business.
+
+",29,0,0.0
+107,We've recently seen an increase in the number of RFPs we are receiving for healthcare outsourcing engagements. ,18,0,0.0
+108,"In the current tight provider spending environment, we see excellent opportunity for us in application outsourcing as it creates significant immediate savings for hospitals without them making a large financial investment. ",31,0,0.0
+109,"CTG also has an outstanding reputation in this area and these engagements are typically for multiple years providing an annuity-like revenue stream.
+
+",22,0,0.0
+110,Our SaaS offerings added approximately $0.,6,0,0.0
+111,06 to our earnings per share in 2013 with all of it being generated in the first three quarters. ,19,0,0.0
+112,We had forecast $0.03 to $0.,7,0,0.0
+113,05 in earnings per share in the fourth quarter from these offerings. ,12,0,0.0
+114,"However, our FWA client, a small payer concerned about what impact pursuing these claims might have on their relationship with their provider network has not processed the FWA claims that we identified.
+
+",32,3,0.09375
+115,The current challenge we're facing in the sale of this product is the problems that have occurred with federal and state insurance exchanges with the implementation of the Accountable Care Act. ,32,3,0.09375
+116,"For example, one FWA engagement we anticipated closing in the fourth quarter did not happen because our clients dealing with one of the states that has issues and has shut down all non-essential projects until they're comfortable that the exchange is functioning properly.
+
+",44,5,0.113636
+117,"Having covered healthcare, I'd also like to talk about the other three vertical markets on which we focus. ",19,0,0.0
+118,"Our technology service provider market, which is all lower margin staffing business, declined in the fourth quarter 2013 based upon a reduction in a significant customer's need for external IT resources. ",32,1,0.03125
+119,Our financial services vertical had another excellent quarter. ,8,0,0.0
+120,Most of the revenue gain in financial services came from our European operations. ,13,0,0.0
+121,"Our energy business revenue was flat when compared to the fourth quarter 2012.
+
+",13,0,0.0
+122,"Turning to our staffing business, its revenue declined by 0.",10,1,0.1
+123,"5%, when you compare the fourth quarter 2013 to the fourth quarter 2012. ",13,0,0.0
+124,"The decline in staffing business from a significant customer, I just mentioned, was almost totally offset by an increase in demand from other clients.
+
+",24,1,0.041667
+125,"Looking forward to the first quarter of 2014, we're forecasting total revenue to be in the range of $98 million to $100 million. ",24,0,0.0
+126,"It's worthwhile to note that there are only 62 billing days in the first quarter of 2014 versus the 65 billing days in the fourth quarter of 2013, and the 63 billing days in the first quarter of last year. ",41,0,0.0
+127,We're forecasting earnings per share in the first quarter 2014 to be in the range of $0.18 to $0.,21,0,0.0
+128,"20 per diluted share.
+
+",4,0,0.0
+129,"For the 2014 full year, we currently expect a revenue range of $410 million to $420 million or a 1% decrease at the midpoint of our guidance when compared to 2013. ",31,0,0.0
+130,"Based upon our revenue forecast and the anticipated mix of business, we expect our 2014 net income per diluted share to be in the range of $0.",27,0,0.0
+131,"90 to $1 per share, or a 3% increase from 2013 at the midpoint of our guidance.
+
+",17,0,0.0
+132,We thought it'd be helpful if we spent some time explaining how we set our guidance for 2014. ,19,0,0.0
+133,"For our staffing business and our traditional IT solutions business, we set the guidance the same as we have in the past in that we've estimated engagements that we are currently working on, as well as engagements that we anticipate will be signed later in the year.
+
+",48,2,0.041667
+134,"As the technology is similar, we've grouped three of our new offerings together and are calling them data analytics. ",20,0,0.0
+135,"The three data analytics offerings are our big data offering, and our two SaaS offerings, which are our clinical decision support systems for chronic kidney disease and our [indiscernible] (15:13).
+
+",31,0,0.0
+136,"For these data analytics offerings, we've only included engagements in our guidance for the year in cases where the client's given us a verbal commitment that they want to proceed and we're negotiating the contract with the client or where we've executed a letter of intent on the project.
+
+",53,3,0.056604
+137,"Currently, we've included in our forecast for 2014, approximately $6 million of revenue for these contracts that are in process, and associated earnings per share for these projects of approximately $0.17. ",33,0,0.0
+138,"We do believe that we will sell more than $6 million of data analytic services in 2014, but cannot accurately forecast this business because these offerings are still in the introductory stage of the product lifecycle and we don't have enough history to accurately project which opportunities will be closed.
+
+",51,0,0.0
+139,"In addition, because of their high margins, a small amount of revenue from these offerings has a large impact on our EPS. ",22,0,0.0
+140,"If you think about it, it's only February of the year and in the first two months, we've sold $66 million of these offering, twice as much as we sold in 2013. ",34,0,0.0
+141,"As the year progresses, we'll adjust our guidance accordingly for additional wins.
+
+",13,0,0.0
+142,"As to our quarterly estimates in the first quarter 2013, the government extended the R&D credit retroactively to January of 2012, which increased our EPS in that quarter last year by $0.",33,0,0.0
+143,02 per share. ,3,0,0.0
+144,"In addition, in the first quarter of 2013, we earned $0.",11,0,0.0
+145,"02 from our data analytics offerings and we're not forecasting any income in the data analytics area in the first quarter of 2014 as we anticipate that the data analytic projects included in our guidance will begin in the second quarter of 2014.
+
+",44,1,0.022727
+146,The data analytic projects included in our guidance with respect to the beginning of second quarter should increase our EPS by approximately $0.,23,0,0.0
+147,"06 per share per quarter causing the EPS for the last three quarters of the year to be considerably higher than in the first quarter of the year.
+
+",28,0,0.0
+148,"Looking at our revenue guidance for the year, we currently think our healthcare business will decline by approximately 11% in 2014. ",21,1,0.047619
+149,That assumes the government's reduction and reimbursements will continue throughout 2014 limiting EMR starts. ,15,2,0.133333
+150,"Offsetting some of the decline in EMR revenue are expected increases in our revenue from other offerings such as outsourcing, ICD-10 and consulting services tied to healthcare reform.
+
+",28,0,0.0
+151,"For our non-healthcare solutions business, we're projecting a revenue increase of approximately 3%. ",14,0,0.0
+152,We're forecasting a 3% increase in our staffing business in 2014. ,12,0,0.0
+153,We continue to remain optimistic about CTG's long-term growth potential while we're going through a transitional period at this time. ,22,0,0.0
+154,"Longer term, we expect our healthcare business to return the growth as the EMR work is completed. ",17,0,0.0
+155,"In the short-term, we expect to see growth in outsourcing ICD-10 and healthcare IT consulting work.
+
+",16,0,0.0
+156,"In addition, we positioned CTG to participate in the adoption of U.S. ",13,0,0.0
+157,package software by European hospitals. ,5,0,0.0
+158,"We're pleased that we've already been able to line up $6 million in data analytics sales for the year, and we'll adjust our guidance for further wins as the year progresses.
+
+",34,0,0.0
+159,"If we look at how CTG is positioned in healthcare, one of the world's fastest-growing industries, you can see why we continue to be optimistic in our future long-term growth opportunities.
+
+",32,0,0.0
+160,"With that, I'd like to open the call for questions if there are any. ",15,3,0.2
+161,"Operator, would you please manage the question-and-answer period?
+
+Hi. ",9,0,0.0
+162,"Good morning, guys.
+
+",3,0,0.0
+163,"Good morning, Brian.
+
+",3,0,0.0
+164,"The first question, I guess, I was a little bit confused, the data analytics business, how much did that contribute in revenue and earnings in 2013? ",26,1,0.038462
+165,"Did you give those numbers?
+
+",5,0,0.0
+166,"No, I didn't, but it was $3 million in revenue in 2013 and $0.",15,0,0.0
+167,"06 per share.
+
+",3,0,0.0
+168,So why on twice the revenue – I'm sorry. ,9,0,0.0
+169,"No, that's okay. ",4,0,0.0
+170,"So when you say you booked $6 million through February for the year, are those new wins you won in January and February? ",23,0,0.0
+171,"Are you talking about what you won last year?
+
+No. ",10,0,0.0
+172,They actually would have been sold. ,6,0,0.0
+173,The customers made their commitments in January and February of this year. ,12,2,0.166667
+174,"We haven't signed the final contracts with them but they've – as I said, they've either given us a verbal commitments that they're going to go through with the project and we're actually negotiating the contract with them or we've actually gotten a signed memo of intent with the detail of what they want us to do.
+
+",62,1,0.016129
+175,"And can you talk about which products, I mean, have you had another fraud, waste and abuse win? ",18,1,0.055556
+176,"Have you had a new medical IT management win and just sort of give us a sense of where that extra revenue is coming from?
+
+Sure. ",26,0,0.0
+177,"One is actually a big data and the other one is fraud, waste and abuse.
+
+Okay. ",16,2,0.125
+178,"And then the customer that is concerned about going after their claims, have they walked away from the contract or are they expecting you – have they given you a timeline of when they might start to go after those claims?
+
+No. ",41,4,0.097561
+179,"The way the contracts are set up, we'll reimburse when they actually receive the money back. ",17,0,0.0
+180,"So they have to process the claims that we give them, but they're not required to process the claims and I don't think any payer would kind of contract like that in advance, if they have to process the claim whether they agree with it or not.
+
+",49,4,0.081633
+181,The clients are not disputing that we're right. ,9,0,0.0
+182,"I mean, they've pretty much signed off that we're correct that the claims would fall under a fraud, waste and abuse and that there is recovery. ",28,4,0.142857
+183,"They're concerned about their provider network and the impact that it'll have on them and they just have stopped and are trying to decide what they want to do.
+
+",31,1,0.032258
+184,And so have they not decided whether they'll move forward at all with going after [ph] these claims? ,19,2,0.105263
+185,"(21:28) Have they communicated what their plan is?
+
+",9,0,0.0
+186,"No, they have not.
+
+",4,0,0.0
+187,"And so how do this alter your view of the business in total basically, the small-to-medium size hospitals that don't have the clout that the larger hospitals have.
+
+",29,0,0.0
+188,"Well, it isn't hospitals, it's payers.
+
+",8,0,0.0
+189,"I meant payers, sorry.
+
+Okay.
+
+Sorry. Sorry, yeah.
+
+",8,0,0.0
+190,It's altered our view on – we're now concerned that smaller payers won't do it. ,17,1,0.058824
+191,"Medium and large payers, we think will do it because the provider actually needs them. ",15,1,0.066667
+192,"Actually, the fraud, waste and abuse, we decided that we'd try another market. ",14,1,0.071429
+193,"The fraud, waste and abuse that I mentioned that we are expecting to sign up shortly, that is included in our guidance is a very large employer with a self-insured plan and we can't think of why an employer wouldn't want their money back if there was claims that were paid that shouldn't have been. ",58,4,0.068966
+194,"So we're trying that market.
+
+Okay. ",7,0,0.0
+195,"And then I guess the last question, and I'll get back in the queue, as I have others. ",19,1,0.052632
+196,"Can you go over – maybe outline for your EMR projects, how you expect them to expire or end complete throughout the year? ",22,2,0.090909
+197,"I mean – and I guess, the reason I'm asking that is, do you have to replace that revenue or will there be more work at those contracts as you move forward?
+
+",32,1,0.03125
+198,"Well, that's the reason that our healthcare revenues declined. ",10,1,0.1
+199,"In 2013, we had just over $60 million of EMR revenue and almost all of them are two-year projects. ",19,1,0.052632
+200,"So we're assuming that $30 million of EMR projects will end and they're ending because we almost always come in on-time and on-budget but they're ending because we did a good job.
+
+",35,1,0.028571
+201,"Once we finish that client with – project with that client, the client doesn't need our people anymore. ",18,0,0.0
+202,"We've actually train their people in order to maintain the applications as part of the project and there aren't as many – and so we're assuming for 2014, which I guess is your question, that there'll be about $30 million of projects that end. ",47,1,0.021277
+203,"And then either end we are expecting to see some new projects start like we just have a project that's starting up in February.
+
+",25,0,0.0
+204,"So as the hospitals deal with this reimbursement problem, they're not all going to come out of it at once. ",21,0,0.0
+205,They seem to be coming out of it separately and we expect to start some up and not that many. ,20,0,0.0
+206,So we're going to end about $30 million in EMR projects. ,12,0,0.0
+207,"And then, either through new EMR or we think we're doing a fair amount of outsourcing in 2014 as well as ICD-10 work, we'll get about $15 million in new business, so that the drop is really because there aren't that many EMR projects that are starting up.
+
+",51,0,0.0
+208,Let me just take a second because this is actually a good area to talk about because it's key to our guidance this year and talk about what we see happen in the hospitals and why they still seem to be somewhat disarrayed. ,44,0,0.0
+209,"And I'm going to use their [ph] own name (24:36) obviously, but we have a very good well-run hospital system. ",22,0,0.0
+210,"It's over 1,000 beds and after the sequester hit, kind of in March and April of last year, they realized that it wasn't going to go away.
+
+",30,0,0.0
+211,"So they made an announcement in early June that they were going to lay off 1,000 people which is a big deal for a hospital system that size and that they were going to lay the people off in June and July. ",43,0,0.0
+212,"That was going to cause them to lose money in June and July, but by the fourth quarter, their revenue would be back and they would've righted the organization and they'd be back to profitability.
+
+",37,1,0.027027
+213,"When October came, the government put through a new series of rules in order to shift the cost up to the hospitals and away from the government. ",27,0,0.0
+214,"They didn't announce why, but I suspect that was in order to be able to fund part of ObamaCare that they did this.
+
+",24,1,0.041667
+215,The one that hurt the hospitals the most is called the two-night rule. ,13,1,0.076923
+216,CMS' position is that there's no reason that a patient ever should be admitted to a hospital for one night. ,21,0,0.0
+217,"And if the patient is admitted to a hospital, they won't reimburse for it anymore. ",16,0,0.0
+218,"So this hospital who had actually planned out to get profitable by the fourth quarter of the year announced in December that because of the changes in the rules, they were still not profitable and they were laying off another 250 people to try and get profitable by the first quarter.
+
+",51,0,0.0
+219,"So, it hasn't been one hit that the hospitals have taken, it's been a series of hits that they've been taking. ",24,0,0.0
+220,"Some of them, like the hospital that's starting up in the first quarter actually have kind of related themselves so they can get their financing. ",26,0,0.0
+221,"Recently, we've been talking to a hospital that literally stopped their EMR implementation mainly because of financing that is now saying, hey, we think we've got the financing and we can start back up again.
+
+",37,3,0.081081
+222,"So what we think will happen this year is, individual hospitals may start up EMR project, but until the government does something about the reimbursement screen or until they, each individually, get their profitability back, we just don't see the whole market coming back quickly.
+
+Thank you.
+
+Thank you.
+
+Thank you. ",52,2,0.038462
+223,Our next question is from Vince Colicchio from Noble Financial. ,10,1,0.1
+224,"Please go ahead.
+
+",3,0,0.0
+225,"Good morning, Vince.
+
+",3,0,0.0
+226,"Good morning, Jim. ",3,0,0.0
+227,"If the EMR business picks up surprisingly in the second half of the year, and let's say you add up – there's an opportunity to add two or three normal-sized projects for you guys beyond what you're expecting, do you have the people you need to do that? ",50,0,0.0
+228,"How would that play out?
+
+Yeah. ",6,0,0.0
+229,"Actually, we have heard of some of our competitors in 2013 revenues being down 40% to 50%. ",17,0,0.0
+230,"So, there are people in market now. ",7,0,0.0
+231,That's not a problem anymore. ,6,0,0.0
+232,"Almost all of our competitors except for us have done pretty substantial downsizing, so getting the people for EMR projects would not be an issue.
+
+Okay. ",26,0,0.0
+233,"I know you did some thinking on new service lines in the healthcare side, have you begun to sort of develop something internally towards that? ",25,0,0.0
+234,"Do you have an acquisition pipeline or a modest foot area that maybe in?
+
+",14,0,0.0
+235,We do have people looking for acquisitions whereas some people would be investment bankers. ,14,0,0.0
+236,We're very specific though. ,5,0,0.0
+237,We're either looking for data analytic type companies or the other area that we think would be of interest would be revenue cycle. ,24,0,0.0
+238,"We don't have currently a huge book of revenue cycle, we do some. ",14,0,0.0
+239,"We think that once ICD-10 goes in, that there'll be a couple of years that hospitals have to spend in – really in education and getting the doctors used to the new codes, so their documentation is right, so the coders know to bill the correct amount. ",47,0,0.0
+240,"So we think once ICD-10 finally hits that that'll be a good market.
+
+Okay. ",15,0,0.0
+241,"And what are your current thoughts on the EMR deadline for this year?
+
+",13,0,0.0
+242,"Which EMR deadline, I'm sorry?
+
+",6,0,0.0
+243,"The October deadline for EMR you said. Sorry, yeah.
+
+",9,0,0.0
+244,"Yeah, well, I think that the government may stick with that. ",11,1,0.090909
+245,"I mean, if you look at the requirement, it's actually a [ph] jurk. ",14,0,0.0
+246,"(29:02) So – and I'm doing this from memory, I don't have it in front of me. ",19,0,0.0
+247,"But if you reach meaningful use 1 and got the reimbursement from the government in 2011 and 2012, then you have to reach meaningful use 2 on October 1, 2014.
+
+",30,0,0.0
+248,"If you reach meaningful use in 2013 then you have until October 1, 2015 and it kind of goes on like that. ",22,0,0.0
+249,"So it's the very early adopters that have to get to meaningful use 2 this year, not all the hospitals that have reached meaningful use 1. ",27,0,0.0
+250,"So their work will probably spread out over the next two to three years.
+
+",14,0,0.0
+251,"In terms of analytics software, nice pickup, obviously, early in the year. ",12,0,0.0
+252,"What is your sales pipeline of opportunities looks like versus say, six months ago? ",14,0,0.0
+253,"Is it significantly better?
+
+",4,0,0.0
+254,"Yeah, the pipeline keeps building, there's no doubt about that. ",11,1,0.090909
+255,"And I think the fact that we've already sold $6 million in on two months really is an indication that the problem really we're having with that is, our traditional business like the EMR business, if we have as an example 10 customers at a time that are going to do an EMR project in the next year, we usually figure maybe half of them will actually start in the next year and of those, we'll get 77%.
+
+",81,2,0.024691
+256,And we've been very – pretty accurate actually on our quarterly guidance. ,12,0,0.0
+257,"The last quarter before the fourth quarter of 2013 that we were below the midpoint of our guidance was October 2012, so it was 12 years ago. ",27,0,0.0
+258,"The problem that we're having with the data analytics is two-fold, really. ",13,1,0.076923
+259,"One, the guidance is being based upon an individual client's performance and that's one client, no probabilities, that's what's in the forecast so it's a very narrow focus versus the rest of our business, which is based upon lots of clients.
+
+",46,0,0.0
+260,"And the other problem, and I guess this is also a good part of it is the profitability. ",18,1,0.055556
+261,"I mean for every $1 million in a quarter that we get from data analytics, it adds about $0.",19,0,0.0
+262,025 to earnings per share. ,5,0,0.0
+263,"So to be off even $2 million in a quarter, makes a huge difference on a company whose earnings per share are in the $0.20s or so. ",28,0,0.0
+264,"So we've just – we truly believe that we are going to land some other data analytic clients this year.
+
+",20,1,0.05
+265,"But depending on which one we pick, it has a huge impact on our EPS forecast for the year. ",19,1,0.052632
+266,"So we think we're better off to go in with what we believe we're going to close based upon our current negotiations with customers and then change our guidance as the year goes on and we know that means we're going to have to change what we've been doing in terms of guidance.
+
+",57,1,0.017544
+267,"In the past, we've tended to wait till the end of a quarter to announce when we sign a deal because we haven't included items if there's anything significant that we close we'll actually issue a press release when we close it, and most likely, re-do our guidance for the year.
+
+Okay. ",56,0,0.0
+268,"I'll go back in the queue. Thanks, Jim.
+
+Okay. Thanks, Vince.
+
+Thank you. ",14,0,0.0
+269,And our next question is from Rick D'Auteuil from Columbia Management. ,12,1,0.083333
+270,"Please go ahead.
+
+",3,0,0.0
+271,"Good morning, Rick
+
+Good morning. ",5,0,0.0
+272,"Trying to – so just to get some clarity on the – what you're calling data analytics now, so to drill down in the fraud, waste and abuse piece of it. ",30,3,0.1
+273,"You had a client at the beginning of last year, you signed a new client midway through the year that was supposed to start in the fourth quarter, well – originally it was supposed to start I think in the third quarter but didn't and then it was the fourth quarter and that's the one you're referring to that isn't processing the claims?
+
+Correct.
+
+",67,1,0.014925
+274,"Okay and then there was a large opportunity that was in the pipeline that you expected to sign formally in the fourth quarter and you may have made a reference to it, but what happened to that?
+
+",37,1,0.027027
+275,"That was a large payer, and that particular payer is involved with one of the states that is still having problems with their exchanges. ",24,2,0.083333
+276,"And basically, they shut down all their non-essential project until they get that worked out. ",15,1,0.066667
+277,"So we were basically put on hold.
+
+I mean. ",9,0,0.0
+278,"And that's not in your guidance at all, for this year?
+
+No.
+
+",13,0,0.0
+279,"And what is your expectation that that still happens at some point or...
+
+",13,0,0.0
+280,The client is still telling us that they want to do it. ,12,0,0.0
+281,"But it goes back to if we or we'd be back to setting the guidance based upon what we think one individual client is going to do.
+
+Okay.
+
+",29,0,0.0
+282,"And it's not in our guidance for this year, no.
+
+",11,0,0.0
+283,"Is there progress being made with that one state?
+
+",9,0,0.0
+284,"Our understanding is yes, but it's still behind where they need to be. ",14,0,0.0
+285,Some of the states are actually – the press has been more focused on the federal exchange obviously. ,17,0,0.0
+286,"Some of the states have actually had more problems than the federal.
+
+Okay. ",13,1,0.076923
+287,"Why would you believe that that large payer won't do what the second customer did?
+
+",16,0,0.0
+288,"Well, the larger payers are not as dependent on the provider, it kind of flips at some point. ",18,2,0.111111
+289,"This will be considered – we group them into four groups: so small payer, medium-sized payer, large payer, and then the mega payers.
+
+",22,1,0.045455
+290,"When you get to the large payer, the provider needs the payer more than the payer needs the provider. ",19,0,0.0
+291,It is our understanding from talking to people in the industry. ,11,0,0.0
+292,"One small, 10-person physicians practice can't look at a payer or a large payer if they were just not going to do business with you anymore because they're going to lose a lot of customers if they do that and it doesn't hurt the large payer as much as it would a small payer.
+
+Okay. ",58,1,0.017241
+293,"Have you been following these RAC Medicare changes that – I know you guys aren't involved with that but it relates to CMS and what the government is doing?
+
+",29,0,0.0
+294,"I follow them somewhat and we actually have people who obviously that follow them fairly closely.
+
+",16,1,0.0625
+295,"It sure feels like the providers are pushing back hard with lobbying and having some success.
+
+Yes.
+
+Okay. ",18,0,0.0
+296,"And actually this 10 – this two-day rule really hammered those guys, too. ",12,0,0.0
+297,"So is there a – you don't feel the same is true in the non-government reimbursed space?
+
+",17,0,0.0
+298,"Well, the biggest changes that have ever happened probably to health care are occurring now and the payers – Obama originally wanted a one-payer system, right. ",25,3,0.12
+299,He didn't want private insurance and the payers are having to justify kind of their existence. ,17,0,0.0
+300,"I mean in the past, if they – administrative cost and profits are probably for the larger guys at least maybe 10% of healthcare plus what they process. ",27,1,0.037037
+301,"So now the pressure is coming under them with these exchanges et cetera to become more efficient.
+
+",17,0,0.0
+302,"In the past, they've always looked to reduce their administrative cost which again is only 10%. ",17,0,0.0
+303,The bigger opportunity actually is for them to reduce their payment cost because if they can do that and get more efficient that they're the reason that their processing plans goes up immensely. ,34,0,0.0
+304,So we still think that there's an opportunity in it. ,11,0,0.0
+305,"As I mentioned before, the FWA that we won, we decided we try a different market with the self-insured plan. ",20,0,0.0
+306,And being a – having a self-insured plan and actually using our implication on our own plan. ,16,0,0.0
+307,"I can't see why a company wouldn't want the money that they paid that they didn't have to, back.
+
+Yeah. ",23,0,0.0
+308,"No, I get that. ",4,0,0.0
+309,"So to drill down more, what happened to client number one? ",11,0,0.0
+310,"Are they still doing business with you or...
+
+",8,0,0.0
+311,"Well, they're out there, but this business works very different than the rest of our business. ",17,0,0.0
+312,"Mostly these clients, remember, they're doing an audit. ",9,0,0.0
+313,"So we might do a year or two years for a client and once we're done with that, they collect those claims. ",23,1,0.043478
+314,They're done making those payments. ,6,0,0.0
+315,"They may not have us run the application for another year or two.
+
+Really? Okay. ",15,0,0.0
+316,"It sounds lumpy, you don't do – I mean, they're obviously doing more – bidding more claims or getting more claims all the time, but you're saying no, you view it in 12-month increments?
+
+",35,2,0.057143
+317,"Right or some – yeah, probably 12 months would be the least. ",11,0,0.0
+318,"We have been redesigning, actually it's pretty much on our end done, the application, so we can do it more real-time as people are processing claim because the small payers are telling us that if they could catch – or we're catching real-time, they're doing adjudication of a claim and deny it as you're processing the claim, it is a much easier sell for them than waiting a year and going back to the provider.
+
+",78,7,0.089744
+319,"And there's a clear way that you get paid on to that scenario too?
+
+Yeah. ",16,0,0.0
+320,"Same – we're telling them it's the same whether we do it by the year or more real-time.
+
+",19,0,0.0
+321,"And then there were several others – I think, six or five other that we're beta testing in fraud, waste and abuse and we're still in the pipeline. ",29,2,0.068966
+322,"What's the status of those?
+
+",6,0,0.0
+323,"Of the original six, we won one which is one of the ones that you mentioned, so that brings it down to five. ",23,0,0.0
+324,Two of them told us that they just weren't going to pursue it at this time. ,17,0,0.0
+325,So they basically said we can come back later on. ,10,0,0.0
+326,"And the other three, we're still pursuing and they're still talking to us.
+
+Okay. ",16,0,0.0
+327,"And there's nothing that would indicate that they're likely going to contribute to 2014, those other three?
+
+",19,0,0.0
+328,"Well, two of them are telling us that they want to do something but they're not to the point that they're saying yes, go ahead, give us a contract or we're going to do an RFP or whatever. ",41,0,0.0
+329,"So, there would be significant changes to our EPS if we put them into our guidance and we don't want to do that until we get them to the point that they're saying yes, we're going to do this with you and give us a contract and start negotiating.
+
+Okay. ",53,0,0.0
+330,"And then, ICD-10 still has October 2014 deadline, is that correct?
+
+",11,0,0.0
+331,"That's correct.
+
+",3,0,0.0
+332,So what – your original belief was hospitals were a mess on this and it was going to be a much bigger task than they were contemplating and we're eight months away from that deadline. ,35,0,0.0
+333,"So, what is going on out there as it relates to that?
+
+",12,0,0.0
+334,"Well, we have three ICD-10 projects that we're involved in and running. ",13,0,0.0
+335,"And we have other projects where the hospital said, no, we think we can do this ourselves but we need Project Managers and high-end consultants to help. ",27,0,0.0
+336,"So, we're providing people to some of those hospitals as well. ",12,0,0.0
+337,I really don't think that the healthcare system is going to be ready by October 1 to do this. ,20,0,0.0
+338,"I just don't because I doubt any of the small hospitals would have done anything and even some of the larger ones are hoping that they get a postponement.
+
+",30,2,0.066667
+339,"When you still – because of these additional changes to CMS, I mean, and I'm just picking a hospital that I – they're going for financing, so I happen to know what their numbers are, they lost. ",37,2,0.054054
+340,"These are 1,000-bed hospital system that used to be profitable, probably had a 2% to 3% operating margin before the government started reducing spending.
+
+",25,0,0.0
+341,They had lost $6 million in the second quarter. ,9,0,0.0
+342,They lost $15 million in the third quarter. ,8,0,0.0
+343,"They haven't released their fourth quarter numbers, but everybody thinks they're going to lose money. ",17,2,0.117647
+344,Some of the hospitals that we do business with have violated their debt covenant. ,14,1,0.071429
+345,"So we know that they're working with some of the funding agencies to get out of their problem.
+
+",19,2,0.105263
+346,"So, in the end, when you talk to the CEO of a hospital and say, you're going to get killed if you don't have ICD-10 funds some of them look at you and say, I've got to figure out how to make payroll. ",46,0,0.0
+347,"I've got to get the bond guys out of here, work up some deal with them.
+
+Okay.
+
+",18,0,0.0
+348,"It's a weird situation because we've never have been in a situation before about the payers are not in jeopardy, but have a lot of stress under them because of this ObamaCare and the exchanges and everything. ",39,3,0.076923
+349,"And the providers, the government significantly reduced their reimbursement. ",9,0,0.0
+350,We're starting to see smaller hospitals file for bankruptcy. ,10,0,0.0
+351,"There's one in Western New York, for instance, that's going to close its doors in March because they just can't – they can't handle all these changes.
+
+",30,0,0.0
+352,"My recollection was that ICD-10, if that deadline stays intact, that is a very onerous on people that haven't upgraded to – I don't know hospitals that haven't upgraded to that.
+
+",33,0,0.0
+353,That's correct. ,3,0,0.0
+354,"We can actually map on ICD-9, ICD-10 because almost all of the 10 codes are an explosion of the nine codes. ",21,3,0.142857
+355,"So expense for instance is one code in ICD-9, there is 80 codes in ICD-10.
+
+",15,0,0.0
+356,"The problem is when you do the mapping you don't have the documentation to prove that you did the most expensive of code reimbursements, so you have to map to the lowest. ",33,0,0.0
+357,So – or currently they're getting paid kind of on the average of those 80. ,15,0,0.0
+358,"They switched to only getting reimbursed for the lowest reimbursement and in models people have run their hospitals will lose at least 3% of their money, their revenues if they're mapping to keep themselves going.
+
+",36,1,0.027778
+359,The alternative is you're going to shut the hospital down because they can't bill anybody. ,17,1,0.058824
+360,So it'll be terrible. ,5,0,0.0
+361,CMS is big in their heels and so far they've said they're going to stick with the date. ,20,0,0.0
+362,"It wouldn't surprise us quite frankly if we get close to the date and they postponed it, so....
+
+",19,0,0.0
+363,"It sounds like – I mean they've already done that, what three times or...?
+
+",14,0,0.0
+364,"Yes, three times. Yes.
+
+",4,0,0.0
+365,"Okay, all right. Thank you.
+
+",5,0,0.0
+366,And our next question is from Bill O'Loughlin from O'Loughlin Financial Group. ,14,2,0.142857
+367,"Please go ahead.
+
+",3,0,0.0
+368,"Jim, good morning, Brendan, to you as well.
+
+Morning, Bill.
+
+",10,0,0.0
+369,"Three or four comments, if you could be kind enough to clarify it. ",13,1,0.076923
+370,"Most people on the call probably are not aware that yesterday, Governor Cuomo announced that IBM is going to locate 500 people in Buffalo and basically duplicate the Silicon Valley Complex that he has successfully done in Albany, New York. ",40,2,0.05
+371,"And in that article, Jim, this morning, for the benefit of the people who are on the call, the top IBM executive on location who will oversee this big initiative, said this, he said that genomic mapping and medical records are two areas where IBM is doing work.
+
+",48,2,0.041667
+372,"Given the fact that CTG is doing genomic mapping and medical records, can you envision IBM, and I don't see why not, buying CTG? ",25,0,0.0
+373,"It's only $1 billion purchase and IBM could swallow you like a cup of coffee and you could have now the capital, the people, the global name to do what is not happening now and that's my second questioning.
+
+",41,1,0.02439
+374,"There's 7 billion people in the world, 320 million in the U.S.",14,0,0.0
+375,", I don't see how with what you are doing with end-stage renal disease on your SaaS system and will also be able to do if you had the people to do it, coronary heart disease, mental health, diabetes and drug addiction, why you couldn't instantly have a global presence and bring in massive amounts of new business and learn – and have your sales force learn to drop what we used to call in the investor business the sitters and spitters who are waiting to do something, but don't do it, and learn to just put those people on the backburner and go after all the new business all over the planet that you could have, in my opinion, if you had the human capital and the financial capital to do it.
+
+",134,1,0.007463
+376,"Can you give me any thoughts and views on how 7 billion people in my opinion would love to hear what you're doing and probably have no idea and how you might tap into that market of China and India, and Europe, and South America that I don't think your sales force has any ability to even call on now?
+
+",62,1,0.016129
+377,"Well, first, I have absolutely no idea if IBM will ever buy us or not and even if I did, I couldn't comment on it, but that would just be absolute pure speculation. ",34,0,0.0
+378,I don't – IBM obviously has been working on genomic sequencing [indiscernible] (47:08) records. ,15,0,0.0
+379,We've actually done that for a client in town. ,10,0,0.0
+380,"This is all public, as you know, Roswell Park. ",9,0,0.0
+381,"So, we obviously have capabilities. ",5,0,0.0
+382,I'm sure IBM would say their capabilities are larger than us. ,12,0,0.0
+383,"I honestly don't know, we – because their marketplace is so small at the moment, we have never actually seen them, a customer.
+
+",23,0,0.0
+384,"We think that the genomic offering is going to be significant over time, particularly the ability to tie in the EMR records and we're probably third in the world in IT services work, electronic medical records and we've already successfully helped the client do genomic sequencing. ",48,3,0.0625
+385,"So, we have the right skill sets to be able to do that and actually are doing it for that client.
+
+",21,0,0.0
+386,"So, I think that the opportunity is huge. ",8,0,0.0
+387,"Our own belief is – you talked about China, et cetera, most of the money being spent, virtually all the money – I shouldn't say all, but the vast majority of the money being spent on genomics is in the United States currently and it's because the state and the federal government are financing research in that area, also the big pharma companies are also doing research.
+
+",67,0,0.0
+388,"And we think that the announcement that IBM and UB made long-term, firstly it's great for Buffalo, I mean it's fantastic for Buffalo, but long-term we think that actually will be good for CTG, because if we have used the UB research particularly in the past that develop things like our end-stage renal disease offering. ",57,0,0.0
+389,"If they can tie in genomics to medical records, then that creates even a more viable database for people to use to develop systems like that to help doctors treat patients with certain diseases. ",34,0,0.0
+390,"So, long-term, probably good for CTG. ",6,1,0.166667
+391,"I don't see why it wouldn't be.
+
+",9,0,0.0
+392,"I mean no news or opinion, Jim, on your initiative with Roswell Park, the local cancer hospital and the genomic sequencing project you're working on and would hopefully expect a partnership to be announced between Roswell Park and CTG. ",40,0,0.0
+393,"Is there any hope that that'll be announced relatively soon?
+
+",11,0,0.0
+394,"I really can't comment on that, but the lead in that project is Roswell. It isn't CTG. ",19,0,0.0
+395,"We agreed with Roswell quite some time ago that any announcements or news would be given by someone at Roswell, not by someone at CTG.
+
+No. ",26,0,0.0
+396,I used to be an IBM representative and the one thing they stressed to us is patience is not a virtue. ,21,2,0.095238
+397,"You've done a terrific job in taking CTG from staffing into truly a healthcare potential behemoth of a company, but I have to wonder if your sales force works with too few prospects too long and doesn't learn to drop them and move on to people that would probably be able to sign up in a month that they knew what you were doing. ",66,2,0.030303
+398,"And I have to – I suspect that may be the case, they hope that something will happen, and ObamaCare stultifies it.
+
+",21,4,0.190476
+399,"Forget ObamaCare, it's a global market. ",7,0,0.0
+400,"Isn't there something that you could do with a big bang in Europe or other countries with all that you're working on that truly could help solve the biggest problems in the world which is healthcare, healthcare costs? ",40,2,0.05
+401,"Truly, in many case, save millions of lives with what you're doing, but people don't know about it. ",20,0,0.0
+402,"And I think your sales force, in my opinion, needs a good cattle prodder to really get out there and say, look guys, if you're not going to close these accounts, put them on the back burner and forget them and move on to new fertile ground of businesses that have money around the world that could take advantage of your services?
+
+",63,1,0.015873
+403,I don't think that's the issue. ,8,0,0.0
+404,"Genomic sequencing, for instance, the offering, we're still waiting for state approval to be able to use certain aspects of that, but there isn't actually something that we could go out and sell tomorrow. ",36,0,0.0
+405,"The other offerings are all brand new technologies.
+
+",8,0,0.0
+406,"What the end-stage renal disease, for instance, is exactly what you said. ",12,0,0.0
+407,"I mean, it's the ability for us to be able to put a system in that not only significantly reduces costs for the payer. ",25,0,0.0
+408,"I mean, it'll at least avoid an emergency room visit which is probably $30,000 to $40,000. ",19,2,0.105263
+409,"But also for the patient, the specialist has the ability to stimulate the neurons and keep the kidneys from failing.
+
+",20,2,0.1
+410,"So we have developed things that will do that, but this is brand new technology. ",15,0,0.0
+411,No one's ever done that before. ,7,0,0.0
+412,"When we patented that application, our attorneys told us that was the first time anybody patented an application to use human blood work for any kind of a decision support system. ",31,0,0.0
+413,So this is new technology. ,5,0,0.0
+414,"It takes longer to sell.
+
+",5,0,0.0
+415,"Just in conclusion, CTG is on a cusp of greatness and I don't believe someone like Obama or ObamaCare or the U.S. ",24,4,0.166667
+416,"economy or whatever, some budget from some hospital or groups of hospital should slow you down. ",16,4,0.25
+417,"I think your salesforce needs to be re-motivated, re-tooled, re-built, and probably re-strengthened to say, look, we've got to go out and sell this. ",25,0,0.0
+418,We've got the answers to some of the greatest medical problems in the world. ,15,1,0.066667
+419,"We are not going to have the patience to wait for those who want to sit and think, let's go out and find people that want to act and do it.
+
+",32,0,0.0
+420,"And that's my point, is to go out and – nobody knows how many losses – how many losses you have, they only can count the wins, and the wins are evident in sales and earnings. ",35,0,0.0
+421,The losses are irrelevant. ,4,1,0.25
+422,You just have to go for the wins. ,8,0,0.0
+423,"And, I think my own instinct is there is not enough sales people working on enough wins. ",17,0,0.0
+424,They're just regurgitating and revisiting those people who think and think and wait. ,14,0,0.0
+425,"And that's what I'm concerned about as an investor.
+
+",11,0,0.0
+426,"Bill, in the first two months – the applications that you're talking about are the data analytics.
+
+Right.
+
+",18,0,0.0
+427,"In the first two months, we've sold $6 million, twice as much as last year. ",16,0,0.0
+428,We just haven't included any future wins in our forecast going forward. ,13,0,0.0
+429,"And we will when we get those wins, we'll definitely adjust our guidance.
+
+",14,0,0.0
+430,You've done a terrific job with CTG. ,8,0,0.0
+431,"You're not a salesman, you weren't meant to be, you are a CEO. ",15,0,0.0
+432,"But I would really hope that you could revisit the fire in the belly of your sales force and get them to work with more prospects, not fewer and drop and let – put on the back burner of those people that want to wait for God knows whatever that may never materialize.
+
+",52,3,0.057692
+433,"It's a big world and we're global and you could be a behemoth of a company, you could be the salvation of many people's lives. ",28,2,0.071429
+434,You could be globally known. ,5,0,0.0
+435,You could be on the front page of Forbes with what you're doing and I'm concerned not enough people know about it. ,24,3,0.125
+436,"But I do appreciate you listening.
+
+Okay. Thanks, Bill.
+
+Thank you.
+
+",11,0,0.0
+437,Thank you and we do have a follow-up question from Brian Kinstlinger from Sidoti. ,14,0,0.0
+438,"Please go ahead.
+
+Brian.
+
+Yeah. ",5,0,0.0
+439,"Jim, you mentioned two of your beta customers weren't going to pursue. ",13,0,0.0
+440,"What was the reasoning for that?
+
+I'm sorry.
+
+",9,0,0.0
+441,"Yeah you said, of your five beta – six original beta customers, two said they didn't want to pursue. ",19,0,0.0
+442,"What was the reasoning behind that?
+
+",6,0,0.0
+443,They actually didn't give us reasons. ,7,0,0.0
+444,They basically – we talked to them for a couple of years. ,11,0,0.0
+445,"They kind of admitted that we ran samples for them to show how much we could save and they just said we don't want to – we just don't want to pursue that at this time, so they didn't actually give us a reason.
+
+",46,1,0.021739
+446,"And where do they fit, small, medium, large or mega?
+
+",10,0,0.0
+447,"Large, large, all Mega.
+
+Large. ",5,0,0.0
+448,"Not all mega – not mega, just large.
+
+",7,0,0.0
+449,"Large or bigger.
+
+Got it. ",5,0,0.0
+450,"And can you maybe quantify pipeline in terms of number of people you're talking to in both [indiscernible] (55:31) IT management, are we talking about 10 or 20, are we talking more like 50 or 60?
+
+",38,1,0.026316
+451,I don't actually have the number in front of me. ,11,0,0.0
+452,"The problem with giving that number out is that if someone – the way our system works, if somebody goes in and talk to somebody for the first time, it would actually pop up as one. ",35,3,0.085714
+453,"I expect it would probably be in that range closer to 20 than 60, but I really don't know the number.
+
+Okay. ",23,0,0.0
+454,"And then, have you been able to convince any Stage 2 issue in RFP? ",14,0,0.0
+455,"I think a while back, you had mentioned that state need to have a competitive procurement. ",16,0,0.0
+456,"Have any been convinced?
+
+",4,0,0.0
+457,"Not for what we are selling, no.
+
+Okay. ",8,0,0.0
+458,"And then finally, you've mentioned outsourcing contracts as an area that you can grow. ",15,1,0.066667
+459,I think you were bidding on a couple of large contracts that you expected to be adjudicated in January. ,19,0,0.0
+460,"Did you mention what happened to those?
+
+Yeah. ",8,0,0.0
+461,"We bid, and these are big contracts that we would have gotten either in the fourth quarter of 2013 or the first two months of 2014. ",26,0,0.0
+462,"So, we bid on seven contracts. ",6,0,0.0
+463,We won three. ,3,0,0.0
+464,Two of the customers told us they're on hold. ,10,0,0.0
+465,"We're doing the outsourcing because they're doing some other project, and we think they're keen to their financing and they put those projects on hold. ",28,0,0.0
+466,So they're going to come back to us on those two. ,12,0,0.0
+467,"And in two, we're still waiting for them to make a decision. ",13,0,0.0
+468,"So, the three that made decisions to go forward, we won all three of them.
+
+",15,0,0.0
+469,"Thanks, very much.
+
+Okay. Thank you.
+
+Thank you. ",8,0,0.0
+470,Our final question will come from the line of Vince Colicchio from Noble Financial. ,14,1,0.071429
+471,"Please go ahead.
+
+",3,0,0.0
+472,"Hi, Jim again. ",3,0,0.0
+473,"Europe grew 5% organically in constant currency, the driver there, was it staffing or was it your EMR clients and then also on EMR side, are you starting to see a pipeline build or is this still too early?
+
+",39,0,0.0
+474,"More of the hospitals in Europe are getting interested but they're not to the point that they're ready to sign contracts and part of their problem is they have to get financing or they have to get either financing or capital, but basically state-supported organizations so they're going to have, most of them will probably have to go to the state and somehow they're capable to do that.
+
+",72,2,0.027778
+475,"There's very little revenue at the moment from EMR in 2013, initial contract that we got was the consulting contract, just to help them kind of get the project organized and do some quality checks at the beginning so there isn't much revenue. ",45,2,0.044444
+476,"Most of the increase in Europe actually was in financial services, which has been growing and the other area that's growing for them is government – the European Union. ",29,0,0.0
+477,It's basically rebuilding Washington DC 200 years later. ,9,0,0.0
+478,"And most of the growth actually in Europe was in Solutions, it wasn't in staffing.
+
+Okay. ",17,0,0.0
+479,"Thanks for the color.
+
+Okay.
+
+",5,0,0.0
+480,"And there are no further questions in queue. Please continue.
+
+Thank you. ",12,0,0.0
+481,"CTG is formally established in healthcare, one of the fastest-growing major U.S. industries. ",14,0,0.0
+482,"While in the short term, our hospital clients have to deal with the reimbursement reductions imposed by them, by the U.S. ",22,2,0.090909
+483,"federal government, they still have significant long-term information technology needs.
+
+",10,0,0.0
+484,"We have offerings to meet the IT needs of providers and payers including Electronic Medical Records, fraud, waste and abuse, ICD-10 conversions, accountable care organization, genomic sequencing, IT driven medical management models for chronic diseases and big data, all of which are expected to be in strong demand for several years. ",51,5,0.098039
+485,"As such, we remain very excited about CTGs long-term future growth prospects. ",12,0,0.0
+486,I would like to thank you for your continued support and for joining us this morning. ,16,0,0.0
+487,"Have a great day.
+
+",4,0,0.0
+488,That does conclude our conference for today. ,7,0,0.0
+489,Thank you for your participation and for using AT&T Executive TeleConference. ,12,0,0.0
+490,You may now disconnect.,4,1,0.25

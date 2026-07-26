@@ -1,0 +1,93 @@
+[
+  {
+    "figure": 1,
+    "title": "Event-time design",
+    "description": "Four-quarter landmark bands and available company coverage; the 18Q center of the 16–20Q interval is highlighted.",
+    "png": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_01_event_time_design.png",
+    "png_sha256": "4375bf7e85f3aab8af983b65f5b95de230a040583fac33d586be0a6e8f190216",
+    "png_pixels": [
+      4946,
+      1920
+    ],
+    "pdf": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_01_event_time_design.pdf",
+    "pdf_sha256": "daa3c4fc502d7cfd88192181e6f4dc930c9332e1f7d71467177c2b1b3e419c71"
+  },
+  {
+    "figure": 2,
+    "title": "Model performance with uncertainty",
+    "description": "ROC-AUC and outcome-stratified paired company bootstrap 95% confidence intervals for Models A, B, and C.",
+    "png": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_02_model_auc_forest.png",
+    "png_sha256": "20041b9e3c7e85c35edc73a1b1ff92c03550fc48a32af9ffb95bb87969408153",
+    "png_pixels": [
+      4981,
+      2402
+    ],
+    "pdf": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_02_model_auc_forest.pdf",
+    "pdf_sha256": "00dd7f5d27d1c6e3e92ac3d36767cac2624aa0400f9c5c7be209158a66ab7023"
+  },
+  {
+    "figure": 3,
+    "title": "Incremental Model C gains",
+    "description": "Paired AUC gains, 95% intervals, one-sided score-swap permutation p-values, and the predeclared 0.03 gain threshold.",
+    "png": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_03_incremental_auc_forest.png",
+    "png_sha256": "89c50ecb198368cd8bdfaa93bd201cca92c93dea3b6469a5375b07155f525227",
+    "png_pixels": [
+      5748,
+      2264
+    ],
+    "pdf": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_03_incremental_auc_forest.pdf",
+    "pdf_sha256": "3e01435f754db0b574e92183cce5d62e2f213284e7a3c11690c985d9e8ac55c1"
+  },
+  {
+    "figure": 4,
+    "title": "ROC curves",
+    "description": "Company-consensus ROC curves for the three information sets.",
+    "png": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_04_roc_curves.png",
+    "png_sha256": "9dc410f1cda9576538650f15f455565c25849791c5f204fa0c311b798eebf6cf",
+    "png_pixels": [
+      3181,
+      3098
+    ],
+    "pdf": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_04_roc_curves.pdf",
+    "pdf_sha256": "c56d646bed37a8443f84f77efabdc17ad5f525fa600f761b260b89fa466ded4b"
+  },
+  {
+    "figure": 5,
+    "title": "Learner robustness",
+    "description": "Learner-specific held-out AUCs showing that Model C exceeds both unimodal models within each constituent learner.",
+    "png": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_05_learner_robustness.png",
+    "png_sha256": "93cf6d06680645f6ca3396952d1201850d8964afe2a4bd7cb6b2e59a20c4825e",
+    "png_pixels": [
+      3860,
+      2327
+    ],
+    "pdf": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_05_learner_robustness.pdf",
+    "pdf_sha256": "15cf079e725bac3474374687de1ece4bb752ac93a744ca8d119bd2a5cc2b9ee0"
+  },
+  {
+    "figure": 6,
+    "title": "Horizon profile",
+    "description": "Current-only AUC profiles across stable event-time bands; the developmental 16–20Q cell is highlighted.",
+    "png": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_06_horizon_profile.png",
+    "png_sha256": "4afc51e5b047a8ed07ccde956c614f1b78f54ddd37fdfeab715439e0fd9e9eef",
+    "png_pixels": [
+      4608,
+      2633
+    ],
+    "pdf": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_06_horizon_profile.pdf",
+    "pdf_sha256": "4ae1d87e29ff46dd5987fed0d68750cf316369dcacb9acfd3526cd4372e322f7"
+  },
+  {
+    "figure": 7,
+    "title": "Precision–recall curves",
+    "description": "Company-consensus precision–recall curves with the observed bankruptcy prevalence as a reference.",
+    "png": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_07_precision_recall_curves.png",
+    "png_sha256": "358e11d98c949ad9ff747bce0c632f7780748e9afc2f71f961b869899fc3421e",
+    "png_pixels": [
+      3784,
+      2910
+    ],
+    "pdf": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\developmental_16_20q\\figure_07_precision_recall_curves.pdf",
+    "pdf_sha256": "7e551c84745ab069f2fd61379ae4a8928f645d225b849a8993d02809ff1906ce"
+  }
+]

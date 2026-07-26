@@ -1,0 +1,392 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I will now hand the conference over to Paul Flanders, Carrols' Chief Financial Officer. ",14,1,0.071429
+1,"Please go ahead, sir.
+
+Good morning. ",6,0,0.0
+2,"By now, you should have access to our earnings announcement released earlier this morning, which can also be found on our website at www.carrols.",25,0,0.0
+3,"com under the Investor Relations section.
+
+",6,0,0.0
+4,"I will now turn the call over to the President and CEO of Carrols Restaurant Group, Dan Accordino.
+
+",18,0,0.0
+5,"Thanks, Paul, and good morning, everyone. ",6,0,0.0
+6,"I will begin today with a discussion of our second quarter results, provide an update regarding recent Burger King initiatives, as well as discuss the traction we continue to make at integrating the restaurants that we acquired from Burger King Corporation last year. ",43,1,0.023256
+7,"Paul will wrap up our formal discussion by covering our financial results in greater detail and update our full-year outlook.
+
+",20,0,0.0
+8,Second quarter comparable restaurant sales increased 1.,7,0,0.0
+9,"4% at our legacy restaurants, marking the eighth consecutive quarter of comparable sales gains. ",14,0,0.0
+10,We view this as a solid accomplishment in the face of lapping an 8.,14,0,0.0
+11,"8% increase from the second quarter of last year and in light of a somewhat heightened competitive environment.
+
+",18,0,0.0
+12,You'll recall that the Burger King brand embarked on a broad menu expansion and other initiatives beginning in April 2012. ,21,1,0.047619
+13,"Aimed at broadening our customer demographics and lighting the overall appeal of the brand, we continue to build on the success of those initiatives. ",24,0,0.0
+14,"Our two-year sales trend in the second quarter was the highest that we've seen in several years.
+
+",18,0,0.0
+15,"Burger King remained focused on taking a balanced marketing approach, highlighting premium items on a limited time basis while balancing the use of value promotions to drive traffic. ",28,0,0.0
+16,"As a result, our comparable sales gains in the second quarter were driven by a balance of both increased customer traffic and increase in average check.
+
+",26,0,0.0
+17,Promotions during the second quarter included a $0.,8,0,0.0
+18,"50 small ice cream cone, a two for $5 mix-and-match offer for the Whopper original chicken sandwich and fish sandwich, and $1.",22,0,0.0
+19,29 Whopper Junior. ,3,0,0.0
+20,"Featured premium items included a Chipotle Whopper, a Chipotle Chicken Sandwich, a Turkey Burger, and a Bacon Cheddar Stuffed Burger among others. ",22,0,0.0
+21,"The specialty coffee menu blended by Seattle's Best was also expanded to include lattes and a variety of flavored iced or hot coffees.
+
+",24,2,0.083333
+22,"Late in June, Burger King brought back many of the summer barbeque menu items that were launched last year, including the Memphis Pulled Pork Barbecue sandwich and Carolina Barbecue Whopper, frozen lemonades and sweet potato fries, while adding new rib items, including – adding new items, including a rib sandwich, the Carolina TENDERCRISP Sandwich and a barbecue chicken salad.
+
+",58,0,0.0
+23,"There have also been a number of premium desserts recently added to the menu for a limited time, including OREO shake and a Chunky Cookie made with OREO pieces. ",29,0,0.0
+24,"As you could see, product innovation continued to be very robust and the marketing consistent with the brand's balanced marketing approach.
+
+",22,0,0.0
+25,"Having said that, it does appear that there has more recently been a modest pullback in consumer spending, and in late June and July, we have experienced more traction on the value-oriented promotions. ",33,2,0.060606
+26,Our July comparable restaurant sales were down modestly at about 1%. ,11,0,0.0
+27,"However, it should be noted that this was also against the strong 8.",13,0,0.0
+28,"7% increase last July.
+
+",4,0,0.0
+29,"In terms of our overall second quarter performance, both legacy and acquired units expanded their restaurant level operating profits and margins compared to last year. ",25,0,0.0
+30,"Restaurant level EBITDA, which is adjusted EBITDA before G&A expense, was 15% of sales at our legacy restaurants and grew 56 basis points from the second quarter of 2012. ",30,0,0.0
+31,"This improvement reflects what has been a more benign commodity environment along with our effective leveraging of higher sales.
+
+",19,0,0.0
+32,"Turning to our acquired restaurants, we [indiscernible] (05:03) anniversary of the acquisition on May 30, making the year-over-year comparisons a little difficult since both restaurants were only included for about a month in the second quarter last year. ",39,0,0.0
+33,"Still, I think it is clear that the incremental improvements we are making are evident in our restaurant-level EBITDA margins, both compared to 2012 and on a sequential basis.
+
+",29,0,0.0
+34,Average weekly sales for the acquired restaurants increased seven-tenths of a percent from the second quarter of 2012. ,18,0,0.0
+35,"However, this increase was net of an approximate 2% reduction in sales from our elimination of 24-hour operating hours and a large number of the acquired restaurants during the third quarter of last year.
+
+",34,0,0.0
+36,We continue to work hard to improve operating results in these restaurants and we are in fact realizing very solid sales gains in a number of markets. ,27,0,0.0
+37,"However, the overall sales performance for the group is being muted by a few markets where it is simply taking longer to rebuild the brand that made them regain customers. ",30,0,0.0
+38,"For example, the 113 acquired restaurants in our North Carolina market as a group posted a solid sales increase of over 3% for the quarter. ",25,0,0.0
+39,"On the other hand, sales in our 42 restaurants in Virginia declined 4.",13,2,0.153846
+40,"7% for the quarter, as we continued to work to restore the Burger King image in those markets.
+
+",18,0,0.0
+41,"In terms of profitability, the acquired restaurants continued to improve and contributed $5.",13,0,0.0
+42,3 million to restaurant-level EBITDA in the second quarter of 2013. ,11,0,0.0
+43,"Operating margin, which was 6.",5,0,0.0
+44,"8% for the quarter, increased 189 basis points from the second quarter of 2012. ",14,0,0.0
+45,"And even though margins expanded at our legacy restaurants, we still reduced the margin gap by 112 basis points with the acquired restaurants sequentially from the first quarter of 2013.
+
+",30,0,0.0
+46,"Cost of sales at the acquired restaurant was 143 basis point higher than the legacy restaurants in the second quarter, and sequentially, this difference narrowed about 200 basis points for the quarter. ",32,0,0.0
+47,We believe that this difference will continue to narrow. ,9,0,0.0
+48,"On the other hand, the gap in labor costs widened about 100 basis points sequentially for the second quarter to 221 basis points. ",23,0,0.0
+49,"However, this was primarily caused by unusually high workers' comp claims at the acquired restaurants in the second quarter, which we do not believe should be recurring.
+
+",27,0,0.0
+50,"We also closed four of the acquired restaurants during the quarter, resulting in a reserve of $1.",17,0,0.0
+51,6 million to cover estimated future rental and other lease costs. ,11,0,0.0
+52,"These closed units averaged less than $500,000 of sales and has negative cash flow of approximately $740,000 for the past 12 months. ",24,0,0.0
+53,"These closings, which were planned, will obviously improve our P&L results going forward.
+
+",14,0,0.0
+54,"In the first half of 2013, we completed the remodeling of 71 restaurants to the 20/20 design image and now intend to remodel a total of 100 to 110 restaurants for the full year. ",35,0,0.0
+55,"For all remodels completed over the past year, we are experiencing an average sales lift of more than 10%.
+
+",19,0,0.0
+56,"So, all in all, we felt like it was a pretty solid quarter. ",13,0,0.0
+57,"Although the competitive environment has heated up a bit during the year, we continue to increase sales against some difficult comparisons. ",21,0,0.0
+58,"Operationally, we effectively leveraged the increase in sales and expanded margins at our legacy restaurants while continuing to improve both operational and P&L metrics at the acquired restaurants.
+
+",29,0,0.0
+59,"Lastly, we believe that Burger King's balanced marketing strategy will continue to be effective in driving our business as we move forward.
+
+",23,0,0.0
+60,"With that, I'll now turn the call over to Paul to continue our financial review.
+
+Thanks, Dan. ",18,0,0.0
+61,"On a consolidated basis, restaurant sales in the second quarter of 2013 increased 42.1% to $173.",17,0,0.0
+62,"5 million, of which $78.",5,0,0.0
+63,2 million was from the acquired restaurants. ,7,0,0.0
+64,Total sales last year were $122.,6,0,0.0
+65,"1 million, including $27.",4,0,0.0
+66,"5 million from the acquired restaurants.
+
+",6,0,0.0
+67,Comparable restaurant sales at our legacy restaurants increased 1.,9,0,0.0
+68,"4%, consisting of a 1% increase in average check with no pricing and a 0.",15,0,0.0
+69,4% increase in customer traffic. ,5,0,0.0
+70,This compared to a strong 8.,6,0,0.0
+71,"8% increase last year following Burger King's initial launch of its new marketing and product initiatives.
+
+",17,0,0.0
+72,"Average weekly sales for the acquired restaurants were $21,950, 12.",11,0,0.0
+73,7% lower than our legacy restaurant but increased 0.,9,0,0.0
+74,7% from the second quarter last year. ,7,0,0.0
+75,"As Dan said, this increase in average sales was narrow about a 2% reduction from the elimination of 24 operations in a large number of the acquired restaurants.
+
+",28,0,0.0
+76,Adjusted EBITDA was $10.,4,0,0.0
+77,4 million in the second quarter compared to $8.,9,0,0.0
+78,6 million in the prior year and adjusted EBITDA margin was 6% in the quarter compared to 7.1% last year. ,21,0,0.0
+79,The improvement in adjusted EBITDA reflects positive contributions from both legacy and acquired restaurants. ,14,0,0.0
+80,"However, margins declined at an overall basis from the inclusion of the acquired restaurants for a full quarter this year.
+
+",20,0,0.0
+81,Restaurant-level EBITDA margins were 15% at our legacy restaurants and increased 56 basis points compared to the second quarter last year. ,21,0,0.0
+82,"Cost of sales improved 126 basis points, reflecting modest changes in commodity costs as well as favorable sales mix changes and a higher average check. ",25,0,0.0
+83,Restaurant labor costs were also favorably leveraged 22 basis points in the quarter. ,13,0,0.0
+84,"These margin improvements will harbor us somewhat by an increase in our local advertising expenditures.
+
+",15,1,0.066667
+85,"As in prior quarters, we've provided supplemental data on restaurant-level operating expenses in today's earnings release to enable you to analyze the differences in operating margins between the legacy and acquired restaurants.
+
+",34,0,0.0
+86,Restaurant-level EBITDA margin at the acquired restaurants improved 189 basis points compared to the second quarter last year and improved sequentially by 438 basis points from the first quarter. ,29,0,0.0
+87,"Also, the difference in restaurant-level EBITDA margin when compared to our legacy restaurants narrowed by another 112 basis points sequentially from the first quarter this year. ",26,0,0.0
+88,But we still have opportunities to make improvement. ,8,0,0.0
+89,"It is evident that we are making progress as we continue to improve the operating results and margins at the acquired restaurants.
+
+",22,0,0.0
+90,General and administrative expenses were $9.,6,0,0.0
+91,5 million for the second quarter of 2013 and were $1.,11,0,0.0
+92,"4 million higher than the second quarter last year, reflecting increases for regional and district infrastructure and for training costs supporting the acquired restaurants. ",24,0,0.0
+93,"G&A as a percentage of sales was approximately 113 basis points lower than in the second quarter last year.
+
+",20,0,0.0
+94,"I note, however, that the second quarter of last year included approximately $836,000 in expenses related to the acquisition and $673,000 of legal fees related to our litigation with the EEOC that was settled earlier this year. ",39,2,0.051282
+95,Depreciation and amortization expense increased from $6.,7,0,0.0
+96,1 million in the second quarter of 2012 to $8.,10,0,0.0
+97,"4 million this year due primarily to the addition of the acquired restaurants and our remodeling initiatives over the past year.
+
+",21,0,0.0
+98,Interest expense increased from $2.,5,0,0.0
+99,6 million in the second quarter last year to $4.,10,0,0.0
+100,"7 million due to the increase in outstanding debt from our May 2012 financing used to fund the acquisition and to raise capital to fund our restaurant remodeling plan.
+
+",29,0,0.0
+101,Net loss from continuing operations was $3.,7,0,0.0
+102,5 million or $0.,4,0,0.0
+103,"15 per diluted share compared to a net loss from continuing operations of $779,000 or $0.",17,0,0.0
+104,03 per diluted share in the prior-year period. ,8,0,0.0
+105,"It is noted in this morning's press release, our net loss from continuing operations included a charge of $2.",20,1,0.05
+106,2 million or $0.,4,0,0.0
+107,"06 per diluted share after-tax for impairment and other lease charges.
+
+",11,0,0.0
+108,"As Dan said, $1.",4,0,0.0
+109,6 million of this charge was for a reserve for future lease costs at the four acquired restaurants that we closed during the quarter. ,24,0,0.0
+110,"However, the closing of these restaurants lay at about $740,000 to our EBITDA, which is the amount of negative cash flow from these restaurants over the past 12 months.
+
+",30,0,0.0
+111,Our effective tax rate in the second quarter reflected a tax benefit of 32.,14,0,0.0
+112,"5%, which is lower than the overall rate expected for the year. ",12,0,0.0
+113,"The second quarter tax provision included a reduction of $355,000 to our 2012 WOTC credits after finalizing these credits when comparing our 2012 tax return.
+
+",26,0,0.0
+114,"At the end of the quarter, our cash balances were $33.",11,0,0.0
+115,"1 million, including $20 million of restricted cash held as collateral for our revolving credit facility. ",16,0,0.0
+116,"Total outstanding debt was $161 million at quarter-end, essentially unchanged from last quarter. ",13,0,0.0
+117,Capital expenditures for the second quarter of 2013 totaled $13.,10,0,0.0
+118,"8 million, including $11.",4,0,0.0
+119,2 million for restaurant remodeling. ,5,0,0.0
+120,Total capital expenditures for the six months were $27.3 million. ,11,0,0.0
+121,"32 remodels were completed in the quarter and 71 restaurants have been remodeled during the first half of the year.
+
+",20,0,0.0
+122,"And finally, we provide the following updated guidance for 2013. ",10,0,0.0
+123,"Given our trends and current expectations, we have mostly lowered our sales guidance for 2013. ",15,0,0.0
+124,We now expect comparable restaurant sales of 1.5% to 3.,11,0,0.0
+125,"5% in our legacy restaurants and total restaurant sales of $660 million to $670 million for the year.
+
+",18,0,0.0
+126,Commodity costs are now expected to increase only 1% to 2% for the year. ,14,0,0.0
+127,"We still expect general and administrative expenses of approximately $35 million to $36 million, which excludes stock compensation costs. ",19,1,0.052632
+128,We closed six restaurants in the first half of 2013 and expect to close a total of eight to 10 restaurants for the full year. ,25,0,0.0
+129,"Our annual effective income tax rate is expected to be between 42% and 45%, including the carryover benefit of the 2012 WOTC credits that were mostly recognized in the first quarter.
+
+",31,0,0.0
+130,"And lastly, capital expenditures are expected to approximately be $45 million to $50 million, including $35 million to $40 million for remodeling a total of 100 to 110 restaurants. ",29,0,0.0
+131,Our estimated remodeling expenditures include $6.,6,0,0.0
+132,5 million for the relocation of two restaurants to new sites and for cost to scrape and rebuild four restaurants. ,20,0,0.0
+133,"Excluding the scrapes and relocations, the remodels are generally still expected to average around $300,000.
+
+",16,0,0.0
+134,"Daniel and Paul, good morning.
+
+",5,0,0.0
+135,"Good morning, Bryan.
+
+",3,0,0.0
+136,"Good morning, Bryan.
+
+",3,0,0.0
+137,You saw your performance gap narrow again in Q3 but at a slightly different pace than it has between the legacy store and the acquired stores over the last three quarters. ,31,0,0.0
+138,"Could you talk about, one, in more detail what happened with the workers' comp claim and then maybe give us some magnitude there? ",23,1,0.043478
+139,"And then two, maybe give your expectations on how you expect that the performance gap to narrow throughout the rest of the year?
+
+",23,0,0.0
+140,"Yes, sure, Bryan. ",3,0,0.0
+141,The – I'll answer the second question first. ,8,1,0.125
+142,We expect that to be at around 200 basis point delta to the legacy stores in terms of cost of sales by midyear and at 150 basis points by the end of 2013. ,33,0,0.0
+143,And we expect that that's what we will achieve. ,10,0,0.0
+144,That's actually about 50 basis points high – better than what we had expected when we began the year. ,19,0,0.0
+145,"So we're actually a bit ahead of where we expected to be in terms of the cost of sales management, which is food and paper variances.
+
+",27,0,0.0
+146,"The labor issue, which is – as indicated, was primarily driven by a workers' comp issue, and these were simply two claims that occurred in the – in these restaurants that were very high cost claims. ",34,3,0.088235
+147,"So we don't expect again that that's going to be a recurring phenomenon, we had two claims that were well over $100,000.
+
+Okay. Great. ",27,1,0.037037
+148,"And then, Paul, you've talked before about monthly sales performances. ",11,0,0.0
+149,Is there any way you can give us the sequential sales trend throughout the quarter? ,15,0,0.0
+150,And you've obviously given us some light on what's going on in July a bit. ,17,0,0.0
+151,"Also I guess, Daniel, you talked about it seems like consumer was trading down to more of a value-oriented mix. ",20,0,0.0
+152,"I was wondering if you could just expand on those comments.
+
+Yes. ",12,1,0.083333
+153,"In terms of sequential sales, as we said in the last quarter's call, April was about four-tenths of a percent. ",21,0,0.0
+154,They got much better in May when we were up about 4.2% in May. ,15,0,0.0
+155,"And then, as Dan said, we've seen some consumer pullback and a little more escalation of the value messaging in June and July. ",24,0,0.0
+156,And June was actually about nine-tenths of a percent negative. ,10,0,0.0
+157,"And as he said, July is about 1% negative. ",9,1,0.111111
+158,"But those are up against pretty big sales increases, as we said over last year. ",15,0,0.0
+159,I think July is – we capped up 8.7% last year. ,11,0,0.0
+160,"So I think all in all, we're not – the two-year trends still are looking pretty solid.
+
+All right. ",19,0,0.0
+161,"And then my last question is, what are your expectations for liquidity by the time you get to the end of this year? ",23,0,0.0
+162,"And where do you see that troughing out as you move through the throes of the remodeling process?
+
+",18,0,0.0
+163,Our focus has clearly been trying to balance how quickly we're running with the remodeling program in relation to how quickly the cash flows from these acquired restaurants are improving. ,31,1,0.032258
+164,And those two go hand-in-hand. ,5,0,0.0
+165,"Our guidance originally for CapEx, if you recall, was fairly wide at, I think, 90 to 130 remodels this year and it was purposely – we purposely guided why because we knew we need to flex that depending on how we progress. ",41,1,0.02439
+166,"We've cut the remodeling down a little bit, which is reflective of the fact that we've lowered the sales guidance a little bit, but our intention would be to end the year with cash balances that are in the $20 million to $25 million range.
+
+",47,0,0.0
+167,"We're calibrating the pace of the -
+
+I'm sorry.
+
+",11,0,0.0
+168,"– remodel – we're calibrating the pace of the remodels, Bryan, based upon where we think the sales are going to be and we kind of – we moderate that and recalibrate it every couple of months.
+
+",35,0,0.0
+169,"And is there any way you can delineate the sales performance in between Virginia and North Carolina as well as our – were there any other major regional differences?
+
+",28,0,0.0
+170,That was a major regional difference. ,6,0,0.0
+171,"And the Carolinas, I think there are probably two issues there. ",11,2,0.181818
+172,"The average unit volumes in the Virginia and the same-store sales in Virginia with all the franchise groups, the Burger King groups, seemed to be a little softer than what we're seeing elsewhere in the system. ",37,0,0.0
+173,We got two markets in Virginia. ,6,0,0.0
+174,Norfolk is probably somewhat volatile based upon what's going on with the military there. ,15,1,0.066667
+175,That's a big part of our sales component. ,9,0,0.0
+176,And Richmond is the other market. ,6,0,0.0
+177,"Norfolk is a tad more negative than Richmond.
+
+",8,1,0.125
+178,"In North Carolina, I think the brand was in better shape than when we bought these restaurants plus we already had a pretty significant presence in many of these Carolina markets. ",31,0,0.0
+179,We've also done significantly more remodels in the Carolinas. ,10,0,0.0
+180,"Virginia, we haven't even started the remodeling project yet. ",10,0,0.0
+181,"We've only got two stores, which has been recently done. ",11,0,0.0
+182,"So I would expect that we're going to start to see some more brand traction in Virginia once we move these remodels along as well.
+
+All right. Great. ",29,0,0.0
+183,"Thanks for your time.
+
+",4,0,0.0
+184,Our next question comes from James Fronda from Sidoti & Company. ,10,2,0.2
+185,"Please state your question.
+
+Hi, guys. How are you?
+
+Good morning.
+
+",11,0,0.0
+186,"Could you just give some insight I guess into 2014 and I guess how many remodels you expect to do?
+
+",20,0,0.0
+187,We're going to provide that guidance later in the year. ,11,0,0.0
+188,"As we just said, we're still recalibrating these as we move forward and I think it'd be more appropriate to provide a little more clarity later on in the year.
+
+Okay. ",33,0,0.0
+189,"And I guess, with commodities the way they are, are there any anticipated price increases going forward?
+
+Yes. ",18,1,0.055556
+190,"In the legacy restaurant, we're going to get some pricing from the acquired restaurant simply by adjusting some of the prices in these restaurants. ",25,0,0.0
+191,"When we bought these restaurants, there were 278 different pricing tiers -
+
+Okay.
+
+– pricing. ",14,0,0.0
+192,So we've recalibrated that and then some. ,8,0,0.0
+193,"And so consequently, the acquired restaurants have already had about a six-tenths, seven-tenths of a percent price increase, and I would expect by the end of the year that that might be at around 1%. ",35,0,0.0
+194,The legacy stores I think that we'll be somewhere between 0.,12,2,0.166667
+195,"5%, 1% by the end of the year.
+
+Okay. All right. Thanks, guys.
+
+",13,0,0.0
+196,Our next question comes from Bryan Elliott from Raymond James. ,10,1,0.1
+197,"Please state your question.
+
+",4,0,0.0
+198,"Good morning, gentlemen. ",3,0,0.0
+199,"Just wondered if through maybe some of Burger King's consumer research that they do or any other source you might have, any sense of what might be creating this consumer behavior change that we seem to be seeing across much of the US restaurant landscape in the last couple months?
+
+",51,0,0.0
+200,"Well, I would guess, Bryan, and you're seeing – you're absolutely right. ",13,0,0.0
+201,"You're seeing this across all – all of the – certainly, the QSR segment. ",13,0,0.0
+202,I think that the economy at least in terms of our consumers is not as strong as what perhaps is being reflected in the stock market and in other areas. ,30,2,0.066667
+203,"I mean, our customers are still very value-oriented and we're going to have to be responsive to that for the balance of this year. ",25,0,0.0
+204,"Burger King is recalibrating its marketing tactics, and we will certainly be very value-focused over the next little bit. ",19,2,0.105263
+205,"We'll have a balance with premium products as well, but I think that everybody is going to have a stronger value orientation because that's clearly what the customers are telling us.
+
+",33,2,0.060606
+206,And a different question while I have you. ,8,1,0.125
+207,Part of the brand repositioning obviously is tied to the modernization and remodeling effort. ,14,0,0.0
+208,"Any sense of where the tipping point on consumer perception is that, hey, this is a different Burger King than it was three to five years ago. ",27,0,0.0
+209,"What percentage of stores in a market or any – is there a tipping point or is it random market-by-market and even store-by-store?
+
+",22,0,0.0
+210,We haven't really done an entire market yet. ,9,0,0.0
+211,So it's difficult to determine if there's – if remodeling an entire market has a different response than if we only did a part of the markets. ,28,2,0.071429
+212,"On average, we're seeing good response to these restaurants that are at north of 10% in terms of an incremental sales lift. ",23,0,0.0
+213,"So our intent would be to complete markets as quickly as we can, and we're further along in the North Carolina market than we are any place else. ",29,0,0.0
+214,"Indianapolis, we were pretty far along in terms of getting that market remodeled. ",13,0,0.0
+215,"We'll have Philadelphia done by the end of this year and then we're going to attack Virginia.
+
+Very good. Thank you.
+
+Yes.
+
+",24,0,0.0
+216,Our next question comes from [ph] Andre Gadelha from Bar Capital (26:33). ,13,1,0.076923
+217,"Please state your question.
+
+",4,0,0.0
+218,"Good morning, gentlemen. ",3,0,0.0
+219,"My question is regarding the weather, if you could comment please on the July weather and if it's been beneficial compared to last year? Thank you.
+
+",27,1,0.037037
+220,"I don't think that the weather has any significant bearing on our same-store sales at all.
+
+Not at all. ",20,0,0.0
+221,"I mean, is it something similar to what happened to last year?
+
+No. ",13,0,0.0
+222,"It's – when you're geographically as diverse as we are, we had certain storms and certain heat waves, but overall I think it's not terribly different than it was a year ago.
+
+",34,0,0.0
+223,There appears to be no further questions at this moment. ,10,0,0.0
+224,"Please go ahead with any points you wish to raise.
+
+",10,0,0.0
+225,We don't really have anything to add to this. ,10,0,0.0
+226,"I mean, we think all in all, it's a pretty good quarter. ",13,0,0.0
+227,"We appreciate your attendance today and we will talk to you in – after the third quarter. Thank you.
+
+",18,0,0.0
+228,This concludes today conference. ,4,0,0.0
+229,Thank you for participating. ,4,0,0.0
+230,You may now disconnect.,4,1,0.25

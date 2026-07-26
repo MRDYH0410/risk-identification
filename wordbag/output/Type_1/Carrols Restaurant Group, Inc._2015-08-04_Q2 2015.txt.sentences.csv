@@ -1,0 +1,459 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to Paul Flanders, Chief Financial Officer. ",15,0,0.0
+1,"Please go ahead, sir.
+
+Good morning. ",6,0,0.0
+2,"By now you should have access to our earnings announcement released earlier this morning, which is available on our website at www.carrols.",23,0,0.0
+3,"com under the Investor Relations section.
+
+",6,0,0.0
+4,"With that said, I will now turn the call over to the President and CEO of Carrols Restaurant Group, Dan Accordino.
+
+",21,0,0.0
+5,"Thanks, Paul, and good morning everyone. ",6,0,0.0
+6,"We were extremely pleased with our performance in the second quarter, as we leveraged robust sales growth and to a very solid increase in operating profits. ",26,0,0.0
+7,"Our strong financial performance in the first half of 2015, combined with our expectations for the balance of the year, have caused us to meaningfully raise our guidance for the full year as we will discuss in a moment.
+
+",39,1,0.025641
+8,"For the second quarter, revenues grew by $50.",8,0,0.0
+9,"5 million, or 30%, over the prior-year period, including a $38 million increase from the 127 restaurants we acquired in 2014 and 2015. ",23,0,0.0
+10,"Comparable restaurant sales were very strong, and increased 10.",9,0,0.0
+11,3% in the second quarter. ,5,0,0.0
+12,"Of note, this was our best quarterly comparable sales performance in many years.
+
+",13,0,0.0
+13,"And as you can see by our sales trends, BURGER KING's marketing activities have been highly effective in driving sales and customer traffic. ",24,0,0.0
+14,"The marketing strategy continues to effectively balance value and premium offerings, while minimizing operational complexity by leveraging existing menu platforms for many of the promotional items. ",26,0,0.0
+15,"Premium promotions during the second quarter included a Bacon and Cheese WHOPPER, the Spicy BLT WHOPPER and the A1 Ultimate Bacon Cheeseburger.
+
+",22,0,0.0
+16,"The '2 for $5' platform continued to perform well, driven by the Extra Long Cheeseburger, the Extra Long Pulled Pork Sandwich and the Teriyaki Original Chicken Sandwich. ",27,0,0.0
+17,"Chicken Fries returned to the menu in late March with an extensive promotion through social and digital media, have been very effective in driving sales.
+
+",25,0,0.0
+18,"In June, we began a promotion of our 10-Piece Chicken Nuggets for $1.",13,0,0.0
+19,"49, a promotion that has been a good sales and traffic driver. ",12,0,0.0
+20,"Lastly, the breakfast day part received increased attention with a national promotion focused on our anchor product, the CROISSAN'WICH, which helped boost our breakfast sales.
+
+",26,0,0.0
+21,"More broadly, we are experiencing solid sales performance in a number of markets that we entered with the 2012 acquisition, which we believe reflects our persistent focus on improved operations and the reengagement of customers in those markets.
+
+",38,1,0.026316
+22,"Similarly, we believe that the cumulative effect and the extent of our remodeling initiatives over the past three years has improved overall brand perception across the board and is continuing to favorably impact sales.
+
+",34,0,0.0
+23,"As you can see by our financial results, we were able to very effectively leverage our sales – strong sales performance across the P&L and to substantially increase our overall profitability. ",31,0,0.0
+24,The high operating leverage that we've instilled in our business because of our P&L disciplines is apparent across the board. ,22,0,0.0
+25,"It is particularly noticeable at the restaurants that we acquired in 2012 and it's becoming more evident at the restaurants that we've acquired over the past year.
+
+",29,0,0.0
+26,"Compared to the prior-year quarter, restaurant level EBITDA increased by more than 80% and adjusted EBITDA more than doubled. ",19,0,0.0
+27,Restaurant level EBITDA margin increased by over 450 basis points to 16.,12,0,0.0
+28,"2% and adjusted EBITDA margin increased by approximately 380 basis points to 10.6%.
+
+",14,0,0.0
+29,"These margin improvements occurred despite ground beef cost being about 4% higher in the second quarter, compared to the same period last year. ",23,0,0.0
+30,"However, ground beef costs have continued to be lower than the levels we experienced in the second half of last year. ",21,0,0.0
+31,"We now expect that such costs should remain around the levels experienced in the second quarter and, if so, it would be at least 10% lower on a year-over-year basis in the third and fourth quarters. ",36,0,0.0
+32,"That is of course, more favorable than our initial expectations.
+
+",10,0,0.0
+33,I would also like to provide an update regarding our store remodeling initiatives. ,13,0,0.0
+34,"We have remodeled 38 restaurants in the first half of this year, including 28 remodels during the second quarter. ",19,0,0.0
+35,"We expect to remodel a total of 90 to 95 restaurants for the entire year and to also scrape and completely rebuild another four restaurants.
+
+",25,0,0.0
+36,"Based on this, we are obviously accelerating the pace of our remodeling in the second half of the year. ",19,0,0.0
+37,"We are also looking to continue to expand our business and build shareholder value by accretively acquiring additional restaurants.
+
+",19,0,0.0
+38,"Today, we will close a transaction for the acquisition of five restaurants in Rock Hill, South Carolina, which is just south of Charlotte. ",23,1,0.043478
+39,We have a number of other transactions that we are evaluating but it would be premature to discuss these today. ,20,0,0.0
+40,"We will continue to update you as we move these forward.
+
+",11,0,0.0
+41,"To conclude, we're very pleased with our strong performance in the first half of 2015 and excited with how the year is shaping up. ",25,0,0.0
+42,"The BURGER KING brand is performing well, sales have been strong and the brand has increased market share.
+
+",18,0,0.0
+43,"Our specific focus over the last few years, including the impact from our extensive restaurant remodeling and the operational and financial improvements we've made at the restaurants that we've acquired, are also evident in our results.
+
+",38,0,0.0
+44,"I will now turn the call over to Paul to further review our financial results.
+
+Thanks, Dan. ",17,1,0.058824
+45,Our restaurant sales increased 30% to $219.,7,0,0.0
+46,1 million in the second quarter from $168.,8,0,0.0
+47,"6 million in the prior year period, including $38.",9,0,0.0
+48,"8 million of sales from the 127 restaurants that we acquired in 2014 and 2015.
+
+",15,0,0.0
+49,Comparable restaurant sales grew by 10.,6,0,0.0
+50,3% with increases of 11.,5,0,0.0
+51,5% at the restaurants acquired in 2012 and 9.,9,0,0.0
+52,4% in our legacy restaurants. ,5,0,0.0
+53,The overall sales increase reflected a solid 5.,8,0,0.0
+54,4% increase in customer traffic and 4.,7,0,0.0
+55,"9% increase in average check.
+
+",5,0,0.0
+56,We are pleased with the increasing momentum that we've seen in our sales trends over the past few quarters. ,20,0,0.0
+57,"On a two year stacked basis, comparable restaurant sales were up 8.",12,0,0.0
+58,"3% in the second quarter, increasing sequentially from a 5.",10,0,0.0
+59,"9% two-year comparable sales increase in the first quarter of this year.
+
+",12,0,0.0
+60,"More importantly, we are effectively leveraging these sales increases into strong increases in operating profits.
+
+",15,0,0.0
+61,Adjusted EBITDA more than doubled to $23.,7,0,0.0
+62,"3 million in the second quarter, compared to $11.",9,0,0.0
+63,"5 million in the prior-year period and adjusted EBITDA margin increased approximately 380 basis points to 10.6%.
+
+",18,0,0.0
+64,Restaurant level EBITDA margin was $35.,6,0,0.0
+65,6 million in the second quarter and increased $15.,9,0,0.0
+66,"9 million, or over 80%, compared to the same period last year, including a $4.",15,0,0.0
+67,"8 million contribution from restaurants acquired in 2014 and 2015.
+
+",10,0,0.0
+68,Restaurant level EBITDA margin was 16.,6,0,0.0
+69,2% and improved 455 basis points over the year-ago period as we effectively and substantially leveraged higher sales across nearly all expense line items. ,24,0,0.0
+70,"Restaurant level EBITDA margins increased 366 basis points in our legacy restaurants and increased 743 basis points at the restaurants acquired in 2012.
+
+",23,0,0.0
+71,Cost of sales as a percentage of sales were more than 200 basis points lower in the second quarter compared to the prior year period. ,25,0,0.0
+72,"This reflected improved operating performance at all of our restaurants; lower cost for certain commodities, most notably bacon and cheese; and the impact of the 3% effective price increase.
+
+",29,0,0.0
+73,"As Dan said, beef cost has been lower than we originally anticipated, but at $2.",15,1,0.066667
+74,36 per pound they were still about 4% higher than in the second quarter of last year. ,17,0,0.0
+75,"More importantly, we now expect beef cost to be much lower in the second half of 2015 than what we experienced last year at the same time. ",27,0,0.0
+76,"This has been reflected in our revised guidance, which I will get to in a moment.
+
+",16,0,0.0
+77,General and administrative expenses were $12.,6,0,0.0
+78,"9 million in the second quarter, compared to $8.",9,0,0.0
+79,6 million in the second quarter last year. ,8,0,0.0
+80,"These expenses increased in part due to additional cost related to our restaurant acquisitions in 2014, including district manager cost, travel, and restaurant manager training. ",25,0,0.0
+81,"In addition, bonus expense was $2.",6,0,0.0
+82,"3 million higher based on our performance compared to essentially no expense in the second quarter of 2014.
+
+",18,0,0.0
+83,"As a percentage of restaurant sales, general and administrative expenses increased 77 basis points to 5.",16,0,0.0
+84,"9%, as the higher bonus expense offset the favorable leveraging and all other G&A costs.
+
+",16,0,0.0
+85,Depreciation and amortization was $9.,5,0,0.0
+86,"8 million in the second quarter, an increase from $9.",10,0,0.0
+87,"0 million in the prior year period, due primarily to remodeling initiatives and our acquisition activity over the past year. ",20,0,0.0
+88,"As a percentage of restaurant sales, depreciation and amortization decreased 90 basis points to 4.5%.
+
+",16,0,0.0
+89,Interest expense held steady at $4.,6,0,0.0
+90,7 million compared to the same period last year. ,9,0,0.0
+91,Borrowing cost on the 8% senior secured second lien notes issued during the second quarter are 325 basis points lower than the old notes. ,24,0,0.0
+92,This interest savings is being partially offset by the increased borrowings used to increase our available capital. ,17,0,0.0
+93,"Related to the refinancing, we recorded a $12.",8,0,0.0
+94,"6 million charge for the tender and redemption premium to repurchase and redeem the old notes and to write-off unamortized deferred financing costs from the previous financing.
+
+",27,0,0.0
+95,"Income from operations, which is before the loss on extinguishment of debt, increased significantly from $1.",16,2,0.125
+96,6 million in the second quarter of 2014 to $12.,10,0,0.0
+97,"4 million in the second quarter of this year.
+
+",9,0,0.0
+98,Net loss for the second quarter was $5 million due to the $12.,13,0,0.0
+99,6 million charge related to the debt extinguishment. ,8,0,0.0
+100,The net loss in the second quarter last year was $1.,11,0,0.0
+101,"9 million, which included $1.",5,0,0.0
+102,2 million income tax benefit. ,5,0,0.0
+103,"No benefit from income taxes was recorded in 2015 since we have recorded a valuation allowance against our deferred income tax assets.
+
+",22,0,0.0
+104,"At this time, we do not anticipate recording any income tax benefits or expense in 2015. ",16,1,0.0625
+105,"At the end of the quarter, our cash balances were $61 million with total outstanding debt of $209.2 million. ",20,0,0.0
+106,Total capital expenditures during the second quarter were $13.,9,0,0.0
+107,6 million and included $10.,5,0,0.0
+108,"9 million for remodeling 28 restaurants.
+
+",6,0,0.0
+109,"Finally, based on our results for the first half, and our outlook for the remainder of the year, we are revising our guidance for 2015, which, as a reminder, is a 53-week fiscal period.
+
+",34,0,0.0
+110,"Total restaurant sales are expected to be $830 million to $845 million, compared to $815 million to $830 million previously estimated. ",21,0,0.0
+111,"Comparable restaurant sales on a comparable 52-week basis are expected to increase between 5% and 7%, compared to 3% to 5% previously estimated.
+
+",23,0,0.0
+112,Commodity costs are now expected to decrease 1.5% to 2.,11,0,0.0
+113,5% compared to an increase of 1% to 2% previously estimated. ,11,0,0.0
+114,"As I just mentioned, we anticipate these costs to be lower than our prior expectations.
+
+",15,0,0.0
+115,"General and administrative expenses, excluding stock compensation costs, are expected to be $47 million to $49 million and have increased due to the higher bonus expense, given our improved financial performance.
+
+",31,0,0.0
+116,We previously estimated these costs will be $44 million to $46 million. ,12,0,0.0
+117,"Adjusted EBITDA is expected to now be between $60 million and $65 million and increase from our prior guidance of $48 million to $52 million.
+
+",25,0,0.0
+118,"Capital expenditures, excluding acquisitions, are expected to be approximately $50 million to $55 million, including $38 million to $42 million to remodel 90 to 95 restaurants and to scrape and rebuild another four restaurants. ",34,0,0.0
+119,"Capital expenditures were previously estimated to be $45 million to $50 million.
+
+",12,0,0.0
+120,"And lastly, we expect to close up to 25 restaurants, 20 of which were already closed in the first half of this year.
+
+",23,0,0.0
+121,"We will go first to Will Slabaugh from Stephens Inc.
+
+",10,1,0.1
+122,"Yeah, thanks guys and congrats on the great quarter. ",9,0,0.0
+123,"Wanted to ask you first about the improvement we're seeing in same-store sales and margins at the acquired restaurants, which continues to outpace the system. ",26,0,0.0
+124,I know it may be a tough question to answer just given the multiple acquisitions baked into that group of stores. ,21,0,0.0
+125,"But can you talk just kind of broadly about where you are in that process of improving the margins and the sales in the acquired restaurants?
+
+",26,0,0.0
+126,"Yeah, the cap store numbers that I talked to were for the units that were acquired in 2012, which as we said are performing at a higher rate. ",28,0,0.0
+127,"The stores acquired last year are not in the comp base yet, with the exception of I think four restaurants. ",20,0,0.0
+128,"But obviously, it's clear that in the case of 2012 acquisitions, we're seeing improved sales trends in a number of the markets that we entered with that acquisition. ",30,0,0.0
+129,"As we said, I think, our sense is that it's – we've been at this for three years and steadily improved the operations. ",24,0,0.0
+130,"Certainly, we remodeled a lot of stores [indiscernible] (15:36) those are contributing.
+
+",13,0,0.0
+131,"In terms of their margins, I think they are pretty close to where they should be at their respective volume levels. ",21,0,0.0
+132,"There may be still be a few basis points of cost of sales, but I'd say we are mostly there. ",21,1,0.047619
+133,"The restaurants we acquired over the last year, for starters, were in much better shape operationally. ",16,0,0.0
+134,"And certainly, we're making much progress there very quickly and, in fact, their cost of sales, as an example, are already within about 100 basis points of where they expect them to be. ",34,0,0.0
+135,"So, we're making good progress there.
+
+Got it. ",9,0,0.0
+136,That's helpful. ,3,0,0.0
+137,"And then could you talk a little bit more about the pipeline for potential acquisitions, what that looks like out there?
+
+",21,0,0.0
+138,It's difficult to predict that. ,6,0,0.0
+139,"Will, this is Dan. ",4,0,0.0
+140,"We are working on – we have four deals currently that are in one form or another of moving along, in addition to the five restaurants that we'll close on this afternoon. ",32,0,0.0
+141,"So, it's reasonably robust. ",5,0,0.0
+142,We're seeing deals. ,4,0,0.0
+143,"But it's difficult to predict what that flow will look like.
+
+Fair enough. ",14,2,0.142857
+144,"And then last question for me, can you talk just a little more about what your suppliers are telling you about the price of ground beef into the second half and 2016? ",32,0,0.0
+145,We can see the futures and then the current spot prices look quite a bit better here in the past couple of months. ,23,0,0.0
+146,"But just curious on what the chatter is out there from the suppliers are saying.
+
+",15,0,0.0
+147,"Well, at this point, we really only seen visibility from our supplier, which is RSI which is the co-op, through this year. ",22,0,0.0
+148,"But essentially, where we had expected – initially we expected beef costs are going to be in the sort of the $2.60, $2.",23,0,0.0
+149,65 range originally when we came into the year. ,9,0,0.0
+150,"As you know, last quarter we've lowered that with a view towards sort of $2.50, $2.55 beef. We were at $2.",24,0,0.0
+151,36 now in the second quarter and we've actually come down below those levels. ,15,0,0.0
+152,"So, our sense is that we should probably at least be where we're in the third quarter – or the second quarter, I mean. ",24,1,0.041667
+153,"So, our outlook is based on about $2.35 price.
+
+Got it. Thanks guys.
+
+",14,0,0.0
+154,"We'll go next to Greg Badishkanian of Citi.
+
+Good morning. ",11,0,0.0
+155,This is Travis Harbauer in for Greg. ,7,0,0.0
+156,"Congrats on the quarter, guys. ",5,0,0.0
+157,Just a few questions. ,4,1,0.25
+158,Can you talk about how same-store sales played out through the quarter? ,12,0,0.0
+159,And then can you remind us of the monthly cadence of 3Q that you saw last year in terms of same-store sales and then kind of what you're expecting this year? ,32,0,0.0
+160,"And then any early reads on trends so far into the quarter?
+
+",12,0,0.0
+161,I would – the sales were pretty steady throughout the quarter. ,10,0,0.0
+162,"As we mentioned on the previous call, we had April was in the book, if you will, and we said that was about – April was about 11.5%. ",28,1,0.035714
+163,"May and June were, obviously given the overall number, were in 9%, 10% range. ",14,1,0.071429
+164,And I would say neither one of those months sticks out as being particularly stronger than the other. ,18,0,0.0
+165,"July, pace has actually picked up a bit. ",8,0,0.0
+166,We're a little under 12% comparable store increase in July. ,11,0,0.0
+167,"But we're starting – to your point, we're starting to come up against some of the higher monthly caps from last year, particularly, we were up 3%, 3.",29,1,0.034483
+168,5% comp in the back-half of the year. ,8,0,0.0
+169,"So, we're starting to come up against some of those months.
+
+Perfect. Thank you. ",15,0,0.0
+170,"And then can you just update us on the returns that you're seeing from the remodels?
+
+",17,0,0.0
+171,I would say it's been pretty consistent with how we've most recently described these. ,16,0,0.0
+172,"The average costs on these remodels are running about $4.25, $4.",12,0,0.0
+173,30 on average. ,3,0,0.0
+174,And we're still seeing about a 10% sales lift. ,10,0,0.0
+175,"And so the cash-on-cash return at the investment level is in the low to mid-teens kind of rate.
+
+Thank you.
+
+",20,0,0.0
+176,"We'll go next to Brian Hunt of Wells Fargo.
+
+Great. ",11,0,0.0
+177,Just a few follow-ups. ,4,0,0.0
+178,"I mean, Dan, you talked about you're looking at there's four deals that are kind of in the pipeline at the moment. ",24,0,0.0
+179,"Do you care to put a number of restaurants potentially around those four deals?
+
+",14,0,0.0
+180,"I would hope, Brian, that by the end of this year, we will have purchased somewhere in the neighborhood of 20 to 25 restaurants.
+
+Okay, great. ",26,0,0.0
+181,I appreciate that. ,3,0,0.0
+182,"And then continuing on the remodel discussion, after the end of this year, how many remodels will you all still have to complete after the end of 2015?
+
+About 70.
+
+Okay. ",31,0,0.0
+183,"And after you finish these closures this year, the 20 to 25, does that mostly complete your closure schedule, or is there potentially more in that pipeline as well?
+
+",29,0,0.0
+184,There will always be ongoing closures. ,6,0,0.0
+185,"I don't expect that they would be in the 20, 25 number. ",13,0,0.0
+186,"But I think somewhere in the neighborhood of five to eight closures per year is probably something that we'd be – I would be modeling that.
+
+Okay, great. ",28,0,0.0
+187,And just two more questions. ,5,0,0.0
+188,"One, when you look at day part, is there any way you could talk about breakfast, snack, lunch, dinner, and how those day parts kind of hashed out for the quarter from a same-store sales perspective?
+
+",36,0,0.0
+189,Actually it was pretty even across all day parts. ,9,0,0.0
+190,Breakfast is performing well. ,4,0,0.0
+191,"Our overall breakfast, as a percent of sales, is about 15% across the whole company. ",15,0,0.0
+192,"But the increase actually was pretty well balanced across all day parts, Brian.
+
+",13,0,0.0
+193,That's encouraging. ,3,0,0.0
+194,"And then my last question is...
+
+Yeah it is.
+
+...",9,0,0.0
+195,"if we look at the announcement in New York, a move to $15-an-hour minimum wage for fast-food workers, now granted that all doesn't take place in one year, but over multiple years, can you talk about your plans to manage that potential sizable increase in wages?
+
+",47,0,0.0
+196,"Well, right now, I'm only focused on 2016 because, frankly, we're not really certain how this is all going to play out over time. ",26,0,0.0
+197,"In 2016, the rate was supposed to already have gone to $9. ",12,0,0.0
+198,The new proposal is to go to $9.75. ,9,0,0.0
+199,We're already at $8.,5,0,0.0
+200,90 and the rate has been increasing $1 a year for the past three years. ,15,0,0.0
+201,"So, we will manage that in the same fashion that we have up to this point, where you can price for a bit of it and the rest of it you attempt to deal with through increased restaurant level productivity. ",40,0,0.0
+202,"But beyond that I think it would be premature to see where this is all going to go, because a lot going to happen between now and 2021.
+
+",28,1,0.035714
+203,And correct me if I'm wrong. ,7,0,0.0
+204,It sounds like there's a lot of legal issues that have to be overcome before this even gets enacted. ,20,2,0.1
+205,"Is that what you understand as well?
+
+",7,0,0.0
+206,"That is exactly what I understand that this is not yet a completed deal.
+
+Very good. ",16,0,0.0
+207,"I appreciate your time and best of luck in Q3.
+
+",10,1,0.1
+208,"We'll go next to Jeremy Hamblin of Dougherty & Company.
+
+",10,0,0.0
+209,"Yeah, good morning. ",3,0,0.0
+210,I'd add my congratulations on a really impressive performance. ,10,0,0.0
+211,"On the remodels, you're raising your CapEx guidance by about $5 million. ",13,0,0.0
+212,And I think the midpoint of the number of stores you're looking to do is up seven or eight. ,20,0,0.0
+213,"Are the remodel costs still coming in right around $400,000? ",11,0,0.0
+214,Are they getting a little bit more expensive? ,8,0,0.0
+215,"Can you just add a little color there?
+
+",8,0,0.0
+216,"I'd say it's been – well, it has gone up over time, but we've been at this sort of [ph] $425,000 (25:16) number for a while. ",30,0,0.0
+217,I think what you're seeing in the average change in the guidance is the fact that four of the additional remodels that we're doing are not just remodels but they're complete scrapes of the building and rebuilds. ,40,0,0.0
+218,"So, those are much higher than the $400,000, which is probably affecting the average somewhat. ",16,0,0.0
+219,Those are more in the neighborhood of about $1 million a piece. ,12,0,0.0
+220,"So, the average is still, of a regular remodel is about $400,000.
+
+Right. Understood. Okay, great. ",17,0,0.0
+221,And then I just want to come back to store acquisition in the pipeline. ,14,0,0.0
+222,There was obviously recently a deal in Michigan of significance. ,10,0,0.0
+223,"And can you just talk me through the dynamics of – was it just given your capital constraints, was it the lack of participation and exercising the ROFR on that? ",29,5,0.172414
+224,Was it more the size of the deal or the cost that was being paid? ,15,0,0.0
+225,"Would you be able to give a little bit more color on that particular transaction that you didn't participate in?
+
+",21,0,0.0
+226,We obviously looked at it because we have the ROFR in Michigan. ,12,0,0.0
+227,"Relative to size, no it's not too big; we've done more than that, as you know, in terms of integrating the acquisitions. ",24,0,0.0
+228,I think the bigger issue is really one of timing. ,10,0,0.0
+229,"I mean, when their deal came through to us, it was probably around the March timeframe, which was before we did the refinancing. ",23,0,0.0
+230,"So, to your point, we didn't have capital at that point.
+
+Okay. ",13,0,0.0
+231,And would you have thought about doing it if you did have that capital in place? ,16,0,0.0
+232,"I mean, was the cost higher than what you would have normally paid by a significant factor, or is that more just the timing than anything else?
+
+",27,0,0.0
+233,It was more the timing. ,5,0,0.0
+234,It was more the timing. ,5,0,0.0
+235,"We're disciplined buyers, but we've got to seriously consider that acquisition.
+
+Okay, terrific. ",15,0,0.0
+236,And I'm sorry. ,4,0,0.0
+237,"Paul, did you say that you gave a ground beef price that you guys are currently seeing? ",17,0,0.0
+238,I think you said $2.,5,0,0.0
+239,35 for the year. ,4,0,0.0
+240,"Would that mean you guys are currently seeing something closer to $2.25?
+
+",13,0,0.0
+241,"Yeah, we're below $2.30.
+
+",6,0,0.0
+242,"Yeah, last week it was $2.",6,0,0.0
+243,"23 to be exact.
+
+Great. ",5,0,0.0
+244,Thanks so much for taking my questions. ,7,2,0.285714
+245,"Best of luck, guys.
+
+Thanks.
+
+",5,1,0.2
+246,"We'll go next to Brian Vaccaro of Raymond James.
+
+All right. ",12,0,0.0
+247,Good morning and thanks for taking my questions. ,8,2,0.25
+248,Just two quick ones for me. ,6,0,0.0
+249,"On the G&A, I noticed the incentive comp was up to, I think you said $2 million this quarter, for obvious reasons. ",23,0,0.0
+250,Can you give us a sense of how much you expect incentive comp to be up year-on-year in 2015? ,19,0,0.0
+251,"And most importantly, sort of how we should think about G&A growth in 2016, kind of on the current store base and on the current plan, if you will. ",30,1,0.033333
+252,"Obviously, it'll move higher on additional acquisitions. ",8,0,0.0
+253,"But any help you could provide there would be helpful, Paul.
+
+",11,1,0.090909
+254,"Yeah, I mean, the increase year-over-year, this year is more substantial than what we would anticipate going forward, primarily because the bonus increase was pretty significant. ",26,1,0.038462
+255,"We essentially had no bonus expense last year, given the performance last year. ",13,0,0.0
+256,"So, implicit in this guidance is probably about $5 million or $6 million for bonus. ",15,2,0.133333
+257,"As we talked about earlier in the year, we've had some other G&A additions as a consequence, in part from the field support for the acquisitions that we did over the last year. ",35,0,0.0
+258,"But going forward, other than incremental field cost that we need to lay in as we do acquisitions, generally this overhead should be relatively fixed.
+
+Okay. ",26,0,0.0
+259,That's helpful. Thank you. ,5,0,0.0
+260,"And then, also just the ending store count, can you – do you have that by class of store at the end of Q2?
+
+I do. ",25,0,0.0
+261,"At the end of the second quarter, we had 281 legacy restaurants, 249 restaurants that we acquired in 2012 and then the 127 that were acquired in either 2014 or 2015.
+
+Great. ",32,0,0.0
+262,"Thank you very much.
+
+Yeah.
+
+",5,0,0.0
+263,"At this time, we have no further questions. ",8,0,0.0
+264,"I would like to turn the call back over to management for any additional or closing comments.
+
+",17,0,0.0
+265,"Well, we don't have too many additional comments. ",9,0,0.0
+266,"We think it was a pretty good quarter and we hope everyone thinks so too, but other than that we appreciate your attendance on the call. ",26,0,0.0
+267,"We'll talk – and update you next quarter. Thanks.
+
+",9,0,0.0
+268,That does conclude today's conference. ,6,0,0.0
+269,We thank you for your participation.,6,0,0.0

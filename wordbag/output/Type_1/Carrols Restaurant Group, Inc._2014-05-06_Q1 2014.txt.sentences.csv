@@ -1,0 +1,354 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I will now turn the conference over to Mr. ,9,1,0.111111
+1,"Paul Flanders, Chief Financial Officer. ",5,0,0.0
+2,"Please go ahead, sir.
+
+Good morning. ",6,0,0.0
+3,"By now, you should have access to our earnings announcement released earlier this morning, which is available on our website at www.carrols.",23,0,0.0
+4,"com under the Investor Relations section.
+
+",6,0,0.0
+5,"With that, I'll now turn the call over to the President and CEO of Carrols Restaurant Group, Dan Accordino.
+
+",20,0,0.0
+6,"Thanks, Paul, and good morning, everyone. ",6,0,0.0
+7,"As we indicated on our last earnings call, first quarter sales trends were impacted by the severe and persistent winter weather affecting restaurants in virtually all of our markets. ",29,1,0.034483
+8,"These conditions were not only worsened on a relative basis compared to 2013, but also far more widespread. ",18,1,0.055556
+9,"However, due to improvements in our restaurant-level margins compared to the first quarter of 2013, overall adjusted EBITDA was relatively unchanged, and our restaurant-level EBITDA was actually 11.",28,0,0.0
+10,"5% higher in the first quarter of this year compared to the prior year period.
+
+",15,0,0.0
+11,Comparable restaurant sales were down 2.,6,0,0.0
+12,5% against a positive 1% comparison from the first quarter of last year. ,13,0,0.0
+13,We had guided to a 1.5% to 2.,9,0,0.0
+14,"5% comparable sales decrease, so we're within the guidance albeit on the lower end of our expectations. ",18,0,0.0
+15,"While April was still a little soft due to the Easter calendar shift and some timing differences in our promotional schedule, we expect sales trends to continue to improve in the second quarter and over the course of the year.
+
+",40,0,0.0
+16,We are maintaining our full-year comparable restaurant sales guidance of an increase with 1.5% to 3.,17,0,0.0
+17,"5% positive, but given our first quarter results, we could more likely be on the lower to mid end of that range.
+
+",22,1,0.045455
+18,"In terms of our top line drivers, the Burger King menu strategy centers on launching fewer but more impactful products that offer customers fresh, new tastes without adding operational complexity. ",30,0,0.0
+19,"We think this balance of promotional activity combined with better operational efficiency is working well.
+
+",15,0,0.0
+20,"During the first quarter, four items were introduced including a Spicy Chicken Sandwich and an improved Big King Sandwich. ",19,0,0.0
+21,The Spicy Chicken Sandwich provides a fresh bold take on the original Chicken Sandwich while the Big King Sandwich is now bigger than before. ,24,0,0.0
+22,Both products have been successful additions and have rotated through our 2 For $5 promotion. ,15,0,0.0
+23,"We also unveiled two items as part of the King Deals Value Menu, the Rodeo Chicken Sandwich and a Rodeo Burger, both of which sell for $1 and feature our signature barbecue sauce and onion rings.
+
+",36,0,0.0
+24,We have also expanded our value proposition into breakfast through the rollout of the King Deals Breakfast Value Menu. ,19,0,0.0
+25,This provides us a platform to drive traffic during the morning day part where we believe there still is a significant opportunity to build sales. ,25,0,0.0
+26,"More broadly, we are addressing the competitive environment with a balanced marketing approach that encompasses refreshed value options within all layers of the menu.
+
+",24,0,0.0
+27,"In terms of profitability, restaurant-level EBITDA was actually higher in the first quarter this year despite our top line challenges. ",20,2,0.1
+28,Restaurant-level EBITDA totaled $13.,4,0,0.0
+29,2 million compared to $11.,5,0,0.0
+30,"8 million in the first quarter of 2013, and restaurant EBITDA margin increased 113 basis points versus the prior year period. ",21,0,0.0
+31,"These increases reflected a 330 basis point improvement in restaurant EBITDA margin at our restaurants acquired in 2012 from Burger King.
+
+",21,0,0.0
+32,We continue to make progress narrowing the margin difference between these units and our legacy restaurants. ,16,0,0.0
+33,"In the first quarter, this difference was reduced by 400 basis points compared to the first quarter of 2013 and by another 170 basis points sequentially from the fourth quarter of 2013.
+
+",32,0,0.0
+34,Adjusted EBITDA in the first quarter was $3.,8,0,0.0
+35,2 million or essentially flat compared to $3.,8,0,0.0
+36,3 million in the prior year period. ,7,0,0.0
+37,The increase in restaurant EBITDA was offset by a $1.,10,0,0.0
+38,"3 million increase in G&A expense due to the elimination of payments from the Fiesta Restaurant Group for administrative services transitioned in late 2013, which was previously reflected in our guidance.
+
+",32,0,0.0
+39,"Less than two weeks ago, we completed an equity offering in which we sold 10 million shares of new common stock at $6.",23,0,0.0
+40,20 per share plus another 1.,6,0,0.0
+41,5 million shares following the underwriters exercising their over-allotment option. ,10,0,0.0
+42,Net proceeds from the transaction which closed on April 30 were approximately $67.,13,0,0.0
+43,"2 million after underwriting discounts and other expenses.
+
+",8,0,0.0
+44,"In the near term, we plan to use some of this new capital to accelerate our 2020 remodeling program. ",19,0,0.0
+45,"We intend to remodel approximately 105 to 115 restaurants, which is 40 more than the 65 to 75 originally planned to upgrade this year. ",24,0,0.0
+46,"By the end of 2014, we expect to have almost 60% of our restaurants updated to the new design. ",19,2,0.105263
+47,We are also positioned to use this new capital to opportunistically and selectively acquire additional Burger King restaurants as we move forward. ,22,1,0.045455
+48,"We are reviewing certain existing opportunities and believe that there will be others over time, including those presented due to Burger King's assignment of its right of first refusal to us for a 20-state territory.
+
+",36,1,0.027778
+49,"There are more than 2,000 Burger King restaurants that could be subject to our right of first refusal and we are preapproved by Burger King for expansion. ",28,1,0.035714
+50,"We believe that combined with our operational and financial disciplines, along with our ability to leverage our infrastructure, we can accretively enhance shareholder value with this expansion strategy. ",28,0,0.0
+51,"Consistent with their strategy, on April 30, we completed the acquisition of four Burger King restaurants in Fort Wayne, Indiana for approximately $700,000 following our exercise of the right of first refusal on a proposed sale of those restaurants.
+
+",40,0,0.0
+52,"In closing, while we got off to a slower start this year than we would have liked given the effect of the adverse weather conditions, we continue to have confidence with Burger King's marketing approach and are benefiting from our ongoing remodeling activities. ",44,2,0.045455
+53,"With additional capital now in place, we are also positioned to begin executing our longer term strategic growth plan.
+
+",19,0,0.0
+54,"With that, I'll turn the call over to Paul to continue our financial review.
+
+Thanks, Dan. ",17,0,0.0
+55,Restaurant sales decreased 3% to $151.,6,0,0.0
+56,5 million in the first quarter of 2014 from $156.,10,0,0.0
+57,1 million in the prior year period. ,7,0,0.0
+58,Our legacy restaurants generated $83.,5,0,0.0
+59,"9 million in sales for the quarter, down 2.2% from $85.",12,0,0.0
+60,"8 million in 2013, while the acquired restaurants generated $67.",10,0,0.0
+61,"5 million in sales, down 4% compared to $70.",9,0,0.0
+62,4 million in 2013. ,4,0,0.0
+63,"Note that we had 11 fewer restaurants in operation as of the end of the quarter as we continue to close certain underperforming locations.
+
+",24,0,0.0
+64,Comparable restaurant sales decreased 2.,5,0,0.0
+65,"5% in the quarter on an overall basis compared to a 1% gain in the prior year period, including a decrease of 1.",23,0,0.0
+66,8% at our legacy restaurants and a 3.,8,0,0.0
+67,"4% decrease at the 2012 acquired restaurants.
+
+",7,0,0.0
+68,Average check was 4.,4,0,0.0
+69,"2% higher, while customer traffic decreased 6.",7,0,0.0
+70,"7% due to the effect that the weather had on both traffic and a reduction in our operating hours.
+
+",19,0,0.0
+71,Adjusted EBITDA was $3.,4,0,0.0
+72,2 million in the first quarter 2014 compared to $3.,10,0,0.0
+73,"3 million in the prior year, and adjusted EBITDA margin remained flat at 2.",14,0,0.0
+74,1% for both periods. ,4,0,0.0
+75,Restaurant-level EBITDA was $13.,4,0,0.0
+76,2 million in the quarter and increased $1.,8,0,0.0
+77,4 million or 11.,4,0,0.0
+78,5% from the prior year despite the softness in sales. ,10,0,0.0
+79,"Restaurant-level EBITDA margin increased to 113 basis points on an overall basis, including an improvement of 330 basis points in our 2012 acquired restaurants, slightly offset by a 70 basis point deleveraging in our legacy restaurants.
+
+",36,0,0.0
+80,Restaurant-level EBITDA at our acquired restaurants was $3.,8,0,0.0
+81,"9 million, reflecting a $2.",5,0,0.0
+82,2 million improvement from the prior year period and a margin increase of 330 basis points due to a 420 basis point reduction in cost of sales. ,27,0,0.0
+83,"This reflects the operating and control improvements made at these restaurants over the past year, as well as higher vendor rebates.
+
+",21,0,0.0
+84,Restaurant-level EBITDA on our legacy restaurants decreased $0.,8,0,0.0
+85,8 million to $9.,4,0,0.0
+86,3 million in the first quarter of 2014 with restaurant EBITDA margin of a 11.,15,0,0.0
+87,"1%, which deleveraged 70 basis points from the prior year. ",10,0,0.0
+88,Labor and other operating costs were higher as a percentage of sales due mostly to the lower sales. ,18,0,0.0
+89,"And despite higher commodity costs, this was offset somewhat by a 115 basis point improvement in cost of sales due to favorable mix shifts, reduced promotional activity and price increases over the past year.
+
+",34,1,0.029412
+90,General and administrative expenses were $10.,6,0,0.0
+91,"3 million, or 6.",4,0,0.0
+92,"8% of sales in the first quarter of 2014, and increased $1.",12,0,0.0
+93,2 million compared to the first quarter of 2013. ,9,0,0.0
+94,"This increase reflected the elimination of payments from Fiesta Restaurant Group that Dan just mentioned.
+
+",15,0,0.0
+95,Depreciation and amortization expense was $8.,6,0,0.0
+96,"8 million, an increase from $8.",6,0,0.0
+97,1 million in the first quarter 2013 due primarily to remodeling initiatives over the past year. ,16,0,0.0
+98,Interest expense was flat at $4.,6,0,0.0
+99,7 million for the quarter. ,5,0,0.0
+100,Our net loss was $7.,5,0,0.0
+101,"4 million, or $0.",4,0,0.0
+102,32 per diluted share compared to a net loss of $5.,11,0,0.0
+103,"2 million in the prior year period, or $0.",9,0,0.0
+104,"23 per diluted share.
+
+",4,0,0.0
+105,"Although EBITDA was essentially flat in the quarter compared to the prior year period, our net loss increased due to a $0.",22,0,0.0
+106,"7 million increase in depreciation, but mostly due to a lower tax benefit caused by timing differences related to our WOTC tax credits over the last three years from the Congress's delay in extending these hiring incentives.
+
+",38,2,0.052632
+107,"In 2014, the tax benefit includes no WOTC credits since these incentives have not yet been extended since expiring at the end of 2013. ",24,0,0.0
+108,"Additionally, the first quarter last year not only included a benefit for 2013 WOTC credits, but also included all of the 2012 credits due to the delay extending the incentives in 2012. ",32,2,0.0625
+109,Effective tax benefit was 33.,5,0,0.0
+110,6% in the first quarter compared to 50.,8,0,0.0
+111,"5% in the first quarter last year.
+
+",7,0,0.0
+112,The net loss included impairment and other lease charges in both years and some minor EEOC litigation costs in 2013. ,20,1,0.05
+113,Such charges totaled $0.,4,0,0.0
+114,6 million and $0.,4,0,0.0
+115,"7 million in the first quarter of 2014 and 2013, respectively, or $0.",13,0,0.0
+116,"02 per diluted share after tax in both periods.
+
+",9,0,0.0
+117,"At the end of the quarter, our cash balances were $21.",11,0,0.0
+118,4 million including $20 million of restricted cash held as collateral for our revolving credit facility. ,16,0,0.0
+119,Total outstanding debt was $161.,5,0,0.0
+120,0 million at quarter end relatively the same as last quarter. ,11,0,0.0
+121,"Our cash balances have, of course, increased considerably following the completion of the equity offering last week. ",17,0,0.0
+122,"Capital expenditures in the first quarter of 2013 totaled $7 million, including $4 million for restaurant remodeling and $1.",19,0,0.0
+123,4 million for new or relocated restaurants. ,7,0,0.0
+124,"13 remodels were either completed or near completion through the first quarter.
+
+",12,0,0.0
+125,"Lastly, let's discuss our guidance for 2014, which is unchanged except for our planned capital expenditures which have been updated to reflect our more aggressive remodeling effort due to the recent equity offering. ",34,0,0.0
+126,"Total restaurant sales for 2014 are expected to be $665 million to $680 million, including comparable restaurant sales increase of 1.5% to 3.5%. ",25,0,0.0
+127,Commodity costs are expected to increase 2% to 3% for the year with inflation in ground beef costs largely responsible for the overall increase. ,24,0,0.0
+128,"G&A is expected to be approximately $39 million to $41 million excluding stock compensation costs.
+
+",16,0,0.0
+129,Adjusted EBITDA is projected to be $38 million to $42 million. ,11,0,0.0
+130,Our annual effective income tax benefit is estimated to be 33% to 35% but could increase if the Worker Opportunity Tax Credit is reinstated or extended. ,26,1,0.038462
+131,"Capital expenditures are now projected to be $42 million to $47 million, up from $30 million to $35 million previously, including $30 million to $32 million for remodeling 105 to 115 restaurants and $4 million to $5 million for costs to scrape and rebuild three restaurants. ",46,0,0.0
+132,We had previously projected that we would remodel 65 to 75 restaurants. ,12,0,0.0
+133,"And lastly, we also plan to close approximately 15 to 20 restaurants in 2014.
+
+",14,0,0.0
+134,"Paul and Dan, good morning. ",5,0,0.0
+135,"Thanks for taking my questions.
+
+Hi, Bryan.
+
+",7,2,0.285714
+136,"First question, I was wondering, Paul, if you could give us what the total TSA payments received from Fiesta were last year as well as what they were in Q1 in 2013?
+
+",32,0,0.0
+137,The total payments last year were about $3.,8,0,0.0
+138,5 million and they included about $1.,7,0,0.0
+139,"3 million in the first quarter, first quarter of 2013.
+
+",10,0,0.0
+140,"And with regards to offsetting those payments with cost reductions, have you all already gone through that process and completed it or kind of where do you stand?
+
+",28,0,0.0
+141,We have made some minor reductions and our corporate overhead is fairly fixed. ,13,0,0.0
+142,So the real intention here is to leverage this G&A as we start acquiring more restaurants. ,17,0,0.0
+143,"We should not...
+
+Got it.
+
+...",5,0,0.0
+144,"have to add hardly any corporate level...
+
+",7,0,0.0
+145,"And with regards to the acquisitions just made, you made kind of four-store acquisition. ",14,0,0.0
+146,"Can you talk about if $700,000 seems like a relatively low purchase price, the state of those stores, those stores in need of remodeling? ",25,1,0.04
+147,"Are there AUVs in line with maybe what's your core store basis?
+
+",13,0,0.0
+148,"I think the average unit buying for these core stores, the average is about $1.2 million. ",17,0,0.0
+149,So it's right in line with in the averages. ,10,0,0.0
+150,Maybe one unit is a little bit lower than the others. ,11,0,0.0
+151,And there are at least three of those stores that are going to need to be remodeled. ,17,0,0.0
+152,"At some point, I wouldn't call them distressed but it's certainly the – this was – again, we exercised our right of first refusal so that was the negotiated purchase price by another buyer but obviously includes – reflects the fact there's some CapEx required.
+
+Got you. ",47,2,0.042553
+153,Two last questions. ,3,1,0.333333
+154,"One, when you look at the Virginia market, it's been a market that's been called out in the last couple of quarters. ",24,0,0.0
+155,"How did that market perform in the most recent quarter and are you starting to see any changes in terms of sales tempo as we move into Q2?
+
+",28,0,0.0
+156,It's still – this is Dan. ,6,0,0.0
+157,"It's still our weaker market but again, Bryan, you had – they had unusually difficult winter as well. ",18,0,0.0
+158,And we've got four or five restaurants under a remodel so it's difficult right now to determine how they're going to respond to the remodel if we're just now completing that in the quarter just to get a bit better. ,44,0,0.0
+159,But it's still – it's going to be a while before that market responds to the level that some of the other markets are. ,25,0,0.0
+160,"I think, that's – there's certainly a laggard.
+
+All right. ",11,0,0.0
+161,"And then my last question, I'll get back in the queue. ",12,1,0.083333
+162,"In your assumptions, you called out pricing for Q1. ",9,1,0.111111
+163,"Can you talk about how much pricing was taken in Q1 and maybe what the outlook from pricing is for the year in your assumptions? Thanks.
+
+",26,0,0.0
+164,"So we had about, let's say, 2% pricing as we came into the year in the acquired unit particularly, and then I think on an average, overall basis of about 1% to 1.5%. ",35,0,0.0
+165,We did take a little bit of price in the first quarter due to an increase in the minimum wage in New York State. ,24,0,0.0
+166,"And I think, right now, we've got about 2% in total in the run rate.
+
+Okay. ",17,0,0.0
+167,"And that's for the year?
+
+",6,0,0.0
+168,"Most of the year, yes.
+
+All right. Great. ",8,0,0.0
+169,"I'll get back in the queue. Thanks.
+
+",8,0,0.0
+170,Your next question comes from Will Slabaugh with Stephens. ,9,1,0.111111
+171,"Please go ahead.
+
+Hey, guys. ",5,0,0.0
+172,Wanted to ask you about the acquisition as well. ,9,0,0.0
+173,"So, congrats on getting that done. ",6,0,0.0
+174,"And just wonder if you could give us an update on what that pipeline looks like in terms of future opportunities, and then also what your appetite is for the year post the recent offering?
+
+",35,0,0.0
+175,"Sure, Will, and this is Dan again. ",7,1,0.142857
+176,We've got one deal currently that is a 21-store transaction that our hope – our expectation is that we'll close that transaction sometime in June. ,26,1,0.038462
+177,And then we've got another 100 restaurants that are in some form of being – we're completing due diligence. ,20,0,0.0
+178,Some of those certainly will be completed in 2014. ,9,1,0.111111
+179,"We've got a pretty robust pipeline right now in terms of deal offerings and with the proceeds from this equity offering, we certainly will move forward with our expansion plans at a more accelerated rate.
+
+Great. ",37,1,0.027027
+180,"And then on the margin expansion front, that was still strong this quarter at the restaurant level as you mentioned despite this revenue softness from the weather. ",27,0,0.0
+181,"So as you've worked through a lot of the easier costs in your acquired stores or I guess a lot of the costs that came up front, can you update us on where you think you are in terms of improving the costs at the acquired restaurants and sort of where are you seeing that benefit come most recently and where you think it's coming this year?
+
+",69,0,0.0
+182,"Well, when we bought these restaurants two years ago, our cost of sales delta in these restaurants was close to 700 basis points. ",23,0,0.0
+183,"In the first quarter of this year, that number is down to 45 basis points. ",15,0,0.0
+184,"So, most of the improvement that we've made have been cost of sales improvements which is certainly – which is only efficiency that was generated within the four walls in the restaurant.
+
+",32,0,0.0
+185,"Every Burger King restaurant pays the same for input costs for food, and the menu prices have been relatively the same. ",21,0,0.0
+186,"So, consequently, the improvement has been made to operational improvements by virtue of us controlling our food slippage and waste within the restaurants, which is something that we have historically done with restaurants that we've purchased and that's exactly what we will be doing when we move forward with future acquisitions.
+
+Got you. ",55,1,0.018182
+187,"Lastly, on the mix that was up fairly substantially at 4.",11,0,0.0
+188,"2%, can you talk about what was the composition of that mix? ",12,0,0.0
+189,I know you mentioned the 2% pricing earlier that's in place. ,12,0,0.0
+190,"And then where you may be seeing the trade up, if you know, as far as driving that segment higher?
+
+",20,0,0.0
+191,"I think that – go ahead, Paul
+
+We had a couple of things going on. ",14,0,0.0
+192,"I mean, in general, the level of promotions in the first quarter were a little bit lower than the first quarter of last year, which was pretty heavy, which helped drive that check. ",33,0,0.0
+193,"And as you said, there's obviously a little price in there. ",12,0,0.0
+194,"And then I think the – some of the margin benefit we got was from – although beef costs were fairly high, we had a favorable sales mix given some of the chicken promotions that have been going on for the last couple, three months.
+
+Thanks, guys.
+
+",45,0,0.0
+195,Your next question comes from James Fronda with Sidoti & Company. ,10,2,0.2
+196,"Please go ahead.
+
+Hey, guys. How are you?
+
+Good.
+
+",9,0,0.0
+197,"Just following Bryan's point, you used to give out same-store sales numbers by region. ",15,0,0.0
+198,"Do you have that offhand with you right now?
+
+",9,0,0.0
+199,I think we have not historically given out regional comps. ,10,0,0.0
+200,We may have called out certain markets that were out of the ordinary. ,13,1,0.076923
+201,"But no, we're not prepared to give that out right now.
+
+Okay. ",13,0,0.0
+202,"And I guess, could you just talk about other inflationary pressures that you're seeing in both healthcare and I guess the minimum wage?
+
+",24,1,0.041667
+203,The minimum wage effect is in our first quarter numbers. ,10,0,0.0
+204,"The state minimum wages are well ahead of anything that might happen in the federal government, and New York State raised their minimum wage to $8 in January of 2014 and it goes up again in 2015 and 2016. ",39,4,0.102564
+205,And Ohio and Michigan also have wages that are indexed to inflation. We took a 1.,16,0,0.0
+206,"2% price increase in New York State in the January period, which to some degree compensated for the minimum wage increase. ",21,0,0.0
+207,So I mean that's already embedded in these numbers. ,10,0,0.0
+208,It's not going to be any worse. ,8,0,0.0
+209,"The healthcare effect, we don't think it's going to have much effect at all on our business. ",19,0,0.0
+210,"We have a very few people who will qualify for the healthcare.
+
+Okay. Thank you.
+
+",15,1,0.066667
+211,"And there are no further questions at this time. Please continue.
+
+",11,0,0.0
+212,"If there are no further questions, we appreciate your time and attention this morning and we look forward to speaking with you next quarter. ",24,1,0.041667
+213,"Thank you for being on the call today.
+
+",8,0,0.0
+214,"Ladies and gentlemen, that does conclude our conference call for today. ",11,0,0.0
+215,Thank you for participating. ,4,0,0.0
+216,You may now disconnect your lines.,6,1,0.166667

@@ -1,0 +1,172 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,Good day and welcome to the BSQUARE Corporation Fourth Quarter and Full 2018 Financial Results Call. ,16,0,0.0
+1,"Today's conference is being recorded.
+
+",6,0,0.0
+2,"At this time, I'd like to turn the conference over to Leslie Phillips, Investor Relations for BSQUARE. ",18,0,0.0
+3,"Please go ahead.
+
+",3,0,0.0
+4,"Now, I'd like to turn the call over to Andrew Harries, BSQUARE Executive Chairman. Andrew?
+
+",16,0,0.0
+5,"Thanks, Leslie, and good afternoon, everyone. ",6,0,0.0
+6,"Last week, we announced the appointment of a permanent CEO, Ralph Derrickson, who will be joining the company on the March 11. ",22,4,0.181818
+7,"I look forward to Ralph joining the management team and the board, and believe he'll make a significant contribution to renewed profitability and growth for BSQUARE.
+
+",27,1,0.037037
+8,"Upon Ralph's arrival, I'll revert to my prior role of Board Chairman, and Kevin Walsh will be stepping down as Acting CEO. ",24,1,0.041667
+9,"I'd like to thank Kevin for stepping in on an interim basis.
+
+",13,0,0.0
+10,"I'll now ask Kevin and CFO, Peter Biere, to take us through fourth quarter results. Kevin?
+
+",17,0,0.0
+11,"Thank you, Andrew. ",3,0,0.0
+12,"During our last earnings call, we outlined a go-forward plan that included four key components and I'm pleased to report that during the fourth quarter we progressed on each of these. ",32,0,0.0
+13,"First, we stated we would narrow the focus of our DataV software and services business to meet clear customer demand. ",20,0,0.0
+14,"Toward that end, during the fourth quarter, we launched an IoT services practice that leverages the valuable IoT experience and capabilities we have accumulated in data science consulting, cloud IoT integration, embedded device engineering and managed hosting. ",37,0,0.0
+15,"We are now actively selling these services.
+
+",7,0,0.0
+16,"Second, we stated that we would make carefully targeted investments in the development of our DataV software. ",17,0,0.0
+17,"During the fourth quarter, we reached software code complete for the Fortune 100 DataV customer we announced in May 2018. ",20,0,0.0
+18,"Third, we stated we would apply renewed focus to ensure our traditional third-party software distribution business remains a key cash contributor. ",21,0,0.0
+19,This remains an ongoing priority. ,5,0,0.0
+20,"In support of this goal, we put in place programs intended to broaden the channels through which we can distribute Microsoft Windows Embedded.
+
+",23,0,0.0
+21,"And fourth, that we would seek to expand important partnerships already in place with Amazon Web Services and Microsoft. ",19,0,0.0
+22,"During the fourth quarter, we signed a three-year strategic collaboration agreement with AWS that, among other things, includes funding by AWS in BSQUARE R&D and go-to-market programs that we will jointly undertake. ",33,0,0.0
+23,"And we began collaborating more closely with Microsoft Azure IoT ecosystem sales and marketing teams.
+
+",15,0,0.0
+24,"Before I hand the call over to Peter, I'd like to say that it has been an honor to serve BSQUARE shareholders and employees over the past 10 months as Acting CEO. ",33,0,0.0
+25,"I look forward to Ralph Derrickson coming on board and helping accelerate our momentum.
+
+",14,0,0.0
+26,"With that, I'll turn the call over to our CFO, Peter Biere. Peter?
+
+",14,0,0.0
+27,"Thank you, Kevin. ",3,0,0.0
+28,"First, we'll review our revenue for the fourth quarter. ",10,0,0.0
+29,Total revenue was $16.,4,0,0.0
+30,8 million within the $15.,5,0,0.0
+31,5 million to $17.,4,0,0.0
+32,5 million guidance announced in our Q3 2018 earnings call. ,10,0,0.0
+33,"Compared to the prior year quarter, total revenue was down 14%, but up 1% sequentially.
+
+",15,0,0.0
+34,"Reviewing results by revenue grouping, third-party software revenue was $13.",10,0,0.0
+35,9 million lower year-over-year and sequentially. ,6,0,0.0
+36,The year-over-year decline was driven primarily by the loss of Honeywell's EMEA business which we announced in Q1 2018 earnings. ,21,1,0.047619
+37,"The sequential decline was due to software buying across the portfolio attributable to normal quarterly variability we've experienced over the past two years.
+
+",24,1,0.041667
+38,Proprietary software revenue was $1.,5,0,0.0
+39,"1 million, up 248% year-over-year and 36% sequentially. ",8,0,0.0
+40,"The year-over-year increase was due primarily to DataV software delivery to Itron in 2018, which triggered Q1 2018 and Q4 2018 revenue recognition for the first three years of this five-year agreement. ",32,0,0.0
+41,The sequential increase was driven primarily by Itron revenue partly offset by decrease in sales of legacy proprietary software. ,19,0,0.0
+42,We had a large one-time software order in Q3 of 2018 which affects this sequential comparison. ,16,0,0.0
+43,"We expect future revenue from both DataV and our other proprietary software will continue to fluctuate quarterly in both timing and amount.
+
+",22,1,0.045455
+44,Professional engineering services revenue which includes services related to DataV contracts totaled $1.,13,0,0.0
+45,"9 million and was down 3% year-over-year, but up 14% sequentially. ",11,0,0.0
+46,The year-over-year decline was a result of a number of traditional services contracts reaching their final delivery point. ,18,2,0.111111
+47,The sequential increase was due primarily to several DataV related contracts delivered during the quarter to existing DataV customers. ,19,0,0.0
+48,Revenues for DataV which include both proprietary software and services totaled $1.,12,0,0.0
+49,"3 million for Q4.
+
+",4,0,0.0
+50,Next I'll discuss gross profit and margins for the quarter. ,11,0,0.0
+51,Gross profit totaled $3.,4,0,0.0
+52,7 million during the quarter or 22% of revenue. ,9,0,0.0
+53,Fourth quarter gross profit was up year-over-year and sequentially and came in at the upper end of the 18% to 22% guidance announced in our Q3 earnings call. ,28,0,0.0
+54,Third-party gross profit was 17% compared to 16% last quarter primarily due to a stronger mix of higher margin products in the current quarter. ,24,0,0.0
+55,"Engineering services gross profit was 24% compared to 26% in both year-over-year and sequential quarters driven by lower margins on certain services contracts.
+
+",23,1,0.043478
+56,Turning to operating expenses and our bottom line results in the fourth quarter. ,13,0,0.0
+57,"Annually, we evaluate the carrying value of goodwill related to our 2011 acquisition of MPC Data Limited, a UK-based provider of engineering services, our analysis show the carrying value of goodwill to be impaired and accordingly we recorded a noncash charge of $3.",43,1,0.023256
+58,7 million during the current quarter to write-off the entire goodwill balance. ,12,0,0.0
+59,Total operating expenses for the fourth quarter excluding the goodwill impairment charge were $5.,14,1,0.071429
+60,"6 million, an improvement of $2.",6,0,0.0
+61,3 million from the prior year quarter and flat sequentially. ,10,0,0.0
+62,"The majority of the cost reductions we've made over the past three quarters are reflected in our Q4 results.
+
+",20,0,0.0
+63,"Without the goodwill impairment charge, we recorded a net loss of approximately $1.",13,0,0.0
+64,8 million or negative $0.,5,1,0.2
+65,14 per share for the fourth quarter of 2018 compared to a net loss of $4.,16,0,0.0
+66,2 million or negative $0.,5,1,0.2
+67,33 per share in the year ago quarter and a net loss of $2.,14,0,0.0
+68,1 million or negative 16% (sic) [$0.,7,1,0.142857
+69,16] (00:08:17) per share in the third quarter of 2018. ,12,0,0.0
+70,"Financial measures excluding the nonrecurring impact of goodwill impairment are non-GAAP measures, including the goodwill charge for fourth quarter of 2018 GAAP net loss of $5.",26,1,0.038462
+71,5 million or negative $0.,5,1,0.2
+72,"43 per share.
+
+",3,0,0.0
+73,"Please refer to the reconciliation of adjusted EBITDAS to the comparable GAAP financial measures, together with the comparable – which are comparable to the GAAP financial measures, excluding the nonrecurring impact of goodwill impairment in our earnings release issued today and posted in our website at bsquare.",46,1,0.021739
+74,com under Investors. ,3,0,0.0
+75,"Speaking to the full year of 2018, total revenue was $73.",11,0,0.0
+76,4 million down 9% from 2017. ,6,0,0.0
+77,Gross profit for the year totaled $15.,7,0,0.0
+78,5 million or 21% of revenue compared to $18.,9,0,0.0
+79,"1 million or 22% of revenue in 2017.
+
+",8,0,0.0
+80,"For the full year of 2018, operating expense excluding goodwill impairment was approximately $25.",14,0,0.0
+81,7 million compared to $27.,5,0,0.0
+82,5 million in 2017. ,4,0,0.0
+83,Total GAAP operating expenses for the year were $29.4 million. ,11,0,0.0
+84,"In the second half of 2018, we were successful in reducing the operating expense excluding the goodwill impairment charge by 26% compared to the second half of 2017. ",28,2,0.071429
+85,Net loss excluding the goodwill charge was $10 million for the full year of 2018 or a negative $0.,19,1,0.052632
+86,79 per share compared to $9.,6,0,0.0
+87,1 million or negative $0.,5,1,0.2
+88,72 per share in 2017. ,5,0,0.0
+89,GAAP net loss was $13.,5,0,0.0
+90,7 million or negative $1.,5,1,0.2
+91,"08 per share in 2018.
+
+",5,0,0.0
+92,Moving to the balance sheet. ,5,0,0.0
+93,"Cash, restricted cash and investments totaled $16.",7,0,0.0
+94,"9 million as of December 31, 2018. ",7,0,0.0
+95,"That's down $331,000 from September 30 of 2018. ",10,0,0.0
+96,Net cash usage was below our expected range of $0.,10,0,0.0
+97,5 million to $1.,4,0,0.0
+98,5 million for the quarter due mostly to stronger than forecasted cash collections during the quarter. ,16,0,0.0
+99,The net cash change in Q4 included approximately $1.,9,0,0.0
+100,"3 million in collections stemming from the previously announced loss of Honeywell's EMEA business which amounts are now collected.
+
+",20,0,0.0
+101,Our accounts receivable balance totaled approximately $11.,7,0,0.0
+102,"6 million at December 31, 2018, about $2.",8,0,0.0
+103,8 million of which is due from Honeywell. ,8,0,0.0
+104,"We extend 270 day terms to Honeywell and pay Microsoft for these products in 45 days, so approximately $2.",19,0,0.0
+105,4 million of this receivable will convert to cash. ,9,0,0.0
+106,"We believe that we have sufficient cash and cash flows from our traditional businesses to execute our plans in 2019.
+
+",20,0,0.0
+107,"I will now turn the call back to Kevin to provide an outlook for the first quarter and closing remarks.
+
+",20,0,0.0
+108,"Thank you, Peter. ",3,0,0.0
+109,"As noted in today's press release, we currently have the following expectations for Q1 2019: revenue in the range of $15 million to $17 million; blended gross margin in the 15% to 17% range, due to lower sequential contribution from proprietary software revenue; and a moderate increase from Q4 2018 cash utilization adjusted for approximately $1.",57,2,0.035088
+110,"3 million of final Honeywell collections.
+
+",6,0,0.0
+111,And it appears there are no questions in the queue at this time. ,13,2,0.153846
+112,"I would like to turn the call back to management for any additional remarks.
+
+Thank you. ",16,0,0.0
+113,"Before concluding the call, on behalf of the entire BSQUARE team, I would like to thank our investors and our customers for your interest and for your business. ",28,0,0.0
+114,We look forward to reporting back to you next quarter. ,10,0,0.0
+115,"Thank you for joining us.
+
+",5,0,0.0
+116,This concludes today's conference. ,5,0,0.0
+117,Thank you for your participation. ,5,0,0.0
+118,You may now disconnect.,4,1,0.25

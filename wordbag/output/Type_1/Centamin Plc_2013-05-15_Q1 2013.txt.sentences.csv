@@ -1,0 +1,352 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I'd like to hand the conference over initially to Andrew Davidson. ,12,0,0.0
+1,"Please go ahead.
+
+",3,0,0.0
+2,"So I'd like to throw the line open for questions as you've got them. Thanks.
+
+",17,2,0.117647
+3,"Yes, good morning, Andy. ",4,0,0.0
+4,Hope things are well over there. ,6,0,0.0
+5,I've got a question for you in relation to the fuel subsidy and I'm just looking for a couple of clarifications here. ,24,0,0.0
+6,"Firstly, is that the cash costs of $556 for the quarter is inclusive of paying full price per fuel?
+
+",19,0,0.0
+7,"That's correct, David. ",4,0,0.0
+8,"Yes, since Q4 in the annual results, we are now expensing the prepayment – sorry, we're treating them as an exceptional item currently on the P&L.
+
+Okay. ",28,0,0.0
+9,"And the $700 per ounce guidance excludes that subsidy as well. Same basis?
+
+",13,0,0.0
+10,"On the same basis, yes. ",5,0,0.0
+11,"We report everything now on the full international fuel price basis in terms of guidance and our unit costs.
+
+Okay. ",20,0,0.0
+12,And previously we'd been – you'd given a heads-up about the $8 million prepayment. ,15,0,0.0
+13,"And just tracing it through, I saw that you've got a balance sheet item for the prepayment and it's in the cash flow. ",25,0,0.0
+14,But it's not reflective at this stage through the P&L? ,12,0,0.0
+15,"Is that the way that we should think about it and is this just a one-off or should we think about some more of these going forward?
+
+",27,0,0.0
+16,That advance made to EMRA is against future profit share that becomes payable down the line. ,16,1,0.0625
+17,"When profit share kicks in officially, obviously it's dependent on the gold price to a certain extent, it will go through the P&L at that time. ",28,1,0.035714
+18,"Until then, these advances are on the balance sheet, reflective of future expense.
+
+",13,0,0.0
+19,"So, your question in terms of whether we are likely to make any more of these payments, I would say, yes. ",21,2,0.095238
+20,"Our current modeling, say, spending on gold price – $1,600 gold price. ",12,0,0.0
+21,"When we looked at it then, it looked as though profit share would become officially available in 2014, next year. ",20,0,0.0
+22,"Obviously, if it's a lower gold price environment, that would push that to the right.
+
+",16,0,0.0
+23,So we do expect however to be making additional advances up until the point whenever profit share becomes payable formally. ,20,0,0.0
+24,"So I think you probably should expect another payment around about midyear, just past the midyear, and then maybe at the same time again next year, early next year.
+
+All right. ",31,0,0.0
+25,"And by 2014, are you talking about the fiscal year 2014 on your modeling or calendar 2014?
+
+",17,0,0.0
+26,"Yes, the fiscal year is, the way the operating company works...
+
+Okay.
+
+...",12,0,0.0
+27,"year-end of June.
+
+",3,0,0.0
+28,"So, based on your modeling, $1,600, it looks like you would be paying that full participation at – well, that 60% ownership to you, 40% to the government by June of next year, that's your current modeling?
+
+Correct.
+
+Okay. ",40,0,0.0
+29,"Now the way that we would have expected the payments once you trigger that two years at 60% then 55% then 50%-50%, I would've expected it to have come out as a minority interest in your P&L and as a dividend in your cash flow statement. ",49,0,0.0
+30,"Is that the way that you're looking at it too?
+
+",11,0,0.0
+31,"I think I'll let Pierre answer that.
+
+Yes, okay.
+
+Yes.
+
+",11,0,0.0
+32,"Yes, I think if you just look at the accounting treatment, we treat the joint venture as a joint venture with a – and fully consolidate the accounts. ",27,0,0.0
+33,"And then the portion that we do pay over will be treated as a quasi-tax or similar to a quasi-tax, so we bring 100% of the costs in and then we will have a line where we actually remove the profit share through the government as if it is a tax payable.
+
+",52,1,0.019231
+34,"Okay, as a, less minority and you would treat the payment to the government as a dividend?
+
+",17,0,0.0
+35,"I think we'll probably treat it, and we haven't got finalization on this, it's a discussion we've got ongoing at the moment with our auditors. ",29,0,0.0
+36,"But we'll probably treat it as above – before earnings per share, just above earnings per share. ",17,0,0.0
+37,"That's probably where it's going to go but it's not final yet, we have that discussion ongoing at the moment.
+
+All righty. ",25,0,0.0
+38,"And Pierre, while I've got you, I noticed that you've got a loss of associate of nearly $1.5 million. ",22,0,0.0
+39,"What's the associate that that's in relation to in your P&L?
+
+",14,0,0.0
+40,That's the shares. ,4,0,0.0
+41,"Basically share valuation that we've got in some of our companies like Nyota, for instance, where we invest and where the share prices have come down. ",27,0,0.0
+42,"So we've taken a knock on the value there.
+
+",10,0,0.0
+43,"Okay, all right, because it's treated as a – yes, I would have expected it as something like an abnormal item of an impairment value, of carrying value rather than the loss on associate, for instance.
+
+Yes. ",37,0,0.0
+44,"It is share transactions and it is loss on the value of shares.
+
+All right. ",15,0,0.0
+45,"And the last question for me, on the June 19, you've got a hearing coming up. ",17,1,0.058824
+46,"Is this just a hearing for going through paperwork or would you expect to have some decision made by the Courts in relation to that 3-kilometer versus the 160-square-kilometer item?
+
+",30,2,0.066667
+47,It's very unlikely we'll get a decision on June 19. ,12,0,0.0
+48,"Our understanding is it's going to mark the first hearing, most likely, out of a number of hearings in a process whereby the Supreme Court, Supreme Administrative Courts, which is our – the Appeal Court that's hearing the case, then that process commences on June 19 whereby they hear the merits of the appeal or they consider the merits of the appeal.
+
+",63,12,0.190476
+49,"So it really marks the start of the appeal process proper, and we had the last, meaningful outcome from the appeal process was back on March 20, where that same panel of judges, the seven judges that sit on that panel of the Supreme Court ruled to suspend the judgment, the original judgment, by the Administrative Court, pending the outcome of the appeal. ",63,10,0.15873
+50,"So that's cleared the way then for the merits of the appeal hearings to commence and June 19 is the first of those hearings.
+
+Okay. ",26,4,0.153846
+51,"So to the best of your knowledge, it's just an administrative step, one of many to come?
+
+Yes, yes. ",20,1,0.05
+52,"I guess the follow-on question, the natural follow-on question is how long is this process likely to be, and we're suggesting that it will carry on through the course of this year. ",33,0,0.0
+53,So we'll certainly make best efforts to try and resolve the appeal as quickly as we can but we can't give any clear steer or guidance or promises or otherwise in relation to that. ,36,3,0.083333
+54,"To the best of our knowledge, this is going to go through the remainder of this year.
+
+Okay. ",18,0,0.0
+55,"And that non-binding recommendation that had been made by the Egyptian State Commissioner's office, how much weight do you think that carries, because I noticed that you'd made the statement that it doesn't appear to address the substantive merits of the appeal. ",45,5,0.111111
+56,"So what's your – how important is that recommendation?
+
+",9,0,0.0
+57,"It's a recommendation that is not binding, as we've said in the release. ",15,0,0.0
+58,There's no obligation by the Supreme Court to adhere to that recommendation. ,13,2,0.153846
+59,It's made by two individuals who are not connected to the panel of judges that sits on the Supreme Court. ,21,3,0.142857
+60,"So it's one of a number of documents, of course most importantly, from our perspective, of course, are our package of documents in relation – as submissions in relation to the appeal. ",32,2,0.0625
+61,"EMRA's, Minister of Petroleum's, all these submissions are made into the Court and this is another one of those submissions that go into the Supreme Court. ",28,1,0.035714
+62,"So, it's advisory and it's content, and it's nature and it's recommendations and that's all.
+
+All right. ",22,0,0.0
+63,"And is this the same office that provided the non-binding recommendation prior to going into the Administrative Court back in October?
+
+",21,1,0.047619
+64,"It's part of the same office, yes.
+
+Okay. ",9,0,0.0
+65,"So in that instance, it was overruled by the Administrative Court so it – I guess that does demonstrate it is non-binding then.
+
+Correct. ",23,4,0.173913
+66,"And there were plenty of other precedents outside of our case that demonstrate the same principle.
+
+Okay. ",17,0,0.0
+67,"Thank you very much.
+
+Thanks, David. Cheers.
+
+",7,0,0.0
+68,Your next question comes from [indiscernible] (10:56). ,8,1,0.125
+69,"Please ask your question.
+
+Hello. ",5,0,0.0
+70,"With regards to your Stage 4 expansion, can you run through some of the last items to be commissioned, specifically what you expect to have online in early 2014?
+
+",29,0,0.0
+71,"Well, basically the – I mean I can let Andrew elaborate on this, but the plant will be operational before the end of the year, the expanded plant. ",27,3,0.111111
+72,"So we'll be through the commissioning process in the second half of this year.
+
+Okay. ",16,0,0.0
+73,"And then just with regards to the crusher, I think that's supposed to come online last? ",17,0,0.0
+74,"And I guess what we're trying to get at is whether the old crusher would be able to accommodate any of the larger throughput before the new one is ramped up?
+
+",32,0,0.0
+75,"Hey, Andrew, would you like to carry on with that?
+
+",10,0,0.0
+76,"Yes, the old crusher will initially be able to, as we're ramping up Stage 4, the old crusher will be able to provide the feed for the commissioning phase and initial ramp up of Stage 4.
+
+",37,1,0.027027
+77,"Okay, thank you.
+
+Thank you.
+
+",5,0,0.0
+78,Your next question comes from Daniel McConvey. ,7,1,0.142857
+79,"Please ask your question.
+
+",4,0,0.0
+80,"Hello, Andy, Andrew and Pierre. ",5,0,0.0
+81,"A couple of questions in operations first, just on the underground, just reading through the press release here, there's equipment availability issues, but how would you describe things on the ground now, just between your managers and getting the right employees, getting the right skills, and your confidence level in building this out over the next year or so?
+
+",60,1,0.016667
+82,"Dan, it's progressing well. ",5,0,0.0
+83,"While we've had issues, they weren't major issues. ",10,0,0.0
+84,But we did highlight them. ,5,0,0.0
+85,"And we've also made the decision as well, we had the fourth truck, but one of those trucks is the old 769. ",23,0,0.0
+86,"We've decided we're not going to use that truck anymore and we've got a fourth truck that'll be on site in July, so we will have two brand-new trucks in the underground, and we'll have two trucks that haven't even got the ending life. ",50,1,0.02
+87,"So we'll have four good bits of equipment for hauling out of the declines.
+
+",15,0,0.0
+88,"And just in terms of the skills and developmental skills, underground, et cetera, and – I forget the name of your manager from Australia, he's still there and just in terms of...
+
+",32,0,0.0
+89,"Our underground manager is still there, the same contract manager is still there. ",13,0,0.0
+90,"The key people are all still part of the underground team.
+
+",11,0,0.0
+91,"Okay, and so your confidence in building this up is, if anything, getting stronger?
+
+",14,0,0.0
+92,"That is correct, Dan. ",4,0,0.0
+93,"As I said this morning as well, we now have Ptah. ",11,0,0.0
+94,We have a development crew totally dedicated to Ptah. ,9,0,0.0
+95,Ptah is now a separate operation from Amun. ,8,0,0.0
+96,We're far enough down. ,5,0,0.0
+97,We have independent ventilation. ,4,0,0.0
+98,"We have independent firing down there, so we don't have to clear – when firing Ptah we don't have to clear Amun and vice versa. ",26,2,0.076923
+99,"We've also started the first cross cut in Ptah going across to the porphyry in that northern end.
+
+Okay, good. ",21,2,0.095238
+100,"Just onsite, you've had the issues over the last couple of years with the strikes, et cetera, and it sounds like things are as good as they have been in the last couple of years. ",36,0,0.0
+101,"Is that an accurate statement?
+
+",5,0,0.0
+102,"Dan, I've just come from site and I was walking around the different areas and talking to people, and the general feedback I got from everyone was very positive, both Egyptian employees and expatriate employees. ",36,0,0.0
+103,No one was coming up to me and complaining about this and complaining about that. ,15,0,0.0
+104,"Everyone was very positive.
+
+",4,0,0.0
+105,"Andy, just on the court case, the recommendation. ",8,1,0.125
+106,Thanks for your candor in just talking about this. ,9,0,0.0
+107,I just wondered if it's possible if you don't have it now to try to get a list of or some kind of historical data of the – of what's happened when you have recommendations like this and how often the Court has followed those recommendations. ,48,1,0.020833
+108,"I know this is a kind of unique case but that's the best way we can probably get comfort with this is, if it's on a lot of occasions, these things are ignored and the Court goes the other way. ",42,3,0.071429
+109,"That's one request.
+
+",4,0,0.0
+110,"The second part of this, who are these two guys? ",10,0,0.0
+111,"When you read this thing, who are the two individuals who wrote this recommendation?
+
+",14,0,0.0
+112,"Dan, I think whereas if it takes a lot of time and from our lawyers to compile a list of sort of other litigations and going into sort of the ins and outs of other cases, so I think we're all pretty focused on our case. ",47,5,0.106383
+113,"So I mean, there are precedents, pretty significant ones, maybe I'll be able to elaborate more on that as I get more information over time. ",26,0,0.0
+114,"But really the key thing here is that this is an advisory report, there is no obligation for the Court to follow the recommendation. ",24,2,0.083333
+115,"The individuals that wrote this report, as I've said before, they're unconnected to the actual decision-making process, they're not part of the panel of the Supreme Court themselves.
+
+",31,0,0.0
+116,"The report when you read it, is very flowery, very rhetorical, it's longwinded, it doesn't contain any real legal arguments, nothing cohesive in there that we can really concern ourselves about. ",33,3,0.090909
+117,"There's nothing in there that we don't address already in terms of our appeal, having talked about in court or in our submissions before, there's no need for us – we're very confident we don't need to [indiscernible] (17:17) our appeal basis or spend too much time worrying about the [indiscernible] (17:22), it's baseless in our view and contains no real legal argument.
+
+",70,4,0.057143
+118,"I think we've been pretty clear before, certainly in our conversations, in most conversations I've had with people and presentations we've made, that there is an element within the judiciary that is political, a faction within the judiciary that have an agenda that's more political rather than concerned with the process of law. ",57,9,0.157895
+119,"However – and this is clearly another manifestation of that, this report.
+
+",11,2,0.181818
+120,"But the most important thing from our point of view, as we go back to March 20 and the ruling that was made on March 20; very clear. ",28,4,0.142857
+121,"The Court found and they stated categorically that the exploitation lease was valid and there was a very likely probability that we would win the appeal on the basis of that evidence.
+
+",32,6,0.1875
+122,"So that, in our view, is the clearest and most overwhelming indication as where the Court stands at the moment and we've got no expectation, no reason to believe that they will change their view from that, certainly based on this rhetorical document that's just been submitted.
+
+Okay. ",50,2,0.04
+123,"Andy, that's helpful but this recommendation is a bit of a mystery to us. ",15,0,0.0
+124,"And I think it's a little bit of mystery to you, too. ",13,0,0.0
+125,Are these judges that out with this? ,7,0,0.0
+126,Are they in Cairo? ,4,0,0.0
+127,"Are they – and how often is this part of the procedure in such cases?
+
+",14,0,0.0
+128,They are judges and they are involved in the judiciary. ,10,3,0.3
+129,They do hold that status as judges but they're not judges in a decision-making capability. ,16,0,0.0
+130,They don't hold any decision-making authority in their role as commissioners. ,12,0,0.0
+131,"And so yes, they hold that nominal status but they're not judges and they're certainly not involved in the decision-making capability with us.
+
+Okay. ",26,0,0.0
+132,"Where are they based and is this a normal practice?
+
+",10,0,0.0
+133,Where are they based? ,4,0,0.0
+134,"I believe they're based in Cairo.
+
+Okay. ",8,1,0.125
+135,"Okay, and is this normal that we have a recommendation like this in a litigation case as this?
+
+",18,0,0.0
+136,"It's a normal procedure, Dan, to have this and we saw this, obviously early on in our court process this happened, there is an advisory panel. ",27,1,0.037037
+137,"I think maybe we talk more offline on this, Dan. ",10,1,0.1
+138,If we go into more detail. ,6,0,0.0
+139,I think we've said really all that we want to say now on this aspect of the court case. ,20,2,0.1
+140,"I think it's a distraction, from our point of view, this report. ",13,2,0.153846
+141,"It's not anything that alters our appeal, as I said before, and I think the real material event was the March 20. ",23,1,0.043478
+142,"But I'm happy we can talk more offline, if you like.
+
+",12,0,0.0
+143,"Okay, thanks, Andy.
+
+",3,0,0.0
+144,Your next question comes from [indiscernible] (21:01). ,8,1,0.125
+145,"Please ask your question.
+
+Hi there. ",6,0,0.0
+146,Could you give us some color on the extent to which you're proactive in managing your relationships with the Egyptian government? ,22,1,0.045455
+147,"And managing the company's profile?
+
+",6,0,0.0
+148,"Well, we're not political, as a company. ",8,0,0.0
+149,We never have been. ,4,0,0.0
+150,"We don't – what's the word, levy or use relationships within government to our end advantage and never have done. ",21,3,0.142857
+151,"And certainly if we had done that, over the course of when we were developing the mine, we would have been in real trouble now. ",25,1,0.04
+152,So it's a general policy that we're apolitical. ,10,0,0.0
+153,"We stick to the terms of our concession agreements, and the operating parameters that sets for us and we abide by that and we always have done and we always will do. ",32,1,0.03125
+154,So we don't manage anything politically. ,7,0,0.0
+155,"We have our relations with our government partner EMRA on a day-to-day basis and those relations are good.
+
+",18,0,0.0
+156,"That's very helpful. Thank you.
+
+Thank you.
+
+",8,0,0.0
+157,Your next question comes from George Topping. ,7,2,0.285714
+158,"Please ask your question.
+
+Great. ",5,0,0.0
+159,Thanks and hello everyone. ,4,0,0.0
+160,"So, can you confirm that you're able to repatriate any profits from the mine while this court case is ongoing?
+
+",21,3,0.142857
+161,"Yes, there's no restriction in regard to the court case and the terms of the concession agreement are very clear on that matter and we have full ability to repatriate funds.
+
+Okay, good. ",34,2,0.058824
+162,"Then just on the underground costs, can you tell me, as per the budget, how much are you capitalizing for this year, in millions of dollars?
+
+",26,0,0.0
+163,"It's – the budget is $18 million for the year.
+
+",10,0,0.0
+164,"For capitalizing underground...
+
+",3,0,0.0
+165,"For the capital costs for the underground development.
+
+I see. ",10,0,0.0
+166,"That's great. Thank you.
+
+Thanks, George.
+
+",7,0,0.0
+167,"There are no further questions at this time.
+
+",8,0,0.0
+168,"Sorry, was that – there are no further questions? ",8,0,0.0
+169,"Sorry I missed that.
+
+That's fine. ",7,0,0.0
+170,"Yes, there are no further questions.
+
+Great. ",7,0,0.0
+171,Thanks very much. ,3,0,0.0
+172,"Okay, thanks, everyone, for joining the call. ",7,0,0.0
+173,Speak to you next time. Cheers. ,6,0,0.0
+174,If not before. Thanks. Bye.,5,0,0.0

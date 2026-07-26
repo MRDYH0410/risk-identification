@@ -1,0 +1,607 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I'll now turn the call over to Ms. ,9,0,0.0
+1,Jamie Bernard from Sharon Merrill for opening remarks and introductions. ,10,0,0.0
+2,"Please go ahead.
+
+",3,0,0.0
+3,"Thank you, and good morning, everyone. ",6,0,0.0
+4,"On the call today is Scott Buckhout, CIRCOR's President and CEO; and Rajeev Bhalla, the company's Chief Financial Officer. ",21,0,0.0
+5,The slides we'll be referring to today are available on CIRCOR's website at www.circor.,17,0,0.0
+6,"com on the Webcasts & Presentations section of the Investors link.
+
+",10,0,0.0
+7,"On today's call, management will often refer to adjusted operating income, adjusted operating margins, adjusted net income, adjusted EPS and free cash flow. ",24,3,0.125
+8,These non-GAAP metrics exclude any pre-tax special charges and recoveries. ,10,0,0.0
+9,"The reconciliation of CIRCOR's non-GAAP metrics to the comparable GAAP measures are available in the financial tables of the earnings press release on CIRCOR's website.
+
+",27,0,0.0
+10,"I will now turn the call over to Mr. Buckhout.
+
+",10,0,0.0
+11,"Thank you, Jamie, and good morning, everyone. ",7,0,0.0
+12,CIRCOR today reported revenue of $166 million and adjusted earnings per share of $0.60. ,15,0,0.0
+13,"On the top line, after adjusting for currencies, revenues from our international project businesses was up year-over-year, however, as expected, we saw a decline in our North American short-cycle business.
+
+",30,0,0.0
+14,Our Aerospace & Defense Group experienced lower sales driven in large part by the exit of our structural landing gear products last year. ,22,0,0.0
+15,"From an orders perspective, we recorded strong bookings in our long-cycle international projects business driven by new customers and an improving win rate in the Middle-East. ",26,0,0.0
+16,Large projects strength adjusted for the currencies more than offset the significant decline in upstream short-cycle orders in North America. ,20,0,0.0
+17,"Our Aerospace & Defense Group recorded higher orders year-over-year due in large part to bookings for fluid control products on commercial platforms.
+
+",21,0,0.0
+18,"On our last call, we discussed the restructuring actions we're taking to mitigate the impact of market dynamics on our earnings and to align our businesses with lower near-term demand. ",31,1,0.032258
+19,"These actions are on track to be completed by the end of the second quarter and we expect them to generate approximately $8 million of annualized savings.
+
+",27,0,0.0
+20,"In addition, today, we're announcing further actions to generate an additional $5 million of annualized savings. ",17,0,0.0
+21,"These new actions are primarily volume related and should be largely completed by the end of the second quarter.
+
+",19,0,0.0
+22,Please turn to slide four. ,5,0,0.0
+23,"A couple of weeks ago, we announced the acquisition of Schroedahl, a German-based, privately held manufacturer of safety and control valves. ",21,0,0.0
+24,"This acquisition is aligned with the capital deployment strategy that we presented at our Investor Day, last September. ",18,0,0.0
+25,"Schroedahl accelerates our penetration into the high-growth power generation market, including a strong presence in Asia. ",16,0,0.0
+26,"The company has strong engineering capability and an excellent reputation for severe service products.
+
+",14,1,0.071429
+27,"Schroedahl has a leading position in the niche market for auto-recirculation valves, which protect pumps against overheating, collapse or destruction. ",20,0,0.0
+28,"This business carries sustainable high margins because of its differentiated technology, its reputation for consistent high-quality products, and its severe service applications where the cost of failure is extremely high. ",30,2,0.066667
+29,"Strategically, Schroedahl fits nicely in the CIRCOR, where we have the opportunity to leverage our global sales and operations footprint.
+
+",20,0,0.0
+30,"As we look at the financial metrics for this acquisition, we paid net consideration of €76 million, representing about eight times 2014 EBITDA. ",23,0,0.0
+31,The return on invested capital exceeds our cost of capital in the first year. ,14,0,0.0
+32,"In addition, Schroedahl is expected to be EPS accretive in year one. ",12,0,0.0
+33,We've funded the deal with existing international cash and about $20 million of debt. ,15,0,0.0
+34,"We're excited to welcome the Schroedahl team to CIRCOR.
+
+",10,0,0.0
+35,"During the quarter, we initiated our $75 million share repurchase program. ",11,0,0.0
+36,"To-date, we've purchased 648,000 shares for about $36 million. ",11,0,0.0
+37,As we initially communicated we expect to complete the full program this year. ,13,0,0.0
+38,"I should note that with the share repurchase program and the acquisition of Schroedahl, our leverage ratio is expected to be less than one.
+
+",24,0,0.0
+39,Our simplification plan and operational excellence initiatives remain on track. ,10,0,0.0
+40,"We're making progress on many fronts including customer on-time delivery, supplier delivery and quality, material savings and factory productivity. ",20,0,0.0
+41,"In line with our focus in these areas, we're excited to welcome our new Vice President of Global Operations, Jay Lapointe. ",22,0,0.0
+42,"Jay has a wealth of experience in operations and comes to us from DRS Technologies, where he was responsible for their global operations. ",23,0,0.0
+43,"Prior to DRS, Jay was the senior operations leader at United Technologies.
+
+",12,0,0.0
+44,"In his role at CIRCOR, Jay will be responsible for our operational excellence initiatives including everything from production planning through product delivery. ",22,2,0.090909
+45,"Jay's near-term priorities are to drive on-time delivery across CIRCOR, improve productivity in Aerospace & Defense, and accelerate our simplification plan through the market downturn in energy. ",27,2,0.074074
+46,"From there, he'll be driving continuous improvement through the expansion of the CIRCOR business system across our global operations network.
+
+",21,0,0.0
+47,"After Rajeev discusses our Q1 financial results, I'll provide more context to our expectations with the review of our markets.
+
+",21,0,0.0
+48,"Now, I'll turn the call over to Rajeev.
+
+Thanks, Scott. ",11,0,0.0
+49,"Before I get into the Energy results, you'll note that we have excluded last year's divestitures in our year-over-year comparison for both segments.
+
+",25,0,0.0
+50,"Starting with Energy on slide five, Energy sales of $128 million decreased 16% over the prior year and 9% organically. ",20,0,0.0
+51,"This was primarily due to lower sales in our short-cycle North American distributed valves business, offset in part by higher sales in our large project businesses. ",26,0,0.0
+52,Energy's adjusted operating margin decreased 110 basis points to 13.,11,0,0.0
+53,"8% as a result of lower volumes, currency headwind and pricing pressure. ",12,0,0.0
+54,"Restructuring savings helped mitigate the bottom-line impact.
+
+",7,0,0.0
+55,"For Aerospace & Defense, please turn to slide six. ",8,0,0.0
+56,Aerospace & Defense sales of $38 million decreased 17% over the prior year and 11% organically. ,15,0,0.0
+57,This was primarily due to the exit of the structural landing gear product lines and the completion of certain UK Navy projects last year. ,24,0,0.0
+58,Aerospace & Defense adjusted operating margin of 8% was down 150 basis points year-over-year due in large part to unfavorable mix from the UK Navy and the loss of the CH-47 program. ,31,1,0.032258
+59,"This was partially offset by ongoing operational improvements, including the exit of certain structural landing gear product lines. ",18,0,0.0
+60,"Operationally, we're making good progress in Aerospace & Defense, as our adjusted operating margins improved sequentially by 300 basis points.
+
+",20,0,0.0
+61,Turn to slide seven for selected P&L items. ,9,0,0.0
+62,Our tax rate for the first quarter was 25.4%. ,10,0,0.0
+63,We expect our second quarter tax rate to be in the range of 28% to 29%. ,16,0,0.0
+64,Corporate expenses decreased by $1.,5,0,0.0
+65,"1 million in Q1, as we continue our cost reduction efforts across CIRCOR.
+
+",13,0,0.0
+66,"In the quarter, we recorded a $1.",7,0,0.0
+67,"5 million charge for restructuring actions, a charge of $500,000 related to the costs associated with the Schroedahl acquisition, and a charge of $400,000 related to additional equity compensation for the retirement of a senior officer of the company. ",41,2,0.04878
+68,"These charges were offset by a special gain of $1 million associated with the completion of the previously announced divestiture of Cambridge Fluid Systems.
+
+",24,0,0.0
+69,Adjusted earnings per diluted share was $0.,7,0,0.0
+70,60 compared with $0.,4,0,0.0
+71,"78 in the prior year, primarily as a result of lower volume and currency headwinds.
+
+",15,0,0.0
+72,Turning to our cash flow and debt position on slide eight. ,11,0,0.0
+73,"During the first quarter, we used $18.",7,0,0.0
+74,4 million in free cash flow. ,6,0,0.0
+75,"Our net working capital build drove a significant portion of the cash outflow, especially on the inventory side. ",18,0,0.0
+76,"The increase in inventory was due in part to the faster than expected declines in the distributed valves business in the quarter as well as the impact of a strike at the Port of Los Angeles.
+
+",36,0,0.0
+77,Much of our distributed valves product comes from our factory in China and entered the U.S. through LA. ,19,0,0.0
+78,"We expect our inventory situation to normalize in the second quarter.
+
+",11,0,0.0
+79,"During the quarter, we spent $16.",6,0,0.0
+80,7 million under our share repurchase program. ,7,0,0.0
+81,"That equates to about 302,000 shares. ",7,0,0.0
+82,"Given the timing and the amount of the buyback, there was no impact to Q1 EPS.
+
+",16,0,0.0
+83,That brings us to our guidance. ,6,0,0.0
+84,"Given the number of moving pieces, let me provide you with a baseline for comparison purposes shown on slide nine. ",20,0,0.0
+85,"For the second quarter of 2014, the divested businesses generated $13.",11,0,0.0
+86,"5 million of sales, and $0.03 of EPS. ",9,0,0.0
+87,"In addition, if you take the current exchange rate, especially for the euro, the year-over-year impact is a headwind of about $15 million on the top-line and $0.09 of EPS. ",31,0,0.0
+88,"So, adjusting for divestitures and currency headwind, Q2 2014 would reflect revenues of $178.",14,1,0.071429
+89,"9 million and adjusted EPS of $0.79.
+
+",8,0,0.0
+90,"Slide 10 summarizes the annualized impact of restructuring actions, as well as the savings in 2015 of $10 million. ",19,1,0.052632
+91,"For Q2, we anticipate special charges relating to restructuring actions to be in the range of $3.",17,0,0.0
+92,1 million to $3.,4,0,0.0
+93,"4 million, or $0.13 to $0.",7,0,0.0
+94,"14 per share, including the actions we announced today.
+
+",9,0,0.0
+95,"Now, for the second quarter of 2015, please turn to slide 11. ",12,0,0.0
+96,"We expect revenue to be in the range of $145 million to $160 million, primarily due to lower volumes from our upstream short-cycle businesses in North America. ",27,0,0.0
+97,We expect adjusted EPS in the range of $0.45 to $0.,12,0,0.0
+98,"55, reflecting the earnings impact from lower revenue and pricing pressure, offset in part by savings from restructuring and productivity.
+
+",20,2,0.1
+99,This guidance includes revenue of approximately $6 million and adjusted EPS of $0.,13,0,0.0
+100,08 from the Schroedahl acquisition. ,5,0,0.0
+101,"The adjusted EPS does not include amortization related to acquired intangible assets, as that will be treated as a special charge in our reported results. ",25,1,0.04
+102,"Going forward, we will not break out Schroedahl from our guidance.
+
+",11,0,0.0
+103,"With that, let me turn it back over to Scott.
+
+",10,0,0.0
+104,"Thank you, Rajeev. ",3,0,0.0
+105,"Let me start by providing an overview of our first quarter order intake as well as current market trends.
+
+",19,0,0.0
+106,Let's start with Energy. ,5,0,0.0
+107,"As a reminder, about 37% of our consolidated revenue was in the upstream oil and gas segment last year. ",19,0,0.0
+108,This includes most of our distributed valve and international projects businesses as well as part of our instrumentation and sampling business. ,21,0,0.0
+109,"In our short-cycle distributed valve business, we expect continued pressure as a result of the significant drop in North American rig counts since the beginning of December.
+
+",27,0,0.0
+110,"As we look at the remainder of the year, we're expecting this business to be down 40% to 50% year-over-year, in line with market expectations. ",26,0,0.0
+111,This includes lower end-customer demand as well as distributor destocking. ,10,0,0.0
+112,"In addition to the volume related impact on earnings, not surprisingly we're seeing price pressure as customers attempt to take advantage of excess capacity in the market.
+
+",28,0,0.0
+113,"Within our long-cycle project businesses, we saw strong order intake in Q1 that should translate into a sequential increase in revenue towards the end of this year. ",27,0,0.0
+114,"We're seeing strength in the Middle East, especially for gas projects, and decent activity in engineered projects in North America for LNG and downstream oil and gas. ",28,0,0.0
+115,"Asia Pacific is weak as a result of CapEx reductions and project delays.
+
+",13,1,0.076923
+116,"Looking at instrumentation and sampling, we see activity in the downstream market for sampling products in North America, while upstream oil and gas markets continue to be weak, especially offshore. ",30,0,0.0
+117,"In power, we continue to see connectivity in Asia and the combined cycle segment of the North American market. ",19,0,0.0
+118,Other markets are weak. ,4,1,0.25
+119,"We expect our Schroedahl acquisition to be a positive contributor to our future growth in this market, since it has a stronger foothold in Asia than our legacy businesses.
+
+",29,0,0.0
+120,"In Aerospace & Defense, we see growth from increasing production rates on commercial platforms, certain military fixed-wing platforms like the Joint Strike Fighter and in missile production. ",26,0,0.0
+121,"However, we do not expect this growth to offset the headwind from the exit of structural landing gear product lines.
+
+",20,0,0.0
+122,Let me sum up by leaving you with three important points. ,11,0,0.0
+123,"First, given the downturn in our upstream oil and gas end markets, we're focused on those things that we control. ",21,1,0.047619
+124,We're managing our cost base and executing on our operational excellence and simplification initiatives. ,15,0,0.0
+125,Our restructuring actions are on track and we will be implementing further cost reduction actions as necessary. ,17,3,0.176471
+126,"The top priority is to take advantage of the downturn to remove as much structural cost as possible so that when this cycle inevitably turns up, we emerge as a leaner company with better operational performance and margins.
+
+",38,2,0.052632
+127,"Second, even as we focus on managing costs, we continue to carefully invest in growth. ",15,0,0.0
+128,We're investing in areas where we see relatively short horizons to generate results. ,14,0,0.0
+129,We've moderated without stopping some of our longer term investments to align with market activity. ,16,1,0.0625
+130,"Our growth investments are primarily focused on building out our commercial team in high impact areas, developing new products and making CIRCOR easier to do business with. ",27,0,0.0
+131,"We plan to continue to leverage our strong balance sheet to capitalize on attractive M&A opportunities, as we did with Schroedahl, we remain active in the market.
+
+",28,0,0.0
+132,"Third, we're starting to turn the corner operationally in our Aerospace & Defense business. ",14,0,0.0
+133,"During the past few quarters, all the work we've done to improve our operations is starting to show up in our results. ",23,0,0.0
+134,"As Rajeev discussed, we've gone from mid single-digit adjusted operating margins in the second half of last year to 8% margin in Q1. ",24,0,0.0
+135,"We expect to see ongoing operational improvements through the remainder of this year and we remain on track to exit the year with double-digit margins.
+
+",25,0,0.0
+136,"And finally, regardless of the headwinds we're seeing in our markets, we remain focused on creating long-term shareholder value by investing in growth, expanding margins, generating strong free cash flow and remaining disciplined with capital deployment.
+
+",37,0,0.0
+137,"With that, Rajeev and I are available to take your questions.
+
+",11,0,0.0
+138,"Good morning, guys.
+
+",3,0,0.0
+139,"Good morning, Nathan.
+
+",3,0,0.0
+140,"Good morning, Nathan.
+
+",3,0,0.0
+141,"Looks like a quite good execution quarter, given obviously significant headwinds that you've got in the U.S. business. ",20,0,0.0
+142,"Could you just start off repeating any of the impact on 2Q from Schroedahl for me, please?
+
+Sure, Nathan. ",19,0,0.0
+143,"On the top line, it's $8 million of revenue.
+
+Yeah.
+
+I'm sorry. ",14,0,0.0
+144,"It's $6 million of revenue and $0.08 of EPS.
+
+Okay. Thanks. ",13,0,0.0
+145,"Just focusing in on the upstream business, the U.S. ",10,0,0.0
+146,"distributed valve business, I think 40% to 50% year-over-year revenue decline is reasonable, given the rig count is down. ",19,1,0.052632
+147,"Can you talk about the impact that destocking had in the first quarter versus what you're thinking it has for the rest of the year?
+
+",26,0,0.0
+148,"So Nathan, I think the – I'll talk in two pieces here. ",12,0,0.0
+149,"The revenue in the first quarter came in more or less where we thought, between that 10% and 15% down year-over-year. ",21,0,0.0
+150,Orders were actually down further than we thought. ,8,0,0.0
+151,We mentioned somewhere around 20% orders declined in the first quarter. ,11,0,0.0
+152,We actually – it was actually worse than that. ,8,0,0.0
+153,"It was north of 30% down in the first quarter on orders.
+
+",12,0,0.0
+154,"As we go through the rest of this year, as we mentioned, we're expecting orders down 40% to 50% and revenue to follow with that. ",26,0,0.0
+155,It's hard for us to know exactly how much of the order decline is destocking versus just market. ,19,0,0.0
+156,"At some point, the destocking, obviously, stops. ",7,0,0.0
+157,The distributors get to a lower level of inventory and they start buying at market rates. ,16,0,0.0
+158,We're not sure exactly when that's going to happen. ,11,0,0.0
+159,"I know some of our peers that have mentioned, they think that that happens at the end of Q2 or shortly thereafter. ",22,0,0.0
+160,We're not sure. ,4,0,0.0
+161,"That seems reasonable to us, but what we're planning on right now is 40% to 50% down for the rest of the year.
+
+",24,1,0.041667
+162,"Yeah, visibility is pretty low at the moment. ",8,0,0.0
+163,"Our checks through the distributors have shown that price hasn't been a huge impact yet, but that they're expecting it to be going forward. ",26,0,0.0
+164,"Can you talk about the impact on margins or the top line in the first quarter and then your expectations in the second quarter and beyond?
+
+Yeah. ",27,0,0.0
+165,"So, price is becoming a bigger and bigger topic as time goes on here with the market downturn. ",18,1,0.055556
+166,We've got hit by price in the first quarter in aggregate by about 50 basis points. ,17,0,0.0
+167,"We're expecting, going into the second quarter, that that's going to be a little bit worse. ",18,0,0.0
+168,"And if we look at the orders we're taking into our backlog, I would say it's more or less consistent with that guidance.
+
+Okay. Thanks. ",27,0,0.0
+169,"I'll pass it on to somebody else and get back in queue. Thanks.
+
+",14,0,0.0
+170,"Nathan, before you hang up there, just to clarify, the EPS impact for the Schroedahl acquisition of $0.",18,0,0.0
+171,08 is before any amortization associated with the acquired intangibles. ,10,1,0.1
+172,"I don't know if you've got that in our script.
+
+",12,0,0.0
+173,"Just on that, are you excluding all of the intangibles' amortization or just the step-up purchase price accounting?
+
+",18,0,0.0
+174,"Just the purchase price accounting for whatever we acquired with respect to Schroedahl.
+
+Okay. Thanks.
+
+",15,0,0.0
+175,"You're welcome.
+
+",3,0,0.0
+176,Our next question comes from Charlie Brady with BMO Capital Markets. ,11,1,0.090909
+177,"Please proceed with your question.
+
+Hi. ",6,0,0.0
+178,This is actually [indiscernible] (20:30) standing in for Charlie. ,10,0,0.0
+179,"How is it going guys?
+
+Good, Patrick.
+
+Good, Patrick. How are you?
+
+Good, good. ",14,0,0.0
+180,I just wanted to pick your brain a little bit about your expectations for global CapEx. ,16,0,0.0
+181,"I think last quarter, you guys expected to be down around 20% year-over-year. ",13,0,0.0
+182,I sort of wanted to understand where you guys are at for current expectations. ,14,0,0.0
+183,"If you can maybe break it down by regions, your expectations, that'd be helpful?
+
+Yeah. ",16,0,0.0
+184,"I'll start and then maybe I'll let Rajeev jump in.
+
+Sure.
+
+",13,1,0.076923
+185,So we are still expecting global CapEx is going to be down around 20% in aggregate around the world. ,19,0,0.0
+186,What we are seeing is a difference depending on the region. ,11,0,0.0
+187,"So if you look at the Middle East, we are seeing – we're not seeing – frankly, we're not seeing much of a downturn in the Middle East. ",28,1,0.035714
+188,We're seeing good activity in gas. ,7,0,0.0
+189,We're quoting – a disproportionate share of our outstanding quotes are being done in the Middle East. ,17,4,0.235294
+190,"And so we're, I'd say, pretty optimistic about the current trends that we're seeing there.
+
+",18,0,0.0
+191,We're seeing worse than 20% down in terms of activity in Asia. ,13,0,0.0
+192,"I think the cost of the projects in Asia usually leads to a more severe drop or I'd say an earlier drop in CapEx in that region and we're certainly seeing that.
+
+Got it. Got it.
+
+",38,1,0.026316
+193,"And then for the North Sea, we're obviously seeing a lot lessened activity as well. ",16,0,0.0
+194,"There is probably a couple of big projects that you read about that are ongoing, but a lot lessened activity there.
+
+",21,0,0.0
+195,I think offshore in general for us is down pretty significantly. ,11,0,0.0
+196,"So, you'll see our revenue mix shift where we had a fairly substantial portion of our revenue in 2013 and 2014 was offshore, that's going to change here in 2015 and 2016.
+
+Understood. ",35,0,0.0
+197,"Of the $3 million additional savings that you guys just announced versus $5 million in the first quarter, what are the priorities in terms of how you guys are taking that out? ",32,0,0.0
+198,"I just wanted to understand what you guys took it out from in the first quarter and sort of how that's going to differ in the second quarter.
+
+Yeah. ",30,0,0.0
+199,"Both of these actions that we just announced, one in Q1 and the one that we just announced today, have two components to it. ",24,0,0.0
+200,"There's a volume piece and there's a structural piece, and we are looking across the enterprise. ",18,0,0.0
+201,"If you recall, the one we announced in the first quarter, half of it was structural, half of it was volume driven. ",22,0,0.0
+202,"The one that we're talking about now that, the $5 million one, is focused more on the volume side and maybe about 20% of it is structural. ",28,1,0.035714
+203,"And as I said, it's across the enterprise and it's managing through this downturn.
+
+Okay. That's good. ",20,1,0.05
+204,"And on the M&A pipeline, how does your pipeline look right now and sort of what areas are you guys looking at?
+
+Yeah. ",24,0,0.0
+205,"So we're – it looks, I'd say, pretty good. ",10,0,0.0
+206,"We are having quite a few, I'd say, early-stage discussions. ",11,0,0.0
+207,The priority right now is to integrate Schroedahl. ,8,0,0.0
+208,"And so we're spending a lot of time and resources on that to make sure that we're successful here and that we build some credibility here with M&A, but it's not to say we're not spending time on this.
+
+Okay. Thanks, guys.
+
+Thanks. Thanks, Patrick.
+
+",50,0,0.0
+209,Our next question comes from Joe Radigan with KeyBanc Capital Markets. ,11,1,0.090909
+210,"Please proceed with your question.
+
+Hi. ",6,0,0.0
+211,"Good morning, guys.
+
+",3,0,0.0
+212,"Good morning, Joe.
+
+",3,0,0.0
+213,"Scott, your comment on pricing about the 50 bps in Q1 getting worse based on backlog in Q2, was that a short-cycle comment or was that Energy overall? ",28,0,0.0
+214,"Can you kind of parse that between what you're seeing in the project piece of the business versus the short-cycle valve piece?
+
+Yeah. ",24,0,0.0
+215,"Let me take that, Joe. ",5,0,0.0
+216,Most of it is being driven by the short-cycle. ,9,0,0.0
+217,"We do see some pricing pressure on the large project business, but it's a little different. ",17,0,0.0
+218,"If you recall, on the short-cycle, a lot of the end users and the distributors are the ones that are pushing for the pricing. ",24,0,0.0
+219,"On the large project business, there's a piece of it that comes into play with the competition and the competitors and what they're doing there. ",27,0,0.0
+220,"But the 50 basis points is biased toward the short-cycle.
+
+Okay. ",11,0,0.0
+221,And then maybe a follow-on to that. ,7,0,0.0
+222,"How much – I mean, can you give us a sense, Rajeev, of order of magnitude, how much margin compression you expect to see in that business, or how you view trough margin in that business? ",35,0,0.0
+223,"And any kind of color around the margin profile that you can provide and where you expect it to go.
+
+",20,0,0.0
+224,"You're talking about the short-cycle business?
+
+",7,0,0.0
+225,"Yeah, the short-cycle. ",3,0,0.0
+226,"Just given the expectation that volumes and price get worse from here, I mean how do you view the margin profile? ",21,1,0.047619
+227,"And maybe layer in, I mean how variable is the cost structure in that business? ",15,0,0.0
+228,"And just some color around what we can expect from margins in that piece of the business.
+
+Yeah. ",18,0,0.0
+229,So there are two pieces to that. ,7,0,0.0
+230,"If I look back in the 2008-2009 timeframe, we did see some significant impact on margins, probably in the tune of 300 to 400 basis points in the aggregate. ",29,0,0.0
+231,So it can get to that level when you get to the bottom. ,13,0,0.0
+232,"And revenues, if you recall, dropped about 50% back then. ",10,0,0.0
+233,We've done a lot in the recent past of trying to variablize our cost structure and drive – use more suppliers and outsource the machining and those kind of actions that'll help mitigate and help us react more quickly to the drop in demand here. ,46,0,0.0
+234,"So, it can be – there is a substantial impact to the margins here, but I don't think it'd be the same tune as what we saw back in 2008, 2009.
+
+Okay.
+
+",33,0,0.0
+235,"The bigger issue is not the pricing, the bigger issue is the volume.
+
+Right.
+
+",14,0,0.0
+236,I mean the magnitude of the volume drop is really what's hitting us harder. ,15,0,0.0
+237,"And with respect to the other part of your question about how variable is the cost structure, the majority of the resources that support our short-cycle business are in the U.S. ",32,1,0.03125
+238,and in China. ,3,0,0.0
+239,"And both of those businesses we can and are moving pretty quickly to reduce head count and reduce cost.
+
+",19,0,0.0
+240,"But with the magnitude of the drop in revenue, it's going to be hard to not have a margin impact. ",21,0,0.0
+241,"So price plays a role, but I'd say it's a smaller role than the volume drop itself.
+
+Okay. ",20,0,0.0
+242,That's helpful. ,3,0,0.0
+243,"And then, how comfortable are you with your share position in that market? ",13,0,0.0
+244,"Have you seen any changes there?
+
+",6,0,0.0
+245,We haven't seen any material change. ,7,0,0.0
+246,"We actually feel pretty good in the sense that we kept very close to our major distributors and the end users, and are managing through that. ",26,0,0.0
+247,"So the sales team has actually done a very good job at keeping very close to our customers.
+
+Yeah. ",19,0,0.0
+248,We picked up a couple of new distributors in the first quarter that would be outside of the normal churn that you might see in that business. ,27,0,0.0
+249,"So we feel like we're doing pretty well from a share perspective.
+
+Okay, great. Thanks, guys.
+
+Thanks, Joe.
+
+",19,0,0.0
+250,Our next question comes from Ryan Cassil with Global Hunter. ,10,2,0.2
+251,"Please proceed with your question.
+
+Hey, guys. ",7,0,0.0
+252,"Thanks for taking my question.
+
+Hi, Ryan.
+
+",7,1,0.142857
+253,"Good morning, Ryan.
+
+",3,0,0.0
+254,The orders on the project business were better than expected. ,10,0,0.0
+255,"Can you talk about what your expectations are there and if those are sustainable going forward?
+
+",16,0,0.0
+256,"So, sure, we did have a very good order quarter in the first quarter. ",14,0,0.0
+257,"And as you probably know, Ryan, that this business is pretty lumpy. ",12,1,0.083333
+258,We had a strong orders quarter in the third quarter. ,10,0,0.0
+259,We just had another strong quarter here in the first quarter. ,11,0,0.0
+260,"We feel pretty good about the second quarter, I don't think it'll be as strong as the first quarter, but I think you're going to see a good orders quarter from the large project business in the second quarter as well.
+
+",44,0,0.0
+261,You'll also see a lift in revenues as a result of the orders in the third quarter last year and the first quarter this year. ,26,0,0.0
+262,You'll see our sequential revenue start to pick up here in the second half for this business. ,18,0,0.0
+263,"So the direct answer to your question is, we feel like we're going to have a good quarter in the second quarter on orders, but not as good as the first quarter.
+
+Okay. Okay. Thanks. ",36,0,0.0
+264,"And then on the inventories, you said that they spiked a little bit in terms of days on hand and they should be normalizing as you go through the year. ",30,0,0.0
+265,"Should we expect to see a sourcing benefit as you guys work down that inventory, or is that still on to come?
+
+No. No, we will. ",26,0,0.0
+266,You're absolutely right. ,4,0,0.0
+267,We've done a lot of work on the sourcing side. ,11,0,0.0
+268,"So the benefit is hung up in inventory and as we deliver, that should fall through.
+
+Okay. Okay, great. ",19,0,0.0
+269,"And then on the acquisition, I think you talked about $0.",11,0,0.0
+270,08 and $6 million on the revenue side. ,8,0,0.0
+271,"Is that a good run rate as we look at the out quarters and is that including any sales synergies, which I think you guys were excited about with this opportunity?
+
+Yes. ",32,0,0.0
+272,"So the revenue for the $6 million is for the second quarter, so we started like mid-April. ",17,0,0.0
+273,So you can pro-rata that. ,5,0,0.0
+274,"The business is relatively stable, Ryan. ",6,0,0.0
+275,"So, you are – that is a good run rate here. ",10,0,0.0
+276,"However, our focus and Scott's and the team's focus is to drive the top line and deleverage the CIRCOR sales footprint to drive the top line. ",28,0,0.0
+277,"But for purposes at this point, it would be – that's a good run rate to look at.
+
+",18,0,0.0
+278,"So, on your synergy question, your sales synergy question, the nice – there's a couple of nice things with respect to sales synergy about the Schroedahl acquisition. ",27,0,0.0
+279,Almost half of their revenue is in Asia and they are pretty largely focused in power generation. ,17,0,0.0
+280,Our power sales today is largely in North America. ,9,0,0.0
+281,"We don't have a lot of sales in Asia like we would like, and Schroedahl doesn't have a lot of sales in North America. ",26,0,0.0
+282,So we do think there will be nice sales synergies in both directions for our legacy products as well as Schroedahl products. ,22,1,0.045455
+283,"With the margins that Schroedahl brings, obviously the way we make this deal a home run is to drive the top line. ",22,0,0.0
+284,So we're focused on that. ,6,0,0.0
+285,"We're focused on cost synergies as well, but clearly the big opportunity here is to drive the top line.
+
+Okay. All right. Great. Thanks, guys.
+
+",26,1,0.038462
+286,Our next question is a follow-up from Nathan Jones with Stifel. ,11,1,0.090909
+287,"Please proceed with your question.
+
+Hey, guys.
+
+Hey, Nathan.
+
+",9,0,0.0
+288,"Just moving over to Aerospace for a minute, I think the margins that you put up in this quarter were probably a couple hundred basis points better than you were expecting for the quarter. ",34,0,0.0
+289,"Can you talk about the progress that you made there and where the upside surprise came from in your mind?
+
+",20,0,0.0
+290,"Well, if you recall, Nathan, when we talked about guidance, we said that we were looking at kind of mid to high single-digits for the quarter and we came in at 8%. ",32,0,0.0
+291,"So, not too much of a surprise. ",7,0,0.0
+292,"We did drive the operational benefit here and I'll let Scott comment a little bit about some of the things that we're doing to continue to drive margin improvement in that business.
+
+",34,0,0.0
+293,So we've talked in the past about operational issues in our Corona facility. ,14,0,0.0
+294,"We talked about some unprofitable product lines that we had and we're kind of stuck with, as well as in France. ",22,1,0.045455
+295,"And what we're seeing is really across our French business as well as our Southern California business, we're seeing much better operational productivity. ",25,0,0.0
+296,"We're seeing the benefit of exiting some unprofitable product lines, including the bigger one, which was the landing gear that we exited last year, but they were smaller things that we did as well, and we're also pushing up price. ",42,2,0.047619
+297,"So where we have leverage in our Aerospace & Defense Group, we're pushing up price and they've been quite successful so far over the last six months and we're expecting to see some more of that. ",38,0,0.0
+298,"So it's a fairly holistic approach to driving the margins up, but – and we remain on track to continue to drive them up to where we believe they should be, which is mid-teens.
+
+",34,0,0.0
+299,And just to add to that. ,6,0,0.0
+300,"When we announced our $8 million restructuring program in February, the portion associated with the Aerospace & Defense business unit and group was already completed. ",24,0,0.0
+301,"So they acted fast and took care of the reduction in work force there pretty quickly and that helped the quarter.
+
+",21,0,0.0
+302,"So the Aerospace business has had some operational challenges over the last few years, couple years. ",16,1,0.0625
+303,"How far away are you, do you think, from an operational perspective from having that business where you think it needs to be?
+
+",23,0,0.0
+304,"So there's a number of facilities that we have in our Aerospace business and that – if you go back two years, where we have four fewer facilities than we did two years ago. ",34,0,0.0
+305,We will continue to consolidate over the next couple of years. ,11,0,0.0
+306,"And in the process, we're also operationally fixing the isolated situations where we're struggling. ",16,0,0.0
+307,So it's not across all of Aerospace. ,8,0,0.0
+308,"We have some very well run facilities in Aerospace, but there were some specific problems. ",15,0,0.0
+309,"So Southern California, our Corona facility, has struggled, it's getting better, but has struggled and continues to, we'll say, underperformed.
+
+",22,1,0.045455
+310,"And I would say the same about our French facilities, the two facilities in France, getting better, but not where we'd like them to be. ",26,0,0.0
+311,"So in terms of horizon, when do we think that they're going to be operationally performing, I'd say we're probably looking at six months in France and 12 months in the Southern California before we're looking at it and saying we've got the productivity we expect, we've got the delivery and quality we expect.
+
+Okay. ",61,1,0.016393
+312,That's helpful. ,3,0,0.0
+313,"Thanks a lot.
+
+",3,0,0.0
+314,"You're welcome.
+
+",3,0,0.0
+315,Our next question comes from Nick Prendergast with BB&T. ,10,1,0.1
+316,"Please proceed with your question.
+
+Hi. Good morning.
+
+",8,0,0.0
+317,"Good morning, Nick.
+
+",3,0,0.0
+318,I just had a quick question here on SG&A. ,10,1,0.1
+319,"As a percentage of revenue, it came in a little bit higher than we were expecting. ",16,0,0.0
+320,"Was there some – maybe some Schroedahl acquisition costs in there?
+
+",10,0,0.0
+321,"No, there weren't. ",4,0,0.0
+322,The absolute dollars actually came down from over $1 million. ,10,0,0.0
+323,"It's really just a function of the denominator, Nick. ",10,0,0.0
+324,"With the revenues being down, the percentages just spike up. ",10,0,0.0
+325,"But the absolute dollars are down in the quarter and we'd expect to continue to improve for the rest of this year as well.
+
+",25,0,0.0
+326,"Some of the restructuring that we're in the process of doing here is going to hit both SG&A but also the direct cost as well.
+
+",27,0,0.0
+327,"And that'll help.
+
+",4,0,0.0
+328,So that'll help. ,4,0,0.0
+329,So as we – we should be largely complete with all the restructuring that we've announced by the end of this quarter. ,22,1,0.045455
+330,"And so you should see a different run rate as we get into the back half of this year.
+
+Okay. Got it. Thanks.
+
+",23,0,0.0
+331,"You're welcome.
+
+",3,0,0.0
+332,There are no further questions in queue at this time. ,10,0,0.0
+333,I would like to turn the floor back over to Mr. ,11,0,0.0
+334,"Scott Buckhout for closing comments.
+
+Okay. ",6,0,0.0
+335,"Thank you very much for joining us this morning and we look forward to talking with you again next quarter. Thank you.
+
+Thank you.
+
+Thank you. ",26,0,0.0
+336,And that concludes our conference call today. ,7,0,0.0
+337,Thank you for joining us and have a great day.,10,0,0.0

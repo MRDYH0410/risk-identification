@@ -1,0 +1,3 @@
+﻿primary_band,target_lead_q,comparison,auc_comparator,auc_model_c,auc_difference,ci95_low,ci95_high,ci90_low,ci90_high,one_sided_p,p_value_method,difference_at_least_003,ci95_excludes_zero_positive,bootstrap_iterations,companies,bankruptcy_companies,comparison_companies
+12-16,14.0,Model_C-Model_A,0.6693511274735389,0.7020248504371837,0.03267372296364479,-0.05246203405430283,0.11919005982512654,-0.040036815462494164,0.1047054763000459,0.22123893805309736,paired company score-swap permutation,True,False,20000,94,41,53
+12-16,14.0,Model_C-Model_B,0.5908881730326738,0.7020248504371837,0.11113667740450983,0.01288541187298664,0.21238495167970503,0.028992176714220053,0.19536355269213057,0.01064946752662367,paired company score-swap permutation,True,True,20000,94,41,53

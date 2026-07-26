@@ -1,0 +1,436 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to Jim Culligan, CTG's Director of Investor Relations. ",18,0,0.0
+1,"Please, go ahead.
+
+",3,0,0.0
+2,"Thank you, Art. ",3,0,0.0
+3,"And good morning, everyone. ",4,0,0.0
+4,"With me on today's call are Filip Gydé, CTG's President and Chief Executive Officer; and John Laubacker, Executive Vice President and Chief Financial Officer.
+
+",26,0,0.0
+5,"Also, the company's press release and management's statements during the call include discussions of certain adjusted non-GAAP measures and financial information. ",23,0,0.0
+6,"These financial measure and a reconciliation of GAAP and non-GAAP results are provided in both today's press release and the related Form 8-K.
+
+",24,0,0.0
+7,"With that, I will turn the call over to Filip for his opening remarks.
+
+",14,1,0.071429
+8,"Thank you, Jim. ",3,0,0.0
+9,Good morning to everyone joining us on the phone and webcast. ,11,0,0.0
+10,It is my pleasure to host today's call. ,9,0,0.0
+11,"Let me begin with where I've been focused and my initial observation since assuming the role of CEO on March 1.
+
+",22,2,0.090909
+12,I've been actively meeting with our various teams and numerous employees across the organization. ,15,0,0.0
+13,And I could not be more pleased and encouraged by the shared energy and optimism that I have observed. ,19,2,0.105263
+14,"Throughout the quarter, I've also been proactively engaging with a large number of CTG clients and partners, and the feedback has been extremely positive. ",25,0,0.0
+15,"Collectively, these interactions have further reinforced my excitement and confidence in the opportunity to build upon our recent momentum and increasingly position CTG as a premier global solutions provider.
+
+",29,0,0.0
+16,"To reiterate, CTG's core strategic objectives continue to be: to grow Solutions revenue at a higher rate at staffing revenue; to expand our Solutions offerings while continuing to secure a growing engagements for our existing Application Advantage and Enterprise Information Management or EIM Advantage solutions; and to improve our mix of business in North America. ",56,0,0.0
+17,"Specifically within Staffing, by broadening existing clients relationships to include higher value Solutions business; more selectively pursuing IT and professional Staffing services; and targeting higher margin opportunities at new middle market accounts.
+
+",32,0,0.0
+18,"These strategic objectives remain consistent with our company-wide goals of enhancing the quality of revenue, providing the highest level of service to our clients, increasing the overall profitability of our business, and duplicating the track record of success we've demonstrated within our European operations across the entire organization. ",49,1,0.020408
+19,"Although, I don't currently foresee making major shifts to our objectives and initiatives, I look forward to sharing anticipated refinements to our strategy in coming quarters.
+
+",27,1,0.037037
+20,Turning to a high-level update on the business. ,8,0,0.0
+21,"Similar to what we previously experienced during the early stages of investment in our European business, our consolidated top line growth is expanding in advance of the increase in our bottom line results. ",33,0,0.0
+22,"Nevertheless, we believe our Q1 results are on track, with consolidated revenue growing 18% year-over-year and we are making progress toward driving profitability. ",23,1,0.043478
+23,"Importantly, our prior and ongoing investments have established a solid foundation for improved earnings as we continue to convert our growing pipeline of engagement opportunities into new project and contract wins. ",31,1,0.032258
+24,"Coupled with our focus on disciplined execution and realizing greater cost efficiencies, we anticipate incremental improvement in our operating results throughout 2019.
+
+",22,1,0.045455
+25,"Central to our goal of driving both sustainable and profitable growth is the increased emphasis on our Solutions business, from which revenue grew 34% year-over-year in the first quarter. ",29,0,0.0
+26,"As we continue to expand our Solutions business and offerings, we expect a more favorable revenue mix to be a key contributor to improving CTG's further bottom line results. ",30,0,0.0
+27,"In addition to having a more favorable margin profile, Solutions offerings represent higher value services with the opportunity for deeper client engagements and increased client loyalty. ",26,0,0.0
+28,"We continue to gain momentum with our expanding portfolio of Solution offerings across a range of sectors, including Healthcare, Energy and Financial institutions.
+
+",23,0,0.0
+29,Our core global service offerings are comprised of Application Advantage and EIM Advantage. ,13,0,0.0
+30,"CTG's Application Advantage solution helps clients maximize the value of their enterprise applications through a suite of integrated assessment and road map, application management, and helpdesk services. ",28,0,0.0
+31,"These services help clients meet their rapidly escalating business and technology needs while reducing costs, creating scalable workforce capacity and improving process efficiencies.
+
+",23,2,0.086957
+32,"We continued to secure a growing number of engagements during the first quarter, including a win with a major healthcare system in the northeastern U.S.",26,0,0.0
+33,", and our pipeline for Application Advantage is currently at an all-time high. ",12,0,0.0
+34,"Our EIM Advantage offering consolidates several existing services into a single comprehensive solution that addresses clients' needs to capture, manage, analyze and transform the ever-increasing volumes of data into actionable information.
+
+",31,0,0.0
+35,"Although this leading-edge solution is relevant across a diverse range of industries and applications, we've recently seen notable traction within the Energy market vertical with existing oil and gas clients. ",31,0,0.0
+36,"Over time, we expect EIM Advantage to benefit from the growing need for a more robust data management framework across other industries, including Healthcare, as providers who now have a significant amount of digitized data resulting from electronic health records implementations gradually transitioned from the traditional fee-for-services model to value-based care.
+
+",51,0,0.0
+37,"Specific to our Health Solutions business, we secured several significant new clients in the first quarter, as well as a combination of new contracts with existing customers and multiple other contract extensions and renewals. ",34,1,0.029412
+38,"I'm confident our strong Health Solutions leadership team will enable CTG to capitalize on the healthcare industry's digital transformation and growing needs for IT services related to population health and optimizing EHRs for value-based care.
+
+",37,1,0.027027
+39,Turning to our European operations. ,5,0,0.0
+40,"Our solid performance is a product of our team's ongoing commitment to operational excellence, continued organic growth and the contributions from our 2018 acquisition of SOFT COMPANY and our February 2019 acquisition of Tech-IT.
+
+",35,1,0.028571
+41,"We recently collaborated with the Tech-IT team on several RFPs for new business, and we already have CTG employees actively deployed at inherited Tech-IT clients. ",25,0,0.0
+42,"Moreover, the post-acquisition interaction between CTG and Tech-IT resulted in recent wins from several contracts that neither stand-alone company would otherwise have been awarded. ",24,4,0.166667
+43,"We are very pleased with the initial synergies resulting from the Tech-IT acquisition, and look forward to continued success.
+
+",19,0,0.0
+44,"In addition to contributing to our top line growth, these strategic acquisitions expanded our European footprint, deepened our penetration of existing markets and broadened our market-leading presence in other market verticals, including banking, financials and European institutions.
+
+",37,0,0.0
+45,"Shifting to Strategic Staffing, our engagement pipeline increased during the first quarter and we recently secured two notable nationwide contracts. ",20,0,0.0
+46,"In addition, we expanded our services to new divisions of several existing clients, including our largest Staffing client.
+
+",18,0,0.0
+47,"As part of continuing to evaluate our North American Staffing business to improve operating performance, we've consolidated functions into regional teams led by regional managing directors. ",27,0,0.0
+48,"We are also increasingly more selective in the business opportunities we pursue to improve revenue quality and generate higher-margin business.
+
+",20,0,0.0
+49,"Finally, I am very pleased with our announced appointment of Tom Niehaus as Executive Vice President – North American operations earlier this week. ",22,0,0.0
+50,"Tom is a true sales leader, and has a distinguished track record of building high-performing organizations by assembling and managing results-driven operations and sales teams. ",25,0,0.0
+51,"He will lead all CTG sales, delivery and recruiting efforts in North America, and his initial focus will be on improving the execution within our Staffing business.
+
+",27,6,0.222222
+52,"With that, I will turn it over to John for a detailed review of our first quarter financials.
+
+",18,0,0.0
+53,"Thank you, Filip. ",3,0,0.0
+54,"Good morning to all of you joining us on today's conference call.
+
+",13,0,0.0
+55,"As reported in this morning's press release, consolidated revenue in the first quarter was $97.",16,0,0.0
+56,"2 million, compared with $93.",5,0,0.0
+57,1 million in the fourth quarter of 2018 and $82.,10,0,0.0
+58,"7 million in the first quarter of 2018.
+
+",8,0,0.0
+59,Currency translation had a negative $3.,6,0,0.0
+60,1 million impact on revenue in the first quarter. ,9,0,0.0
+61,"Total days in the first quarter were 63 days compared with 64 days in both the fourth quarter of 2018 and the year-ago first quarter.
+
+",25,0,0.0
+62,Solutions revenue in the first quarter of 2019 was $33.,10,0,0.0
+63,"4 million, which was an increase of 14% compared with $29.",11,0,0.0
+64,3 million in the fourth quarter of 2018. ,8,0,0.0
+65,"Year-over-year, Solutions revenue increased 34%, reflecting continued strength and momentum at our European and Healthcare operations and contributions from our acquisitions in France and Luxembourg.
+
+",25,0,0.0
+66,Staffing revenue in the first quarter was $63.,8,0,0.0
+67,"8 million, the same as $63.",6,0,0.0
+68,8 million in the fourth quarter of 2018. ,8,0,0.0
+69,Staffing revenue did increase 10.,5,0,0.0
+70,"5% year-over-year, driven primarily by incremental new business at large existing clients as well as the contribution from the previously mentioned acquisitions.
+
+",22,0,0.0
+71,Revenue from IBM in the first quarter was $21 million or 21.,12,0,0.0
+72,"6% of total revenue, compared with $20.",7,0,0.0
+73,1 million or 21.,4,0,0.0
+74,5% of total revenue in the fourth quarter of 2018 and $18.,12,0,0.0
+75,9 million or 22.,4,0,0.0
+76,8% of total revenue in last year's first quarter. ,10,0,0.0
+77,"No other client represented more than 10% of revenue during the first quarter of 2019.
+
+",15,0,0.0
+78,Direct costs as a percentage of revenue were 81.,9,0,0.0
+79,"8% in the first quarter of 2019, compared with 81% in the fourth quarter of 2018 and 80.",18,0,0.0
+80,9% of revenue in the year-ago quarter. ,7,0,0.0
+81,"Company's direct costs as a percentage of revenue increased from the 2019 first quarter as compared with the 2018 first quarter, primarily due to lower utilization of billable resources in our Energy vertical market and in certain areas of our European operations where utilization by comparison was very high in last year's first quarter.
+
+",56,0,0.0
+82,"GAAP net income in the first quarter of 2019 was $632,000 or $0.",14,0,0.0
+83,"05 per diluted share, and included $0.",7,0,0.0
+84,4 million in acquisition-related expenses. ,5,0,0.0
+85,Non-GAAP net income was $0.,5,0,0.0
+86,"06 per share.
+
+",3,0,0.0
+87,GAAP net loss in the fourth quarter of 2018 was $5.,11,0,0.0
+88,3 million or $0.,4,0,0.0
+89,"39 per share, which included $0.",6,0,0.0
+90,06 per share in acquisition-related and severance expenses and $0.,10,0,0.0
+91,"36 per share in tax-related items.
+
+",6,0,0.0
+92,"GAAP net income in the year-ago quarter was $414,000 or $0.",12,0,0.0
+93,"03 per diluted share, which included $0.",7,0,0.0
+94,"03 per share in acquisition-related expenses.
+
+",6,0,0.0
+95,The effective income tax rate in the first quarter of 2019 was 33.,13,0,0.0
+96,"3%, compared with 449% in the fourth quarter of 2018 and 21.",12,0,0.0
+97,7% in the year-ago quarter. ,5,0,0.0
+98,The effective tax rate for the fourth quarter of 2018 reflects a reserve for the U.S. ,17,0,0.0
+99,"deferred tax assets, costs related to the GILTI provisions of the 2017 Tax Act and non-deductible acquisition-related costs in CTG's foreign operations.
+
+",23,0,0.0
+100,"CTG's total head count at the end of the first quarter was approximately 4,350, compared with 4,150 at the end of the fourth quarter of 2018 and 3,650 at the end of the year-ago first quarter. ",40,1,0.025
+101,"The year-over-year increase in head count reflects a combination of the Tech-IT acquisition in February 2019, organic growth in Europe, and the expansion of Staffing services provided to our largest client primarily in last year's second quarter. ",38,0,0.0
+102,"Approximately 91% of our first quarter 2019 head count was billable.
+
+",11,1,0.090909
+103,Turning to our balance sheet. ,5,0,0.0
+104,Cash and cash equivalents at the end of the first quarter were $13.,13,0,0.0
+105,"1 million, and we had $13.",6,0,0.0
+106,3 million of outstanding long-term debt. ,6,0,0.0
+107,"Capital expenditures in the first quarter of 2019 were $111,000, compared with $371,000 in the fourth quarter of 2018.
+
+",21,0,0.0
+108,"In addition, we used $8.",5,0,0.0
+109,"5 million, net of the cash acquired, for the purchase of Tech-IT in February 2019. ",15,0,0.0
+110,"We also adopted, as recorded, the new leasing accounting standard that requires leases to be recorded on our balance sheet. ",20,2,0.1
+111,"As part of that adoption, we recorded approximately $12.",9,0,0.0
+112,"7 million of leased assets and the outstanding lease liabilities on our balance sheet as of the end of the 2019 first quarter.
+
+",23,0,0.0
+113,Turning to our guidance. ,4,0,0.0
+114,"As announced last quarter, beginning in 2019 the company will only provide annual guidance. ",14,1,0.071429
+115,"As such, and based upon the momentum we observed during the quarter, we are reaffirming our previous guidance for the full-year 2019. ",22,0,0.0
+116,"This includes our continued expectation for revenue to range from $380 million to $410 million, and for GAAP net income to range from $0.20 to $0.",27,0,0.0
+117,30 per diluted share. ,4,0,0.0
+118,"Excluding certain anticipated acquisition-related expenses associated with our previously completed transactions, non-GAAP net income for the full year is anticipated to range from $0.30 to $0.",27,0,0.0
+119,"40 per diluted share.
+
+",4,0,0.0
+120,"As always, on today's call, we are highly focused on driving profitable and sustainable growth, and we are pleased with the positive momentum generated across the business during the first quarter. ",32,3,0.09375
+121,"We're also committed to making investments to grow our Solutions business and remaining selective in our pursuit of new prospective Staffing engagements.
+
+",23,2,0.086957
+122,"As we increase our emphasis on CTG Solutions business going forward, we are confident that we will achieve meaningful improvement in our operating results throughout 2019. ",26,0,0.0
+123,"Moreover, we are also continuing to actively evaluate refinements to our overall strategy in order to further accelerate our anticipated top and bottom line growth.
+
+",25,0,0.0
+124,"With that, we'd now like to open the call to questions. ",12,2,0.166667
+125,"Art, can you please manage that for us?
+
+Yeah. ",9,0,0.0
+126,"Filip, per your focus on increasing Staffing margins going forward, I'm wondering are there any changes to incentive compensation at the sales level and the management level to stimulate that?
+
+",31,0,0.0
+127,"Good morning, Vince. ",3,0,0.0
+128,I believe that our compensation policies have been and continue to be in the right direction. ,16,1,0.0625
+129,"We've been focusing our sales and management on increased profitability, and that is giving us already some meaningful progress.
+
+Okay. ",21,0,0.0
+130,"And I'm curious, the new wins in the quarter for Application Advantage and for EIM, let's call it, were those margins in line with what you've seen in recent quarters for those services?
+
+Yes. ",37,0,0.0
+131,"Those margins are exactly in line with what we've seen and also with what we want to have for those kind of project.
+
+",24,0,0.0
+132,And how should we model the quarters going forward? ,9,0,0.0
+133,"Sounds like incremental improvement as we go sequentially, is that right?
+
+",11,0,0.0
+134,"Well, we are well-positioned, Vince, in the different businesses where we are in. ",13,0,0.0
+135,"And we see, broadly speaking, that our profitability and the returns of our investments should come to us in the sequences as we go through 2019.
+
+",26,0,0.0
+136,"Vince, this is John. ",4,0,0.0
+137,"I'd like to add to that, that we would expect normal seasonality in Q3 that we have seen in the past, not just from our European operations, but our Staffing operation in the U.S. ",36,0,0.0
+138,There is traditionally a larger amount of holiday time that happens during Q3. ,13,0,0.0
+139,"So, last year, we saw a little bit bigger impact than we had in the past of actual reduction in revenue in Q3. ",23,0,0.0
+140,"Given that the time that was taken off, I would anticipate a similar trend this year. ",16,1,0.0625
+141,Europe is a bigger part of our overall business. ,9,0,0.0
+142,"So that's certainly part of what we're thinking.
+
+",10,0,0.0
+143,"And the Application Advantage service in Healthcare, is my understanding that that involves managing legacy software? ",16,0,0.0
+144,With the growth of cloud – correct me if I'm wrong. ,11,0,0.0
+145,"But anyway, with the growth of cloud, is that a growing business or what does the growth look like for that market?
+
+",22,0,0.0
+146,"Well, with the growth of cloud, we are positioning ourselves to also be able to offer cloud services and moving our clients to mixed cloud or hybrid cloud situation. ",29,0,0.0
+147,"So in that transition, of course, managing the legacy applications, it is a big part. ",15,0,0.0
+148,"So, that when we take over legacy applications, take over the maintenance, the management of that that enables our clients to focus on their cloud initiatives, on their new application initiatives, and so that's how we're helping our clients focus on their core initiatives.
+
+",46,0,0.0
+149,"And then, you did mention that there's a lot of opportunity to help healthcare organizations manage the data better with your EIM offering. ",24,0,0.0
+150,Is there a good pipeline for that – those opportunities today? ,10,0,0.0
+151,"How does it look?
+
+",4,0,0.0
+152,"There's a growing pipeline, Vince, because we see that a number of the providers are still a little bit hesitant to move to value-based care. ",26,0,0.0
+153,But it is a trend that it is increasing. ,9,0,0.0
+154,"And we expect, in the near-term future, that those providers will direct their spending to value-based care.
+
+Okay, thanks. ",19,4,0.210526
+155,I'll go in the queue. ,6,0,0.0
+156,"Thank you for answering my questions.
+
+Thanks, Vince.
+
+Thanks, Vince.
+
+",10,1,0.1
+157,"Next, we have the line of Zach Cummins, B. Riley FBR. You're open.
+
+Hi. Good morning. ",17,0,0.0
+158,"Thanks for taking my questions.
+
+Good morning.
+
+",7,2,0.285714
+159,Can you talk a little bit more around the gross margin during the quarter? ,14,0,0.0
+160,A little bit of a mention of some of the lower utilization rates. ,13,0,0.0
+161,But can you talk about really some of the drivers of the lower gross margin? ,15,0,0.0
+162,"And can we expect that to normalize here in the next couple of quarters?
+
+Hi, Zach. Good morning. ",18,0,0.0
+163,This is John. ,3,0,0.0
+164,I would expect that to normalize a little bit in the coming quarters. ,13,0,0.0
+165,"We had really very high utilization throughout our European operations in the first quarter of 2018 last year, much higher than I think we would traditionally see at that point in time. ",32,0,0.0
+166,"And so, when we saw utilization that was a little bit lower this year in the first quarter, it wasn't necessarily that it was really negative or poor. ",29,1,0.034483
+167,"It just was the comparison was something that was much lower.
+
+",11,0,0.0
+168,"In the Energy business, we simply had a couple of our more significant clients take a breath or a pause at the start of 2019. ",25,0,0.0
+169,We had some ongoing projects. ,5,0,0.0
+170,We had some new projects scheduled. ,6,0,0.0
+171,And those projects were slow to ramp up. ,8,1,0.125
+172,"And so, instead of ramping up in early January, they ramped up in late February and early March. ",18,0,0.0
+173,"And so, there was a bit of a pause at the beginning of the year.
+
+Understood. ",16,0,0.0
+174,That's helpful. ,3,0,0.0
+175,"And then, in terms of the Staffing business, when you're looking for this higher quality type of revenue to pursue, can you talk about some of the Staffing engagements that maybe you are actually turning away or no longer pursuing in order to improve the mix within that business?
+
+",50,1,0.02
+176,"Well, Zach, we're focusing on Staffing engagements that are more in the IT or the professional staffing where we see that are more also aligned with the type of solutions we offer to the markets. ",36,0,0.0
+177,"So, we can strengthen the Staffing from our Solutions and the other way around, and frankly, just focusing being more selective on the higher value and higher margins Staffing business. ",30,0,0.0
+178,"So, we're not going for simply volume or scale, we're going for margin and, yes, just being more selective.
+
+Understood. ",22,0,0.0
+179,"And then, final question for me. ",6,0,0.0
+180,I know it's probably hard to really speculate on this. ,11,0,0.0
+181,"But just given that Europe's becoming an increasingly bigger portion of your business, can you talk about Brexit? ",19,0,0.0
+182,"While there hasn't been a final resolution, can you talk about some of the potential fallout or impacts to your European operations when this all becomes finalized?
+
+",28,2,0.071429
+183,"That's a good way of putting the question, when this all gets finalized if this all gets finalized, because it's being – well, it's kind of almost a soap story. ",32,3,0.09375
+184,"But seriously, our business in UK is relatively small. ",9,0,0.0
+185,"So, any impact in Britain would be relatively minor. ",9,0,0.0
+186,But we are continuing to assess the potential impact on Western Europe. ,12,0,0.0
+187,"And especially Belgium, because Belgium is a significant trading partner with UK. ",12,0,0.0
+188,"We're vigilant, but at this moment, it's impossible to say where this is going to go to.
+
+Understood. ",20,0,0.0
+189,That's helpful. ,3,0,0.0
+190,"Well, thanks again for taking my questions, and best of luck in the coming quarters.
+
+Thanks, Zach.
+
+Thanks, Zach.
+
+",19,3,0.157895
+191,"Next, we have the line of Kelly Pan with Partheon (sic) [Pantheon] Capital. ",13,0,0.0
+192,"Please, go ahead. You're open.
+
+Hi. ",7,0,0.0
+193,"Yes, that's Kelly Pan from Pantheon Capital. ",8,0,0.0
+194,I wanted to know how much of the growth is organic? ,11,0,0.0
+195,"And I wanted to also know if you could disclose how much of the revenue during the quarter was from SOFT corporation and from your Tech-IT?
+
+Hi, Kelly. ",28,0,0.0
+196,This is John. ,3,0,0.0
+197,We haven't disclosed specific numbers for the revenue from the acquisitions that we've done. ,16,0,0.0
+198,"Last year, when we acquired SOFT COMPANY, we had estimated at that point in time that revenue was about $30 million annually. ",22,0,0.0
+199,And Filip and I are very pleased with the progress they've made. ,13,0,0.0
+200,And our estimations at that time have been pretty consistent that how we thought they would join the company and go along. ,22,0,0.0
+201,Tech-It is closer to a $20 million annual run rate. ,10,0,0.0
+202,"And again, I think our expectations in Q1 were met there. ",11,0,0.0
+203,"So while we don't disclose specifics, we're pretty comfortable that the original estimations are holding reasonably accurately.
+
+",19,0,0.0
+204,"As far as organic growth, there was very nice organic growth in the U.S. ",15,0,0.0
+205,We have not done an acquisition there. ,7,0,0.0
+206,That percentage itself was about 10%. ,6,0,0.0
+207,"Again, we don't necessarily disclose directly what the organic growth would be in Europe. ",15,1,0.066667
+208,"But even considering the two acquisitions, they had double-digit organic growth as well in Q1 year-over-year.
+
+Okay. ",17,0,0.0
+209,So if I take 2018 revenue of $358.,8,0,0.0
+210,"8 million, I should subtract $30 million from it to get what organic growth was relative to 2017 of $301 million?
+
+",21,0,0.0
+211,"SOFT COMPANY came on in February 15, so middle of February of 2018. ",13,0,0.0
+212,"So it's not quite a full year.
+
+Okay. ",9,0,0.0
+213,"But I'm in the ballpark if I just take that percentage down a bit?
+
+Yes.
+
+",16,0,0.0
+214,So if I – $320 million. ,5,0,0.0
+215,"So it looks like about 6% or 7% organic growth?
+
+",10,0,0.0
+216,"I actually think it's a little bit higher than that; higher-single digits.
+
+I see.
+
+Yeah.
+
+I see. ",18,0,0.0
+217,"Okay, thank you.
+
+Thanks, Kelly.
+
+Thanks.
+
+",6,0,0.0
+218,"And we have a follow-up from Vincent Colicchio with Barrington Research. You're open.
+
+Yeah. ",15,0,0.0
+219,"John, Just some basic questions for you. ",7,2,0.285714
+220,"The Solutions – well, or Filip. ",5,0,0.0
+221,"The Solutions and Staffing pipelines, did they grow sequentially?
+
+",9,0,0.0
+222,"Well, our pipelines are growing in all areas, Vince. ",9,0,0.0
+223,That's the good part or the good side of the story. ,12,0,0.0
+224,"Solutions, with the acquisition of Tech-IT, we see that our broadening service portfolio is giving us, well, a tremendous increase in our pipeline there. ",24,0,0.0
+225,"And now, we're able to deliver end-to-end solutions to our clients, not only in Luxembourg, but also in Belgium, also in France. ",23,0,0.0
+226,"And in our Health Solutions business, we also see a lot of traction and growth like we saw at the end of the year. ",24,0,0.0
+227,"So I think our investments in those areas are starting to show meaningful returns.
+
+",14,0,0.0
+228,"And, John, just one housekeeping. ",5,0,0.0
+229,So you mentioned capital spending. ,5,0,0.0
+230,What was the capital spending including capitalized software development? ,9,0,0.0
+231,"Was there any of that type of investment?
+
+",8,0,0.0
+232,There was very little capitalized software. ,6,0,0.0
+233,"It was only $111,000 in the first quarter in total capital. ",12,0,0.0
+234,And it just – there is no pattern to that. ,9,0,0.0
+235,"It's just was a very modest quarter as far as capital equipment expenditures.
+
+Okay. Thank you.
+
+Thanks, Vince.
+
+Thanks, Vince.
+
+",21,0,0.0
+236,"Speakers, no one else is in queue. ",7,0,0.0
+237,"Please go ahead with any closing remarks.
+
+Okay. ",8,0,0.0
+238,"Thank you, operator. ",3,0,0.0
+239,"In closing, I want to reiterate my confidence in CTG's dedicated team and the foundation we have in place to drive both sustainable and profitable growth. ",27,0,0.0
+240,I am also encouraged by the progress and positive momentum we've generated in recent quarters. ,16,0,0.0
+241,"Going forward, we remain highly committed to disciplined execution of our strategy, which I will continue to closely evaluate and refine over the coming quarters.
+
+",25,2,0.08
+242,"In support of accelerating the transformation of CTG into a more solution-centric company, the entire team is actively focused on growing Solutions revenue; expanding our Solutions offerings; and leveraging the synergies from our acquisitions in Europe. ",36,0,0.0
+243,"I am excited to be leading our highly capable teams as we work together to pursue the next level of growth and realize CTG's full potential.
+
+",27,0,0.0
+244,"Thank you, again, for joining today's call and for your support of CTG. ",14,0,0.0
+245,"We look forward to reporting our continued progress next quarter.
+
+",10,0,0.0
+246,"And ladies and gentlemen, that does conclude your conference for today. ",11,0,0.0
+247,"Thank you for your participation, and thank you for using the AT&T Executive TeleConference Service. ",16,0,0.0
+248,You may now disconnect.,4,1,0.25

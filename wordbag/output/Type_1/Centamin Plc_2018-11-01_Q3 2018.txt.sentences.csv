@@ -1,0 +1,622 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I'm now handing over the word to Andrew Pardey, CEO. ",11,0,0.0
+1,"Please begin your meeting.
+
+",4,0,0.0
+2,"But just an overview, we maintained a solid balance sheet. ",10,0,0.0
+3,Ross will go into more detail around the financials in a moment. ,12,0,0.0
+4,"However, you'll be aware that the company maintains a minimum cash balance of $250 million to $300 million. ",19,0,0.0
+5,"This quarter, we finished with $292 million after having paid out our interim dividend of $30 million.
+
+",17,0,0.0
+6,The quarter was unique in that we recorded negative group cash flow of $1 million bringing year-to-date free cash flows at $35.1 million. ,24,1,0.041667
+7,"A number of smaller factors played into this, but the most significant was the meaningful differential between the ounces produced and sold resulting from the calendar timing of final gold pour and routine weekly sales. ",35,0,0.0
+8,"Importantly, we expect Q4 to be highly cash-generative.
+
+",8,0,0.0
+9,"We progressed our exploration programs across the group maintaining an active pipeline of potential organic growth opportunities, including upside at Sukari. ",21,0,0.0
+10,"And also importantly, we've made progress in resolving the temporary operational challenges faced at Sukari. ",16,2,0.125
+11,"I'm not in the position to say that we've returned our Sukari operations to where I would expect them to be.
+
+",23,0,0.0
+12,"However, the team on site is doing an excellent job in turning around the operation and in particular where we faced some major issues in the underground. ",27,0,0.0
+13,"Some of the underground challenges implemented in Q2 have taken longer than expected to fully materialize, and we really didn't get to see the impact of those major improvements until the final month of September in the quarter. ",39,1,0.025641
+14,"As per our preliminary production results from the 5th of October, this led us to revising the final quarter guidance to 145,000 ounces bringing full year guidance to 480,000 ounces.
+
+",32,2,0.0625
+15,"In headline numbers, we produced more at lower all-in sustaining cash and cash costs, not the prettiest picture but the [ph] casing is (00:03:39) we're showing where the results are and where the improvements have been materialized. ",40,0,0.0
+16,"As you can see going back from May, in particular gold production, 28,800 ounces; and in June, 30,000 ounces; July, 32,000 ounces; and then August, 37,000 ounces. ",31,1,0.032258
+17,Improvements continuing for the open pit; underground took longer. ,9,0,0.0
+18,We expected that to improve in August – July into August. ,10,0,0.0
+19,"And in September when we exited the quarter, we had the underground producing 23,300 ounces and the open pit 23.",21,0,0.0
+20,"6 million (sic) [23,600] (00:04:18) ounces.
+
+Okay. ",10,0,0.0
+21,"Moving on to slide 4, here we've updated our full guidance and what that equates to for Q4 2018. ",20,0,0.0
+22,"Alongside this is our Q3 actuals and also the Q4 schedules to get us to that 480,000 ounces. ",19,0,0.0
+23,"So Q3 actuals, you can see there open pit, 19.",10,0,0.0
+24,9 million tonnes. ,3,0,0.0
+25,Total ore mined was 6.,5,0,0.0
+26,6 million tonnes as we exited out of the transitional into the sulfide. ,13,0,0.0
+27,Overall grade 0.,3,0,0.0
+28,64 grams per tonne and open pit feed grade of 0.,11,0,0.0
+29,"81 grams per tonne.
+
+",4,0,0.0
+30,"For Q4, we're forecasting total movement of $19.",9,0,0.0
+31,7 million (sic) [19.,4,0,0.0
+32,"7 million tonnes] (00:05:00) with ore movement, obviously, that's coming down as we enter the true sulfide, 4.",21,0,0.0
+33,6 million tonnes at a overall grade of 0.,9,0,0.0
+34,81 gram per tonne and an open pit feed grade to the processing plant of 1 gram per tonne. ,19,0,0.0
+35,"Underground, total ore mined, 300,000 tonnes at 5.",9,0,0.0
+36,2 grams per tonne from Q3 with 61% made up of stoping and 39% made up of development. ,18,0,0.0
+37,"For Q4, we're forecasting 300,000 tonnes at a grade of 6.",13,0,0.0
+38,"5 grams per tonne with that split being maintained at 60% stoping, 40% development ore.
+
+",15,0,0.0
+39,"And plant throughput, the plant performing well, 3.",8,0,0.0
+40,1 million tonnes for the quarter at a grade of 1.,11,0,0.0
+41,29 grams per tonne. ,4,0,0.0
+42,"And for Q4, we're forecasting 3.",7,0,0.0
+43,2 million tonnes at a grade of 1.,8,0,0.0
+44,51 grams per tonne. ,4,0,0.0
+45,"Obviously, their increased grade is due to the high feed grade from the open pit and from the underground. ",19,0,0.0
+46,"And that will give us our 145,000 ounces for the quarter and for the full year production of 480,000 ounces with a cash cost of production of between $625 and $640 an ounce and an all-in sustaining cost of $875 to $890 an ounce.
+
+",46,0,0.0
+47,"Moving on to the next slide, slide number 5, board and senior management structure, during the quarter we welcomed Dr. Fawzy. Dr. ",22,0,0.0
+48,"Fawzy is a very well-respected advisor to the Egyptian public and private sector on the development of the industry, particularly in relation to foreign investment. ",25,0,0.0
+49,Our primary mission is unchanged. ,5,0,0.0
+50,"Centamin wants to be a leading operating company to grow Egypt into a globally recognized gold producer.
+
+",17,0,0.0
+51,"At the operational, we've also got succession process under way for our nonexec chair. ",15,0,0.0
+52,This process is still under way. ,6,0,0.0
+53,We have identified some candidates. ,5,0,0.0
+54,"However, we don't want to rush the process. ",9,0,0.0
+55,We're going to ensure we appoint the right candidate. ,10,0,0.0
+56,"And in the meantime, Josef El-Raghy agrees it is important to find the right chairperson and will remain as an active Chair until the succession process is completed.
+
+",28,0,0.0
+57,"At the Sukari operating level, we also appointed a new general manager in the quarter, Raitt Marshall. ",17,0,0.0
+58,He's now the General Manager of Operations at Sukari. ,10,0,0.0
+59,"Raitt joins us from Kinross, where he was previously the General Manager at the Tasiast Gold Project in Mauritania.
+
+Okay. ",20,0,0.0
+60,"Moving on to slide 6, the investment case, you're probably all familiar with this slide. ",16,0,0.0
+61,I'll just emphasize again asset quality. ,7,0,0.0
+62,"Sukari is a large, world class, top 10 Tier 1 asset by cost and production. ",15,0,0.0
+63,"We have the financial flexibility, $292 million in cash and liquid assets at the end of 30th of September. ",19,0,0.0
+64,We have an active growth pipeline. ,6,0,0.0
+65,"We have the Sukari underground Amun and Ptah reserve replacements, Sukari underground Cleopatra exploration and development, the Doropo pre-feasibility under way, the Batie West scoping study under way, and ABC in Côte d'Ivoire to a greenfield target generation coming up with some very interesting results.
+
+",47,0,0.0
+66,"We also have stakeholder returns, meaningful contributor to our host country/partners. ",12,0,0.0
+67,We have a current dividend yield of 9.,8,0,0.0
+68,5% as of the 30th of October. ,7,0,0.0
+69,"We maintain our minimum dividend policy of 30% of the company's free cash flow and maintain a social license to operate.
+
+",22,0,0.0
+70,"Moving on to slide 7, again just emphasizing Sukari is a world-class asset. ",13,0,0.0
+71,"It's a top 10, global Tier 1 asset by 2017 all-in sustaining costs. ",14,0,0.0
+72,"This chart shows single assets with productions greater than 500,000 ounces a year and with a greater than 10-year life of mine. ",23,0,0.0
+73,But I must emphasize Sukari has a open pit life of mine that's greater than 20 years. ,18,0,0.0
+74,And our all-in sustaining cost is in the lowest half of the global cost curve. ,15,0,0.0
+75,"So when you look at this chart, this ranks Sukari number three based on all-in sustaining cost.
+
+",17,0,0.0
+76,"Okay, again, slide number 8, we have a proven operational track record. ",12,0,0.0
+77,We have technical expertise. ,4,0,0.0
+78,We've built a 12 million tonne per annum mine. ,10,0,0.0
+79,Investment in the country at $1.,6,0,0.0
+80,2 billion all recovered. ,4,0,0.0
+81,"Direct investment pay, $350 million in profit share and royalties. ",10,0,0.0
+82,"We're a training ground, first mover, first modern gold miner. ",11,0,0.0
+83,"We have a well-educated workforce bringing – we have a well-educated workforce that has been established in helping to develop Sukari further.
+
+Okay. ",22,0,0.0
+84,"Slide number 9, long-term sustainability. ",5,0,0.0
+85,Just cumulative production to-date at Sukari has been frequent to 1 million ounces of gold produced. ,16,0,0.0
+86,"If you look at the chart on the left, you can see the Sukari resources and then you can see the resources coming in from West Africa. ",27,0,0.0
+87,"And then at the top of that, you can see the cumulative production to the end of 2017. ",18,0,0.0
+88,"Sukari and Centamin has grown its resources while also increasing production and output.
+
+",13,0,0.0
+89,"Again, on the right-hand side, the Sukari open pit reserves has been – since production has started and since 2013, open pit reserves [audio gap] (00:10:42) cumulative production of just over 1 million ounces from 2013. ",37,0,0.0
+90,"Replacing the reserves has been just over 500,000 ounces. ",10,0,0.0
+91,"So there's been a 50% reserve replacement in the underground only open pit.
+
+",14,0,0.0
+92,"And then, if you look at 2013, underground reserves started off at 520,000 ounces. ",15,0,0.0
+93,"2013 to end of 2017, the underground has produced 900,000 ounces of gold. ",14,0,0.0
+94,So there's been 130% reserve replacement. ,7,0,0.0
+95,"And at the end of 2017, reserves were 800,000 ounces.
+
+",11,0,0.0
+96,"While we're talking about resources and reserve at Sukari, the resource and reserve prices is underway. ",17,0,0.0
+97,The key team of people that currently working in purpose are consultants to finalize the resource and reserve statements. ,19,0,0.0
+98,"And as soon as they complete it, we will be releasing those to the market.
+
+Okay. ",16,0,0.0
+99,"Now, just moving onto operational overview, slide number 11, in the open pit. ",13,0,0.0
+100,The open pit performance was solid. ,6,0,0.0
+101,"Note that the tonnes are coming down in Q4, but ore tonnes as a grade increases as we are in – going into the [ph] proper (00:12:01) sulfide material.
+
+",30,0,0.0
+102,We had record movement of 19.,6,0,0.0
+103,9 million tonnes. ,3,0,0.0
+104,"Record ore tonnes mined over the quarter, 2.",8,0,0.0
+105,7 million tonnes at 0.,5,0,0.0
+106,81 grams per tonne was delivered to the mill. ,9,0,0.0
+107,This is a 26% increase in the mine grade on Q2 with September averaging overall grades mined of 0.,19,0,0.0
+108,"64 grams per tonne.
+
+",4,0,0.0
+109,"Again, the outlook for the rest of year, Stage 4 sulfide material is the primary source of open pit ore for the next three years. ",25,0,0.0
+110,Updated guidance schedules for the full year 2018 overall open pit feed grade to the mill of 0.,18,0,0.0
+111,78 grams per tonne for the year and 1 gram per tonne in Q4. ,14,0,0.0
+112,And overall mined grade of 0.,6,0,0.0
+113,"6 grams per tonne, including low grade material going to stockpile and overall mined grade of 0.",17,0,0.0
+114,"81 grams per tonne in Q4.
+
+Okay. ",7,0,0.0
+115,"With the open pit grades improved and has improved slightly ahead of expectations, the ultimate response to the record mining was to get through the transitional zone as quickly and efficiently as possible. ",33,2,0.060606
+116,"We have achieved this as we say we would, demonstrating the operational ability to move tonnes at these mills. ",19,0,0.0
+117,"And also importantly, through optimization of the mining fleet, we actually ran 10 less trucks than we had originally scheduled to run through improved load and hauling from the open pit.
+
+",31,0,0.0
+118,The open pit is in a good position. ,8,0,0.0
+119,"It's in good shape, and it's into the sulfide to deliver grades. ",14,0,0.0
+120,"And it's a prime where Stage 4 is now – it's a primary ore source for at least the next three years.
+
+Underground. ",24,0,0.0
+121,"The underground, we've had the issues of the cascading stopes in the underground and the influence in those when they're identified was greater than we've initially realized. ",30,0,0.0
+122,And it has taken us longer to turn the underground production around. ,12,0,0.0
+123,"And we really started to see the best benefits from the underground in September.
+
+",14,1,0.071429
+124,"July and August, improvements were being put in place, but they weren't really recognized until we came through with September's gold production, which you can see in the previous slides highlighting the improvement month-on-month.
+
+",36,0,0.0
+125,We had good equipment and utilization rates. ,7,0,0.0
+126,"We've reduced the total tonnes mined from the cascading stopes, down to an overall average of 34% at the end of the quarter. ",24,0,0.0
+127,"And as at September, tonnes mined were 100,000 tonnes at 7.",12,0,0.0
+128,"4 grams per tonne, of which production from stoping was 55,000 tonnes at 10.",15,0,0.0
+129,"4 grams per tonne.
+
+",4,0,0.0
+130,"We maintain for the rest of year those grades and the updated guidance schedules for the year, 1.",18,0,0.0
+131,2 million tonnes at 5.,5,0,0.0
+132,"8 grams per tonne.
+
+",4,0,0.0
+133,"The underground on slide 14, this is just showing the turnaround of where the improvements have come from that we had – earlier in the year, we had the long hole drill rig, that issue is gone. ",36,0,0.0
+134,That's closed. ,3,0,0.0
+135,"The impact of the cascading stopes, that has been reduced quarter-on-quarter and as I've said, we exited the quarter at 34% influence from cascading stopes. ",26,0,0.0
+136,"And for Q4, we expect the influence from the high dilutions stopes to be less than 20%.
+
+",17,0,0.0
+137,"We've had multiple new technical appointments, both for engineers and geologists in the underground, and modifications are continuing. ",19,0,0.0
+138,"And as I've said, the September production results are starting to reflect those changes that have been put in place.
+
+Okay. ",22,0,0.0
+139,"Slide number 15, the processing plant. ",6,0,0.0
+140,"The processing plant has performed and has continued to perform well, exceeding at 12.",14,0,0.0
+141,5 million tonne per annum annualized rate. ,7,0,0.0
+142,Plant throughput of 3.,4,0,0.0
+143,"1 million tonnes in Q3, a head grade of 1.",10,0,0.0
+144,"29 gram per tonne, a 31% increase quarter-on-quarter. ",8,0,0.0
+145,Improved metallurgical recovery rates to 88.7%. ,7,0,0.0
+146,"We also had the Cleopatra material produced 3,200 ounces and the dump leach operations also produced 3,894 ounces of production.
+
+",22,0,0.0
+147,"As I've said, the charts saw the improvement in recovery and now, from Q2 to Q3, the improvement in the plant feed grade coming through the processing plant due to high grades from the open pit and September as well delivering higher grades from the underground.
+
+",47,0,0.0
+148,"With that, I'd like to hand over to Ross for the financial review.
+
+Thanks, Andrew. ",16,0,0.0
+149,Turning to page 17. ,4,0,0.0
+150,"From a financial point of view, it's been maintained through robust financial position with $292 million cash and liquid assets at the end of September. ",26,0,0.0
+151,This is after the payment of the interim dividend of $28.,11,0,0.0
+152,"9 million, although the group had negative cash flow for the quarter, driven predominantly by the timing of gold sales receipt and payments and the reduced realized average gold price of $1,206 per ounce for the quarter.
+
+",38,1,0.026316
+153,Our fourth quarter outlook remains highly cash generative. ,8,0,0.0
+154,"We have managed and continue to manage our costs, especially in light of the increased mining rates and volumes. ",19,0,0.0
+155,"Mine production costs have increased for the quarter and this is mainly being due to both volumes variances as well as continued cost pressures.
+
+",24,1,0.041667
+156,We have reduced our CapEx spend rate on the non-critical items and expect it to be approximately $10 million lower than the spend for the full year. ,27,1,0.037037
+157,"I draw your attention to the increase in the profit share percentage, which has increased to 55% Centamin and 45% EMRA, and this is effective from the 1st of July 2018.
+
+",31,0,0.0
+158,Important to note is the build-up stockpiles during 2018. ,9,0,0.0
+159,"This has benefited our cost base, and these costs are being carried on the balance sheet is all stockpiles. ",19,0,0.0
+160,You will also notice in the financial statements that there's been a reallocation of some of the ROM stockpiles to non-current. ,22,1,0.045455
+161,"I refer you to Note 7 of the financial statements for more details on this.
+
+",15,0,0.0
+162,Turning to page 18. ,4,0,0.0
+163,"As already mentioned, we have managed and continued to manage our costs. ",12,0,0.0
+164,"I've mentioned the benefits of the stockpiles, but we have also focused on minimizing cost pressures including, for example, the fuel cost impact and fleet usage, as well as improving our systems and controls, managing our procurement processes and our ongoing inventory reduction program, which has been successful.
+
+",49,0,0.0
+165,"We do have a high CapEx profile, primarily driven by our rebuild schedule and underground development program, but this is being well managed and is in line with our cash flows. ",31,0,0.0
+166,"Importantly, our 2018 outlook shows a downward trend in all-in sustaining cost per ounce and we believe that we can still achieve our unit cost per ounce metrics for the full year.
+
+",32,0,0.0
+167,Slide 19 shows our cost breakdown with percentage split being consistent per cost centers quarter-on-quarter. ,15,0,0.0
+168,"Importantly, our fuel prices remain flat from Q2 into Q3. ",10,0,0.0
+169,And we have received our fuel pricing for Q4 at the same price of $0.,15,0,0.0
+170,"61 per liter, which gives us some good visibility for the final quarter barring any retrospective adjustments. ",17,0,0.0
+171,"And although prices stay flat, the volume of actual fuel usage increased on Q2.
+
+",14,0,0.0
+172,"We do flag that our labor costs will go up for – in the final quarter with local salary increases being effective from 1st of October 2018.
+
+",26,1,0.038462
+173,"We've also been successful with locking in improved commercial terms with some of our long-term supply contracts which again gives us good visibility on future periods.
+
+",27,0,0.0
+174,"Slide 20, I've included for illustration purposes and really shows the breakdown of our mine production costs as well as the quarterly profile for open pit, underground, and processing showing a consistent to reducing costs per tonne metric.
+
+",39,0,0.0
+175,"I refer you to slide 21, which shows our group free cash flow actuals to date and our 2018 projection. ",20,0,0.0
+176,"Please note that this is for illustration purposes only and is not a forecast, but merely provides a bridge to our revised full-year guidance and application of our definition of free cash flow.
+
+",33,3,0.090909
+177,"Based on producing the 145,000 ounces in the fourth quarter and depending on the gold price and cost assumptions applied, our free cash flow would build by approximately $35 million, effectively giving a free cash flow of $70 million for the 2018 calendar year. ",45,0,0.0
+178,This free cash flow [ph] forms part (00:20:41) of a potential dividend build for consideration by the board at the end of the year. ,26,0,0.0
+179,"And we note that $29 million has already been paid.
+
+",10,0,0.0
+180,Slide 22 provides the breakdown of our dividend policy and track record of dividends over the last five years. ,19,1,0.052632
+181,We are committed to our dividend policy and prioritizing returns to our shareholders. ,13,0,0.0
+182,"Over the last three years, more than 75% of free cash flow has been paid in dividends.
+
+",17,0,0.0
+183,"In conclusion, we maintain our high financial flexibility and robust financial position. ",12,0,0.0
+184,"Our balance sheet remains strong, clean, and simple with cash and liquid assets at $292 million. ",16,0,0.0
+185,"We have no debt, no hedging, loans or gold streams and very importantly, we have a balanced cash flow distribution across our investing [ph] for new growth (00:21:28). ",30,0,0.0
+186,"Our payments to host country was regular and consistent profit share and royalty payments and having a sustainable dividend stream.
+
+",20,0,0.0
+187,"With that, I hand back to Andrew.
+
+Okay. ",8,0,0.0
+188,"Thank you, Ross. ",3,0,0.0
+189,I'll just give a quick overview of the exploration. ,10,0,0.0
+190,"So, if we can just move slide 25 and just a quick summary, the group exploration pipeline. ",17,0,0.0
+191,"Exploration has continued to return very strong results across the portfolio, maintaining an active pipeline of potential organic growth opportunities.
+
+",20,0,0.0
+192,"We have the near-term exploration in the Sukari underground and in particular, the Cleopatra decline. ",15,0,0.0
+193,And going through and testing and drilling on the contact zones. ,11,0,0.0
+194,"Some of those intercepts have included 1 meter at 111 grams per tonne, 1 meter at 11.",17,0,0.0
+195,"5 grams per tonne, 1.",5,0,0.0
+196,4 meters at 12.,4,0,0.0
+197,82 grams per tonne. ,4,0,0.0
+198,"This is self-funding exploration and development from pre-production revenue generation as the developments are all taking place in mineralized porphyry at Sukari of Cleopatra.
+
+",24,0,0.0
+199,"Then the sustainable side, Sukari underground, Amun and Ptah declines. ",10,0,0.0
+200,Resource extension drilling continued to return excellent results. ,8,0,0.0
+201,"Results include 3 meters at 428 grams per tonne, 43 meters at 8.",13,0,0.0
+202,"2 grams per tonne, including 15 meters at 12 grams per tonne, 6 meters at 26 grams per tonne. ",19,0,0.0
+203,"This is all underpinning the long-term sustainability of the Sukari underground.
+
+",11,0,0.0
+204,"Medium term, we've got the Doropo Project. ",8,0,0.0
+205,"It's near surface resource, oxide material with positive results including 37 meters at 6.",15,0,0.0
+206,"4 grams per tonne, 40 meters at 2.",8,0,0.0
+207,"7 grams per tonne, 13 meters at 11.",8,0,0.0
+208,"2 grams per tonne, 15 meters at 8.",8,0,0.0
+209,4 grams per tonne. ,4,0,0.0
+210,"The expectation is we'll have an updated resource and preliminary reserve expected in the first half of 2019.
+
+",19,1,0.052632
+211,"Then longer term, we have the ABC Project and we attack on the western side of Côte d'Ivoire and we are targeting a maiden resource in the first half of 2019. ",33,0,0.0
+212,"We also have the Sukari regional exploration where we're undertaking all the test works and moved into the second stage for the 3D seismic studies.
+
+Okay. ",27,0,0.0
+213,"Just moving on to slide 26, unlocking Sukari's full potential. ",11,0,0.0
+214,"You can see with this slide, I'll just highlight some of the near-term grades, and the Cleopatra. ",18,0,0.0
+215,"On the Cleopatra side, you can see those grades there. ",10,0,0.0
+216,"On the Cleopatra structure, 3.",5,0,0.0
+217,7 meters at 5.,4,0,0.0
+218,12 grams per tonne; 2 meters at 6.,8,0,0.0
+219,3 grams per tonne; 0.,5,0,0.0
+220,7 meters at 9.,4,0,0.0
+221,"3 grams per tonne.
+
+",4,0,0.0
+222,"Then on the Antoni structure, it's 3.",8,0,0.0
+223,2 meters at 5.,4,0,0.0
+224,"5 grams per tonne, it's 1 meter at 110.",10,0,0.0
+225,"94 grams per tonne, it's 2.",7,0,0.0
+226,95 meters at 4.,4,0,0.0
+227,7 grams per tonne. ,4,0,0.0
+228,"This is all near-term project development.
+
+",6,0,0.0
+229,"Then you have on the sustainability side, we've got the Ptah Stockworks and the Ptah Keel areas. ",18,0,0.0
+230,You've got a grade of 43 meters at 8.,10,0,0.0
+231,2 grams per tonne; 23 meters at 4.,8,0,0.0
+232,"2 grams per tonne in the Porphyry Keel.
+
+",8,0,0.0
+233,"Then on the Western Contact zones, examples include 3.",9,0,0.0
+234,6 meters at 8.,4,0,0.0
+235,7 grams per tonne; 0.,5,0,0.0
+236,75 meters at 106 grams per tonne; 3 meters at 428 grams per tonne. ,14,0,0.0
+237,"Then you've also got the Stockworks Zone, you've got 2 meters at 13.",15,0,0.0
+238,"9 grams per tonne, you've got 3.",8,0,0.0
+239,9 meters at 20.,4,0,0.0
+240,"35 grams per tonne.
+
+",4,0,0.0
+241,"And you've also then got the Osiris Zone, the [ph] flat pit (00:25:23) in Osiris structure includes [indiscernible] (00:25:25) 0.",25,0,0.0
+242,9 of a meter at 287 grams per tonne; 8 meters at 180 grams per tonne. ,16,0,0.0
+243,"You can see we have good results through that.
+
+",9,0,0.0
+244,"And then longer term is of the – first of the drilling into the Top of the Horus zone, which is a continuation of that and one porphyry below the Osiris Flat. ",31,0,0.0
+245,"Again, drill results coming back there, 0.",7,0,0.0
+246,"7 meters at 213 grams per tonne, 0.",8,0,0.0
+247,8 meters at 25.,4,0,0.0
+248,"8 grams per tonne, 6 meters at 26 grams per tonne, again showing Sukari with the drilling development work unlocking further potential.
+
+",22,0,0.0
+249,"If you look at slide 27, that shows the example, the Amun and the Top of Horus cross-section, the Q3 drilling intercepts. ",22,0,0.0
+250,"You've got the Osiris, which is the flat structure. ",10,0,0.0
+251,"I have talked about some of those grades there, 0.",10,0,0.0
+252,"9 of a meter at 287 grams per tonne, 8 meters at 180 grams per tonne, 1 meter at 259 grams per tonne.
+
+",23,0,0.0
+253,"And then going below that, back into the Top of the Horus, which is below this thrust, this is outside resources and longer term future to the underground and testing the depth of the porphyry itself to the South at depth, but it's very encouraging drill intercepts. ",48,0,0.0
+254,"I'll bring those out before, but you can see them in that pop-out box.
+
+",15,0,0.0
+255,"And moving on, slide number 28. ",6,0,0.0
+256,"Again, with the – Sukari is a world-class mine in the Arabian-Nubian Shield. ",12,0,0.0
+257,The Sukari deposit sits on a 2.,7,0,0.0
+258,"7 kilometers strike length of our concession, which is [ph] 16 kilometers (00:27:00) north-south, by 10 kilometers east-west.
+
+",20,0,0.0
+259,"There are several surface prospects, which have been identified early on, where there hasn't been a lot of follow-up work on, but all are within tracking distance of the processing plant. ",32,0,0.0
+260,"And importantly, we're unlocking further potential through the seismic studies that we started in this year and we're doing further test work on the core. ",27,0,0.0
+261,"And the expectation is we'll undertake a complete traverse 3D seismic study across the operations early next year, which will give us depth potential in excess of 1.",29,0,0.0
+262,"5 kilometers and have the potential of targeting new Sukari-style porphyries.
+
+Okay. ",12,0,0.0
+263,Moving on to slide number 29. ,6,0,0.0
+264,We have an active exploration program and potential development pipeline in West Africa. ,13,0,0.0
+265,"In Q3, we spent $4.",5,0,0.0
+266,7 million on West African exploration. ,6,0,0.0
+267,"At Doropo Project, we did 22,500 meters of drilling, targeting resource expansion ahead of the updated resource, which is due in Q1 of 2019.
+
+",25,0,0.0
+268,"Currently, feasibility study is also scheduled for the first half of 2019. ",12,0,0.0
+269,"And then across on the Western side, we did 8,800 meters of drilling, including 100-meter space drilling on the Southern zone of the ABC Project. ",26,0,0.0
+270,"And again, that's come up – although broad space, that's come up with some very encouraging results. ",18,0,0.0
+271,"And we expect to also have a maiden resource out of that in first half of next year.
+
+",18,0,0.0
+272,"With the Batie Project (sic) [Batie West Project] (00:28:46), we're completing an internal scoping study to determine what we will do with that project.
+
+",27,0,0.0
+273,"So, moving on to slide number 30. ",7,0,0.0
+274,"For Doropo Project where we've been at and what we've been doing, we've done the geotechnical and hydrological studies. ",22,0,0.0
+275,Metallurgical studies is scheduled for completion in Q4. ,8,0,0.0
+276,Environmental and community studies are underway and scheduled for completion in the first half of 2019. ,16,0,0.0
+277,"And updated resource estimation, including a maiden reserve, is expected in the first half of 2019.
+
+",16,0,0.0
+278,"During the quarter, again, there's been some very encouraging – further encouraging drilling results, both step-out and infill on the Doropo area. ",22,0,0.0
+279,Some of the results from Nokpa include 37 meters at 6.,11,0,0.0
+280,"4 grams per tonne, 10 meters at 6.",8,0,0.0
+281,"4 grams per tonne, 6 meters at 9.",8,0,0.0
+282,"4 grams per tonne, 40 meters at 2.",8,0,0.0
+283,7 grams per tonne. ,4,0,0.0
+284,"And I'll just remind you, these results are all relatively shallow and are in oxide material.
+
+",17,0,0.0
+285,"Again, Chegue South, we've also had further good results, which you can see from the pop-out box. ",18,0,0.0
+286,"And then across on the right-hand side, Enioda, again there's been further good results coming out of that from – during Q3 drillings. ",23,0,0.0
+287,"Then at the bottom, Kekeda and Hinda, again all very encouraging results. ",12,0,0.0
+288,"And understand, all of these are within a 7-kilometer radius off the central point. ",14,0,0.0
+289,"And we had the initial resource, which we announced [ph] at the start of the year (00:30:21), 1.",20,0,0.0
+290,35 million ounces Indicated and 0.,6,0,0.0
+291,"9 million ounces Inferred.
+
+Okay. ",5,0,0.0
+292,Moving on to slide 31. ,5,0,0.0
+293,"Again, this is an example of some of the sections. ",10,0,0.0
+294,"The left-hand from the Nokpa deposit, again, you can read those numbers and see for yourself, but the results continue to be very encouraging. ",24,0,0.0
+295,Infill drill programming targeting the maiden reserves is underway as part of this continuing work. ,15,0,0.0
+296,"Again, reemphasize it's all near-surface, shallow dipping, oxides.
+
+Okay. ",10,0,0.0
+297,"Moving on to slide 32, longer term growth opportunity, the ABC Project in Côte d'Ivoire. ",17,0,0.0
+298,It's greenfield exploration. ,4,0,0.0
+299,We have the Kona permit and the Lolosso structure. ,9,0,0.0
+300,"Geographical mapping confirm the structure extends greater than 60 kilometers along the FarakoNafana permit and preliminary met test work shows there are no issues.
+
+",24,1,0.041667
+301,"We did this early because when we saw some of the drilled hole, we noticed very fine disseminated sulfide material. ",20,0,0.0
+302,"So, before we progress any further, we did some detailed met test work to ensure there would be no metallurgical challenges. ",21,0,0.0
+303,"And that all came back and showed that any gold could be recovered by conventional [indiscernible] (00:31:38) type treatment.
+
+",21,1,0.047619
+304,"So moving on to slide 33, again, wide-spaced systematic drilling, reconnaissance drilling over 100- and 200-meter spacings. ",17,0,0.0
+305,But it's identifying a very encouraging mineralized zones and follow-up and infill-spaced drilling is underway in Q4 on various parts of this 60-kilometer strike length. ,26,0,0.0
+306,And the plan is we will have a maiden resource here. ,11,0,0.0
+307,"So the ABC project in the first half of next year.
+
+",11,0,0.0
+308,"So for Centamin, moving on to slide 34, key catalysts: continue to deliver the operational improvements in Sukari and get Sukari back to what everyone expects Sukari to be. ",29,0,0.0
+309,"So delivering on the updated guidance of 480,000 ounces at an all-in sustaining cost near the top end of the range of $875 to $890 an ounce sold, return excess cash flow generated to our shareholders, deliver on the Sukari solar project feasibility study, continue on the downward trend of the group lost time injury frequency rate.
+
+",58,0,0.0
+310,Then unlock potential of organic growth to carry underground updated reserve and resource statement is underway and we will release that as soon as it's completed. ,27,3,0.111111
+311,"The Doropo Project PEA, updated resource and maiden reserves; ABC Project maiden resource and significant exploration target generation continuing across the portfolio.
+
+",22,0,0.0
+312,"On the governance side, the appointment of a non-exec Chair. ",10,0,0.0
+313,"The proposal of a new remuneration policy to shareholders will also be taking place.
+
+Yeah. ",15,2,0.133333
+314,Good morning and thanks for the call and taking the questions. ,11,0,0.0
+315,"The first one is really for Ross, just around the changes to the CapEx and the deferrals into 2019. ",19,0,0.0
+316,Can you just walk us through a little bit more detail on what the items are specifically that you're deferring on? ,22,0,0.0
+317,"And should we just mathematically assume 2019 is going up or are we actually finding sort of real CapEx savings on a go-forward basis?
+
+Thanks, James. Yeah. ",27,0,0.0
+318,The real savings are some of the bigger projects and the main one is really the North TSF build in terms of pushing up some of that project spend. ,29,0,0.0
+319,"That does need to occur, but the profile of that then will happen over a three- to five-year period and we'll just push out some of that profile. ",29,0,0.0
+320,"But it needs to be done, but it's the spend rate that will be pushed off.
+
+",17,2,0.117647
+321,"In terms of normal spend and our rebuild schedule and everything like that, that remains on track.
+
+Okay. ",18,0,0.0
+322,That makes sense. ,3,0,0.0
+323,And then just in terms of the production profile. ,9,0,0.0
+324,I know you obviously – you can't give any guidance until Q1 next year. ,14,0,0.0
+325,"But if I look at consensus, it's at 560,000 ounces for next year, which is well ahead of the top end of your original guidance even for 2018. ",30,0,0.0
+326,"I mean, are you comfortable with the sort of numbers consensus has for 2018 and 2019 at this time?
+
+",19,0,0.0
+327,"I mean, look, the important thing for us is to ensure and prove to everyone that we've got the underground back delivering where it should be at the usual operational level, and then getting out the updated resource and reserve statements for Sukari. ",44,0,0.0
+328,"And then from that, we can deliver the life-of-mine schedules for the Sukari operation. ",14,0,0.0
+329,"But, yes, Sukari is in excess of the 500,000 ounce per annum producer. ",14,0,0.0
+330,"I'd like to think it's in the vicinity of at least 540,000 ounces annualized production.
+
+Okay. ",19,0,0.0
+331,That makes sense. ,3,0,0.0
+332,"And then just one more, if I may. ",8,0,0.0
+333,"So, in terms of the guidance you're going to give in Q1, are you planning to give two- or three-year guidance or are we just going to get 2019 at this stage?
+
+",33,0,0.0
+334,"At this stage, it'll just be 2019. ",8,0,0.0
+335,"I hadn't planned on the thing any differently.
+
+Okay. Perfect. No problem. Thank you.
+
+Thank you. ",17,0,0.0
+336,Our next question comes from the line of Michael Stoner from Berenberg. ,12,1,0.083333
+337,Please go ahead. ,3,0,0.0
+338,"Your line is open.
+
+",4,0,0.0
+339,"Hi, Andrew and Ross. ",4,0,0.0
+340,"On the Q3 production update call, you indicated the grades from the underground staying broadly in line with September. ",19,0,0.0
+341,"The updated guidance shows higher open pit grades, lower underground grades. ",11,0,0.0
+342,Can you give us any detail on where you're at through October and why the September kind of 7.,20,0,0.0
+343,"4 grams from underground doesn't sustain through Q4?
+
+Sorry. ",10,0,0.0
+344,Q3 actuals from the underground were 5.,7,0,0.0
+345,"2 grams per tonne?
+
+Yeah. ",5,0,0.0
+346,"But on the production update call, you indicated that it was going to be – that the September numbers, which were obviously high grade, were likely to – or you're going to try to sustain those through Q4. ",37,0,0.0
+347,"And you said today, 6.",5,0,0.0
+348,5 grams from underground and then a much higher 1 gram from the open pit. ,15,0,0.0
+349,"Just wanted to understand how – why that shuffled around a bit.
+
+",11,0,0.0
+350,"Well, we are forecasting stoping grades of around 7.",9,0,0.0
+351,6 grams per ton coming from the underground and development grades of 4.,13,0,0.0
+352,9 grams per tonne to 5 grams per tonne. ,9,0,0.0
+353,"So we've got a high stoping grade but a lower development grade.
+
+",13,0,0.0
+354,"Well, we're still waiting for the final results for October, but the mill [indiscernible] (00:38:32) as I'm seeing have been very encouraging.
+
+Perfect. Okay. ",28,0,0.0
+355,"Then just looking at the EMRA profit share, can you remind us when the next step-on to the – towards 50/50, when that comes through?
+
+",25,0,0.0
+356,"Another two years, Michael. ",4,0,0.0
+357,"So this ratchet started 1st of July and another 24 months, and we need to go to 50/50.
+
+Okay, perfect. ",21,0,0.0
+358,We've seen some news on kind of potential changes to the license terms on new ground in Egypt. ,19,0,0.0
+359,Are you now seeing a bit more opportunity for you to do a bit more in Egypt on the back of that? ,22,0,0.0
+360,"Because you previously commented that the kind of last round of licensing terms didn't make it compelling for you.
+
+",20,2,0.1
+361,There's been a lot of speculation floating around in the last few days in the Egyptian media about some changes. ,21,2,0.095238
+362,"But at this point in time with the discussions we've had – discussions ongoing, it's still a long way off before there's going to be any real progress on a modern day mining code coming through in Egypt.
+
+Okay. Thank you. ",43,0,0.0
+363,"And then, finally on Doropo, obviously, you're moving towards the study in H1. ",14,0,0.0
+364,Can you give us any guidance on what subject to that being kind of economic and attractive? ,17,0,0.0
+365,"Can you give us any guidance on the workflow from thereon towards a construction decision?
+
+So... ",16,0,0.0
+366,"[indiscernible]
+
+(00:40:02) would you do high-level studies?
+
+",9,0,0.0
+367,We've got to do the studies to make sure it's going to be robust. ,16,0,0.0
+368,I mean we're not going to develop something just for the sake of adding more ounces. ,17,0,0.0
+369,It's got to be quality. ,6,0,0.0
+370,"So we're going to get the updated resource numbers done, which is under way with the drilling that's been going on. ",23,0,0.0
+371,"And then from that, we've got to do the updated economic studies on those resources to ensure that the project will be able to pay for itself and return its capital. ",32,1,0.03125
+372,"As I've said, we won't rush in to develop something just for the sake of getting another mine on the book. ",23,0,0.0
+373,"It's got to be quality over quantity.
+
+Okay. ",9,0,0.0
+374,"Thank you very much for your time.
+
+Hi. Good morning. ",10,0,0.0
+375,The first question for me will be on buybacks. ,9,0,0.0
+376,Can you just remind me what the limit is in terms of you being able to buy back shares without shareholder approval? ,22,0,0.0
+377,"And with that in mind, what's stopping you from buying back shares at these levels, given you still have a decent buffer on your cash balance above the $250 million figure that you talk about and also in the context of the underperformance of the share this year? ",49,2,0.040816
+378,"That's the first question.
+
+",5,0,0.0
+379,"Then just secondly, if I could push you again on production, in September, you hit the 48,500 ounce mark which if you times that simply by 12, you get to about 580,000. ",34,0,0.0
+380,"I just want to understand how achievable is that on a 12-month basis or was there something particularly good about September that we should be aware of? Thank you.
+
+",29,0,0.0
+381,"Just, well, first issue, share buybacks. ",6,0,0.0
+382,I mean there is approval that we could go out and do 5% share buyback. ,15,1,0.066667
+383,"Have we discussed it or are we thinking about at this point in time? No, we're not.
+
+Why is that?
+
+",21,0,0.0
+384,"We've got – look, with the cash balances and what we have and where we are, we feel we've got better uses for those funds and also, importantly as well, returning excess cash flow to our shareholders as dividends.
+
+Okay. ",41,0,0.0
+385,"And on production?
+
+",3,0,0.0
+386,"On production, September was a very good month. I agree. ",10,0,0.0
+387,"Obviously, we've gone through the issues with both the open pit and the underground. ",15,0,0.0
+388,"And when you have those sort of hiccup, it's better to be cautious than go out and be overoptimistic. ",20,0,0.0
+389,"And the important thing is ensuring consistency of delivery from Sukari and showing that Sukari is that plus 500,000 ounce [indiscernible] (00:42:47) producer in the vicinity of at least about 540,000 ounces. ",36,0,0.0
+390,Now one month is only one month. ,7,0,0.0
+391,We need to demonstrate and show consistency. ,7,0,0.0
+392,"We need to update the resources and the reserves and the schedules so that we can then demonstrate what the long-term production profile is for Sukari.
+
+Okay. Thank you.
+
+All right. ",31,0,0.0
+393,"Thank you very much, everyone, for joining us today on this call. ",12,0,0.0
+394,"If you do have any further questions, please feel free to contact either myself, Ross or Alexandra Carse, our Investor Relations lady, and we'll get back to you with those. ",31,0,0.0
+395,"As I said, we had a challenging Q3. ",8,0,0.0
+396,"We had – particularly with the underground, July and August, the changes took longer than we expected them to take through. ",20,0,0.0
+397,"September, we saw a significant improvement. ",6,0,0.0
+398,"And now, we've got to make sure that we maintain and deliver those improvements to get the confidence back with everyone that Sukari is back on track and where it should be operating. ",34,0,0.0
+399,"With that, I'd like to say thank you very much.
+
+",11,0,0.0
+400,This now concludes our conference call. ,6,0,0.0
+401,Thank you all for attending. ,5,0,0.0
+402,You may now disconnect your lines.,6,1,0.166667

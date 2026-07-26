@@ -1,0 +1,45 @@
+{
+  "analysis": "rq2_model_c_distant_warning",
+  "classification": "PRIMARY_MODEL_C_HYPOTHESIS_NOT_SUPPORTED",
+  "confirmatory_status": "Developmental/internal validation only because the current sample informed earlier RQ2 method development.",
+  "primary_band": "12-16",
+  "target_lead_quarters": 14.0,
+  "primary_score_rule": "For each model, average repeated held-out probabilities by company and learner, rank within band/model/learner, then take an equal mean of Logistic, LightGBM, and XGBoost ranks.",
+  "model_definition": {
+    "Model_A": "dynamic financial block",
+    "Model_B": "dynamic textual block",
+    "Model_C": "early concatenation of the same A and B blocks"
+  },
+  "auc": {
+    "Model_A": 0.6693511274735389,
+    "Model_B": 0.5908881730326738,
+    "Model_C": 0.7020248504371837
+  },
+  "auc_gain_c_minus_a": 0.03267372296364479,
+  "auc_gain_c_minus_b": 0.11113667740450983,
+  "joint_minimum_auc_gain": 0.03267372296364479,
+  "joint_minimum_gain_bootstrap_ci95": [
+    -0.0529222273354808,
+    0.09549010584445461
+  ],
+  "intersection_union_p": 0.22123893805309736,
+  "intersection_union_p_method": "maximum of the two one-sided paired company score-swap permutation p-values",
+  "decision_requirements": {
+    "minimum_gain_each": 0.03,
+    "paired_ci_each": 0.95,
+    "intersection_union_alpha": 0.05,
+    "all_requirements_met": false
+  },
+  "bootstrap_iterations": 20000,
+  "companies": 94,
+  "bankruptcy_companies": 41,
+  "comparison_companies": 53,
+  "guardrail": "Secondary windows, learners, or fusion rules cannot replace the frozen primary result.",
+  "input_predictions": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\output\\model_c_primary\\base_predictions_30split.csv.gz",
+  "input_predictions_sha256": "f1af75c46665b12a9837a9bf029cde9a098ba0ce192fa54af3f98ea564bff52c",
+  "input_panel": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\output\\coverage_aware\\firm_band_panel.csv.gz",
+  "input_panel_sha256": "d91e8fe2c0a03815c5fc06478359672d2f6c07deba01d9320b0485e18790fb5f",
+  "input_call_features": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\output\\coverage_aware\\call_features_frozen_rq1.csv.gz",
+  "input_call_features_sha256": "c535cda1a22141250fc0c5bd32266b43bdba9421792ccf8bc8e886292ad442af",
+  "method_freeze": "code/document/codex third round/RQ2_Model_C_Method_Freeze_20260726.md"
+}

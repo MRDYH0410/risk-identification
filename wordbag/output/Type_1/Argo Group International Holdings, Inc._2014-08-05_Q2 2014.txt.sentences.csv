@@ -1,0 +1,519 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to Susan Spivak, Senior Vice President of Investor Relations. ",18,0,0.0
+1,"Please go ahead.
+
+",3,0,0.0
+2,Thank you and good morning. ,5,0,0.0
+3,Let me add my welcome to Argo Group's conference call for the second quarter and six months 2014 results. ,20,0,0.0
+4,"Last night, we issued a press release on earnings, which is available in the Investors section of our website at www.argolimited.com. ",23,0,0.0
+5,"With me on the call today is Mark Watson, Chief Executive Officer; and Jay Bullock, Chief Financial Officer.
+
+",18,0,0.0
+6,"We're pleased to review the company's results for the quarter and six months, as well as provide you with management's perspective on the business. ",27,0,0.0
+7,"As the operator mentioned, this conference call is being recorded. ",10,0,0.0
+8,"Following management's opening remarks, you will receive instructions on how to queue-in to ask questions.
+
+",16,1,0.0625
+9,"With that, I'll turn the call over to Mark Watson, Chief Executive Officer of Argo Group.
+
+",17,0,0.0
+10,"Thank you, Susan. ",3,0,0.0
+11,"Good morning, everyone, and welcome to our second quarter call. ",10,0,0.0
+12,"Argo posted solid second quarter 2014 results, with net income up over 22% from the prior year. ",17,0,0.0
+13,"At June 30, the book value per share was $62.80, up 4.",13,0,0.0
+14,"2% from March of this year and up over 13% for the last 12 months, and tangible book value per share was up even more with 15% growth.
+
+",28,0,0.0
+15,I mentioned this first to remind everyone that growth in book value is the most important measure of how we are doing. ,22,0,0.0
+16,"But even on more narrow measures, we are showing improvement in our returns. ",13,0,0.0
+17,"Our annualized net income return on average equity was approximately 10% and on an operating basis, almost 8%.
+
+",18,0,0.0
+18,Second quarter 2014 operating earnings were $0.,7,0,0.0
+19,89 per share compared to $0.,6,0,0.0
+20,75 in the comparable 2013 quarter or an increase of 19%. ,11,0,0.0
+21,"For the first half of 2014, operator earnings grew to $1.",11,0,0.0
+22,83 per share from $1.,5,0,0.0
+23,45 in the same period of 2013 or an increase of 26%. ,12,0,0.0
+24,Net income for the first half of the year was up 28% on a per share basis from last year. ,20,0,0.0
+25,"So, however you want to look at the results, I think we're seeing tangible improvement.
+
+",16,0,0.0
+26,"For example, for the six months ended June 30 of this year, our underwriting income was $28.",17,0,0.0
+27,"7 million, up from $7.",5,0,0.0
+28,4 million in the same period of last year. ,9,0,0.0
+29,"And despite the decline in investment income and its impact on operating earnings, we continued to see good results in the investment portfolio. ",23,1,0.043478
+30,I'll comment more on this in a moment. ,9,0,0.0
+31,"For the quarter, we produced consolidated gross written premiums of $520 million, which was down 4% from the second quarter of last year. ",23,0,0.0
+32,"For the six months, our consolidated gross written premiums were $983.",11,0,0.0
+33,2 million compared to $980.,5,0,0.0
+34,"4 million for the first half of last year.
+
+",9,0,0.0
+35,"The decline in our top line is somewhat misleading, as underlying growth in parts of our – underlying parts of our business is being offset by planned reductions in areas that are not meeting our profit objectives. ",36,2,0.055556
+36,"As we've said in the past, margin improvement takes precedence over growth. ",13,0,0.0
+37,"In that vein, we posted an improvement in the combined ratio to 95.",13,0,0.0
+38,"8% for the quarter, compared to 98.",7,0,0.0
+39,"3% in the second quarter of last year.
+
+",8,0,0.0
+40,We achieved these results even after incurring several large non-catastrophic losses totaling approximately $12 million in the quarter or 3.,20,0,0.0
+41,6 points on the combined ratio. ,6,0,0.0
+42,This is a trend we've seen across the industry for the quarter. ,13,0,0.0
+43,"And for the six-month period, our combined ratio improved to 95.7% from 98.",14,0,0.0
+44,"8% for the same period a year ago.
+
+",8,0,0.0
+45,"During the quarter, we repurchased over 500,000 shares of stock at an average price of $46.",17,0,0.0
+46,84 for a total value of $23.9 million. ,9,0,0.0
+47,We still think our franchise is undervalued and view share repurchases at a discount to book value as a great investment. ,21,0,0.0
+48,Capital management has been a key part of our strategy over the last six years. ,15,0,0.0
+49,We've returned more than $345 million of capital to shareholders. ,11,0,0.0
+50,"And we'll continue investing in our stock at these prices, while also staying focused on ways to build the Argo franchise, which remains our main priority.
+
+",27,0,0.0
+51,Turning to market conditions. ,4,0,0.0
+52,"As you heard others say, so I'm not going to elaborate too much. ",14,0,0.0
+53,We're not lacking competition and that competition has accelerated in the first half of 2014. ,16,0,0.0
+54,We're working harder to find opportunities to grow intelligently. ,10,0,0.0
+55,"In our book of business, rates are still up overall, but the pace of the increase has slowed. ",18,2,0.111111
+56,"And like everyone else, we're experiencing declines in those property-related accounts.
+
+",12,0,0.0
+57,"On a positive note, there are several parts of our business where we continue achieving needed rate improvement, perhaps is important, our retention rates and our better performing books of business remains stable, as well as those where we are actively working on improving risk selection. ",46,3,0.065217
+58,"We believe our focus on smaller accounts and only writing specialty business gives us more of an opportunity to influence the discussion on price.
+
+",24,1,0.041667
+59,"Let me briefly comment on each of our operating segments before turning the call over to Jay to discuss our financials in more detail.
+
+",24,0,0.0
+60,"In our Excess and Surplus Lines business, premium on a reported basis was flat at $175.8 million. ",18,0,0.0
+61,Underlining growth in higher margin businesses is being offset by two things. ,12,0,0.0
+62,"First, the planned reduction in our transportation portfolio as we continue to run off the commercial auto book. ",18,0,0.0
+63,This is mainly within our E&S segment. ,8,0,0.0
+64,"And second, there is a fundamental shift occurring in the large risk property market, where several companies have material increased their limits appetite and many of these risks are originated through retail brokers outside their traditional wholesale market. ",38,5,0.131579
+65,"Again, this is impacting our E&S business.
+
+",8,0,0.0
+66,"Excluding transportation and property, growth in our E&S company would have been up 12.",15,0,0.0
+67,5% in the second quarter and 14.,7,0,0.0
+68,"8% for the first six months of the year driven [audio gap] (0:07:56-0:07:57) core businesses within E&S.
+
+",22,0,0.0
+69,Overall rate increases across the segment were up modestly with larger increases focused on certain classes. ,16,0,0.0
+70,"For the quarter, we posted an improvement in the combined ratio to 83.4% from 93.",16,0,0.0
+71,2% in the same period last year. ,7,0,0.0
+72,"Prior year development continues to have a positive impact in our results in E&S and Jay will go into that in more detail in his discussion.
+
+",27,4,0.148148
+73,Commercial Specialty overall premium was down a modest 2.,9,0,0.0
+74,3% in the quarter. ,4,0,0.0
+75,The decline in premium continues to reflect underwriting actions taken at Argo Insurance and Trident. ,15,2,0.133333
+76,Overall rate increases for the quarter across the segment were 3.,11,0,0.0
+77,2% with higher increases in those lines that needed it the most. ,12,0,0.0
+78,"For example, at Argo Insurance, rate increases averaged 8.",9,0,0.0
+79,"3% across the segment, representing the 10th consecutive period that the quarterly rate change exceeded 6%.
+
+",16,0,0.0
+80,We remain pleased with the strong renewal retention ratios and are working hard to identify new business opportunities. ,18,0,0.0
+81,The segment's combined ratio was 103.,7,0,0.0
+82,4% in the second quarter of 2014 compared to 103.,10,0,0.0
+83,"8% in the same period in 2013 and was impacted by storm losses and a modest amount of prior year development in the quarter.
+
+",24,1,0.041667
+84,You may recall in my remarks last quarter that I thought there could be a few million dollars of development. ,20,2,0.1
+85,I also mentioned that July 1 was a big day for public entity that's the Trident operation and that we should hit bottom in the third quarter and I still think that's true. ,35,0,0.0
+86,"While gross written premium was down year-over-year at Trident, we exceeded our plans for July 1 and we're very happy. ",21,0,0.0
+87,"So all in, I would actually say Commercial Specialty performed about where we thought it would for the quarter and the first half of the year.
+
+",26,0,0.0
+88,"Overall, gross written premiums in our International Specialty segment were up 1.",12,0,0.0
+89,3% in the second quarter and 3.,7,0,0.0
+90,"6% for the first six months, driven by our Brazilian business, Argo Seguros, partially offset by a decline in our short tail reinsurance business.
+
+",24,0,0.0
+91,"In our emerging markets business, rates in general remain under pressure with slight declines in Brazil in professional liability, offset by slight rate improvements in excess casualty. ",27,2,0.074074
+92,"At Argo Re, rates are down about 10% to 15% for many of our U.S. property exposures. ",18,0,0.0
+93,"And as I try to remind everyone each quarter, we buy far more reinsurance than we sell, so whatever margin we're losing at Argo Re, we are more than making up in the other part of our operations by reinsurance savings. ",42,1,0.02381
+94,"So, the segment's combined ratio improved to an 88.",10,0,0.0
+95,"9% in the second quarter compared to 94.3% in 2013.
+
+",11,0,0.0
+96,"Switching to London, Lloyd's right now is perhaps the most challenging broad market environment. ",15,1,0.066667
+97,"Having said that, we improved our margins for the quarter, finding profitable top line growth opportunities, however, is increasingly challenging as the market softens across the majority of classes of risks in London.
+
+",33,1,0.030303
+98,"On a reported basis, gross written premiums declined 11.6% to $163.",12,0,0.0
+99,5 million in this year's second quarter compared to a year ago. ,13,0,0.0
+100,"This includes the impact of a large discontinued property binder account, otherwise premiums would have been pretty flat. ",18,2,0.111111
+101,"On an underwriting basis, the combined ratio improved slightly to 93.2% from 93.4% a year ago. ",18,0,0.0
+102,The loss ratio improved 5.,5,1,0.2
+103,3 points to 51.,4,0,0.0
+104,"1% in 2014 compared to the second quarter of 2013 despite the impact of an above average level of large losses, including some of the property losses, I referred to earlier, as well as yet another couple of satellites failing to get into orbit.
+
+",44,2,0.045455
+105,"Turning to our investment portfolio, the performance through the first six months of the year, considering the environment, continues to be strong. ",22,0,0.0
+106,Argo's portfolio achieved a total return of 1.,9,0,0.0
+107,"8% in the second quarter, bringing year-to-date performance to 2.8%. ",11,0,0.0
+108,"Our year-to-date financial return of $115 million compares favorably to the flat result generated through the first six months of last year.
+
+",22,0,0.0
+109,The duration of our core bond portfolio was 2.,9,0,0.0
+110,4 years at June 30 with the 10-year U.S. ,10,0,0.0
+111,treasury yield following 20 basis points during the quarter and credit spreads at historical levels [indiscernible] (0:13:12). ,19,0,0.0
+112,We remain defensive toward both credit and duration right now. ,10,1,0.1
+113,"And cash in short-term investments remained relatively high at 11% of the portfolio.
+
+",13,0,0.0
+114,Net investment income declined by $4.,6,0,0.0
+115,7 million to $20.,4,0,0.0
+116,8 million in this year's second quarter versus a year ago. ,12,0,0.0
+117,"This was driven in part by book yield compression as reinvestment rates on market yields remained below the portfolio book yield and we think that this will probably hit bottom in the next two quarters as spreads between book yield, the new money yields in the portfolio continued to narrow as we fund new investment strategies. ",56,0,0.0
+118,"We continue to focus on – largely on a total return approach and the expected positive impact on growth and book value per share.
+
+",23,0,0.0
+119,"In addition of the cash component of our return reported as net investment income, we realized investment gains of $7.",20,0,0.0
+120,"5 million from our alternatives portfolio that otherwise would have been consider investment in core or investment income, which is up from $3.",23,0,0.0
+121,3 million in the second quarter of 2013. ,8,0,0.0
+122,"Since the beginning of 2013, we estimate that gains from our hedge funds loan or hedge fund investments were more than two times the investment income forgone by those investments.
+
+",30,0,0.0
+123,"In closing, the results for the first six months of this year demonstrate overall improving performance in our platform. ",19,0,0.0
+124,"And while work remains to make sure all of our businesses are contributing to the bottom line, we are in a much better position today than 18 months to 24 months ago, when we began our re-underwriting efforts. ",38,0,0.0
+125,"And we continue to focus on reporting consistent results that will generate stable returns for our shareholders.
+
+",17,0,0.0
+126,"And with that, I'll turn the call over to our CFO, Jay Bullock.
+
+",14,0,0.0
+127,"Thanks, Mark, and good morning, everyone. ",6,0,0.0
+128,"In the first half of 2014, we continued to see validation of our efforts to increase underwriting income, and grow our most profitable business lines. ",25,0,0.0
+129,"Mark talked about the underlying growth trends, and mentioned the improvement in underwriting income, for the first half of 2014, a fourfold increase on the 2013 underwriting income result. ",29,0,0.0
+130,"This improvement is a result of better risk selection, a more effective re-insurance purchase and continued contribution from prior year accident results. ",22,2,0.090909
+131,"I'm optimistic, the trends in underwriting income will continue.
+
+",10,0,0.0
+132,One further item to note. ,5,0,0.0
+133,"In the most recent iteration of our Loma Re reinsurance transactions, we altered the terms such that the current transactions accounted for its traditional reinsurance rather than a specific expense line. ",31,0,0.0
+134,"When taking this into account, growth in earned premium was 4% over the prior three-month period and 6% over the six-month period.
+
+",22,0,0.0
+135,"On the loss side away from the current accident year, we experienced overall favorable reserve development in the quarter of $14.",21,1,0.047619
+136,"4 million, representing our 13th consecutive quarter of overall positive reserve development. ",12,0,0.0
+137,"And within our businesses, E&S development overall has been favorable in each consecutive quarter since 2009. ",17,0,0.0
+138,"Syndicate 1200 development has been favorable for the last 10 quarters.
+
+",11,0,0.0
+139,"The largest component of this quarter's release were continued strong results out of prior years in our E&S business, mainly from contract and casualty lines, and positive development out of several lines in Syndicate 1200, including reductions in prior year loss estimates for the Japanese earthquake and the Thailand floods. ",52,1,0.019231
+140,These were partially offset by an increased reverses in Commercial Specialty and Run-off segments. ,14,0,0.0
+141,"The table in the press release provides a full breakdown for the quarter and for six months of the year.
+
+",20,0,0.0
+142,We posted a 2.,4,0,0.0
+143,5-point improvement in the current accident year non-catastrophe loss ratio to 58.,12,1,0.083333
+144,"1%, despite having approximately $12 million and greater than expected large losses, as Mark mentioned, in the quarter that added 3.6% – 3.",23,3,0.130435
+145,6 points to the loss ratio. ,6,1,0.166667
+146,"In E&S, there was a $4 million net loss in the special property book. ",15,1,0.066667
+147,"And at Syndicate 1200, we had $8 million due to two large energy losses and two satellite losses in our aerospace book. ",22,0,0.0
+148,"Catastrophe losses for the quarter were again relatively modest, $4.",10,1,0.1
+149,2 million for U.S. ,5,0,0.0
+150,"and European storms, less than the $9.",7,0,0.0
+151,"7 million incurred in the second quarter of 2013.
+
+",9,0,0.0
+152,"The expense ratio was once again impacted in the quarter by the increase in the stock price, driving equity compensation approximately $5 million higher than would have been experienced from an expected stock price increase. ",35,0,0.0
+153,"Adjusting for this and other smaller one-time items, normalizes the expense ratio to approximately 39% in the quarter. ",18,0,0.0
+154,"As we said before, not as much progress as we would like, but trending in the right direction.
+
+",18,0,0.0
+155,"In the quarter, we reported $18.",6,0,0.0
+156,5 million of net realized gains. ,6,0,0.0
+157,"The largest contributors to the net gain were the contribution from our alternative investment as Mark mentioned, in addition to the equity portfolio and gains from certain private equity and strategic investments. ",32,0,0.0
+158,"For the second quarter of 2014, the effective tax rate for the group was 13.",15,0,0.0
+159,"6%, the lower than expected tax rate was largely a function of a greater proportion of income related to our Bermuda entities.
+
+",22,0,0.0
+160,"Turning to the balance sheet, the sum of investments and cash decreased by approximately $52 million since year end 2013. ",20,0,0.0
+161,"For the six months ended June 30, total return on the investment portfolio was approximately $115 million. ",17,0,0.0
+162,"Offsetting the increase was a settlement for a reinsurance to close transaction at the Syndicate, funding of a share repurchase program, dividends paid and other smaller items. ",27,1,0.037037
+163,Paid claims for the six months were flat with a year ago. ,12,1,0.083333
+164,"As a result, we expect cash flow to be positive in the second half of the year. ",17,0,0.0
+165,"And we ended the quarter with a pre-tax realized gain position of $285 million, up from $251 million at the end of the first quarter of 2014.
+
+",27,0,0.0
+166,"Finally, while the reported capital structure was essentially unchanged at June 30, subsequent to quarter end, we were able to repurchase a single tranche at one of our older trust preferred securities for a discount of $0.10 on the $1. ",41,0,0.0
+167,The [ph] phased (0:19:32) amount of the securities was approximately $20 million. ,14,0,0.0
+168,"And as a result, we will report a $2 million gain on this trade in the third quarter.
+
+",18,0,0.0
+169,"In addition to the share repurchase activity, Mark, mentioned, we think that this is an additional value added use of our capital that will be earnings accretive in subsequent periods.
+
+Hi. Good morning.
+
+Hi.
+
+",34,0,0.0
+170,"Just a question on the $12 million of larger losses, I just want to clarify, is that $12 million larger than the normalized assumption or $12 million versus the year ago, I just – I'm trying to relate it to what you would expect for a normal level?
+
+Yeah. ",49,2,0.040816
+171,I didn't mean it as $12 million more than we would have expected but there were just a few things that when you added them up you're like wow! ,31,0,0.0
+172,"that's a fair amount of money.
+
+Sure.
+
+",8,0,0.0
+173,"So what would we have normally have expected, probably half as many.
+
+Okay. ",13,1,0.076923
+174,"And then so even if we assume half, that would imply some solid underlying improvement in the loss ratio. ",19,1,0.052632
+175,I guess my question for you is how much do you think is been driven by rate and how much by mix changes? ,23,1,0.043478
+176,"And as we look forward in an environment where pricing is moderating, do you still see levers for improvement on the loss ratio from further mix changes and underwriting changes?
+
+Yes. ",31,1,0.032258
+177,"Now let me think of where to begin, that's a pretty open ended question. ",15,0,0.0
+178,So you got to kind of break it down. ,9,0,0.0
+179,"I think that, we'll continue to – so let me say that if you look at our loss ratio today versus a year ago or our loss picks today versus a year ago, so meaning accident – current accident year loss ratio, they have improved year-over-year, notwithstanding how much large loss activity we've had. ",54,2,0.037037
+180,"I think that, we will continue to see some improvement in our loss picks prospectively, because in places where we need to get rate increases we still are. ",28,1,0.035714
+181,"And we're – we continue to change our portfolio mix and move away from classes of business that aren't as profitable.
+
+",22,0,0.0
+182,"So, we've talked about commercial – we've been talking about commercial auto for the last few quarters. ",18,0,0.0
+183,"A couple of years ago, we were talking about getting out of some of our food merchant business within Argo Insurance. ",21,0,0.0
+184,"If property rates come down a little bit more, I can see us just writing less property. ",17,0,0.0
+185,But we have – we've always got some investment going on that allows us to bring on more new business. ,20,1,0.05
+186,It's a bit – it can be a bit lumpy as we saw in this quarter. ,16,0,0.0
+187,"And the top line is down at the Syndicate, because we cancelled the contract within our Property group, but you know what, it was the right thing do. ",28,2,0.071429
+188,"And I applaud the guys for making that decision because, it does make the top line look bad, but it's the right long-term thing to do.
+
+",27,1,0.037037
+189,"So, we're going to keep investing in new opportunities, and that doesn't always mean hiring people and making acquisitions, it also means building new products from within, which we've been rolling out over the last few quarters within E&S. ",43,1,0.023256
+190,"And I think that that will allow us to continue improving underwriting margin, both in terms of loss ratio and the expense ratio.
+
+Okay. ",24,1,0.041667
+191,"Thank you very much.
+
+",4,0,0.0
+192,"Our next question comes from Brett Shirreffs from KBW.
+
+",9,1,0.111111
+193,"Hi, good morning. ",3,0,0.0
+194,Thanks for taking my question. ,5,1,0.2
+195,"Mark, you highlighted that you are a significant buyer of reinsurance. ",11,0,0.0
+196,"I was wondering, if you could maybe expand on how you're benefiting or taking advantage of the increasing level of competition in the reinsurance market right now?
+
+Sure. ",29,1,0.034483
+197,"So for the last couple of years, you've heard us talk about trying to increase the amount of net written premium and stop ceding off underwriting profit. ",28,0,0.0
+198,"And we've done, I think, a pretty good job of that over the last 18 months. ",17,0,0.0
+199,"Now, we're looking at a place, where reinsurance pricing is coming down to a point, where actually we might think about buying a little bit more. ",27,1,0.037037
+200,"As respects contracts that we have in place today, we are getting a better ceding commission on our pro rata contracts today than we were a year ago. ",28,3,0.107143
+201,"So that's going straight to the bottom line right now.
+
+",11,0,0.0
+202,"And second, on our excessive loss covers, we're getting a little bit more exposure for the same price, where we're getting a slightly lower price for the same exposure. ",31,2,0.064516
+203,"And, it's – it will begin impacting the bottom line in a positive way towards the end of this year and the beginning of next year. ",26,1,0.038462
+204,"Remember, there is a lag between written and earned and some of the contracts we've only just renewed in the second quarter. ",23,2,0.086957
+205,So I'm – right now that's all inuring straight to our bottom line. ,14,0,0.0
+206,We're not seeing insurance pricing come down. ,8,0,0.0
+207,"As I've said earlier, for the most part, we're still seeing rate increases, but for property. ",18,0,0.0
+208,"And I think that will continue to inure to our benefit next year for sure.
+
+Okay. Thank you. ",18,0,0.0
+209,"And then just touching on the expense ratio, I realized there were a few one-time items in there maybe this quarter, but are you okay with it at the 39% level or a little bit elevated given that you are seeing some significant improvement on the loss ratio side?
+
+",49,1,0.020408
+210,"Well, the answer is yes and no. ",7,0,0.0
+211,"Sure, we wanted to come down and we're working on it and I'll talk about that in a second. ",21,0,0.0
+212,But I'm focused on underwriting margin not just the expense ratio. ,12,0,0.0
+213,"And Jay and I have been pretty adamant about us being able to get to a 95% combined ratio and we think it takes both parts to get there.
+
+",29,0,0.0
+214,"As respect to the expense ratio, if you look at our – if I just look at controllable expenses, so let's take payroll as the biggest number, that hasn't really moved very much. ",34,0,0.0
+215,We've been able to do more with the same amount of people. ,13,0,0.0
+216,"With the change in mix of business, our commission expense is up slightly. ",13,0,0.0
+217,We've changed some of our broker relationships and we're paying them more to originate what we believe is better risk. ,22,0,0.0
+218,"So I may pay a little bit more, but I'd have a lower corresponding loss ratio, but, of course, that takes time.
+
+",23,2,0.086957
+219,"So, there are a lot of moving parts on the expense ratio, it isn't just overhead. ",17,0,0.0
+220,Overhead has actually been pretty flat. ,6,0,0.0
+221,"And I think, I'm pretty happy with how we're executing our strategy. ",14,0,0.0
+222,"As long as we continue to execute and move ahead, then I think it continues to take care of itself over time.
+
+Great. Thank you.
+
+",25,0,0.0
+223,"Our next question comes from Amit Kumar with Macquarie.
+
+",9,1,0.111111
+224,"Thanks, and good morning, and congrats on the quarter. ",9,0,0.0
+225,Just a few quick follow-ups. ,5,0,0.0
+226,"The first is going to Brett's question on the reinsurance purchase and usage, can you remind us when is the biggest piece of your, I guess, various reinsurance purchase renewed?
+
+",31,0,0.0
+227,"You know Amit, there is not really any one period, I guess, that if I look at it – if I break it down, January 1 is the largest time. ",29,0,0.0
+228,"But, we also buy a fair amount of reinsurance that renews in May as well.
+
+Got it. ",17,2,0.117647
+229,"But, what I was trying to get at is, if you do chose to exercise and many companies have been talking about utilizing cheaper reinsurance at the bottom of the cycle. ",31,0,0.0
+230,"I was trying to figure out if you do intend to expand on that, how should we be thinking about, I guess, the premium numbers going forward? ",27,0,0.0
+231,"That's where ....
+
+Yes. Right. ",5,0,0.0
+232,"So, first of all, we have to see what's presented to us, the next I don't think we have anything renewing in any material way between now and the 1st of January. ",34,0,0.0
+233,"So, we'll see what happens in the fall. ",9,0,0.0
+234,"But, I do think that there is a possibility that we will reverse the trend of the last few quarters and consider buying more reinsurance. ",25,1,0.04
+235,"But in terms of premium – ceded premium relative to gross written premium, I think in the aggregate, it would be unlikely to change more than 100 basis points to 200 basis points.
+
+Got it. ",34,0,0.0
+236,"So, that's very helpful, Mark. ",6,0,0.0
+237,"The only other – I guess, the one other question I have is on the capital management. ",16,1,0.0625
+238,Do you intend to step back during the hurricane season? ,10,0,0.0
+239,"And how do you think about utilizing repurchase versus how the stock has performed over 2014?
+
+",16,0,0.0
+240,"So, Jay and I always have a debate this time of year of how much we should buy back during the hurricane season, which is always a debate about how much capital we think we really have that's excess. ",40,3,0.075
+241,"I think, we will – I think, I will prevail and I think we will buy back some stock during the hurricane season this year.
+
+",24,1,0.041667
+242,"As I said in my remarks earlier, if I'm just thinking about, do I want to buy Argo stock or so, Argo stock at this price. ",27,0,0.0
+243,"I think, I want to buy Argo stock. ",8,0,0.0
+244,And I remain very bullish on our company. ,8,0,0.0
+245,"But, that is only one way that we repatriate capital to shareholders. ",12,0,0.0
+246,"We also pay dividend, which we increased earlier this year. ",10,0,0.0
+247,And we are also looking for additional ways to reinvest our capital over time. ,14,0,0.0
+248,"And I think we've had a nice balance of doing all three of those things over the last couple of years.
+
+Got it. ",24,0,0.0
+249,That's very helpful. ,4,0,0.0
+250,"I guess, the last question would be why is Jay not on the same page in terms of buying back stock here?
+
+",22,0,0.0
+251,"Well, I'm going to answer for Jay, if [indiscernible] (0:31:50) He's always more conservative than I am and he is always trying to keep – well, you know how CFOs are. ",34,2,0.058824
+252,"They want to keep all the capital they can.
+
+That's...
+
+",11,0,0.0
+253,"Now leave it at that.
+
+",5,0,0.0
+254,That's all I have. ,5,0,0.0
+255,"Thanks for the answers, and good luck for the future.
+
+Thank you.
+
+",12,0,0.0
+256,"Our next question comes from Adam Klauber with William Blair.
+
+Thanks. ",11,1,0.090909
+257,Good morning everyone. ,3,0,0.0
+258,You continued to do a lot of work in the Commercial Specialty segment. ,13,0,0.0
+259,Results seemed to have flattened out. ,6,0,0.0
+260,"Do you think that's an area we'll continue to see improvement over the longer-term?
+
+",16,0,0.0
+261,"Yeah, I do, Adam. ",4,0,0.0
+262,"Our loss pick – and Jay will correct me if I'm wrong, but our loss pick for Argo Insurance this year is in the [ph] mid-50%s. ",27,1,0.037037
+263,"(0:32:47) So, if you think about where it was a few years ago, it, I think we've improved at about 10 points over the last couple of years. ",31,0,0.0
+264,"So we had a little bit of adverse development in the quarter, which masks that a little bit, but I actually think that our Commercial Specialty business is looking pretty good right now. ",33,2,0.060606
+265,I don't think we'll see it – I don't think we're really going to see it in the financial results for another three or four quarters. ,29,0,0.0
+266,"But I'm pretty happy with where it is.
+
+",9,0,0.0
+267,"And the only thing I'd add is it's not too early to be optimistic, but it's too early to be certain. ",24,0,0.0
+268,"But the 2013 loss picks and 2014 loss picks, the very sort of early indications that we're getting is that those numbers are holding out pretty well.
+
+Yeah.
+
+Thanks. ",30,1,0.033333
+269,"And then with the industry clearly under more pressure today than it was a year ago, growth is more challenging and that doesn't look to turnaround anytime in the near or near-term at least, [ph] few (0:33:54) acquisitions come back on the table, even in the small mid size.
+
+",52,2,0.038462
+270,So I would – so the answer is yes. ,8,0,0.0
+271,But I hesitate when I answer that question because we're always looking at small things. ,16,1,0.0625
+272,We just haven't found deals that we thought were priced adequately. ,12,0,0.0
+273,"That may actually drive price up more and make it more difficult to get a deal done because people start chasing growth through acquisition.
+
+",24,1,0.041667
+274,"So I don't think we're going to look any harder than we have been looking and I'm not sure that we'll get any more deals done than we have recently, which is not very many and they've been much smaller, so we haven't talked about them very much. ",54,0,0.0
+275,"I don't think we change the way we – I don't think we, Argo, change the way we do things, but we certainly are looking more now than we were a couple of years ago. ",36,0,0.0
+276,"And we just – we haven't found something that we thought was adequately priced to acquire.
+
+Thanks.
+
+",17,0,0.0
+277,"Our next question comes from Bijan Moazami from Guggenheim.
+
+",9,1,0.111111
+278,Good morning everyone. ,3,0,0.0
+279,I guess my first question is a follow-up to Adam's question on Commercial Specialty. ,15,1,0.066667
+280,You have a lot of very good businesses mix up with not so good businesses in that segment. ,18,0,0.0
+281,Could you be a little bit more specific in terms of what are the stuff that works in that particular segment and what are the stuff that doesn't work? ,30,0,0.0
+282,"And I know that in Argo Insurance you mentioned that your loss picks are going to be in the [ph] mid-50%s, (0:35:40) could you expand on what is contributing to that?
+
+Well. ",35,0,0.0
+283,"I'll start with the end, I think what's contributing is the re-underwriting that we talked about two years ago or we started working on it two years ago and it took about five quarters. ",36,0,0.0
+284,So you're now seeing that coming through. ,8,0,0.0
+285,"If you look at the amount of premium – net premium from both Argo Insurance and Trident, that's more than 80% of the premium on a net basis, might even be as much as 90%. ",35,0,0.0
+286,"So, those are the two – sorry, John Yediny the President of Rockwood will hurt me for that one. ",18,0,0.0
+287,"So if I add up Argo Insurance, Trident and Rockwood, our mining business, that's about 90% of the premium.
+
+",20,0,0.0
+288,"So, Rockwood has done very well for the last several years. ",11,0,0.0
+289,And I think we are getting Argo Insurance on track. ,10,0,0.0
+290,I think we're getting Trident on track. ,8,0,0.0
+291,"So in the aggregate, I think we've got 90% of it going the right way. ",16,0,0.0
+292,And Jay just reminded me that we also have our surety business within Commercial Specialty and it's doing very well. ,21,1,0.047619
+293,So I actually kind of think Commercial Specialty is almost back to making a pretty good contribution to the bottom line. ,21,2,0.095238
+294,"[ph]
+
+Your first (0:37:20) loss reserve, where did it come? ",12,0,0.0
+295,"That was a particular product, is it workers' comp, is it commercial auto, what is it in that line?
+
+I'm sorry. Yeah. ",23,0,0.0
+296,"Bijan, you're talking about specifically in Commercial Specialty?
+
+Yeah, correct.
+
+Yeah. ",12,0,0.0
+297,"It was a little bit of GL and Argo Insurance and that's sort of one of the main products there and a smaller amount of workers' comp in Trident, but – and let me just think what else.
+
+",38,0,0.0
+298,"I mean, that's a pretty small portfolio...
+
+",8,0,0.0
+299,"It is [ph] very (0:37:55) small.
+
+...",8,0,0.0
+300,"it's pretty much run-off now.
+
+Yeah. ",7,0,0.0
+301,"And I think that the – and as I said, it's the 2013 and 2014 years, both of those businesses across the various product lines in those businesses are looking pretty good.
+
+",32,0,0.0
+302,"I think, the Argo Insurance development came from 2010, 2011.
+
+",10,0,0.0
+303,"That's right.
+
+Yeah.
+
+Perfect. ",5,0,0.0
+304,"And one last question if I may, your International Specialty a big jump in the expense ratio, is that related to your expansion in Brazil or is that something else that has been driving data?
+
+",35,1,0.028571
+305,That's exactly what it is. ,6,0,0.0
+306,"I mean, one of the things that you'll note in that line of business, Bijan, is that it's got a fairly small amount of earned premium relative to the other. ",32,0,0.0
+307,"So, it doesn't take much to move the needle. ",10,0,0.0
+308,"And we've allocated some additional expense into the Brazil operation as we continue to support the build out of the operation down there.
+
+Great. Thank you.
+
+",27,0,0.0
+309,This concludes our question-and-answer session. ,5,0,0.0
+310,"I would like to turn the conference over to Mark Watson for closing remarks.
+
+",14,0,0.0
+311,I'd like to thank everyone for joining us on the call today. ,13,0,0.0
+312,We look forward to talking to you again at the end of the third quarter in November. ,17,0,0.0
+313,And thank you again for your time.,7,0,0.0

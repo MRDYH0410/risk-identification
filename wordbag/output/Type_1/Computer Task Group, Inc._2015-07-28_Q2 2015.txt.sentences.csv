@@ -1,0 +1,446 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to our host, Jim Culligan, Director of Investor Relations. ",18,0,0.0
+1,"Please go ahead.
+
+",3,0,0.0
+2,"Thank you, Lisa, and good morning, everyone. ",7,0,0.0
+3,"We certainly appreciate your time and your interest in CTG.
+
+",10,0,0.0
+4,"I will now turn the call over to Brendan to begin the discussion.
+
+Thanks, Jim. ",15,0,0.0
+5,"Good morning, everyone. ",3,0,0.0
+6,Thank you for joining us for this second quarter earnings conference call. ,12,0,0.0
+7,"As we indicated in this morning's news release, revenue was $94.7 million, $5.",15,0,0.0
+8,6 million lower than the 2014 second quarter. ,8,0,0.0
+9,Revenue was unfavorably impacted by $3.,6,0,0.0
+10,9 million due to the weakness in the value of the euro. ,12,1,0.083333
+11,"And we have one less billing day in the 2015 period than in the second quarter 2014, the 2015 second quarter at 63 billings days as compared to 64 in the 2014 second quarter.
+
+",34,0,0.0
+12,Staffing revenue grew by $3 million or 5% and revenues from our solutions business declined by $8.,17,1,0.058824
+13,"6 million or 21%, primarily in our healthcare business. ",9,0,0.0
+14,"Compared with the first quarter 2015, revenue per billing days in the second quarter of 2015 increased by 1.8%. ",20,0,0.0
+15,2015 second quarter revenue from IBM was $25 million or 26.,11,0,0.0
+16,4% of revenue as compared with $22.,7,0,0.0
+17,7 million or 22.,4,0,0.0
+18,"6% of revenue in last year's second quarter.
+
+",9,0,0.0
+19,"Our revenue from Lenovo in the 2015 second quarter generated through SDI, a vendor manager for Lenovo, was $11.",19,0,0.0
+20,4 million or 12.,4,0,0.0
+21,1% of revenue as compared with $7.,7,0,0.0
+22,4 million or 7.,4,0,0.0
+23,4% of revenue in the 2014 second quarter. ,8,0,0.0
+24,"The increase in revenue from Lenovo in 2015 was due in part to the sale of IBM's x86 server division to Lenovo, which was effective October 1, 2014.
+
+",29,0,0.0
+25,Direct costs as a percentage of revenue were 83.,9,0,0.0
+26,5% in the 2015 second quarter as compared with 82.,10,0,0.0
+27,2% of revenue in the 2015 first quarter. ,8,0,0.0
+28,The increase in cost in Q2 2015 is primarily due to the charges related to the European workforce realignment and the write-off of the capitalized cost for medical management software. ,30,0,0.0
+29,"Excluding these charges, direct cost as a percentage of revenue would have been $77.",14,0,0.0
+30,1 million or 81.,4,0,0.0
+31,"3% of revenue.
+
+",3,0,0.0
+32,SG&A expenses were 15.,5,0,0.0
+33,"3% of revenue in the 2015 second quarter, down from 15.",11,0,0.0
+34,"7% of revenue in the 2014 second quarter, primarily due to disciplined cost control. ",14,0,0.0
+35,The effective tax rate for the 2015 second quarter was 48.,11,0,0.0
+36,4% as compared with 40.,5,0,0.0
+37,3% in last year's second quarter. ,7,0,0.0
+38,The higher rate was primarily due to the lower pre-tax income and the lack of a current tax deduction in the UK related to certain cost in the second quarter. ,30,1,0.033333
+39,"We anticipate our annual effective tax rate to be approximately 40% to 42%.
+
+",13,0,0.0
+40,"Net income in the 2015 second quarter was $554,000, a decrease of $2.",14,0,0.0
+41,7 million as compared with the 2014 second quarter. ,9,0,0.0
+42,"Excluding the unusual charges, net income would have been $1.",10,2,0.2
+43,8 million or $1.,4,0,0.0
+44,4 million lower than last year's second quarter. ,9,0,0.0
+45,"On a per diluted share basis, net income was $0.",10,0,0.0
+46,03 in the second quarter of 2015 as compared with $0.,11,0,0.0
+47,20 in the second quarter of 2014. ,7,0,0.0
+48,"Excluding the unusual charges, net income per diluted share would have been $0.",13,2,0.153846
+49,"11 in the 2015 second quarter.
+
+",6,0,0.0
+50,"Compared to the first quarter 2015, excluding these two unusual charges, net income increased $550,000 or approximately $0.",19,0,0.0
+51,035 per diluted share as a result of increased direct profit margin and lower SG&A expenses. ,17,0,0.0
+52,The 2015 and 2014 second quarter results respectively includes equity-based compensation expense of approximately $0.01 and $0.,18,0,0.0
+53,"02 per diluted share net of tax.
+
+",7,0,0.0
+54,"Our head count at the end of the 2015 second quarter was 3,800, 100 people less than at the end of the trailing first quarter 2015 and the same as at the end of the second quarter 2014. ",39,0,0.0
+55,The decrease in head count from the end of March primarily relates to lower demand from our largest clients in our staffing business. ,23,0,0.0
+56,"Of the 3,800 employees at the end of the second quarter, approximately 92% were billable resources.
+
+",17,0,0.0
+57,Our days sales outstanding were 61 days at the end of the 2015 second quarter compared with 67 days at the end of the second quarter 2014 and four fewer days than at the end of the 2015 first quarter. ,40,0,0.0
+58,The timing of cash collections near the end of the second quarter 2015 positively impacted the DSO balance. ,18,0,0.0
+59,Our cash provided by operations in the 2015 second quarter was approximately $2.,13,0,0.0
+60,2 million as compared with cash generated from operations of $2.,11,0,0.0
+61,"7 million in the 2014 second quarter.
+
+",7,0,0.0
+62,"The 2014 second quarter ended between payroll dates, while the 2015 second quarter ended on a [ph] year of (07:06) payroll date. ",23,0,0.0
+63,"In the 2015 second quarter, we incurred $518,000 in capital expenditures and recorded depreciation expense of $517,000.
+
+",19,0,0.0
+64,"We repurchased 6,000 shares of CTG common stock during the 2015 second quarter and 50,000 shares in the third quarter through yesterday under our 10b5 (sic) [10b5-1] (07:27) plan. ",32,0,0.0
+65,"As of today, our repurchase authorization totaled approximately 475,000 shares.
+
+",11,0,0.0
+66,I'd now like to discuss the recent changes and other upcoming changes to our balance sheet. ,17,0,0.0
+67,Our cash balance at the end of the second quarter 2015 was $31.,13,0,0.0
+68,4 million compared with $31.,5,0,0.0
+69,"7 million at the end of the second quarter of 2014.
+
+",11,0,0.0
+70,We've examined the cost of certain financing that we could historically utilize and decided to utilize more cost-effective bank financing for borrowing. ,23,1,0.043478
+71,"As a result, during the second quarter 2015, we used approximately $2 million of cash to pay down loans outstanding against the cash surrender value of company-owned life insurance policies on several former officers.
+
+",34,0,0.0
+72,This also resulted in a corresponding increase to the other asset balance with the loans that historically been net against the cash surrender value of the policy. ,27,0,0.0
+73,"We also intend to utilize another portion of our cash balance to pay down the remaining outstanding loans we have under the company-owned life insurance policies of approximately $17.5 million.
+
+",31,1,0.032258
+74,We're also removing ourselves from an advance payment program with a significant customer during the third quarter. ,18,0,0.0
+75,"Under that program, payment due in 65 days were paid in 15 days, for which we paid a fee. ",19,0,0.0
+76,"As a result of this change, the accounts receivable balance and DSO will increase and our cash balance will decrease by approximately $13 million.
+
+",24,0,0.0
+77,The net savings on an annualized basis of using the new financing method is approximately $0.,16,0,0.0
+78,04 per diluted share. ,4,0,0.0
+79,"We will use the savings generated in the second half of 2015 from the exchanges for additional business development and recruiting resources.
+
+",22,0,0.0
+80,"I am now going to turn the call over to Cliff for his remarks. Cliff?
+
+Thanks, Brendan. ",17,0,0.0
+81,"During the last four months, I've been meeting with our clients in the U.S.",16,0,0.0
+82,", UK, Belgium and Luxembourg to learn about their industry challenges and the role that we play in their organization. ",19,2,0.105263
+83,"I've also hosted internal CTG town hall meetings, met with delivery teams and worked with senior management to learn more about our operation, strategy, capabilities and areas for improvement.
+
+",30,0,0.0
+84,"As a result of this feedback and an initial review of the businesses, we've already undertaken several strategic initiatives to address opportunities for growth or improvements in financial and operational efficiency. ",32,0,0.0
+85,"I will continue to make adjustments as our strategy evolves in the coming months.
+
+",14,0,0.0
+86,Our staffing business performed well during the second quarter as we accelerated growth with the addition of U.S. recruiters. ,20,0,0.0
+87,We've already increased our recruiting force by over 20% since 2014. ,12,0,0.0
+88,"And we anticipate adding additional recruiters to grow our recruiting capacity 35% in 2015.
+
+",14,0,0.0
+89,We also plan to strengthen our management team through the addition of a Vice President who will assist in our business development efforts into new accounts. ,26,2,0.076923
+90,"We're also in the process of identifying underperforming contracts from a margin perspective and plan to allow them to expire over the normal course of business.
+
+",27,2,0.074074
+91,"CTG's executive management team has also been strengthened with the addition of Al Hamilton, who joined CTG last week. ",20,0,0.0
+92,He will be responsible for guiding our Health Solutions and Life Sciences practice. ,13,2,0.153846
+93,"Al's breadth of experience in health IT and track record of successfully improving the performance of various healthcare businesses makes him a valuable addition to our management team.
+
+",29,0,0.0
+94,"I'm confident that under Al's leadership, this business will return to growth in 2016. ",16,1,0.0625
+95,We're already seeing that parts of CTG's healthcare business is stabilizing after two years of declining revenue. ,19,0,0.0
+96,"And we're investing in rebuilding sales capacity with the addition of four client partners.
+
+",15,0,0.0
+97,"On our last investor call, I mentioned that CTG's success in Europe was one of the things that impressed me about the company. ",24,0,0.0
+98,I spent some time in Europe getting familiar with our operations and continue to be impressed with our operations over there. ,21,0,0.0
+99,"However, during my review, it was apparent that despite the significant cost of severance in Europe, it made business sense to absorb the cost of eliminating 13 positions and redirect the funding for these resources to areas where we are likely to grow.
+
+",43,2,0.046512
+100,"Similarly, I conducted a review of CTG's medical management software, which, although conceptually promising, had not gained traction with healthcare payers. ",22,0,0.0
+101,"I concluded that we would be better off absorbing the cost associated with discontinuing this tool, so we could redirect those resources to our technology consulting practice which has been expanding quickly.
+
+",32,2,0.0625
+102,The charges recorded in the second quarter to the European workforce realignment and the medical tool write-off totaled $0.,19,0,0.0
+103,"08 per diluted share, but I consider them to be an investment in growth. ",14,0,0.0
+104,"We've added a new client partner in our energy business as well who will focus on expanding our sales to that market as well as identifying alternative markets that may require the capabilities of CTG's energy group.
+
+",39,4,0.102564
+105,"For nearly 40 years, CTG has utilized the former Knox Mansion as its corporate headquarters. ",15,1,0.066667
+106,It is historic in nature and is a magnificent building in the area of Buffalo that has seen significant appreciation in real estate values. ,24,0,0.0
+107,We currently have fewer than 35 employees working in the building. ,11,0,0.0
+108,"And they can easily be relocated to our other Buffalo office buildings, resulting in a reduction in operating costs and improved staff performance efficiency.
+
+",24,0,0.0
+109,We've put it on the market with a well known national real estate brokerage for $3.95 million. ,19,0,0.0
+110,"Although sales cannot be guaranteed, should the building sell, we don't expect any disruption in operations resulting from the move to our other facility.
+
+",25,0,0.0
+111,Another quality that attracted me to CTG was its strong balance sheet. ,12,0,0.0
+112,We've determined that improvements can be made here as well. ,11,0,0.0
+113,"And, as Brendan mentioned, we're in the process of making changes that we expect would equate to annual savings of approximately $0.",23,0,0.0
+114,04 per diluted share through a more economical way of financing our business. ,13,0,0.0
+115,"However, the savings for 2015 and the first half of 2016 will be reinvested in business development activities.
+
+",18,0,0.0
+116,"I'm going to turn the call over to Brendan for his discussion of our verticals and guidance. Brendan?
+
+Thanks, Cliff. ",21,0,0.0
+117,"Turning to our vertical market, [ph] first of all (14:02), our healthcare business appeared to be stabilizing with our advisory and technical consulting practices contributing in higher levels than they have in the past, although revenue from our EMR practice continues to show a decline as we move through 2015.
+
+",51,1,0.019608
+118,Our energy business continues to be adversely affected by the decline in the price of oil which has caused an industry-wide pull back on spending. ,25,1,0.04
+119,"We plan to explore complementary opportunities for this group and have added a client partner to grow into additional accounts.
+
+",20,0,0.0
+120,"Likewise, our financial services business, which is mostly in Europe, is being challenged due to weakness of the euro relative to the U.S. dollar. ",25,4,0.16
+121,"In local currency, this business is growing at 1.9%. ",10,0,0.0
+122,"Our manufacturing vertical is benefiting from the transfer of the x86 server business to Lenovo and was up significantly over last year's second quarter.
+
+",25,0,0.0
+123,"Looking at our guidance, we anticipate third quarter 2015 revenue to be between $94 million and $96 million, about 2% below last year, with one additional billing day in the current quarter. ",32,0,0.0
+124,"Full year 2015 revenue is expected to be between $378 million and $386 million or 3% lower than 2014, at the midpoint of the range, with staffing up 5% and solutions down 16%.
+
+",33,0,0.0
+125,Third quarter diluted earnings per share is expected to be between $0.10 and $0.,15,0,0.0
+126,"12 per share, 35% below last year. ",7,0,0.0
+127,And full year earnings per diluted share are expected to be between $0.30 and $0.,16,0,0.0
+128,"38 or 47% below 2014 earnings, at the midpoint of the range.
+
+",12,0,0.0
+129,"With that, we'd like to open the call for questions, if there are any. ",15,3,0.2
+130,"Operator, can you please manage our question-and-answer period?
+
+Hi. ",9,0,0.0
+131,Good morning and thank you for taking my questions. ,9,2,0.222222
+132,"Regarding your staffing service initiatives, I know you're evaluating all of your projects there and it will allow some of those to runoff or not renew. ",27,1,0.037037
+133,But should we expect seeing some revenue declines coming from that in 2016 or do you expect to replace some of those revenues? ,23,1,0.043478
+134,Any thoughts around this would be welcome. ,7,0,0.0
+135,"Just want to get your sense on how you're looking at that.
+
+Yeah. ",14,0,0.0
+136,We've seen very pretty significant growth at some of our larger customers. ,13,0,0.0
+137,"And, as we said, we're taking a look at some of the other pieces of the business that may be not as profitable. ",24,1,0.041667
+138,"But we would not expect to see a significant impact to our revenue with regard to the evaluation of those accounts.
+
+Okay. Fair enough. ",24,0,0.0
+139,And then I know you just – Al Hamilton recently joined the company. ,12,0,0.0
+140,Can you maybe expand on what he will be looking at? ,11,0,0.0
+141,I know you stated that he commenced an in-depth review of the healthcare business. ,14,0,0.0
+142,"And I know it's really early since he basically just joined, but are there any timelines on when he should start implementing changes?
+
+",24,0,0.0
+143,"So Al, started last week and Al came with tremendous set of relationships that he has already started to make introductions to our sales team and started to arrange and set up meetings for him to go speak not only with his relationships, but our clients. ",46,0,0.0
+144,"At the same time, he's working with the team on evaluating each of their business plans for the coming years and helping them to set milestones for progress. ",29,0,0.0
+145,"I expect that he'll be able to come up with his review or his plan along with me in the coming months.
+
+",23,0,0.0
+146,"We have four different major lines of business within our healthcare provider group, including technology, application support, delivery, and advisory services. ",21,0,0.0
+147,We also have a life sciences practice and a payer group. ,11,0,0.0
+148,"And he's going to be evaluating each of those individual aspects for their current situation and how they are going to continue to grow with our investments that we're making in the sales support in the coming months.
+
+Great. Thank you. ",43,0,0.0
+149,"And as far as your director search, what sort of expertise are you looking for? ",15,0,0.0
+150,"Anything in particular?
+
+",3,0,0.0
+151,We're each tapping into our network to look at the current board and see what gaps we have along different lines. ,22,0,0.0
+152,"We have evaluated people from different backgrounds, including experiences with international growth strategies, evaluated individuals with significant IT backgrounds, as well as financial backgrounds to start.
+
+Okay. Great. ",28,0,0.0
+153,"That's it from me. Thank you.
+
+",7,0,0.0
+154,Emerging Growth Equities. ,3,0,0.0
+155,"Good morning, everybody.
+
+",3,0,0.0
+156,"Good morning, Bill.
+
+Hey, Brendan. ",5,0,0.0
+157,"Would you – I know that in terms of your segments, the growth mix, you – I think staffing growth for the year is now looking more like 5%, at the midpoint of your guidance?
+
+Correct.
+
+",34,0,0.0
+158,"What are the other – what's healthcare solutions and other solutions, if you're still looking at the company that way?
+
+Yes. ",22,0,0.0
+159,"The other solutions is projected to be down about 5% and healthcare is projected to – so healthcare solutions is projected to be down about 21%.
+
+Okay. ",26,0,0.0
+160,And then I noticed in the release the commentary on the healthcare IT consulting group growing very nicely in the first half. ,22,0,0.0
+161,"So maybe you could just provide a little color on that, I am not sure how big that group is now.
+
+",21,0,0.0
+162,So we're not giving the breakdown and the size of the individual business units. ,15,1,0.066667
+163,"But what I will say is that as the EMR implementations throughout the United States have tailored off in terms of greater than 97% of the hospitals having an EMR, our group has continued to focus on diversifying their portfolio of services that they are having across the different areas. ",50,0,0.0
+164,"One of those that we're seeing a significant amount of business uptake is technology consulting, which goes anywhere from business intelligence to data warehousing to the interoperability of the information security and so forth. ",35,0,0.0
+165,"These are all areas that continue to drive significant needs in the marketplace and are continuing to expand really on a macro level as well.
+
+",25,0,0.0
+166,"So, Cliff, this would be a different professional than the folks you had actually providing an EMR solution. ",18,0,0.0
+167,"I mean, this sounds more like a Deloitte or a Huron kind of person. ",14,0,0.0
+168,"Am I right on that?
+
+",5,0,0.0
+169,So the skill set of an individual who is implementing an electronic health record is often quite different from an individual who is doing a technology consulting engagement. ,28,0,0.0
+170,"We had a significant number of individuals who are in the medical products group that had very technical backgrounds that go within healthcare as well as under other industries that dealt with data management, warehousing, business intelligence and analytics, integration and normalization of datasets.
+
+",44,0,0.0
+171,So we already had significant capabilities housed in our medical products division. ,12,0,0.0
+172,We've merged those individuals with our group of technical consultants that has complementary skill sets to those that I just stated to create a relatively large group of individuals that have deep technical expertise. ,35,0,0.0
+173,So I think that it is a higher value skill set in the marketplace. ,14,0,0.0
+174,And we're seeing both engagements where individuals are being asked for in more of a staff augmentation capability as well as in a solution capability. ,26,0,0.0
+175,"So we're seeing that growth in both areas of the business.
+
+Okay. ",13,0,0.0
+176,Thanks for that. ,3,0,0.0
+177,One last one from me. ,5,0,0.0
+178,"So I look at the verticals, I noticed that healthcare is now, at least for the quarter, the third largest vertical for you guys and after tech and manufacturing. ",29,0,0.0
+179,"So just wonder if you could comment a little strategically, Cliff, about what you think about your vertical focus going forward. ",21,1,0.047619
+180,"I know you're focused on growth, that's for sure, across the board.
+
+Yeah. ",15,0,0.0
+181,I mean I think our business has both services and solutions. ,11,0,0.0
+182,And one of the services that we have is staffing. ,10,0,0.0
+183,And we're seeing significant growth in that across all of our industries. ,13,0,0.0
+184,"At the same time, we still believe that energy and healthcare are exciting solutions that have significant opportunity ahead of them.
+
+",21,0,0.0
+185,"Over the last couple of years within both of those industries, the sales force had been cut. ",17,2,0.117647
+186,"And we're in the process of rebuilding those sales individuals to help us continue to push through the solutions that we have that we know are going to do well in the marketplace.
+
+",34,0,0.0
+187,We continue to do well in ratings via external agencies. ,10,0,0.0
+188,And customers value many of those external agencies as well. ,10,0,0.0
+189,"So we believe that not only do we have the capabilities internally, but our clients see the value that we provide as well. ",23,1,0.043478
+190,"I think both healthcare, energy are exciting areas that we're going to be able to grow hopefully in both the mid-term as well as into 2016.
+
+Okay. Thanks, Cliff. Thanks, Brendan.
+
+Thanks, Bill.
+
+Thank you. ",36,0,0.0
+191,We have a question from Brian Kinstlinger with Maxim Group. ,10,0,0.0
+192,"Please go ahead.
+
+Great. ",4,0,0.0
+193,Thanks for taking my question. ,5,1,0.2
+194,"Cliff, you had some comments on the medical IT management business. ",11,0,0.0
+195,"I am wondering if you can outline your evaluation of fraud, waste and abuse application. ",15,1,0.066667
+196,I might have missed it. ,5,1,0.2
+197,Is there value in the asset? ,6,0,0.0
+198,Is the sales force actively working on pipeline? ,8,0,0.0
+199,"Or should we no longer expect there to be a focus to sell that asset?
+
+Yes. ",16,0,0.0
+200,"Brian, this is Brendan. ",4,0,0.0
+201,"And, as you know, we wrote that off at the end of 2014. ",13,0,0.0
+202,And really the evaluation at that point in time was that it was a fairly crowded space. ,17,0,0.0
+203,We were having a lot of difficulty in being able to differentiate our space and to basically try to push out the vendors that a lot of the payers already had in place. ,33,1,0.030303
+204,"They already had a lot of these applications that were – even though we thought ours was more capable in certain areas, it was still situation where it was very difficult to convince the payers that they would benefit from implementing this solution into their system. ",45,2,0.044444
+205,"So it was decided that – we decided at that point in time to really no longer focus on the fraud, waste and abuse application and really are not pursuing opportunities in that space at this point.
+
+Okay. ",37,3,0.081081
+206,"And then if I look at that application in medical IT management, is there an opportunity to sell those or did it not seem there was value to sell to any competitors those businesses?
+
+Yeah. ",35,0,0.0
+207,I don't think that there's really an opportunity to sell those products to other vendors. ,17,0,0.0
+208,I think that the competition has created tools on their own and would see a challenge in integrating our tool on to theirs. ,23,1,0.043478
+209,"So, I think that that would be a very difficult sales cycle or sale overall.
+
+Okay. ",16,0,0.0
+210,"And then can you quantify the amount of underperforming revenue in the staffing side and maybe what the impact of those contracts have been to the bottom line, so we can kind of model if those go away how that can improve the margin profile?
+
+Yeah. ",46,2,0.043478
+211,We're not currently reporting what the margins are of any of our contracts. ,14,1,0.071429
+212,"But as contracts continue to come in and as we continue to add new logos and new accounts, we believe that over the long-term margins are going to solely creep up. ",31,0,0.0
+213,"Remember, it doesn't take much improvement in margins in the staffing business to have an impact on the bottom line. ",21,0,0.0
+214,"So we're looking to improve efficiency in small little pieces wherever we can.
+
+Okay. ",15,0,0.0
+215,"And then on the EMR side, did you mention how many projects with revenue is from that and maybe how much of that will come due its natural conclusion by year-end?
+
+",31,2,0.064516
+216,"We had eight projects ongoing, Brian. ",6,0,0.0
+217,That's unchanged from the previous quarter. ,7,0,0.0
+218,"And in the second quarter, the EMR revenue was $7 million. ",11,0,0.0
+219,"Overall, for the year, we're expecting about $26 million of EMR revenue. ",13,0,0.0
+220,"So that's down about 38% or so from 2014.
+
+",10,0,0.0
+221,"And does that suggest at the end of the year some of those projects are – of those eight are coming to a natural conclusion or are they going to continue into 2016?
+
+",32,3,0.09375
+222,"It varies somewhat, but we would expect that – I mean there is a bit of a falloff in the second half of the year. ",24,1,0.041667
+223,"So we would expect some of those projects to come to a natural end.
+
+Great. ",15,0,0.0
+224,"Thanks so much.
+
+Thank you. ",5,0,0.0
+225,We have a question from Sarkis Sherbetchyan with B. Riley & Company. ,11,0,0.0
+226,"Please go ahead.
+
+Yes. ",4,0,0.0
+227,Thanks for taking my questions. ,5,2,0.4
+228,"Will the strategic initiatives that you guys have outlined be realized pretty much organically or are there plans to execute some bolt-on acquisition?
+
+",23,2,0.086957
+229,"So, I think, the answer is initially we're looking at organic growth. ",13,0,0.0
+230,"And the initiatives that we're doing to supplement our sales force and our business development activities, as well as adding new individuals to the senior management team, such as Al, obviously, those are all organic growth. ",37,0,0.0
+231,We always look at acquisitions in terms of opportunities that are out there for growth that way as well. ,19,1,0.052632
+232,"However, we are cautious in terms of those evaluations. ",9,0,0.0
+233,"And those require significant amount of due diligence before we pull the trigger on any form of acquisition.
+
+",18,0,0.0
+234,That's certainly helpful. ,4,0,0.0
+235,And then as far as the corporate headquarters sale that you guys have mentioned that you put on through the market. ,21,0,0.0
+236,"I guess from a timetable perspective, obviously, we won't know how long it takes to execute. ",17,0,0.0
+237,But assuming that you get the $3.,7,0,0.0
+238,"95 million that was discussed, what would the plans for the capital be, if you can maybe give us some color on that?
+
+",23,0,0.0
+239,"Well, as we outlined, we've basically been taking a look at our use of capital. ",16,0,0.0
+240,And we're going to make some changes to our financing that we've had through life insurance policies and also with regard to a discount that we have with a significant – a payment discount with a significant customer. ,39,0,0.0
+241,"And the other -
+
+So, I think, when we look at our capital allocation, we have historically used it for acquisitions, stock buybacks and dividend payments. ",26,0,0.0
+242,And I think we're going to continue to evaluate all of those options as we move forward. ,18,0,0.0
+243,And this is just another piece of the capital that we are trying to free-up that we would be able to use more effectively as a company. ,27,0,0.0
+244,"We're already starting to invest some of the capital that we're freeing up from interest payments to fund the investments that we're making in sales and business development.
+
+",31,0,0.0
+245,That's certainly helpful. ,4,0,0.0
+246,"And then, I guess, just my last one here. ",9,0,0.0
+247,"Can you help clarify if the technology consulting practice has ties to your current proprietary software product offerings?
+
+I'm sorry. ",21,0,0.0
+248,Could you clarify your question again? ,6,0,0.0
+249,"I'm not sure what you're asking.
+
+Yes. ",9,0,0.0
+250,"So if your technology consulting practice that is embedded in the business, if it, I guess, uses or is currently tied with the software offerings that you have today?
+
+",29,0,0.0
+251,So some of the knowledge that has been gained over the life of the development of the medical products application are clearly applicable on a go forward basis. ,28,1,0.035714
+252,We still do have some engagements that utilize component pieces of that medical application software. ,15,0,0.0
+253,"However, those engagements are typically sold as services as opposed to a licensing fee for an application itself. ",18,1,0.055556
+254,"So the knowledge gained from that is baked into the engagements as part of the services that are being offered.
+
+All right. ",22,0,0.0
+255,That's certainly helpful. ,4,0,0.0
+256,"Thank you so much.
+
+Thank you. ",6,0,0.0
+257,We have no further questions. ,5,0,0.0
+258,"Speakers, please continue.
+
+",3,0,0.0
+259,"So it's been an interesting and challenging four months, from my perspective. ",13,0,0.0
+260,"I firmly believe we've taken steps that will pay off in the immediate efficiency and, ultimately, in growth. ",19,2,0.105263
+261,"However, there is much work to be done to make CTG a stronger and more valuable organization. ",17,0,0.0
+262,I look forward to sharing our progress with you when we report third quarter results in October. ,17,0,0.0
+263,"Thank you for your support and for joining us this morning.
+
+Thank you. ",13,0,0.0
+264,That does conclude our conference for today. ,7,0,0.0
+265,Thank you for your participation and for using AT&T Executive Teleconference. ,12,0,0.0
+266,You may now disconnect.,4,1,0.25

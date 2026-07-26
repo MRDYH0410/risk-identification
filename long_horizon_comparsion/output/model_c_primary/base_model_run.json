@@ -1,0 +1,42 @@
+{
+  "analysis": "active_rq2_model_c_base_models",
+  "shared_rq1_splits": 30,
+  "training_rule": "Full outer-training band subset; no inner calibration holdout because ROC AUC is the primary threshold-free estimand.",
+  "models": [
+    "Model_A",
+    "Model_B",
+    "Model_C"
+  ],
+  "learners": [
+    "Logistic",
+    "LightGBM",
+    "XGBoost"
+  ],
+  "stable_bands": [
+    "12-16",
+    "16-20",
+    "20-24",
+    "4-8",
+    "8-12"
+  ],
+  "feature_counts": {
+    "Model_A": 75,
+    "Model_B": 77,
+    "Model_C": 152
+  },
+  "panel_rows": 437,
+  "panel_companies": 126,
+  "prediction_rows": 23706,
+  "metric_rows": 1350,
+  "elapsed_seconds": 39.12224419999984,
+  "inputs": {
+    "panel": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\output\\coverage_aware\\firm_band_panel.csv.gz",
+    "panel_sha256": "d91e8fe2c0a03815c5fc06478359672d2f6c07deba01d9320b0485e18790fb5f",
+    "feature_metadata": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\output\\coverage_aware\\feature_sets.json",
+    "feature_metadata_sha256": "ca48f3a8de2aef0dc5c939f2febb8891dadae98941b2e769c4677ddc7570c38f",
+    "rq1_splits": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\compare_prediction\\output\\splits\\repeated_stratified_splits.csv",
+    "rq1_splits_sha256": "641cd4fdd2349b4804357f144fd920d44332a19c44f721a59ccd12bf3c74d930"
+  },
+  "fold_local_preprocessing": true,
+  "outcome_used_in_feature_construction": false
+}

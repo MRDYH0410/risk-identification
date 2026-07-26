@@ -1,0 +1,373 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I will now turn the conference over to Paul Flanders, Chief Financial Officer. ",13,1,0.076923
+1,"Please go ahead, sir.
+
+Good morning. ",6,0,0.0
+2,"By now you should have access to our earnings announcement released earlier today, which is available on our website at www.carrols.",22,0,0.0
+3,"com under the Investor Relations section.
+
+",6,0,0.0
+4,I also want to quickly point out that we've modified how we're grouping our restaurants for reporting and analysis. ,21,0,0.0
+5,"Namely, we finally combine the restaurants that we acquired from BURGER KING back in 2012 with our legacy restaurants. ",19,0,0.0
+6,We see no reason to continue to break these out moving forward. ,12,1,0.083333
+7,"We will though continue to separately group and report in our more recent acquisitions namely those restaurants acquired between 2014 and 2016.
+
+",22,0,0.0
+8,"With that said, I will now turn the call over to President and CEO of Carrols Restaurant Group, Dan Accordino.
+
+",20,1,0.05
+9,"Thanks, Paul, and good morning, everyone. ",6,0,0.0
+10,I'm very pleased to report strong operating results for our first quarter in 2016. ,15,0,0.0
+11,Our revenues increased 15.,4,0,0.0
+12,2% over the prior-year period to $222.5 million. ,9,0,0.0
+13,We posted a 5.,4,0,0.0
+14,"7% increase in comparable restaurant sales, a solid performance on top of the 8.",14,0,0.0
+15,4% increase from the first quarter of last year. ,9,0,0.0
+16,Total revenues also included $53.,5,0,0.0
+17,4 million of sales from the 190 restaurants acquired from 2014 to 2016. ,13,0,0.0
+18,"Coupled with favorable commodity costs, largely due to a 23% year-over-year decline in beef costs, we successfully leveraged our top line performance into a meaningful increased profitability.
+
+",27,2,0.074074
+19,"Based on first quarter results and our current outlook for the remainder of the year, we're modestly raising our 2016 guidance, which Paul will discuss in a moment. ",29,1,0.034483
+20,"Despite the increasingly competitive and promotional environment, BURGER KING's marketing and product initiatives proved effective in driving both positive traffic and increasing our average check. ",26,0,0.0
+21,"The brand is doing an effective job, promoting both value and premium products in a balanced way and continues to be creative with its marketing and innovative with its products.
+
+",30,0,0.0
+22,"During the quarter, we launched our 5-for-$4 offering, which includes a bacon cheeseburger, four-piece chicken nuggets, small fries, a small drink and a chocolate chip cookie. ",27,0,0.0
+23,We believe that this bundled offering is a compelling value relative to other competing promotions. ,15,1,0.066667
+24,"We also continued our 2-for-$5 mix-and-match promotion featuring premium sandwiches like the new flame-grilled chicken burger, the extra long buttery cheeseburger and the extra long fish sandwich.
+
+",28,0,0.0
+25,"There were also a number of product introductions during the quarter, but two particularly stood out as they garnered much press, social media buzz and customer attention. ",27,0,0.0
+26,"First, BURGER KING introduced a new menu platform, grilled hot dogs, which is one of our biggest new product launches in some time. ",23,0,0.0
+27,The new grilled dogs included both the classic grilled dog and the chilli cheese grilled dog. ,16,0,0.0
+28,Customers are purchasing the hot dogs in both meals and as add-on orders and sales of these products have been effective in building our average check. ,26,0,0.0
+29,"We also introduced the Angriest Whopper sandwich, a differentiated addition to our premium sandwich line. ",15,0,0.0
+30,"This limited time offer featured our signature flame-broiled Whopper in a red bun with baked in spicy sauce topped with flaming onion petals, spicy angry sauce and jalapeños.
+
+",29,0,0.0
+31,Our chicken fry platform also continued to gain traction with the addition of [ph] Jalapeño Chicken Fries (04:49) and our $1.,23,0,0.0
+32,49 promotion of chicken nuggets early in the quarter continued to be an effective traffic driver. ,16,0,0.0
+33,"We also featured our 2-for-$4 bacon, egg and cheese and sausage, egg and cheese for our sandwiches, which have worked well in driving increases in our Breakfast business. ",29,0,0.0
+34,"And lastly, I'd be remiss to not acknowledge the better weather early in 2016 pumped our sales trends somewhat as well.
+
+",22,0,0.0
+35,"As I said earlier, our strong top line performance along with more favorable commodity costs translated well into higher profitability. ",20,0,0.0
+36,"For the quarter, restaurant-level EBITDA increased 63% to $30.",9,0,0.0
+37,7 million from the prior-year period and included a $5.,10,0,0.0
+38,9 million contribution from the acquired restaurants. ,7,0,0.0
+39,Restaurant-level EBITDA margin increased over 400 basis points to 13.,10,0,0.0
+40,"8% and adjusted EBITDA more than doubled to $18.5 million.
+
+",11,0,0.0
+41,Let me also update you on two of our other strategic objectives: our remodeling program and our expansion strategy. ,19,0,0.0
+42,We completed the reimaging of 10 restaurants in the first quarter and expect to complete 85 to 95 remodels for the full year. ,23,0,0.0
+43,"As mentioned on our last call, we expect to have approximately 75% of our restaurants remodeled by the end of this year and would anticipate a reduction in our remodel spending in 2017 as we slowdown these activities after this year. ",41,3,0.073171
+44,We also continue to focus on the execution of our expansion strategy. ,12,0,0.0
+45,"During the first quarter, we completed the acquisition of 12 BURGER KING restaurants in Central Pennsylvania. ",16,0,0.0
+46,"We also have a number of potential transactions that are in various stages of evaluation or negotiation, and believe that some of these could be completed in the second quarter. ",30,3,0.1
+47,"We will provide future updates as these deals progress.
+
+",9,0,0.0
+48,"In summary, we had a good start to the year, with a good performance – with a solid performance in the first quarter. ",22,0,0.0
+49,"Sales were strong, operating margins improved considerably, and we increased both our adjusted EBITDA and net income significantly.
+
+",18,0,0.0
+50,"I will now turn the call over to Paul for our financial review.
+
+Thanks, Dan. ",15,0,0.0
+51,Restaurant sales during the first quarter increased 15.2% to $222.,11,0,0.0
+52,5 million from $193.,4,0,0.0
+53,2 million in the prior-year period. ,6,0,0.0
+54,Comparable restaurant sales increased 5.,5,0,0.0
+55,7% compared to an increase of 8.,7,0,0.0
+56,4% in the first quarter of 2015. ,7,0,0.0
+57,Restaurants that we acquired from 2014 to 2016 contributed sales of $53.,12,0,0.0
+58,4 million compared to $32.,5,0,0.0
+59,5 million in the first quarter of last year. ,9,0,0.0
+60,Comparable restaurant sales increased 5.,5,0,0.0
+61,7% in our legacy restaurants and 5.,7,0,0.0
+62,8% at the restaurants from our 2014 acquisitions that are now in the cap base. ,15,0,0.0
+63,The overall increase reflected a 3.,6,0,0.0
+64,2% increase in average check and a 2.,8,0,0.0
+65,"5% gain in customer traffic.
+
+",5,0,0.0
+66,We effectively leveraged these top-line gains into substantially higher profitability and margins. ,12,0,0.0
+67,Adjusted EBITDA more than doubled to $18.,7,0,0.0
+68,5 million compared to $7.,5,0,0.0
+69,7 million in the prior-year period and adjusted EBITDA margin improved from 4% to 8.3%. ,16,0,0.0
+70,Restaurant-level EBITDA increased 63% to $30.7 million. ,8,0,0.0
+71,Restaurant-level EBITDA margin was 13.,5,0,0.0
+72,8% and improved 407 basis points from the year-ago period as we levered to the highest sales across nearly every expense line item. ,23,1,0.043478
+73,"Restaurant-level EBITDA margin increased 413 basis points at our legacy restaurants and increased 531 basis points at the acquired restaurants.
+
+",20,0,0.0
+74,"Cost of sales, as a percentage of sales, was 291 basis points lower in the first quarter compared to the prior-year period due to the favorable impact of lower commodity costs, namely ground beef. ",34,0,0.0
+75,This decrease in cost of sales also reflected effective menu price increases of 2.,14,0,0.0
+76,5% and improvements in operating performance at both our legacy and acquired restaurants. ,13,0,0.0
+77,Beef costs averaged $1.,4,0,0.0
+78,86 per pound in the first quarter of 2016 and were approximately 23% lower than the prior-year period. ,18,1,0.055556
+79,"We continue to expect beef cost to be down 5% to 10% for the full-year compared to 2015.
+
+",18,0,0.0
+80,Restaurant labor expenses decreased 38 basis points from the prior year quarter to 32.,14,0,0.0
+81,4% of sales due to our leveraging of sales increases against fixed management labor and from lower medical claims. ,19,1,0.052632
+82,"However, this was partially offset by deleveraging in our hourly labor cost from a 5.",15,0,0.0
+83,8% increase in our average wage rate and due to suboptimal efficiency at our acquired restaurants. ,16,0,0.0
+84,"We expect the latter to improve as we continue to enhance operating effect of this at the acquired restaurants.
+
+",19,0,0.0
+85,General and administrative expenses were $13.,6,0,0.0
+86,"2 million in the first quarter, compared to $11.",9,0,0.0
+87,"6 million in the prior-year period, and as a percentage of restaurant sales, decreased slightly to 5.9%. ",18,0,0.0
+88,These costs increased due to the incremental field management and training cost associated with restaurants acquired over the last year. ,20,0,0.0
+89,Depreciation and amortization increased $1.,5,0,0.0
+90,1 million to $11.,4,0,0.0
+91,"1 million, primarily due to our ongoing remodeling initiatives and from our acquisition of BURGER KING restaurants over the past year. ",21,0,0.0
+92,Interest expense decreased from $4.,5,0,0.0
+93,8 million in the first quarter of last year to $4.,11,0,0.0
+94,"5 million due to our 2015 refinancing which reduced our borrowing rate.
+
+",12,0,0.0
+95,Our overall profitability increased significantly. ,5,0,0.0
+96,Income from operations was $6.,5,0,0.0
+97,"7 million in the quarter, compared to a loss from operations of $4.",13,0,0.0
+98,5 million in the first quarter of 2015. ,8,0,0.0
+99,Net income for the first quarter was $2.,8,0,0.0
+100,1 million or $0.,4,0,0.0
+101,05 per diluted share compared to a net loss of $9.,11,0,0.0
+102,3 million or $0.,4,0,0.0
+103,27 per diluted share in the first quarter of 2015. ,10,0,0.0
+104,Net income in the first quarter included: impairment and other lease charges of $0.2 million; $0.,17,0,0.0
+105,4 million of acquisition expenses; and $0.,7,0,0.0
+106,5 million gain from the settlement of a partial condemnation ____11:10. ,12,0,0.0
+107,The net loss in the prior-year period included: impairment and other lease charges of $1.,15,0,0.0
+108,"6 million, and acquisition expenses of $0.2 million.
+
+",9,0,0.0
+109,Adjusted net income was $2.,5,0,0.0
+110,3 million or $0.,4,0,0.0
+111,"05 per diluted share, a substantial increase over the adjusted net loss of $7.",14,0,0.0
+112,4 million or $0.,4,0,0.0
+113,21 per diluted share in the prior-year period. ,8,0,0.0
+114,"As a reminder, we're not currently recording any income tax expense as a consequence of having established a net deferred tax asset valuation allowance in 2014. ",27,0,0.0
+115,"Accordingly, there was no income tax expense or benefit reflected in either the 2015 or 2016 results.
+
+",17,0,0.0
+116,Total capital expenditures in the first quarter were $18.,9,0,0.0
+117,"7 million, and included $12.",5,0,0.0
+118,7 million for remodeling. ,4,0,0.0
+119,"In addition, we invested $7.",5,0,0.0
+120,1 million for the acquisition of the 12 BURGER KING restaurants in Central Pennsylvania. ,14,0,0.0
+121,"At the end of the quarter, our cash balances were $12.",11,0,0.0
+122,"3 million, total outstanding debt was $209.",7,0,0.0
+123,1 million and our lease adjusted leverage ratio on a pro forma basis was approximately 4.5 times. ,18,0,0.0
+124,"We've considerably reduced our financial leverage during the past year with a significant increase in EBITDA and as we've effectively invested the capital raised in 2015 to acquire additional restaurants.
+
+",32,0,0.0
+125,"Lastly, I will provide an update to our 2016 guidance. ",10,1,0.1
+126,We are raising our expectations for total restaurant sales to $935 million to $960 million from our previous guidance of $930 million to $955 million. ,25,0,0.0
+127,"Included in this projection is an estimated 2% to 4% growth in comparable restaurant sales on a comparable 52-week basis, which remains unchanged.
+
+",23,0,0.0
+128,Our cost of sales comparison for the year is in the second quarter as we lap a 10.,18,0,0.0
+129,3% increase in comparable restaurant sales from 2015. ,8,0,0.0
+130,"Given this comparison and the general pause in consumer spending that I think many others have experienced in April, we expect our Q2 comparable sales increase to be a bit more muted than the first quarter. ",36,0,0.0
+131,We do however expect the second half of the year to be stronger as our prior year comparisons ease. ,19,0,0.0
+132,Commodity costs are expected to be somewhat better than originally projected. ,11,1,0.090909
+133,"We currently expect commodities to be flat to down 2% with beef cost down 5% to 10% on a year-over-year basis.
+
+",21,0,0.0
+134,"General and administrative expenses are still expected to be between $50 million and $52 million, excluding stock compensation costs. ",19,0,0.0
+135,"Adjusted EBITDA is now expected to be between $85 million to $90 million, compared to $80 million to $90 million previously estimated. ",22,0,0.0
+136,"So, we've tightened this guidance somewhat. ",7,0,0.0
+137,We left our capital expenditure guidance unchanged and expect total expenditures excluding acquisitions to be $75 million to $85 million. ,20,0,0.0
+138,"This covers the remodeling of 85 restaurants to 95 restaurants and the construction of six to eight new or relocated restaurants.
+
+",21,0,0.0
+139,"Lastly, we expect to complete the sale-leaseback of 12 properties acquired in 2015 for net proceeds of $17 million to $18 million in 2016. ",24,0,0.0
+140,We completed three of these sale-leasebacks for $5 million net proceeds in the first quarter 2016 and expect the balance to be completed in the second quarter. ,27,0,0.0
+141,"We previously estimated that we would complete 13 sale-leasebacks for net proceeds of $18 million to $19 million.
+
+",18,0,0.0
+142,"Good morning, guys. ",3,0,0.0
+143,Congratulations on another terrific quarter. ,5,0,0.0
+144,"Paul, I wanted to see if I could just get a little more color on that comment about more muted expectation for Q2. ",23,1,0.043478
+145,"Are you still expecting positive same-store sales in Q2?
+
+",9,0,0.0
+146,"We are at this point, yes.
+
+Okay. ",7,0,0.0
+147,"And if I'm not mistaken, April was your toughest monthly comparison from last year? ",15,0,0.0
+148,"I think you did at 11.5%...
+
+",7,0,0.0
+149,That's exactly right. ,4,0,0.0
+150,"You're correct.
+
+Okay. ",4,0,0.0
+151,"Is there anything noticeable in the trend from a – I know there has been tougher weather in the Northeast in particular with tremendous amount of rainfall, but just generally cooler weather. ",31,0,0.0
+152,"Is there anything noticeable from that impact that you've seen quarter-to-date thus far?
+
+No. ",15,0,0.0
+153,I think you are fair. ,5,0,0.0
+154,"We gave weather some credit for the first quarter, so we can take some back I guess in April. ",19,0,0.0
+155,"[indiscernible] (16:16) been colder obviously in the Northeast, little wetter than normal. ",13,0,0.0
+156,"How much this impacts sales, that's hard to judge, but.
+
+Okay. ",12,0,0.0
+157,And then I think comparisons ease beginning in August. ,9,0,0.0
+158,Is that right? ,3,0,0.0
+159,"I know you had a huge July last year.
+
+",9,0,0.0
+160,"Yes, July is a big month and then the back-half of the year last year our comps were between 5% and 6%.
+
+Okay. ",23,0,0.0
+161,Just one additional follow-up on that. ,6,0,0.0
+162,"In terms of the nugget deal, I think the nugget deal was brought back towards the end of April, launched at the same time as chicken fries. ",27,0,0.0
+163,"I know you didn't call that out, but we've heard that maybe chicken fries was not a huge launch as an addition or an extension of that menu line item. ",32,0,0.0
+164,"But can you speak to the 10-piece nugget deal bringing traffic back, is that still having a similar effect to when you relaunched that or brought it back in November of last year?
+
+",33,0,0.0
+165,That's been consistently a strong traffic driver each time that we've run the promotion. ,16,0,0.0
+166,"So, yes, it's had some favorable impact more recently.
+
+Okay. ",11,0,0.0
+167,And then just a follow-up on beef prices. You said $1.86 in Q1. ,14,0,0.0
+168,"What is the level that you've experienced quarter-to-date in Q2 on beef prices?
+
+",14,0,0.0
+169,We're running at about $1.,6,0,0.0
+170,91 in April I think roughly. ,6,0,0.0
+171,"So we're still little bit below, obviously, where we've guided to. ",13,0,0.0
+172,"So we'll see if our guidance turns out to be conservative or whether these prices do go back up a little bit, which we expect they will.
+
+Okay. ",29,0,0.0
+173,I'm sorry last one. ,5,0,0.0
+174,"Labor costs, it was kind of impressive how you guys levered that in the first quarter given that 5.",19,0,0.0
+175,8% increase in hourly cost. ,5,0,0.0
+176,What would you need in terms of same-store sales results to see leverage on labor in Q2 specifically? ,18,0,0.0
+177,"I know you mentioned that you expect actually better performance from the acquired stores, but would you need a positive comp to leverage labor in the second quarter given that increase in hourly wage costs?
+
+",35,0,0.0
+178,"My guess is that labor will be probably negative leverage to some degree just because the cap is likely to be a little softer.
+
+",24,1,0.041667
+179,"So little deleverage on that year-over-year?
+
+Little bit.
+
+Okay, great. ",10,0,0.0
+180,Thanks for taking my questions. ,5,2,0.4
+181,"Best of luck, guys.
+
+Thanks.
+
+",5,1,0.2
+182,"We'll go next to Will Slabaugh of Stephens, Inc.
+
+Yes. Thanks, guys. ",13,0,0.0
+183,Wanted to ask on the acquisition pipeline first. ,8,0,0.0
+184,"I know you mentioned that briefly, but just curious if you're seeing a lot of activity out there and just sort of what your appetite you think may be for this year, and then maybe if you could speak more broadly on an annual basis what you would hope to be able to acquire if that makes sense at this point?
+
+",62,2,0.032258
+185,"Yes, well, this is Dan. ",5,0,0.0
+186,"Yes, we're seeing a fairly robust pipeline of deal flow activity, and as we said in our prepared statements, we would expect that some of those deals will close in the second quarter and we've got several other opportunities that we're evaluating that we'll be potentially closing throughout the year.
+
+Great. ",55,0,0.0
+187,"And then switching gears to the new group, I guess, of the acquired stores that you talked about. ",18,0,0.0
+188,So those margins are obviously moving in the right direction and look very good this quarter. ,16,0,0.0
+189,"I'm wondering how much room you think you have to go there and I guess what I'm getting at is, is there any reason to believe that over time that those margins shouldn't be getting close or equal to what we're seeing in the legacy stores now.
+
+",51,0,0.0
+190,"Yes, I mean, again, you've got the 2014 group of acquisitions that were lower volumes and so structurally just because of the volume differences, you're going to have margin differences even as those are operating at full efficiency. ",40,0,0.0
+191,What I'll say is the restaurants we bought in 2015 volumes were a little higher than the ones we've bought so far in 2016. ,26,0,0.0
+192,We're even above where our legacy volumes are. ,9,0,0.0
+193,"So those two groups over time should get in closer to where the legacy units are.
+
+",16,0,0.0
+194,"I think when I look at what the opportunity here is, if I just focus on cost of sales and labor, as we've said, we've made some progress already. ",31,0,0.0
+195,"However, we have a ways to go. ",7,0,0.0
+196,I think there is probably a good 70 basis points or so of cost of sales to get to optimal levels and probably another 40 basis points to 50 basis points in the labor line. ,35,1,0.028571
+197,"So I think if you think about those numbers in context of where we were on the 2012 acquisition a few years ago, we've obviously made a lot of progress with those restaurants very quickly.
+
+Got it. ",38,0,0.0
+198,That's helpful. ,3,0,0.0
+199,"And lastly for me, just wondering if you could talk a little bit more about sales trends. ",17,0,0.0
+200,We've heard a number of guys in addition to you talk about a little bit of softness as we get through March and then especially into April for quick service. ,31,0,0.0
+201,"So I'm curious if you have any detail as far as is that happening more at a particular daypart, is it happening geographically or is it very much across the board, and do you have any color that you can provide as far as rationale behind it?
+
+",48,0,0.0
+202,"No, I don't think it's any one particular day, pardon me, if we call a daypart out, I think the focus on it all would be breakfast. ",29,0,0.0
+203,"We've comped up considerably at a higher level in our breakfast daypart, so the offset is obviously in some of the late-night business later in the day. ",28,0,0.0
+204,"So in terms of geography, I think it's generally we're seeing it in various places in Northeast perhaps a little softer.
+
+",23,0,0.0
+205,"We'll go next to Brian Vaccaro of Raymond James.
+
+",10,0,0.0
+206,"Thanks, and good morning. ",4,0,0.0
+207,"I just wanted to start back on the Q1 comp trends, and can you give some color on the monthly cadence as the quarter progressed, maybe touch on daypart trends, is breakfast still leading the way, and change in relative performance of lunch and dinner. ",45,0,0.0
+208,"And maybe following on that comment you just made there, Paul, the softness you're seeing later in the day, was that a comment on April specifically or was that back on Q1?
+
+",33,2,0.060606
+209,"Well, in terms of the first quarter, I don't think I really want to talk about monthly numbers in precise terms, but I would tell you that the comps were reasonably strong throughout the quarter. ",36,0,0.0
+210,"They softened up a little bit more towards the end of March as we got closer to April, which we've said obviously has slowed up a bit.
+
+",28,2,0.071429
+211,"In terms of the dayparts, if I look at the first quarter numbers, our comp number was 5.",18,0,0.0
+212,"7%, as I said earlier. ",5,0,0.0
+213,Our breakfast comp was 10.7%. ,6,0,0.0
+214,So a lot of what we're doing in terms of national promotion on the breakfast side seems to be working very effectively. ,23,1,0.043478
+215,"Obviously, they've come out of some other – I mean there's been a shift in dayparts, I guess, is a better way to describe it, because we are positive across the day in the quarter. ",36,0,0.0
+216,"But I think our sense is that the shift probably comes out a little bit in the late night business.
+
+Okay. ",21,1,0.047619
+217,That's helpful. ,3,0,0.0
+218,Shifting gears to the product offerings and promotions in the first quarter. ,12,0,0.0
+219,I guess if we could just touch on two of them real quick. ,13,0,0.0
+220,"On 5-for-$4 with a few months under your belt now, how is the sales mix trending on this promotion? ",20,0,0.0
+221,"Any color on order add-ons and general ordering patterns that you're seeing in incrementality to your sales would be helpful?
+
+",21,0,0.0
+222,"You want to add, Dan or...?
+
+Yes. ",7,0,0.0
+223,I'm not really certain at which daypart the 5-for-$4 is having the greatest influence. ,16,0,0.0
+224,"We're equally positive across the lunch, dinner and the snack period. ",12,0,0.0
+225,"So I can't specifically speak to if it's having more of an effect on one daypart or another.
+
+",20,0,0.0
+226,"Brian, in terms of volumes I think we're seeing the 5-for-$4 daypart is probably averaging 30 grilled hot dogs to 40 grilled hot dogs a day as high as 50 grilled hot dogs in some cases. ",38,1,0.026316
+227,"There are [ph] add-ons (25:35), the average check is above $5. ",12,0,0.0
+228,"So inherently there is [ph] add-on (25:40) to the ordering and it's probably taking a little bit of business away from the 2-for-$5 I think is our sense, a little bit, not too much.
+
+Okay. All right. ",40,0,0.0
+229,That's real helpful. ,4,0,0.0
+230,And just last one also on the grilled hot dog product launch. ,12,0,0.0
+231,I think initially you mentioned you were selling the 80 grilled hot dogs to 100 grilled hot dogs a day. ,20,0,0.0
+232,"Can you give an update on how you are now that you're through the initial period, how those sales volumes look and also comment on the margin profile of this product? Thank you.
+
+",34,0,0.0
+233,The margin is very good. ,5,0,0.0
+234,It's primarily being purchased as an add-on. ,8,0,0.0
+235,"The volumes are somewhere in the 50 grilled hot dogs to 60 grilled hot dogs area now and that, of course, moves around based upon whatever it is that we're promoting on television. ",34,1,0.029412
+236,"It was higher when your hot dogs were promoted, your grilled dogs were promoted on television, and then when we reintroduced the $1.",23,0,0.0
+237,"49 and the Angry Whopper, there was a little bit of a shift at that point, but it's still a very strong product offering with very good margins and very good incrementality in terms of check.
+
+Thank you. ",39,0,0.0
+238,"That's helpful.
+
+",3,0,0.0
+239,That does conclude our question-and-answer session. ,6,0,0.0
+240,"At this time, I would like to turn the call back over to management for any additional or closing comments.
+
+",20,0,0.0
+241,"I don't have anything really to add, but we appreciate everybody's attention today and for joining us, and we will update you and talk to you in another couple months. Thank you.
+
+Thank you. ",36,0,0.0
+242,That does conclude our conference for today. ,7,0,0.0
+243,We thank you for your participation.,6,0,0.0

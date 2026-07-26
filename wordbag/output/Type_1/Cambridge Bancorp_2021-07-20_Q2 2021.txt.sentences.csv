@@ -1,0 +1,255 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I would now like to turn the conference over to Mr. ,11,0,0.0
+1,"Denis Sheahan, Chairman, President and Chief Executive Officer. ",8,0,0.0
+2,"Please go ahead, sir.
+
+",4,0,0.0
+3,"Thank you, Betsy, and welcome, everybody, to the Cambridge Bancorp second quarter earnings conference call.
+
+",15,0,0.0
+4,Thank you again for joining our first earnings conference call today. ,11,0,0.0
+5,"I am joined by our Chief Financial Officer, Mike Carotenuto. ",10,0,0.0
+6,"Hopefully, you had an opportunity to see our earnings announcement from just a few hours ago. ",16,0,0.0
+7,"It reports that Cambridge Bancorp and Cambridge Trust Company had a terrific second quarter by almost any measure.
+
+",18,1,0.055556
+8,Loan growth was strong. ,4,0,0.0
+9,"Excluding PPP loans forgiven, loan growth was almost $160 million or 20% annualized. ",13,2,0.153846
+10,We continue to be core deposit funded with negligible wholesale funding. ,11,0,0.0
+11,Asset quality remained superb. ,4,0,0.0
+12,Core profitability was excellent with return on average assets of 1.,11,0,0.0
+13,32% and return on tangible common equity of 15.64%. ,10,0,0.0
+14,These results are driven by consistency in strategy and solid execution. ,11,0,0.0
+15,"First, provide exceptional client service. ",5,0,0.0
+16,"This brings opportunity to focus on our three core areas of business strategy: grow core deposits, lend responsibly, and build high-quality fee revenue diversification. ",24,0,0.0
+17,"Looking ahead, we feel good about growth for the remainder of the year. ",13,0,0.0
+18,"Pipelines are good, merger integration is behind us, and our team generally returned to the office effective July 6.
+
+",19,0,0.0
+19,"In terms of non-financial commentary, I know many of you are concerned about the post-pandemic impact to banking industry commercial real estate exposure. ",23,1,0.043478
+20,We recognize there will be challenges in the office market for a period of time. ,15,1,0.066667
+21,"However, we are not overly concerned due to our limited exposure and the characteristics of our markets. ",17,1,0.058824
+22,"And I thought I would provide a brief perspective on what we see day-to-day.
+
+",14,0,0.0
+23,"Unique to Cambridge and Boston and increasingly benefiting the region is a growing innovation economy and its impact on employment, economic activity and on the commercial real estate market. ",29,0,0.0
+24,"As many of the commercial real estate projects associated with this sector are beyond our lending capacity, we generally benefit from the spin-off effect of this activity. ",27,0,0.0
+25,"For example, multi-family housing, benefiting from strong employment, and household income trends. ",12,0,0.0
+26,"I will quickly share with you highlights to illustrate the significant activity in process and planned for the technology and life science innovation clusters.
+
+",24,1,0.041667
+27,"In a technology cluster, a number of the FAANG stocks are expanding in our space: One is tripling its space in Cambridge adding an additional 300,000 square feet. ",29,0,0.0
+28,Another is occupying a 16-story tower under construction in Cambridge. ,10,0,0.0
+29,A third is expanding its presence by hundreds of jobs in Boston and Cambridge. ,14,0,0.0
+30,"And in the life science innovation cluster, demand for life science space is currently 7 million square feet, up from 1.",21,0,0.0
+31,9 million square feet a year ago. ,7,0,0.0
+32,There are numerous office-to-lab space conversions underway. ,7,0,0.0
+33,"400,000 square feet office buildings in Cambridge converting from office to lab, a former global insurance company headquartered in Boston converting to lab, a 24-story new construction office tower re-planned as a 14-story life sciences building, an office construction of 225,000 square feet we planned as lab space, and further new construction of 1 million square feet lab space building under construction above the Mass Turnpike. ",68,0,0.0
+34,"The first phase of the Harvard University Enterprise Research Campus of nonacademic commercial development of over 900,000 square feet is in process. ",23,0,0.0
+35,"And I could go on.
+
+",5,0,0.0
+36,"In terms of funding, Massachusetts start-ups raised $17.",8,0,0.0
+37,"4 billion in venture capital in the first six months of 2021, exceeding the total amount brought in last year and breaking annual records. ",24,0,0.0
+38,"And so while there are understandable post-pandemic concerns about commercial real estate, there is something very special happening in our backyard of Cambridge and Boston that will benefit Cambridge Bancorp and Cambridge Trust Company.
+
+",34,1,0.029412
+39,"To quote a senior real estate executive from a recent commercial real estate industry forum, ""It's incredibly difficult to convey what's happening in Boston, Cambridge specifically, in this market to anyone that's not here. ",37,2,0.054054
+40,"It's hard to convey the enthusiasm and not seem like overdoing it."" ",13,0,0.0
+41,"Hopefully, this gives you a sense of what we're seeing in the local marketplace and why I am more optimistic than pessimistic regarding the Cambridge, Greater Boston and New Hampshire markets.
+
+",32,0,0.0
+42,The first question comes from Mark Fitzgibbon with Piper Sandler. ,10,0,0.0
+43,"Please go ahead.
+
+Hey. Good morning. ",6,0,0.0
+44,It's actually Alex Twerdahl filling in for Mark. ,9,0,0.0
+45,"How are you guys this morning?
+
+Hi, Alex. How are you?
+
+Good morning.
+
+Well, thanks. ",15,0,0.0
+46,I just wanted to start off [ph] into (00:07:28) sort of hoping maybe you could elaborate a little bit more on your comments that the pipelines were good. ,30,0,0.0
+47,"And obviously, you have a lot of optimism in your market. ",11,0,0.0
+48,"Would you expect that to translate into loan growth continuing into the back half of the year?
+
+Yes. ",18,0,0.0
+49,"I mean, certainly, we're very – our pipelines, when we think of our pipelines, it's what we expect to close in the next 90 days. ",26,0,0.0
+50,"So, while it is lower than it was at the end of the last quarter, it's because of the really good closings obviously that we had during the quarter, but we feel pretty good about continued loan growth into the third quarter.
+
+",43,0,0.0
+51,"Now, obviously, where the 10-year has gone, we all have to think about will that create further prepayment. ",18,0,0.0
+52,"But as far as we can see sitting here today, we feel good about continued growth certainly into the third quarter.
+
+Great. ",22,0,0.0
+53,And then one thing I noticed is that residential mortgage actually grew in the second quarter. ,16,0,0.0
+54,"Have you guys switched your strategy about putting residential mortgages on the books versus selling off that paper?
+
+",18,0,0.0
+55,"No, it's primarily driven by reduced payoff activity during the quarter.
+
+Great. ",13,0,0.0
+56,"And then just as that loan growth and some of the other dynamics, PPP, purchase accounting accretion, et cetera, translate to the NIM, maybe you could help just understand how you guys are thinking about the NIM and NII into the back half of the year?
+
+Yeah. ",47,0,0.0
+57,"So I expect a few basis point reduction in the core net interest margin for the next couple of quarters just given the earning asset pressure that's out there externally.
+
+Okay. ",32,0,0.0
+58,"And then how should we be thinking about purchase accounting accretion for the next couple quarters?
+
+",16,0,0.0
+59,"It's dependent upon payoff activity, but I would expect a decline from here hopefully.
+
+Okay. ",16,2,0.125
+60,And then are you guys seeing anything in your market? ,10,0,0.0
+61,There's been a whole slew of recent merger announcements up in the Greater Boston area? ,16,0,0.0
+62,"I'm just wondering if you're seeing some disruption from those mergers and whether that's creating opportunity for either poaching talent or additional client acquisition.
+
+",27,0,0.0
+63,We're seeing some modest improvement in client acquisition. ,9,0,0.0
+64,"Alex, if you think about it, those organizations haven't gone through their conversion process yet. ",16,0,0.0
+65,Clients haven't been hit with notification of conversions. ,9,0,0.0
+66,"And at this stage for those organizations, banks are doing a lot of thinking about conversions, but their customers are not. ",21,0,0.0
+67,"So, most of the opportunity will come later. ",8,3,0.375
+68,There certainly will be some opportunity for talent acquisition because we recognize there are – there's going to be some significant job losses associated with those mergers. ,27,1,0.037037
+69,And they are larger organizations and not everybody is going to fit in those larger organizations culturally. ,17,0,0.0
+70,"So, we certainly are having conversations, we're hopeful that some talent will free up and we'll look to execute on that.
+
+Great. ",24,2,0.083333
+71,"And then just a final question for me, as you guys think about M&A for you guys, it's been, I think, a year since Wellesley closed and – how are you – are you ready to do additional M&A? ",40,0,0.0
+72,"Are there opportunities out there and sort of how are you thinking about that and what's sort of the wish list today?
+
+",23,0,0.0
+73,"So, Alex, I know you know our markets. ",8,0,0.0
+74,"Well, there's limited opportunity in our marketplace for M&A. ",11,0,0.0
+75,"And I would add to that when you think about culturally the kind of organizations that we'd be attracted to, there's even fewer opportunities. ",26,0,0.0
+76,"So – but that said, our team is ready. ",8,0,0.0
+77,I'm very confident in this team's ability to integrate mergers. ,12,0,0.0
+78,"We integrated two mergers in two years, one of them in the middle of a pandemic. ",16,0,0.0
+79,"So, we have a high degree of competency here. We're ready. ",12,0,0.0
+80,"We're willing to have conversation if somebody wants to have the conversation, but there's – the honest answer is there's very limited opportunity.
+
+Great. ",26,0,0.0
+81,"Thanks for taking my questions.
+
+Sure. ",6,2,0.333333
+82,"You're welcome.
+
+",3,0,0.0
+83,The next question comes from William Wallace with Raymond James. ,10,1,0.1
+84,"Please go ahead.
+
+Hi. Thanks. ",5,0,0.0
+85,Maybe just a couple of quick follow-up questions on the loan growth and NIM. ,14,2,0.142857
+86,"I believe in the annual guidance slide, the target for loan growth was 6% to 8%. ",16,1,0.0625
+87,This quarter was extraordinarily strong ex PPP. ,7,0,0.0
+88,"Is it – should we assume that you might come in above that target, or do you feel like we're going to kind of bounce back in the back half from what we just saw?
+
+",35,0,0.0
+89,"So, like you said, Wally, we had 6% to 8%. ",10,0,0.0
+90,We're comfortable with that range. ,6,0,0.0
+91,We had 5% roughly year-to-date. ,5,0,0.0
+92,"So we're hopeful we could get ahead of it, but to be determined.
+
+Okay. ",15,0,0.0
+93,"So with what you see in the pipelines today, I mean, it seems like there's still a lot of uncertainty that doesn't give you confidence that you could exceed that number. ",33,3,0.090909
+94,"You're comfortable, but not confident, is that – am I...
+
+",10,0,0.0
+95,"As I said before, we're seeing good growth prospects for at least through the third quarter. ",17,0,0.0
+96,"It's hard to see out beyond that, Wally.
+
+Okay. Okay. ",11,0,0.0
+97,"And then on the net interest margin commentary, Mike, you mentioned – I think you said a couple of basis points of core compression per quarter from here. ",27,0,0.0
+98,"Does that consider any kind of runoff of liquidity or use of liquidity in the bond portfolio or anything like that?
+
+",21,0,0.0
+99,"So, we've put a lot of the excess cash to work during the second quarter here. ",17,0,0.0
+100,"We're going to continue to stay invested, so it assumes that we're going to keep cash levels around current. ",21,0,0.0
+101,"So, does that give you a little bit of color?
+
+Yes. ",11,0,0.0
+102,"Do you – would you happen to have what the net interest margin was on a core basis in June?
+
+",19,0,0.0
+103,"During the month of June, Wally, I don't think we're going to be putting that out there, but for the quarter, it was 3.01%.
+
+Yeah. Okay. ",29,0,0.0
+104,"And then on expenses, I know you had the wealth systems investment, we're at just over $25 million in the second quarter. ",23,0,0.0
+105,"Where do you think we trend in the back half of the year from the second quarter?
+
+",17,0,0.0
+106,"I think the second quarter is a good run rate for the remainder of this year given that wealth management systems conversion that's expected to come online during the fourth quarter and continue to spend in marketing to capitalize on opportunity that we see externally.
+
+Okay. Okay. ",48,0,0.0
+107,That's very helpful. ,4,0,0.0
+108,"I'll step back. Thank you.
+
+Thank you.
+
+",8,0,0.0
+109,The next question comes from Kelly Motta with KBW. ,9,1,0.111111
+110,"Please go ahead.
+
+Hi. ",4,0,0.0
+111,Thank you so much for the question. ,7,0,0.0
+112,Just wanted to do a quick follow-up on the last question on expenses. ,13,0,0.0
+113,You've mentioned in the past that marketing is – and just now that marketing is something that you're trying to do to increase brand awareness. ,26,0,0.0
+114,It did come in higher this quarter. ,7,0,0.0
+115,"Is this kind of a level where you expect to – your marketing expense to be for the next couple of quarters, or just any color on how to kind of think about that initiative in that line. Thanks.
+
+Yeah. ",39,0,0.0
+116,"Kelly, this quarter represents right around the good run rate, the next couple of quarters for us as it relates to marketing.
+
+Great. ",23,0,0.0
+117,And just a follow-up on the core expenses – core NIM. ,10,0,0.0
+118,"Sorry, I missed whether or not your commentary on core NIM includes the excess cash or not. ",17,2,0.117647
+119,"And with yields trending as they are, does that change at all on – your thoughts on reinvesting versus holding cash hoping for some improvement there?
+
+Thanks.
+
+Yeah. ",27,0,0.0
+120,"So, Kelly, it does. ",4,0,0.0
+121,We utilized a lot of that excess cash during the second quarter. ,12,0,0.0
+122,"We plan to stay invested, so cash level is going to be around where they ended the second quarter.
+
+Great. ",20,0,0.0
+123,"And then on the deposit side, they still grew a little bit after what was really, really strong growth last quarter. ",21,0,0.0
+124,"Is there any sort of transitory amount of deposits that are still expected to sort of flow out, or did that all occur mostly during the second quarter?
+
+",28,0,0.0
+125,"So, that's a good question. ",6,1,0.166667
+126,"We did see, as expected, some of the transitory deposits for tax payments and other during the second quarter, but offsetting that was growth between new and existing clients. ",29,0,0.0
+127,"So, there is still some PPP-related deposits which may leave later this year depending upon if people invest in their businesses. ",21,1,0.047619
+128,"But we're optimistic that we're going to retain the vast majority of what we've seen thus far.
+
+Great. ",21,0,0.0
+129,And do you expect that growth in deposits will outstrip kind of what's left to run off for the back half of the year? ,25,0,0.0
+130,"Just any sort of help on that would help with the size of the balance sheet. Thanks.
+
+Sure. ",18,0,0.0
+131,"Yes, that will be our desire. ",6,1,0.166667
+132,"One of our focuses is core deposit growth, but it's a little bit of an unknown at this point, Kelly.
+
+Great. Thank you.
+
+",24,0,0.0
+133,"Our plan is – Kelly, this is Denis – is to continue to focus on core deposit growth. ",16,0,0.0
+134,It's one of our key strategies. ,7,0,0.0
+135,"So, we will look to continue to grow deposits here. ",10,0,0.0
+136,"But to Mike's point, there's a lot going on in every bank's deposit base today with excess liquidity and businesses. ",23,0,0.0
+137,"We stay very close to our clients to get a sense for what is – what they will use in the near term or over the medium term, but we're still going to be focused on continued growth in core deposits.
+
+Great. Thank you. ",44,2,0.045455
+138,"I'll step back.
+
+",4,0,0.0
+139,This concludes our question-and-answer session. ,5,0,0.0
+140,"I would like to turn the conference back over to Denis for any closing remarks.
+
+",15,0,0.0
+141,"Thank you, Betsy. ",3,0,0.0
+142,"Thank you, everybody, for joining us today. ",7,0,0.0
+143,We look forward to speaking with you after our third quarter earnings announcements. Thank you.,15,0,0.0

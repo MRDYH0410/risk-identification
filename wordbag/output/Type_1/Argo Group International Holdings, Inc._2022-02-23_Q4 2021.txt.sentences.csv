@@ -1,0 +1,527 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to pass the conference over to your host, Greg Charpentier, with Argo Group. ",17,0,0.0
+1,"Please go ahead, Greg.
+
+",4,0,0.0
+2,Thanks and good morning. ,4,0,0.0
+3,Welcome to Argo Group's conference call for the fourth quarter and year ended December 2021. ,16,0,0.0
+4,"After the market closed last night, we issued a press release on our earnings, which is available in the Investors section of our website at www.argogroup.",27,0,0.0
+5,"com, and was filed with the SEC.
+
+",7,0,0.0
+6,"I will now turn the call over to Kevin Rehnberg, Chief Executive Officer of Argo Group.
+
+",16,0,0.0
+7,"Our strategy continues to focus on growth in earned premium, reducing volatility, expanding our margins, and generating higher earnings. ",19,0,0.0
+8,"Although our fourth quarter results are below expectations, we remain encouraged by several strengths [ph] and compliments (02:30) in the ongoing business. ",23,0,0.0
+9,"Having just completed my second full year as CEO, I'd like to begin by reflecting on the progress we've made against these goals.
+
+",25,1,0.04
+10,"First, Argo has a stronger, simpler operation. ",7,0,0.0
+11,We have made meaningful progress toward our expense ratio target and expect to realize continued benefits in 2022 from our cost reduction efforts. ,23,0,0.0
+12,"Our expense reduction efforts are not complete, and there are several areas that we are focusing on to drive additional expense saving into the coming year.
+
+",26,0,0.0
+13,Argo today is a US-focused specialty CAT insurer with leading positions in very profitable specialty lines. ,16,0,0.0
+14,"Over the past two years ago, Argo has divested its reinsurance operations, significantly reduced its property exposure through divestitures of US specialty property and contract binding business units, exited non-core lines of business, and lowered volatility of its business model. ",40,3,0.075
+15,"As a result, we are in the fourth quarter of our journey and I'm confident in the underlying strength and profitability of our ongoing business.
+
+",26,0,0.0
+16,"Second, we completed the majority of our work towards reducing volatility in our underwriting results. ",15,1,0.066667
+17,Our strategic focus on reducing volatility through exiting and divesting non-core businesses is evident in 2021 catastrophe loss results. ,19,1,0.052632
+18,"Despite elevated industry losses year-over-year, our catastrophe losses were down significantly, and in the ongoing businesses, net catastrophe losses have averaged $18 million annually over the last five years.
+
+",29,1,0.034483
+19,"And third, I would like to point out the strong progress we are making on growing our most profitable businesses. ",20,0,0.0
+20,"In fact, gross written premium has increased by approximately 15% in the full year of 2021 in the ongoing businesses. ",20,0,0.0
+21,"These are all notable milestones which we will describe in more detail throughout the call.
+
+",15,1,0.066667
+22,Let's begin by discussing our efforts to simplify the organization and reduce expenses. ,14,0,0.0
+23,"The actions we have implemented are as per our current year accident combined ratio, which improved 3 points in the 2021 fourth quarter. ",23,0,0.0
+24,"This was primarily driven by improvement in our expense ratio and to a lesser extent, modest improvement in our current accident year ex-CAT loss ratio which marks the seventh consecutive quarter of year-over-year improvement.
+
+",34,2,0.058824
+25,The benefits from expense reduction efforts continue to materialize in the fourth quarter results as expense ratio improved 2.,19,0,0.0
+26,9 points to 35.3%. ,5,0,0.0
+27,"Both the acquisition and general and administrative expense ratios contributed to the improvement, and we are making meaningful progress in several focus areas.
+
+",23,0,0.0
+28,We continue to reduce our future real estate expense base with the reduction of our real estate footprint in the UK as announced two weeks ago. ,26,0,0.0
+29,Occupancy costs are expected to be down $8 million or 40% in 2022 when compared to 2019. ,17,0,0.0
+30,"Our head count has decreased approximately 20% or just under 300 employees since July of 2020m including the divested businesses.
+
+",20,2,0.1
+31,"Included in the fourth quarter non-operating expenses where charges related to certain information technology assets, Argo will continue to focus resources on core lines of business as we recognize our asset base and exit certain locations. ",36,2,0.055556
+32,Expenses related to information technology are expected to decrease nearly 20% in 2022 as compared to such expenses incurred in 2019. ,21,0,0.0
+33,"When we began our expense reduction efforts, some of the identified savings will be invested back into the businesses to facilitate our growth and improve efficiency.
+
+",26,1,0.038462
+34,"Now turning to our focus on reducing volatility in our underwriting results, we are continuously looking at ways to optimize our portfolio and allocate capital and resources to business units within the highest risk-adjusted returns. ",35,2,0.057143
+35,There are several cases where we've taken appropriate action in lines of business that are profitable contributors today. ,19,0,0.0
+36,"If we can't obtain the results we require, we will exit the line or business as we have previously demonstrated. ",21,0,0.0
+37,"While we always review our lines of business and respond to environmental changes in the marketplace, we feel confident in what comprises our ongoing business today.
+
+",26,2,0.076923
+38,The results we achieved in our International Operations further demonstrates the progress we've made after taking swift remedial action. ,20,0,0.0
+39,"In the 2021 fourth quarter, International Operations generated underwriting income of $36 million, its highest quarterly underwriting income in company history. ",21,1,0.047619
+40,"The improvement was a result of favorable prior-year loss development, a significant reduction in catastrophe losses, and an improved expense ratio. ",21,0,0.0
+41,"I'm pleased to announce that Syndicate 1200 was a strong contributor to these results, generating positive underwriting income in both the 2021 fourth quarter and for the full year.
+
+",30,0,0.0
+42,Market conditions which have compounded over the past three years have allowed us to grow premiums while maintaining or reducing the amount of risk exposed. ,25,1,0.04
+43,"We expect the strategic transformation Argo has undergone in conjunction with current market conditions to drive improvement in underwriting results as we move forward.
+
+",24,0,0.0
+44,"Now, to share more detail on our growing and our most profitable businesses, our top line in the quarter continued to reflect businesses are top line in the quarter continue to reflect targeted growth in our prioritized business segments. ",39,0,0.0
+45,"Overall, gross written premium increased 2.",6,0,0.0
+46,3% in the quarter. ,4,0,0.0
+47,"However, ongoing business premiums grew approximately 11% during the fourth quarter of 2021.
+
+",13,0,0.0
+48,"Net written and net earned premium outpaced gross written premium in the fourth quarter, driven by strategic actions and business mix shifts towards the lines of business with higher premium retention. ",31,0,0.0
+49,"Growth was more pronounced in our ongoing business as net written premium and net earned premium grew 24% and 20%, respectively.
+
+",21,0,0.0
+50,US gross written premium growth was 1.,7,0,0.0
+51,"8% in the fourth quarter of 2021 due mainly to growth in specialty, casualty, and professional lines, while premiums in property lines declined. ",23,0,0.0
+52,Gross written premium in our US ongoing business increased approximately 12% in the fourth quarter of 2021. ,17,0,0.0
+53,"In the US, we continue to see solid rate increases in the mid-single digits on average. ",16,0,0.0
+54,We feel very good about the rates we're seeing and the direction of our margins. ,16,0,0.0
+55,"It is worth noting the cumulative rate change for US Operations business written in the fourth quarter over the past three years has been 23.9%.
+
+",26,0,0.0
+56,"Turning to International, reported gross premium increased 3.",8,0,0.0
+57,3% in the fourth quarter. ,5,0,0.0
+58,"The increase in gross written premiums is primarily attributable to higher rates, which averaged high-single digits during the 2021 fourth quarter, partially offset by the impact of the exited businesses. ",30,0,0.0
+59,"In the ongoing business excluding the increased share of Syndicate 1200's capacity, gross written premium was broadly in line with the prior year fourth quarter. ",26,0,0.0
+60,"Over the past three years, cumulative rate change for International Operations business written for the fourth quarter has been 50.5%.
+
+",21,0,0.0
+61,"We reported very strong results on the investment side, driven by a significant contribution from our alternative investments portfolio. ",19,0,0.0
+62,"Notably, net investment income from our bond portfolio increased in the fourth quarter, an encouraging reversal from the trend experienced in the first nine months of 2021. ",27,0,0.0
+63,We have seen a recovery in reinvestment rates that has continued into the current quarter. ,15,0,0.0
+64,"For context, reinvestment yields were hovering around 1.",8,0,0.0
+65,"1% in the first half of 2021 and today are closer to 2.5%.
+
+",14,0,0.0
+66,"Fourth quarter underwriting results included reserve strengthening of $132 million or 27 points on the loss ratio, with adverse development coming from US Operations in run-off lines. ",27,2,0.074074
+67,"As previously mentioned, this was partially offset by favorable development in our International Operations. ",14,0,0.0
+68,"We believe the reserve actions we've taken during 2021 fourth quarter reflect all the latest and up-to-date information that was included in the fourth quarter reserve review.
+
+",28,0,0.0
+69,"We conduct reserve reviews of all ongoing businesses each quarter and maintain a continuous feedback loop between actuarial, underwriting, claims and reinsurance operations that enhances our ability to react quickly to the findings of the reserve reviews. ",37,0,0.0
+70,"We booked our reserves best estimates and believe they reflect the trends, both positive and negative, that we observe across our lines of business.
+
+",24,0,0.0
+71,Approximately $77 million of the adverse prior-year development was driven by construction defect claims within Argo's US Operations. ,19,1,0.052632
+72,"A large portion of the reserve increase for construction defect was associated with businesses that have either been discontinued, including contract binding in October of 2021, have been significantly remediated. ",30,0,0.0
+73,The remediated portion was previously underwritten by our casualty business. ,10,0,0.0
+74,We established Argo Construction as a standalone business unit in June of 2018 to focus on the construction market with a greater depth of talent and knowledge. ,27,0,0.0
+75,"Most of the claims associated with contract binding and casualty were written outside of the core construction business.
+
+",18,2,0.111111
+76,Over 95% of the construction defect prior-year adverse development in 2021 fourth quarter applied to 2017 and prior years. ,19,1,0.052632
+77,"We started taking underwriting action on construction defect at the end of 2017, including strengthening underwriting guidelines and placing significant restrictions on certain states and exposures. ",26,3,0.115385
+78,Much of the adverse reserve development was a result of analyses performed in the fourth quarter which included among other things new and/or updated information received relating to construction defect claims. ,32,0,0.0
+79,"As a result of the underwriting actions and the changed profile of the book, I would like to note that more recent accident years are performing within expectations.
+
+",28,0,0.0
+80,Management liability accounted for nearly $30 million of the adverse development in our US Operations in the 2021 fourth quarter. ,20,1,0.05
+81,The reserve increase applied to accident years 2016 to 2018. ,10,0,0.0
+82,"The balance of the adverse development in our US Operations was primarily driven by our US specialty programs business that we also took action in the current year.
+
+",28,1,0.035714
+83,"Prior-year losses also include the conclusion of Argo's annual run-off review of reserves, which resulted in a $38 million reserve increase for the 2021 fourth quarter. ",27,1,0.037037
+84,"Included in our Run-off Lines segment are claims related to risk management, work comp coverage, asbestos and environmental liabilities and other run-off lines. ",23,1,0.043478
+85,"More than 55% of run-off net reserves are related to our risk management business which has performed within expectations.
+
+",19,2,0.105263
+86,"During the fourth quarter, we engaged an internationally recognized third-party actuarial firm to perform an in-depth review of our reserves across the company as of the year-end 2021. ",28,0,0.0
+87,"Our carried reserve total as of December 31, 2021, was above their central estimate when including our reserve strengthening actions in the 2021 fourth quarter. ",25,0,0.0
+88,"This is not an indication of any future performance, but it does give more confidence following the actions we took last year.
+
+",22,0,0.0
+89,"I will now turn the call over to Scott to discuss our results in more detail.
+
+",16,0,0.0
+90,"Thank you, Kevin, and good morning, everybody. ",7,0,0.0
+91,"As most of you already know, we preannounced certain items related to our fourth quarter earnings two weeks ago. ",19,0,0.0
+92,"As a result, I'll focus my comments today on providing more detail on the overall financial results for the quarter.
+
+",21,0,0.0
+93,I'll turn first to our consolidated operating results. ,9,0,0.0
+94,While we reported a net loss for the quarter of $118.,11,0,0.0
+95,8 million and an operating loss of $61.,8,0,0.0
+96,"8 million, our full-year 2021 reported net loss was $4.",10,0,0.0
+97,7 million and an operating income of $41.5 million. ,10,0,0.0
+98,The modest full-year 2021 net loss benefited from strong earnings during the first nine months of 2021. ,17,2,0.117647
+99,"This compares to a net loss of $59 million and an operating loss of $10 million for the full-year 2020.
+
+",20,1,0.05
+100,Gross written premiums increased 2.,5,0,0.0
+101,3% in the fourth quarter of 2021. ,7,0,0.0
+102,The increase in gross premium is attributable to modest growth in both the US and International Operations. ,17,0,0.0
+103,Gross written premiums in our ongoing business grew approximately 11% during the fourth quarter of 2021 compared to the same period in 2020. ,23,0,0.0
+104,"Net written and net earned premium grew approximately 9% and 4% in the fourth quarter of 2021, respectively, outpacing the growth in gross written premiums. ",25,0,0.0
+105,"As we discussed previously, this reflects strategic actions and business mix shifts towards higher premium retention lines.
+
+",17,0,0.0
+106,"In the fourth quarter and full year of 2021, our retention ratio, calculated as net written premium divided by gross written premium, increased 4 points and 6 points to 65% and 62%, respectively. ",33,0,0.0
+107,"This is primarily a result of increased retention in our International Operations, resulting mainly from sale of Ariel Re, where we retained very little of the risk on a net basis, in addition to our increased participation in Syndicate 1200 results.
+
+",41,0,0.0
+108,The US segment also contributed to the retention increase due to shifts in business mix towards focused lines of business where we retained more of the risk on a net basis. ,31,0,0.0
+109,"In the fourth quarter of 2021, we reported a loss ratio of 87.",13,1,0.076923
+110,"1%, an increase of approximately 17 points from 69.",9,0,0.0
+111,8% during the fourth year prior quarter. ,7,0,0.0
+112,"The increase reflected adverse prior-year reserve development, partially offset by lower catastrophe losses.
+
+",13,1,0.076923
+113,Our catastrophe losses totaled $6.,5,0,0.0
+114,8 million or 1.,4,0,0.0
+115,"4 points of the combined ratio on the fourth quarter of 2021, of which $6.",15,0,0.0
+116,"4 million related to the natural catastrophes and $400,000 related to the impact from COVID. ",16,0,0.0
+117,"This compares favorably to the CAT losses of $51 million, only 11 points from the combined ratio in the prior-year quarter, which included $38.",24,0,0.0
+118,"3 million related to natural catastrophes and just under $13 million related to COVID.
+
+",14,0,0.0
+119,"As Kevin mentioned, the successful implementation of our strategy to reduce property CAT-related exposures has resulted in a significant reduction in our catastrophe losses in 2021, despite increased industry CAT loss activity.
+
+",32,1,0.03125
+120,Adverse prior-year reserve development totaled $132.,6,0,0.0
+121,3 million in the fourth quarter of 2021. ,8,0,0.0
+122,This was driven by $121.,5,0,0.0
+123,6 million of adverse reserve development in our US Operations and $37.,12,2,0.166667
+124,7 million of adverse reserve development in our run-off lines. ,10,2,0.2
+125,This was partially offset by $27 million of favorable reserve development in International Operations. ,14,0,0.0
+126,The prior year quarter included $1.,6,0,0.0
+127,"6 million of adverse reserve development.
+
+",6,1,0.166667
+128,The ex-CAT current accident year loss ratio came in at 58.,11,1,0.090909
+129,5% in the fourth quarter and was broadly in line with the prior year quarter. ,15,0,0.0
+130,"For the full-year 2021, the ex-CAT current accident year loss ratio was 56.",13,1,0.076923
+131,"8%, down from 57.",4,0,0.0
+132,"4% in 2020 with the improvement reflecting the benefits from our re-underwriting actions in addition to the impact of continued rate increases.
+
+",22,0,0.0
+133,"Turning now to expenses, our expense ratio was 35.",9,0,0.0
+134,"3% in the fourth quarter of 2021, a 2.",9,0,0.0
+135,9-point improvement compared to the prior year quarter. ,8,0,0.0
+136,Our acquisition expense and general and administrative expense ratios improved versus the 2020 fourth quarter. ,15,0,0.0
+137,"This marks the fourth consecutive quarter of sequential improvement in our expense ratio and our full-year expense ratio now stands at 36.8%.
+
+",23,0,0.0
+138,Current accident year ex-CAT combined ratio for the fourth quarter 2021 was 93.,13,0,0.0
+139,8% compared with 96.,4,0,0.0
+140,"8% in the fourth quarter of 2020, with the improvement attributable to reduction in the expense ratio. ",17,0,0.0
+141,The current accident year combined ratio including CATs was 95.,10,0,0.0
+142,"2% in the fourth quarter of 2021, down from 107.",10,0,0.0
+143,"7% in the fourth quarter of 2020, with the improvement attributable to reduction in our CAT losses in addition to the expense ratio improvement.
+
+",24,0,0.0
+144,"As we announced two weeks ago, we also incurred $22.",10,0,0.0
+145,8 million non-operating expenses mainly related to the reduction in our real estate footprint in the UK and the impairment of certain information technology assets. ,25,1,0.04
+146,"The actions are part of our strategic efforts to create a simpler and leaner Argo, and we expect the benefits of these actions to materialize in the expense ratio in 2022.
+
+",31,0,0.0
+147,"We have taken action to reduce our CAT, used third-party services and our real estate footprint, which positions as well to take further actions on the expense ratio in 2022. ",30,0,0.0
+148,"We believe the 36% expense ratio target that we set ourselves in 2022 is within reach and we continue to review and execute on opportunities for further efficiencies in the organization.
+
+",31,1,0.032258
+149,"Turning now to our segment results, in the US, gross written premiums were up 1.",15,0,0.0
+150,8% compared to the fourth quarter of 2020. ,8,0,0.0
+151,"Net written premiums and net earned premiums in the US increased by 6% and 9%, respectively, versus the prior-year quarter. ",20,0,0.0
+152,US Operations reported an underwriting loss of $94.,8,0,0.0
+153,9 million and a combined ratio of 128.,8,0,0.0
+154,"6% in the fourth quarter of 2021.
+
+",7,0,0.0
+155,The loss ratio increased 31.,5,1,0.2
+156,7 points to 98.,4,0,0.0
+157,"1%, primarily driven by adverse prior-year development. ",7,0,0.0
+158,The expense ratio of 30.,5,0,0.0
+159,"5% decreased 230 basis points from the prior year quarter and was driven by an improvement in both the acquisition ratio and the general and administrative expense ratio.
+
+",28,0,0.0
+160,"The improvement in the acquisition ratio was primarily related to changes in business mix, and the improvement in the G&A ratio was due to a combination of the execution of expense reduction initiatives and increased net earned premiums.
+
+",39,0,0.0
+161,"Turning now to International Operations, gross written premiums increased 3.",10,0,0.0
+162,3% in the fourth quarter of 2021 compared with the fourth quarter of 2020. ,14,0,0.0
+163,"The increase reflects higher rates and increased participation in Syndicate 1200's capacity and was partially offset by the impact of previously announced sales and exits.
+
+",26,0,0.0
+164,International Operations net written premium increased nearly 15% versus the prior year fourth quarter. ,14,0,0.0
+165,The increase is mainly attributable to growth in Syndicate 1200 where we retain more of the risk net. ,18,0,0.0
+166,"While net written premiums increased nearly 15%, net earned premiums in fourth quarter decreased 4%. ",15,0,0.0
+167,"The decrease in net earned premiums is attributable to business exits we have announced.
+
+",14,0,0.0
+168,International Operations reported underwriting income of $36.,7,0,0.0
+169,3 million in the fourth quarter of 2021 compared to an underwriting loss of $28.,15,0,0.0
+170,1 million in the prior-year quarter. ,6,0,0.0
+171,The combined ratio decreased to 40.,6,0,0.0
+172,9 percentage points to 76.,5,0,0.0
+173,5% in the fourth quarter of 2021. ,7,0,0.0
+174,"This decline was driven by favorable prior year reserve development, a reduction in CAT losses, and an improvement in the expense ratio as compared to the fourth quarter of 2020.
+
+",30,1,0.033333
+175,Current accident year ex-CAT loss ratio was 54.,8,1,0.125
+176,5% and was broadly in line with the same period last year. ,12,0,0.0
+177,Catastrophe losses during the fourth quarter of 2021 was $3.,10,0,0.0
+178,6 million or 2.,4,0,0.0
+179,4 percentage points in the combined ratio compared to CAT losses of $37.,13,0,0.0
+180,1 million or 23 points on the combined ratio in the prior year fourth quarter. ,15,0,0.0
+181,The expense ratio of 37.,5,0,0.0
+182,"1% decreased 420 basis points from the prior year quarter, driven by changes in business mix benefiting acquisition ratio. ",19,0,0.0
+183,"We've previously spoken about exiting businesses with higher acquisition costs, and the benefits of these actions continue to run through and benefit the acquisition ratio in the International segment.
+
+",30,0,0.0
+184,The fourth quarter of 2021 included a $43.,8,0,0.0
+185,2 million impairment of goodwill and intangibles related to Argo Syndicate 1200 business unit. ,14,0,0.0
+186,This represents just under half of the total goodwill and intangible assets associated with the Syndicate before the impairment charge. ,20,0,0.0
+187,"Now, we performed an annual assessment of intangible assets and goodwill on our balance sheet. ",15,0,0.0
+188,"While we feel that Syndicate 1200 has made significant improvements over the last several years, we have stress tested the future cash flows that business in light of our trading history at Lloyd's, the size and scope of the business today and more recent transactions involving of Lloyd's Syndicate. ",51,2,0.039216
+189,"And as a result, we believe the impairment is appropriate.
+
+",10,0,0.0
+190,"Now moving on to investments, we reported net investment income of $44.",12,0,0.0
+191,4 million in the 2021 fourth quarter. ,7,0,0.0
+192,This included $20.,3,0,0.0
+193,7 million of income from alternative investments. ,7,0,0.0
+194,"And although we're certainly pleased with this result, we recognized that the outperformance of alternative investments for the last six quarters may not continue for an extended period and could revert to long-term historical levels.
+
+",36,2,0.055556
+195,"While the recent volatility in the equity markets, returns from our alternative investments may be more challenged over the next few quarters. ",22,0,0.0
+196,Net investment income for the remainder of the portfolio was $23.,11,0,0.0
+197,"7 million in the fourth quarter of 2021, a slight increase compared to the prior quarter.
+
+",16,0,0.0
+198,"And finally, let me touch on capital. ",7,0,0.0
+199,Prior year adverse loss development we discussed earlier has clearly had an impact on our quarterly earnings. ,17,1,0.058824
+200,"The full year, however, is only a small net loss which benefited from strong earnings during the first nine months of 2021. ",22,2,0.090909
+201,The reduction in shareholder's equity during the fourth quarter of 2021 is largely attributable to a reduction in the unrealized gains in the investment portfolio. ,26,0,0.0
+202,Book value per share was $45.,6,0,0.0
+203,"60 as of December 31, 2021, down from $49.",9,0,0.0
+204,40 at the end of 2020. ,6,0,0.0
+205,Tangible book value per share was $40.,7,0,0.0
+206,"98, a decrease of 3% when you include dividends over the same period.
+
+",13,0,0.0
+207,"Finally, we engage in regular communication and maintain strong relationships with our rating agencies and regulators, and we remain committed to maintaining a strong capital position.
+
+",26,0,0.0
+208,"I'll now turn the call back over to Kevin for some concluding remarks.
+
+",14,0,0.0
+209,"Scott, thank you very much. ",5,0,0.0
+210,We remain encouraged by the continued growth and underlying strength of our ongoing businesses. ,14,0,0.0
+211,"As we look to 2022, we plan to continue strengthening and simplifying the organization with a focus on disciplined expense management. ",21,0,0.0
+212,"We remain focused on reducing volatility in our underwriting results and pursuing profitable growth.
+
+",14,2,0.142857
+213,"Turning to our guidance for 2022, we expect to reach double-digit net earned premium growth when excluding the impact of previously announced business sales and exits of roughly $280 million. ",30,0,0.0
+214,We are targeting an operating return on common equity in the range of 9% to 11% and a combined ratio in the range of 92% to 95% for the full-year 2022. ,31,0,0.0
+215,We continue to target a 36% expense ratio for 2022. ,10,0,0.0
+216,"The expense reduction story does not end here, however, and we believe there are incremental savings we can achieve across our business.
+
+",22,4,0.181818
+217,"In closing, I would like to note that Argo Group today is positioned significantly stronger than just a few years ago. ",21,0,0.0
+218,"We're growing profitably in the lines of business we view most attractive, and I'm pleased with the progress we've been able to make on our strategic objectives. ",30,0,0.0
+219,Argo is a stronger and leaner company with less complexity today than we laid out – than when we laid out our strategic plan two years ago. ,26,0,0.0
+220,"We are positioned well to take advantage of the favorable underwriting opportunities we see in the marketplace.
+
+Yeah. Good morning. So...
+
+Good morning.
+
+No. ",24,0,0.0
+221,I absolutely do. ,3,0,0.0
+222,"And so, as we mentioned, we conducted reserve reviews of all the ongoing businesses each quarter as you pointed out. ",20,0,0.0
+223,"And there's a continuous feedback loop between actuarial, underwriting claims and reinsurance operations that enhances our ability to react to the findings of the reserved reviews. ",27,0,0.0
+224,"So, we booked the reserves the best estimates and believe they reflect trends both positive and negative that we observe on the lines. ",23,0,0.0
+225,"It should be noted that a large portion of the reserve strengthening is associated with the CD business as you just discussed.
+
+",22,0,0.0
+226,"So, $31 million of that was from discontinued lines or contract lining and $40 million was out of remediated businesses within construction and previously casualty. ",25,0,0.0
+227,"So, the significant amount of business that's written for covering insurance in the construction industry is subject to claims alleging construction defects. ",23,1,0.043478
+228,"And the estimates of the [ph] ultimate (30:49) liabilities with these claims are subject to greater inherent [ph] variability and is typical to (30:54) remainder of what we look at.
+
+",32,1,0.03125
+229,"So, some of the factors that contributed to the high degree of variability include but aren't limited necessarily to, multiple plaintiffs, defendants often involved in the claims and difficulty in determining the [ph] loss state (31:08). ",38,1,0.026316
+230,"What we saw in the third quarter was an increase – in the third and fourth quarter, last half year, an increase in the number of claims. ",26,2,0.076923
+231,"And so for the fourth quarter, as the [ph] paid and cash (31:21) reserve started to deviate, we saw a lot of oscillation in the book of business we engaged the third-party, as we mentioned. ",36,0,0.0
+232,"And using all the information, the third-party and the best estimates that we had, we came up with the number that we did.
+
+",23,0,0.0
+233,"Now, in terms of remediation of this book, as we mentioned, these – the years involved go back from 2017 and prior to the majority between 2012 and 2017. ",28,1,0.035714
+234,"And we've started some underwriting actions in the end of 2017 when a task force was convened on CD, which had previously been underwritten in our liability area, which included construction and in our contract binding line of business.
+
+",40,1,0.025
+235,"So, we broke out construction as a separate business and started underwriting more specifically on this business and changed the underwriting guidelines around what had happened. ",26,0,0.0
+236,"So, the book we have today is not as exposed. ",10,0,0.0
+237,"It's got – just with underwriting terms and conditions, different approaches to it. ",13,0,0.0
+238,"So, while I understand there's a concern about it, we have been working on the underwriting side of this for the past five years and we've mentioned in recent years that has been performing according to expectations.
+
+",39,0,0.0
+239,"Scott, would you like to add anything here?
+
+",8,0,0.0
+240,"I don't, Kevin. ",4,0,0.0
+241,"Actually, that is a comprehensive answer from my perspective.
+
+",9,0,0.0
+242,"So, just as – just a follow-up or clarification on that, Kevin, because these are older claims, if I'm not mistaken, there's like a 10-year tail on this where claims could be filed. ",34,0,0.0
+243,"Do we have any sense that the actuaries and you guys have seen the peak claims from these older accident years, or is it the expectation in this reserve charge that you're expecting a further increase in claim counts for this piece of the business that cause the most problems?
+
+Yeah. ",52,1,0.019231
+244,"Actually, really good question, Greg. ",5,1,0.2
+245,"And what we've seen is that, yes, there are statutes of limitations that are long on these things, but the overall claim counts between this time two years ago and in the fourth quarter have gone up in the high teens, and they're now back down to where they were [indiscernible] (33:55) back to two years ago.
+
+",60,5,0.083333
+246,"So, while there was an increase, some of it may have been statute, some of it may have been people filing claims and some catch-up from the previous years, but it's more normalized now with what we expect and where we are currently. ",44,1,0.022727
+247,We've got a really robust claims group associated with this that are on these very complicated claims. ,18,1,0.055556
+248,"And it's a frequency issue more than business severity issue, and we are watching that closely, but we do believe what we've done is appropriate.
+
+Got it. ",29,0,0.0
+249,"And, I guess, the second question would be around the expense ratio, and I think you guys gave some very specific numbers what you did regarding where you think that's going to go for this year and you talked about [Technical Difficulty] (34:50) generate off the real estate footprint. ",51,1,0.019608
+250,"So, if I go through – if I just look in your consolidated income statement, and I look at like the general and administrative expense, that was up. ",27,0,0.0
+251,"I look at non-operating expense and that was up for the full year, right? ",14,0,0.0
+252,"And I assume, some of those expenses that you've just discussed, the onetime, are running through that. ",18,0,0.0
+253,"I guess, when we think about those numbers for 2022, the general and administrative – just on a consolidated basis, in the non-operating, do you expect those to be flat with 2020? ",31,0,0.0
+254,Do you expect them to be down or should I look at 2021 as a base year? ,17,0,0.0
+255,"Sort of directionally just trying to understand where the resets happening in the expense ratio?
+
+Yeah, yeah. ",17,0,0.0
+256,That's a good question. ,5,1,0.2
+257,"I think the change in the book makeup, I'm going to start with the acquisition ratio first, because we shouldn't ignore it, right? ",25,0,0.0
+258,"But the change there...
+
+Yeah.
+
+...",5,0,0.0
+259,"is going to be reflected in the mix of business, and we're really focused on what we want. ",19,0,0.0
+260,"So, we're not hung up on that. ",8,0,0.0
+261,"But the G&A expense ratio, we have more work to do in the areas we talked about, right? ",19,0,0.0
+262,"Even though we produced a lot of head count, we still have some work to do with some home office and group staff. ",23,0,0.0
+263,We've got some corporate structure things we can take out. ,11,0,0.0
+264,We've got continued potential on the real estate side and third-party vendors. ,13,0,0.0
+265,"So, it is something that we're working at, and I'll let Scott answer it more specifically if he wants to here.
+
+Yeah. ",24,0,0.0
+266,"Thanks, Kevin, and thanks, Greg. ",5,0,0.0
+267,Maybe I'll just jump in a little bit there. ,10,1,0.1
+268,"Now, when – if we cast their minds back really about six to nine months ago when we talked about this process, we said that the expense ratio improvement was going to come from two key sources, right? ",37,0,0.0
+269,The first one being the increase in net earned premiums and that has happened. ,14,0,0.0
+270,"You've seen the impact of that come through in this year.
+
+",12,0,0.0
+271,"And secondly, we would see our expense initiatives start to take hold. ",12,0,0.0
+272,"Now, I feel good about the levels of head count reductions and clearly the service charges and the real estate footprint. ",21,0,0.0
+273,"Look, if you use 2021 as your baseline, I think that's probably a good starting point and go from there. ",21,1,0.047619
+274,"Now, you also asked about non-operating expenses. ",7,0,0.0
+275,"Clearly, we've taken some of those. ",7,1,0.142857
+276,They're hard to predict by nature. ,7,0,0.0
+277,"But look, I think, Kevin, you'd agree with me that from a real estate perspective, I think a large chunk of that is done. ",25,0,0.0
+278,"And look, we'll let you know as any others come up as we go forward in terms of non-operating numbers.
+
+Got it. ",23,0,0.0
+279,Thanks for the answers on that. ,6,0,0.0
+280,"I guess the final question then, I know others want to ask questions, so it would be around just capital management and the stock price is clearly now depressed. ",29,3,0.103448
+281,"And you have a plan for earnings this year and capital generation, what – and then you're balancing that with the rating agency, what's your view towards capital and the potential for share repurchase in 2022?
+
+Yeah. ",38,0,0.0
+282,"So, the capital that we have at the moment is appropriate for us to go straight through the business. ",19,0,0.0
+283,"I think we've – in terms of just reiterating what Scott said, the discussions we have with the regulators and the rating agencies has been very transparent and we have good relationships with them. ",34,1,0.029412
+284,"So, as far as uses of the capital, at the moment, it's all business for us. ",17,0,0.0
+285,"If we get to a point in the year where there's not as many business opportunities, I – we would consider a number of things.
+
+Got it. All right. ",29,0,0.0
+286,"Well, thanks for the answers.
+
+Yeah. Thanks, Greg.
+
+Thank you. ",10,0,0.0
+287,The next question is from Casey Alexander with Compass Point. ,10,1,0.1
+288,"You may proceed.
+
+",3,0,0.0
+289,"Good morning, Casey.
+
+",3,0,0.0
+290,"It is up, and I think that's why we talked about that. ",13,0,0.0
+291,"And, Scott, do you want to provide some specific commentary here?
+
+Yeah. ",12,0,0.0
+292,"Look, Casey, it's a good question. ",7,1,0.142857
+293,"And, obviously, there is bits of noise in those numbers. ",10,0,0.0
+294,Now what I would say is the trajectory in the US has been a fairly constant one. ,17,0,0.0
+295,"And, obviously, we've taken some actions on the international side of the house which certainly makes it look potentially a little more lumpy, right? ",25,0,0.0
+296,"You've got a factoring effect that we've exited or largely putting run of our European operations, Malta, Italy, and in addition to that, we just announced the sale of our Brazilian operations, right? So, I think...
+
+Right.
+
+...",39,0,0.0
+297,"on that basis, you've got to factor those components in. ",11,0,0.0
+298,"But then, obviously, with those out of there, you've got the underlying growth story that Kevin has talked about.
+
+Right. Okay. Secondly....
+
+",23,0,0.0
+299,"So, They're going to be roughly in line, right? ",10,1,0.1
+300,"I mean, what we're trying to do is emphasize the fact that we're – the business that we've got, what we're looking at, we're going to be retaining more of, because there is less reinsurance associated with those and there's also good growth prospects in these ongoing businesses. ",53,0,0.0
+301,"So, we feel really good about that. ",7,0,0.0
+302,"But when you strip it all away because of the $280 million that's still on the away, it's going to be about the same.
+
+Okay. ",27,0,0.0
+303,"The write-down of amortization and goodwill of Syndicate 1200, you mentioned that was in line with some similar businesses that you had seen transact. ",24,0,0.0
+304,"Is Syndicate 1200 a part of potentially the program to simplify the business and does the write-down make it more palatable given the transactions that you've seen with other companies?
+
+Yeah. ",32,0,0.0
+305,"So, I think people have been asking that question for two years, right, and I have been giving the same answer and still it's going to be the same, right? ",31,1,0.032258
+306,"We look at every business every quarter, and we try to see what are the opportunities for this in the near and mid-term. ",23,0,0.0
+307,"And the amount of work that's gone into that business and the work that's been done by the team has been fantastic as seen in the fourth quarter, right? ",31,0,0.0
+308,There were some challenges earlier in the year. ,8,0,0.0
+309,"But their expenses have come down, the underwriting margins are improving, and we're getting out of the more categories of those businesses where we haven't done well.
+
+",29,0,0.0
+310,"All that being said, there's an expense issue associated with it, which we still are working on. ",18,0,0.0
+311,"And so, we'll continue to look at that versus other businesses and where opportunities are and we've had [indiscernible] (43:12) sales or exits from different businesses in the US and outside. ",34,0,0.0
+312,"But if – as long as they're performing well, it'll continue to be a part of our specialty-focused business.
+
+Okay. ",21,0,0.0
+313,"And my last question...
+
+",4,0,0.0
+314,"I think I answered your question completely, but I'm not sure.
+
+Yeah. ",13,0,0.0
+315,"And so, my last question is, it seems like you engaged the third-party actuarial firm in the fourth quarter, because it was consequential based upon what you were finding and you felt like you needed some additional help to ferret it out. ",42,0,0.0
+316,"So, would it be fair to say that at least at this point in time, you would be unlikely to be engaging a third-party actuarial firm at the end of this year?
+
+",32,0,0.0
+317,"What we said when we first did it, we did it in the beginning of 2020 after I had gotten into the job, and we said at that point we would do it on a regular basis going forward. ",39,0,0.0
+318,And regular means sometime in the future. ,7,0,0.0
+319,"And so, with Scott coming on board and us closing out a year, just like with the noise that was in there, it made sense to do it at that point in time. ",33,0,0.0
+320,"And so, we'll continue to do it from time to time as we go forward and I think it's a good practice of ours.
+
+Okay. Good. ",28,0,0.0
+321,Thank you for taking my questions. ,6,2,0.333333
+322,"I appreciate it.
+
+Yes. ",4,0,0.0
+323,"Have a good day.
+
+Thank you. ",6,0,0.0
+324,There are no additional questions waiting at this time. ,9,1,0.111111
+325,"I would like to pass the conference back over to the management team for any additional remarks.
+
+Okay. ",18,0,0.0
+326,"I'd like to thank everyone for your interest in the company, your good questions, and thanking regulators, rating agencies, shareholders, policyholders, employees and other supporters of the organization, and we look forward to catching up with you in the near future. Take care.
+
+",44,2,0.045455
+327,That concludes the Argo Group fourth quarter 2021 earnings call. ,10,0,0.0
+328,Thank you for your participation. ,5,0,0.0
+329,You may now disconnect your lines.,6,1,0.166667

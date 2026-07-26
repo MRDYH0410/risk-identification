@@ -1,0 +1,74 @@
+{
+  "classification": "DEVELOPMENTAL_MODEL_C_ADVANTAGE_SUPPORTED",
+  "confirmatory_status": "DEVELOPMENTAL_INTERNAL_VALIDATION_ONLY",
+  "event_time_band": "16-20",
+  "event_time_interval": "(16, 20] quarters before endpoint",
+  "target_lead_q": 18.0,
+  "sample": {
+    "companies": 93,
+    "bankruptcy": 43,
+    "comparison": 50
+  },
+  "auc": {
+    "Model_A": 0.6986046511627907,
+    "Model_B": 0.6411627906976745,
+    "Model_C": 0.8153488372093024
+  },
+  "auc_ci95": {
+    "Model_A": [
+      0.5883662790697674,
+      0.8009302325581396
+    ],
+    "Model_B": [
+      0.5153488372093024,
+      0.76
+    ],
+    "Model_C": [
+      0.7209302325581396,
+      0.8974418604651162
+    ]
+  },
+  "paired_comparisons": [
+    {
+      "event_time_band": "16-20",
+      "target_lead_q": 18.0,
+      "comparison": "Model_C-Model_A",
+      "auc_comparator": 0.6986046511627907,
+      "auc_model_c": 0.8153488372093024,
+      "auc_difference": 0.11674418604651171,
+      "ci95_low": 0.020000000000000018,
+      "ci95_high": 0.2160465116279069,
+      "one_sided_p": 0.010599470026498675,
+      "p_value_method": "paired company score-swap permutation",
+      "bootstrap_method": "outcome-stratified paired company bootstrap"
+    },
+    {
+      "event_time_band": "16-20",
+      "target_lead_q": 18.0,
+      "comparison": "Model_C-Model_B",
+      "auc_comparator": 0.6411627906976745,
+      "auc_model_c": 0.8153488372093024,
+      "auc_difference": 0.17418604651162795,
+      "ci95_low": 0.08232558139534885,
+      "ci95_high": 0.2723255813953488,
+      "one_sided_p": 9.99950002499875e-05,
+      "p_value_method": "paired company score-swap permutation",
+      "bootstrap_method": "outcome-stratified paired company bootstrap"
+    }
+  ],
+  "joint_iut_p": 0.010599470026498675,
+  "decision_rule": {
+    "minimum_gain": 0.03,
+    "ci_lower_bound_must_exceed": 0.0,
+    "iut_alpha": 0.05,
+    "effect_size_pass": true,
+    "confidence_interval_pass": true,
+    "iut_significance_pass": true,
+    "all_criteria_pass": true
+  },
+  "bootstrap_iterations": 20000,
+  "permutation_iterations": 20000,
+  "multiplicity_note": "The 16--20Q cell was selected after inspecting multiple developmental windows. The result is not a prospectively multiplicity-controlled confirmation.",
+  "interpretation_guardrail": "The result establishes stronger cross-sectional discrimination at an approximately 4--5 year landmark in the current sample. It does not identify a legal-bankruptcy filing date or prove the first alarm time.",
+  "bootstrap_draws_sha256": "c736f26d989241c541bfd8983622d91546a278e7b1b454d479ed236d5087a37a"
+}

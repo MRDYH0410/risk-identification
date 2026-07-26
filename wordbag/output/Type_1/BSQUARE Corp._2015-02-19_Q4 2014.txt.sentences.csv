@@ -1,0 +1,384 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Please standby, we're about to begin. ",7,0,0.0
+1,Good day and welcome to the BSQUARE Corporation Fourth Quarter 2014 Financial Results Conference Call. ,15,0,0.0
+2,"Today's conference is being recorded.
+
+",6,0,0.0
+3,"At this time, I would like to turn the conference over to Jerry Chase, BSQUARE's Chief Executive Officer. ",19,0,0.0
+4,"Please go ahead sir.
+
+",4,0,0.0
+5,"In 2015, we will continue to focus on profitability and cash flow and we will undertake new initiatives to grow shareholder value. ",22,0,0.0
+6,"More about that in a few moments, but first a few comments about each of BSQUARE's three revenue lines; third-party software sales, engineering services and proprietary products. ",28,0,0.0
+7,"Third-party software sales under the leadership of Scott Caldwell, are the main driver of our top line revenue, generating 78% of our Q4 revenue and operating at 14% gross margin. ",30,0,0.0
+8,This is the group responsible for the launch of MobileV. ,10,0,0.0
+9,Engineering services drove 20% of our top line in Q4 and operated at a 29% gross margin. ,17,0,0.0
+10,"Under the leadership of Mark Whiteside, we continued to focus on deepening and expanding our relationships with existing customers, selectively growing our customer base and adding to the sales team.
+
+",30,0,0.0
+11,"Our proprietary product revenue represented only 2% of our top line in Q4, but with 85% gross margin. ",18,0,0.0
+12,Our DataV and MobileV initiatives are targeted at growing this portion of our business. ,14,0,0.0
+13,"In 2015, we will continue to bring our three revenue lines together to mutually support and grow our business. ",19,0,0.0
+14,"For example, we believe that both MobileV and DataV will offer opportunities for BSQUARE to offer licensing, engineering services and products as part of the bundled solution. ",27,0,0.0
+15,"The team work amongst Scott Caldwell, Mark Whiteside and Chief Architect, Dave Wagstaff is a competitive advantage for BSQUARE and is key to achieving our long-term objectives.
+
+",27,0,0.0
+16,"Now, some highlights from Q4 and some comments about our direction in 2015. ",13,0,0.0
+17,Coca-Cola continues to be a key and healthy customer for us. ,11,0,0.0
+18,"Google has become a key account and we have now grown our engagement with Google beyond project Tango and the Ford SYNC project continues to be a steady engagement for us.
+
+",31,0,0.0
+19,"Few comments about DataV, our Internet-of-Things offering. ",7,0,0.0
+20,"DataV is a combined offering of product and services that will turn raw device into useful, meaningful, and actionable information for business decision-making. ",23,0,0.0
+21,2014 was a building year for DataV and we expect to generate revenue from initial sales in 2015. ,18,0,0.0
+22,"DataV is initially finding traction with customers that manufacture and/or operate capital-intensive, mission-critical industrial equipment.
+
+",16,0,0.0
+23,"We believe DataV will help our customers improve equipment uptime, automate their field support forces, lower operational costs, lower time to market risk and enable new revenue opportunities for them and for us. ",33,1,0.030303
+24,We began calling on customers in earnest with DataV in Q3 and Q4 of last year. ,16,0,0.0
+25,"Currently, we have a small, but growing number of customer prospects in our sales pipeline. ",15,0,0.0
+26,We are engaging with customers to offer DataV as either a one-time sale with support or as a hosted solution using a Software-as-a-Service model. ,24,0,0.0
+27,"We look forward to reporting our DataV progress to you during the coming year.
+
+",14,0,0.0
+28,"Now, turning to MobileV, through our partnership with Aava Mobile, we launched MobileV in October and this product contributed $1 million to our revenue in Q4. ",26,0,0.0
+29,MobileV is targeted to OEMs building multiple device form factors to include durable and rugged-class handhelds and industrial tablets. ,19,0,0.0
+30,MobileV combines Windows Embedded 8.,5,0,0.0
+31,"1 along with cutting-edge Intel board reference designs from Aava Mobile and BSQUARE's proprietary software.
+
+",16,0,0.0
+32,"In the future, MobileV will also support Android 4.4. ",10,1,0.1
+33,"MobileV offers a robust production-ready platform reducing time-to-market development risk and costs, while allowing OEMs to focus on their value-added features and functionality. ",23,2,0.086957
+34,"MobileV is sold in two elements, for an upfront fee customers receive a package of production ready reference designs and licenses. ",21,0,0.0
+35,"As customers begin shipping their MobileV base products, BSQUARE will earn per device fees for Microsoft, Aava and BSQUARE licenses.
+
+",20,1,0.05
+36,"Before turning the call over to Marty Heimbigner, our CFO, I'd like to express my sincere gratitude to Harel Kodesh for his services at BSQUARE Board member. ",28,0,0.0
+37,Harel recently accepted the position of Chief Technology Officer and Officer of GE Software at General Electric. ,17,0,0.0
+38,"In this capacity Harel, will have significant leadership responsibility for GE's Industrial Internet business. ",15,0,0.0
+39,"Consequently, because of the potential for conflict of interest, Harel must step down from the BSQUARE Board. ",17,2,0.117647
+40,"We look forward to hopefully working with Harel in his new role and congratulate both GE and Harel on this outstanding appointment.
+
+",22,0,0.0
+41,"Marty Heimbigner, our CFO will address our fourth quarter and 2014 financial results. Marty?
+
+Thanks Jerry. ",16,2,0.125
+42,"With that business overview from Jerry, let me recap our financial results that reflect the restructuring that took place in 2013 and the hard work and talent of the entire BSQUARE team.
+
+",32,0,0.0
+43,We reported total revenue this quarter of $25.,8,0,0.0
+44,"6 million, slightly down about 1% from $25.",8,0,0.0
+45,"8 million in the same quarter in the prior year, and however, up 4% sequentially from $24.",17,0,0.0
+46,"5 million in the third quarter.
+
+",6,0,0.0
+47,Total revenue for the year was $95.,7,0,0.0
+48,"9 million, up 4% from $92.",6,0,0.0
+49,1 million in 2013. ,4,0,0.0
+50,"This growth in revenue was achieved while simultaneously reducing operating expenses and launching our new MobileV and DataV initiatives.
+
+",19,0,0.0
+51,Third party software sales were $20.,6,0,0.0
+52,"1 million this quarter, down 5% year-over-year from $21.1 million. ",11,0,0.0
+53,The decrease from the prior year quarter was attributable to a large Adobe Flash sale last year. ,17,0,0.0
+54,Third party software sales were up 4% quarter-over-quarter from $19.2 million. ,12,0,0.0
+55,"The quarter-over-quarter increase resulted from the recognition of $1 million in sales of MobileV in Q4.
+
+",16,0,0.0
+56,Third party software sales for the year were $73.,9,0,0.0
+57,"9 million, up 4% from $70.",6,0,0.0
+58,9 million in 2013. ,4,0,0.0
+59,"This increase in annual third party software sales was attributable to increased unit volumes of Microsoft licenses, initial sales of MobileV, and partially offset by a decline in average selling prices of Microsoft licenses.
+
+",34,1,0.029412
+60,"Service revenue was $5 million this quarter, up 17% year-over-year from $4.",12,0,0.0
+61,2 million and up 4% quarter-over-quarter from $4.8 million. ,10,0,0.0
+62,Service revenue for the year was $19.,7,0,0.0
+63,"7 million, up $1 million or 5% from $18.",9,0,0.0
+64,7 million in 2013. ,4,0,0.0
+65,"Service revenue was up year-over-year, primarily as a result of increased service revenue in Japan, offset by partially lower revenue in North America.
+
+",23,0,0.0
+66,"Proprietary software revenue was $560,000 this quarter, up 26% year-over-year from $444,000 and flat quarter-over-quarter. ",17,0,0.0
+67,Proprietary software revenue for the year was $2.,8,0,0.0
+68,"3 million, down 8% from $2.",6,0,0.0
+69,"5 million due to the continued decline in the sales of our legacy products.
+
+",14,0,0.0
+70,"Now, turning to gross profit and margin. ",7,0,0.0
+71,"Overall, gross profit was $4.",5,0,0.0
+72,8 million this quarter or 19% of total revenue compared to $4.,12,0,0.0
+73,5 million or 17% of revenue in the year ago quarter and $4 million or 16% of revenue in Q3. ,20,0,0.0
+74,Total gross profit for the year was $16.,8,0,0.0
+75,"5 million, up 10% from $15 million in 2013.
+
+",9,0,0.0
+76,"Service revenue in 2014 reflects revenue from two Japanese handset projects that increased service revenue gross margin in 2014 by 2%, and had a similar magnitude reduction in service gross margin in 2013.
+
+",33,0,0.0
+77,"Third-party software gross margin was 14% this quarter, compared to 19% in the year ago quarter and 14% in Q3. ",20,0,0.0
+78,"The year-over-year decrease was due to a large Adobe Flash sale in Q4, 2013 that increased that quarter above average gross profit, we generated on third-party software sales. ",28,0,0.0
+79,"Proprietary software gross margin was 85% this quarter, 56% in the year ago quarter and 74% in Q3.
+
+",18,0,0.0
+80,Fluctuations in proprietary software gross margin are generally driven by changes in revenue as the cost of sales is relatively fixed. ,21,0,0.0
+81,"Service gross margin was 29% this quarter, 7% in the year ago quarter and 20% in Q3. ",17,0,0.0
+82,The quarter-over-quarter increase was due to the completion of a Japanese handset project in recognition of the profit on that contract in Q4. ,23,2,0.086957
+83,"The year-over-year increase in engineering services margin up 13 percentage points from 11% in 2013 to 24% this year, was primarily due to the completion of two Japanese handset projects in 2014, as well as improved utilization and an increase in realized rate per hour in both North America and Europe of approximately 4%. ",54,0,0.0
+84,"Without the benefit of the Japan projects, engineering services margin would have been 22% in 2014 and 13% in 2013.
+
+",20,0,0.0
+85,Moving down the income statement to operating expenses. ,8,0,0.0
+86,Total operating expense was $3.,5,0,0.0
+87,"5 million this quarter, down 23% year-over-year from $4.",9,0,0.0
+88,5 million and up 7% quarter-over-quarter from $3.2 million. ,10,0,0.0
+89,The year-over-year decrease was primarily driven by the Q4 2013 restructuring that reduced employee head count and overhead expenses. ,19,1,0.052632
+90,"Total operating expense was $14 million for the year, down $4.",11,0,0.0
+91,1 million or 23% from $18.,6,0,0.0
+92,1 million in 2013. ,4,0,0.0
+93,This overall $4.,3,0,0.0
+94,"1 million reduction in operating expense was consistent with our plan and we enhanced efficiency of our business as reflected in the growth of top line revenue.
+
+",27,0,0.0
+95,"Now, I will speak to the bottom line results. ",9,1,0.111111
+96,We reported net income for the quarter of $1.,9,0,0.0
+97,4 million or $0.,4,0,0.0
+98,"12 per share compared to a net loss of $23,000 or $0.",13,0,0.0
+99,"00 per share in the year ago quarter and net income of $691,000 or $0.",16,0,0.0
+100,06 per share in Q3. ,5,0,0.0
+101,We reported net income for the year of $2.,9,0,0.0
+102,3 million or $0.,4,0,0.0
+103,20 per share compared to a net loss of $5.,10,0,0.0
+104,3 million or $0.,4,0,0.0
+105,47 per share in 2013. ,5,0,0.0
+106,The full year results in 2013 included the negative effect of a $2.,13,0,0.0
+107,"2 million increase in our deferred tax asset valuation allowance, which represented in effect of $0.",16,0,0.0
+108,20 per share for the year. ,6,0,0.0
+109,"This improvement in net income reflects the company's focus on increasing the efficiency of our core business and commitment to sustained profitability.
+
+",23,1,0.043478
+110,We generated adjusted EBITDAS of $1.,6,0,0.0
+111,"7 million this quarter compared to adjusted EBITDAS of $345,000 in the year ago quarter and adjusted EBITDAS of $1.",21,0,0.0
+112,1 million in Q3. ,4,0,0.0
+113,"Adjusted EBITDAS is a non-GAAP measure defined as operating income before depreciation, amortization and stock-based compensation. ",16,0,0.0
+114,"The reconciliation to the comparable GAAP financial measure can be found in our press release and on our website at bsquare.com.
+
+",22,0,0.0
+115,We generated adjusted EBITDAS of $4.,6,0,0.0
+116,1 million for the year compared to negative adjusted EBITDAS of $1.,12,0,0.0
+117,5 million in 2013. ,4,0,0.0
+118,Our cash and investments increased to $26.,7,0,0.0
+119,6 million at year-end from $21.,6,0,0.0
+120,1 million at the beginning of the year and $25.,10,0,0.0
+121,5 million at September 30. ,5,0,0.0
+122,"Our capital expenditures totaled $44,000 for the quarter and $320,000 for the year.
+
+",15,0,0.0
+123,"I will now turn the call back to Jerry for our closing remarks.
+
+",13,0,0.0
+124,"Thank you, Marty. ",3,0,0.0
+125,"Turning to Q1 outlook, historically the company's first quarter has had seasonal fluctuations resulting in lower revenues in subsequent quarters. ",21,0,0.0
+126,We currently expect that revenue will be between $22.,9,0,0.0
+127,5 million and $24.,4,0,0.0
+128,"5 million, and we expect to be GAAP profitable. ",9,0,0.0
+129,"You may recall that revenue for Q1 of 2014 was $22.7 million.
+
+",13,0,0.0
+130,"Moderator, please open the call for questions.
+
+Good afternoon. ",9,2,0.222222
+131,"First of all, congratulations on what was considered to be a transitional year that was pretty successful.
+
+Hey, Dave. Thank you.
+
+Okay. ",22,0,0.0
+132,"First question is on the MobileV shipment in December, did you quantify that? ",13,0,0.0
+133,"Was that – did you say that was $1 million?
+
+Yes. ",10,0,0.0
+134,"That was slightly over $1 million.
+
+Okay. ",7,0,0.0
+135,"How does that get allocated on a segment basis, is that partially between proprietary software and engineering services, can you tell me how that breaks out?
+
+",26,1,0.038462
+136,"Currently, it's all proprietary software. ",6,0,0.0
+137,"Going forward, we would expect – I'm sorry, I misspoke, currently it's all third-party software, going forward, we would expect it – we would include services and have a portion of our own proprietary product in there.
+
+Okay. ",38,0,0.0
+138,"And then what was the driver for the uptick in third – in proprietary software as well as the gross margin?
+
+",20,0,0.0
+139,"So for proprietary software, we actually have a year-over-year decline. ",10,0,0.0
+140,We have several legacy products that we have been selling and those have been slowly declining over the past several years. ,21,0,0.0
+141,"So from one quarter to the next, it's just fluctuations in the timing of purchases from customers. ",18,0,0.0
+142,"But it is an overall downward trend.
+
+Okay. ",8,0,0.0
+143,"And then my last question, then I'll step back into queue. ",12,1,0.083333
+144,"What kind of excess capacity do you have within your engineering staff right now, in your Services division? ",18,0,0.0
+145,"What kind of – with the staff that you have, in other words, I should word it better, what kind of revenue could we get up to without adding any capacity?
+
+",30,2,0.066667
+146,We generally look to – be able to generate around $5 million to $5.,13,0,0.0
+147,5 million with the staff that we have on hand. ,10,0,0.0
+148,"So we wouldn't need to add resources for that level of service revenue.
+
+Okay. Thank you.
+
+Hey, Jerry. ",19,0,0.0
+149,"Nice work on a continued progress to everyone at BSQUARE. Congratulations.
+
+Hey, Kevin. Thank you.
+
+Hi. Good. ",17,0,0.0
+150,So my – that is very encouraging. ,6,0,0.0
+151,"My concern is the engineering services as we continue to talk about it, it seems to have kind of plateaued at that 19% to 20% range maybe worse. ",28,2,0.071429
+152,What is the plan there? ,5,0,0.0
+153,"It's dragged out for about three years or four years now underperforming, is that going to become a focus now. ",21,1,0.047619
+154,"Now you've got sort of the basic operating cleaned up or what's the plan going ahead that you can share?
+
+",22,0,0.0
+155,"So we do under Mark Whiteside's leadership, we have adopted land and expand strategy with customer. ",17,0,0.0
+156,"So for example with Coca-Cola, with Google and we would continue to do that. ",14,0,0.0
+157,What you'll see us doing is focusing on a fewer larger customers and deepening our engagements. ,17,0,0.0
+158,"And then, we'll also be looking to wrap services around both MobileV and DataV going forward, and we believe that's a competitive advantage for us.
+
+Okay. ",28,0,0.0
+159,"So I mean what should we think of as the target there – for the target margin, because it's certainly not an acceptable range at the moment? ",27,0,0.0
+160,"30% to 35% is sort of the norm in a business like that, but how do you think about that right now? ",22,0,0.0
+161,"The land expand as to my recollection, it was part of the reason why it deteriorated, so poorly in the past, so what's new this time? ",27,2,0.074074
+162,"Would it be part two to that question?
+
+",8,0,0.0
+163,"So what we will be doing is, I think in previous conference calls, Kevin you have done a good job of pointing this out that needs to be an area of management attention. ",33,0,0.0
+164,"And what you'll see us doing is gradually chipping away at that and increasing those gross margins, increasing the efficiency. ",21,0,0.0
+165,We have not offered specific guidance on a target gross margin. ,11,0,0.0
+166,"But I think that the way we're going to improve that is as I mentioned deepening our engagements with lead customers and then wrapping services around a more of a product offering going forward.
+
+Okay. ",36,0,0.0
+167,"How patient should we be with that process, do you think? ",11,0,0.0
+168,"My last question.
+
+Okay. ",4,0,0.0
+169,"Thanks very much and keep on trucking.
+
+",7,0,0.0
+170,"And we'll go next to Ryan Vardeman at Palogic.
+
+Hey, guys. ",12,0,0.0
+171,Thanks for taking the question. ,5,1,0.2
+172,"Congrats on what seems to be another good quarter, it seems like you've starting to get a three quarters of GAAP profitability here, which is – I mean it looks great and generated a significant cash flow last year.
+
+Hey, Ryan. Thank you.
+
+",43,1,0.023256
+173,"At what point in the future, do you think you're going to be able to quantify the opportunity that we've got as it relates to the DataV [ph] perspective (23:29)?
+
+",33,0,0.0
+174,So fair question. ,3,1,0.333333
+175,Actually a fair question. ,4,1,0.25
+176,"So we're still investigating with our customers what that looks like, and so we do have a small, but growing engagement with customers on turning their data into – their raw data into actionable data. ",35,0,0.0
+177,We're having some discussions about whether that's sort of a large sale upfront with traditional support versus a SaaS model. ,22,0,0.0
+178,"And in the SaaS model of course we'd be more interested in design wins, socket wins if you will, and then monthly fees, monthly support fees et cetera. ",29,2,0.068966
+179,"So we do expect to gain revenue in 2015 that's not your question, your question is okay, how much? ",20,1,0.05
+180,We're not ready to talk about that yet. ,9,0,0.0
+181,"But, we will be forthcoming, we will – we do expect to recognize revenue in 2015, and we are engaged with customers in these discussions.
+
+",24,1,0.041667
+182,"What about looking out – it sounds like – how far out are we from having a true commercialized product with – [ph] that's functioning (24:44) and ready to deploy at a customer's site?
+
+",34,0,0.0
+183,We believe that we have a product now that we can engage with customers on proof-of-concepts. ,16,0,0.0
+184,"And the reason that's important is that our product depending on whether the customer is engaged in gathering the data or monitoring the devices or automating et cetera, it would engage our product at a different level. ",38,1,0.026316
+185,"And then what we do in that case is, is work with that customer to round out the product offering. So, close. ",22,0,0.0
+186,We are talking with customers and getting their direction in order to finalize the product and be ready to deploy. ,20,0,0.0
+187,"But, we are very close. ",5,0,0.0
+188,"We're being customer driven at this point and we do not believe that product availability would be in the way of revenue.
+
+Oh, okay. Great. ",26,0,0.0
+189,"If – once you have the specifications, you figure six months or nine months, you could have a production ready environment?
+
+",20,0,0.0
+190,I would say less than six months to nine months. ,10,0,0.0
+191,"I would say probably – I'd say less than six months to nine months.
+
+Okay. ",15,0,0.0
+192,And then what about as it relates to the opportunity? ,10,0,0.0
+193,I mean I guess you can define it either on a SaaS basis or on a traditional license maintenance model basis. ,21,0,0.0
+194,"But, when would you be prepared to put forth kind of your hopes and aspirations looking out two years or three years from a revenue perspective or something like that later this year or once you've got a production system deployed or I mean or just don't know yet?
+
+",51,0,0.0
+195,"Well, we don't know with specificity. ",7,0,0.0
+196,"At this time, we are still working through with prospects that we are talking to and understanding their – timeline for their deployments. ",22,0,0.0
+197,And the – essentially the economic model that they would be utilizing and how that impacts our revenues and forecast. ,19,0,0.0
+198,"It is certainly something that we're doing internally here probably it's going to be several quarters before we're in a position to share where we think the future is headed with respect to these initiatives at this point in time.
+
+Okay. ",44,1,0.022727
+199,"So without holding your feet too close to the fire maybe Q3 conference call, we could maybe have a more substantive conversation relates to that?
+
+",25,1,0.04
+200,"I think by Q3, Q4 timeframe, we will have much better understanding of where we are at with the customers that we're – are working with us at this point in time.
+
+Okay, wonderful. ",34,0,0.0
+201,"Thank you all very much and keep up the hard work.
+
+",11,0,0.0
+202,"We'll now take our follow-up from David Kanen at Aegis Capital.
+
+",12,0,0.0
+203,"Okay, just a comment on the year, since the restructuring you've been at a run rate in terms of adjusted EBITDA of about $1.",25,1,0.04
+204,"1 million per quarter, Q4 being the strongest one at $1.7 million. ",13,0,0.0
+205,"So you are at a run rate of like $4 million to $5 million, being over-capitalized as a shareholder something that I would like to see is returning some of that cash maybe $3 million a year, you'd still be building cash, you'd still have $26 million plus, I think it would be something that shareholders would welcome. ",60,0,0.0
+206,So that's my two cents on capital allocation. ,9,0,0.0
+207,"And then Ryan pretty much posed the other question I was going to ask. Thank you.
+
+Thanks Dave. ",18,1,0.055556
+208,"Yes, we are certainly looking at opportunities to enhance shareholder value and how we utilize that cash. ",17,0,0.0
+209,"Clearly, the initiatives that we had in 2014 with DataV and MobileV, we believe there will be opportunities related to those in the coming year. ",25,1,0.04
+210,And so that is part of our thinking as we evaluate the usage of that cash. ,16,0,0.0
+211,"But, we definitely appreciate your suggestion there.
+
+Okay. Yeah. ",9,0,0.0
+212,"I mean maybe a better way for me to freeze it, I should have said this before is while we're waiting for the call option of the DataV, MobileV initiatives, I think it would be welcomed to return some of that cash. ",43,2,0.046512
+213,"I think it would – it make the shareholder base more loyal, while we're waiting for that. ",17,0,0.0
+214,"Hopefully to ramp or to find out if it's truly going to be successful? Thank you.
+
+Yeah. ",18,0,0.0
+215,"Dave, I think those are fair comments. ",7,0,0.0
+216,As we've discussed in the past nothing is off the table. ,12,0,0.0
+217,We're running the company for you and the other shareholders. ,11,0,0.0
+218,I'll just stay with that. ,6,0,0.0
+219,Nothing is off the table. ,5,0,0.0
+220,"Your comments are well received and certainly, we understand it and stay-tuned, and we're running the company for the shareholders.
+
+Excellent. Thank you.
+
+",24,0,0.0
+221,"And we will take another follow up from Kevin Lyons at Moloco Partners.
+
+Hi. ",14,0,0.0
+222,"Yeah, I just want to follow up on what Dave said. ",11,0,0.0
+223,So we've talked about this a lot in the past obviously the different ways to return – of returning the cash to the shareholders and demonstrate a commitment to the profitability. ,31,4,0.129032
+224,I know Marty is new. ,5,0,0.0
+225,"The idea of spending more cash on really anything, I don't think we're quite there yet from a shareholder perspective, I don't think that's quite been earned yet. ",32,0,0.0
+226,I would encourage you not to do that. ,8,0,0.0
+227,"Get everything completely in order, get all the easy fixes done, and then we can talk about what you might want to do next where there is some ROI going forward. ",31,1,0.032258
+228,But that would be a mistake. ,6,0,0.0
+229,Doing anything with that cash other than growing at the time and proving that you can actually accumulate it over time and then return it to the shareholders in some fashion is would be my recommendation. ,36,0,0.0
+230,"So thank you.
+
+",3,0,0.0
+231,And there are no further questions in the queue. ,9,1,0.111111
+232,"At this time, I will turn the call back to Jerry Chase for any closing remarks.
+
+",16,0,0.0
+233,"Thank you, Blake. ",3,0,0.0
+234,"Before concluding the call, on behalf of the entire BSQUARE team, I'd like to thank our investors and our customers for your interest and for your business. ",28,0,0.0
+235,We look forward to reporting back to you next quarter. ,10,0,0.0
+236,"Thanks for joining us.
+
+",4,0,0.0
+237,And that does conclude today's conference. ,7,0,0.0
+238,We thank you for your participation.,6,0,0.0

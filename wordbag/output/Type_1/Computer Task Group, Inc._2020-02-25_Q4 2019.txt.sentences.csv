@@ -1,0 +1,356 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to your host, Jim Culligan. ",14,0,0.0
+1,"Please go ahead.
+
+",3,0,0.0
+2,"Thank you, Greg, and good morning, everyone. ",7,0,0.0
+3,"With me on today's call are Filip Gydé, CTG's President and Chief Executive Officer; and John Laubacker, Executive Vice President and Chief Financial Officer.
+
+",26,0,0.0
+4,"With that, I will now turn the call over to Filip for his opening remarks.
+
+",15,1,0.066667
+5,"Thank you, Jim. ",3,0,0.0
+6,Good morning to everyone joining us today on the phone and via webcast. ,13,0,0.0
+7,The fourth quarter marked a strong finish to a highly successful year for CTG. ,14,0,0.0
+8,Consolidated revenue grew 6.,4,0,0.0
+9,6% in the fourth quarter and 9.,7,0,0.0
+10,9% for the full year. ,5,0,0.0
+11,Our results were driven by continued momentum in our IT Solutions business combined with expanding new engagements across Europe. ,19,0,0.0
+12,"For the full year, IT Solutions business grew 24.",9,0,0.0
+13,"9%, contributing an increased mix of higher margin business and significant improvement in operating profitability consistent with our strategy. ",19,0,0.0
+14,"As a result, both full-year operating income and margin more than tripled year-over-year.
+
+",13,0,0.0
+15,"Additionally, earnings per share increased to reach a four-year high in both the fourth quarter and for the full year. ",20,0,0.0
+16,These strong financial results are confirmation that our strategy is working and is evidence of very solid execution by our team. ,21,0,0.0
+17,"Underlying our current strategic plan, there continues to be three fundamental objectives: first, to immediately expand operating margins and profitability; second, to generate longer-term revenue growth above that of our served markets; and third, to optimally allocate capital in support of continued [ph] improvement. ",44,0,0.0
+18,"(03:10)
+
+As we have outlined, at a high level, our strategy involves a transformational shift towards a more solution-centric organization. ",21,0,0.0
+19,"Today, this shift is meaningfully underway. ",6,0,0.0
+20,We are focused on taking actionable steps to position our IT Solutions business as the foundation of how we both operate and deliver value to our clients. ,27,0,0.0
+21,"These efforts include further capitalizing on our existing competitive strengths and capabilities, while simultaneously adapting our approach, offerings, and the delivery of solutions to address the current trends within our target market verticals.
+
+",33,0,0.0
+22,I want to emphasize that the reason we have chosen to focus on IT Solutions extends well beyond it being a higher margin business. ,24,0,0.0
+23,"In fact, as part of providing higher margin solutions to our clients, CTG is often required to assume more responsibility for, and management of, the delivery and outcome of those services. ",31,3,0.096774
+24,And one distinct benefit of this additional responsibility is that we are working closely with the client's management team. ,20,0,0.0
+25,"This frequently allows for deeper client relationships and increased client loyalty, which ultimately creates the opportunity to add value and generate increased profitability for both CTG and our clients.
+
+",29,0,0.0
+26,"In conjunction with our strategic initiatives to increase our focus and grow IT Solutions, we have also taken decisive actions to improve the profitability of our operations, particularly in North America. ",31,0,0.0
+27,"One of the most impactful adjustments, which we just completed during the fourth quarter, was the consolidation of our North American sales teams into a single operating unit with the focus on employing a solutions-first approach. ",36,0,0.0
+28,"In addition to the immediate efficiencies, this change generates, over time, this consolidation of effort along with shared goals will be critical to further expanding our IT Solutions business.
+
+",29,3,0.103448
+29,Taking a closer look at our IT Solutions business. ,9,0,0.0
+30,Revenue in the fourth quarter grew about 27% year-over-year and expanded to 38% of total revenue compared with 32% in the 2018 fourth quarter. ,24,0,0.0
+31,"For the full-year 2019, revenue from IT Solutions grew almost 25% and marked the second consecutive year of 20%-plus growth. ",21,0,0.0
+32,"While this impressive top line growth clearly demonstrates the momentum we are generating for CTG's Global Solutions offerings, the increasing mix of this higher margin IT Solutions business had a substantially larger positive impact on both our operating and bottom line profitability throughout 2019.
+
+",45,2,0.044444
+33,"A significant portion of this traction and year-over-year growth is directly attributable to the strong adoption of our core Global Solutions offerings, Application Advantage and EIM Advantage. ",27,0,0.0
+34,"Our current pipeline of engagements for these solutions offerings has remained [ph] soft (06:32), and we have continued to see expanding interest from new and existing clients in both North America and Europe.
+
+",34,0,0.0
+35,"In recognition of the anticipated opportunities that lie ahead, we are committed to increasing our sales team over the coming year. ",21,1,0.047619
+36,"We are actively working to accelerate the transformation of CTG's business and further expand our existing global solutions with new offerings, including testing. ",24,0,0.0
+37,"Consistent with this effort, we recently commenced the initial implementation of an automated testing solution for a leading integrated health care organization in Northeastern US, which represented CTG's first testing solutions engagement in North America.
+
+",36,0,0.0
+38,One of the significant drivers of growth in 2019 was our Health Solutions business. ,14,0,0.0
+39,Our consistent ramp of new and expanded contract wins generated four consecutive quarters of organic year-over-year growth. ,17,1,0.058824
+40,"For the full year, this resulted in Global Health Solutions revenue increasing more than 12% over 2018. ",17,0,0.0
+41,"As part of our successful repositioning and ongoing investments to better align CTG's Solutions offerings with current trends in the health care industry, we are increasingly addressing the challenges associated with the adoption of value-based care, including clients' growing needs for data analytics, testing, deployment and optimization of electronic health records, and related changes in workflow.
+
+",57,1,0.017544
+42,Another key driver of our growth and progress in 2019 was Europe. ,12,0,0.0
+43,"Revenue in the fourth quarter grew 25% year-over-year in local currency, and for the full year grew over 27% in local currency. ",22,0,0.0
+44,"Underlying the sustained outperformance of our European operations was continued new business momentum, coupled with revenue contribution associated with our acquisition of Tech-IT in early 2019. ",26,0,0.0
+45,"Despite a challenging macroeconomic environment, we continue to benefit from our long-standing relationships with prominent European Union institutions and large financial services clients, several of which we successfully leveraged into new or expanded contracts.
+
+",34,1,0.029412
+46,"Specific to the fourth quarter, business activity in Belgium was particularly strong, with a series of new client wins. ",19,0,0.0
+47,"Additionally, as a result of realized synergies in our expanded portfolio of end-to-end IT Solutions, the CTG team secured several sizable IT infrastructure and implementation solution contracts in Luxembourg during the fourth quarter.
+
+",33,1,0.030303
+48,I am also pleased to report that we successfully completed the remaining integration activities associated with our early 2019 acquisition of Tech-IT. ,22,0,0.0
+49,This is the second acquisition we have successfully integrated into CTG in the last two years. ,16,0,0.0
+50,"We have an outstanding team of talented people committed to the long-term success of the combined organizations, a culture that promotes success and welcomes our new associates, and the commitment of the leadership team to ensure the integration is ultimately a success. ",42,5,0.119048
+51,"It is truly something I am proud of as the leader of CTG.
+
+",13,0,0.0
+52,The Tech-IT transaction and our purchase of Soft Company in 2018 has played a significant role in the growth and success of CTG over the past two years. ,28,0,0.0
+53,"In terms of our consolidated financial results, these acquired businesses overall performed exceptionally well, increased our top-line growth, and were immediately accretive to CTG's operating profitability.
+
+",27,0,0.0
+54,"In 2019, Soft Company contributed with an operating margin of more than 7%, while Tech-IT performed even better, with an operating margin of more than 9.5%. ",27,0,0.0
+55,These transactions have also provided strategic synergies and benefits. ,9,0,0.0
+56,"Soft Company has expanded CTG's footprint in Europe by establishing a solid presence in France, with services including business intelligence, analytics, and mobile application development.
+
+",26,0,0.0
+57,"Tech-IT added highly complementary services, including infrastructure development and integration, software development and cloud services, giving us the ability to deliver complete end-to-end solutions offerings to existing and prospective clients in Europe. ",32,0,0.0
+58,"Both of these acquisitions significantly accelerated the growth of our Solutions business and our ability to accelerate CTG's broader strategic shift to a solution-centric organization.
+
+",26,0,0.0
+59,Each company continues to be well-managed and presents a faster means of adding revenue and profits compared with what would have been required to achieve equivalent results utilizing a purely organic strategy. ,32,1,0.03125
+60,"We plan to continue to opportunistically pursue targeted acquisitions that accelerate our strategic plan and the shift to IT Solutions which yields higher margins, and which are immediately accretive to growth and profitability.
+
+",33,1,0.030303
+61,Shifting to an update on our IT Staffing business. ,9,0,0.0
+62,Our ongoing priority in this area is to improve the overall operating performance. ,13,0,0.0
+63,"Over the past few quarters, we have refined our approach and we are now significantly more selective on both new staffing engagements as well as conducting thorough evaluations of existing contracted services.
+
+",32,1,0.03125
+64,"In addition to concentrating our sales efforts on higher value IT and professional staffing and services with middle market companies, we have recently begun taking steps to more proactively transition away from certain lower margin business. ",36,0,0.0
+65,"We are also committed to maintaining an efficient low-cost delivery organization, capable of supporting higher volume clients, while remaining disciplined on pricing and resource prioritization.
+
+",25,1,0.04
+66,"Looking ahead, we will continue to actively explore and discuss potential new strategic offerings that could present opportunities with certain existing clients to convert select staffing services to manage services engagements. ",31,1,0.032258
+67,"If successful, we believe such managed services engagements would prove mutually beneficial to CTG and our clients by enabling potential cost savings, higher profitability and added value.
+
+",27,2,0.074074
+68,"In December, we were proud to announce that CTG had earned the designation as a Great Place to Work-Certified in the US. ",22,0,0.0
+69,This was the first year that our US operations have participated in this comprehensive certification program and this achievement complements CTG's previously certified workplaces throughout Europe. ,27,0,0.0
+70,The certification positively affects the way in which prospective employees look at CTG and provides a clear advantage to the company when recruiting and hiring IT and other talented people in a competitive marketplace. ,34,0,0.0
+71,"Certification highlights our strong company-wide commitment to cultivating a workplace that attracts, develops and retains the best people.
+
+",18,2,0.111111
+72,"We made tremendous progress over the past year, and it is rewarding to see the positive impact reflected in our financial results for all four quarters and the full year. ",30,0,0.0
+73,One of the guiding principles for my career has been to underpromise and overdeliver. ,14,0,0.0
+74,"As CEO, I am absolutely committed to continuing to build on our success and what we have accomplished to-date, creating a track record of reliability.
+
+",25,0,0.0
+75,"We implemented this style when I was appointed CEO and it is clear that this approach has boosted the organization's confidence, created strong momentum and is accelerating as we transform the company. ",33,0,0.0
+76,"We remain highly confident in our strategy, and I believe that our persistent focus on disciplined execution will enable us to continue driving transformational growth in our IT Solutions business and ultimately succeed in positioning CTG as a premier global solutions provider.
+
+",42,0,0.0
+77,"I will now turn the call over to John for a detailed review of our fourth quarter results as well as our financial guidance for 2020.
+
+",26,0,0.0
+78,"Thank you, Filip. ",3,0,0.0
+79,And good morning to those of you joining us on today's conference call. ,14,0,0.0
+80,"As reported in this morning's press release, consolidated revenue in the fourth quarter was $99.",16,0,0.0
+81,3 million compared with $97.,5,0,0.0
+82,"2 million in the third quarter of 2019, and $93.",10,0,0.0
+83,1 million in the fourth quarter of 2018. ,8,0,0.0
+84,Currency translation had a negative $1.,6,0,0.0
+85,3 million impact on revenue in the fourth quarter. ,9,0,0.0
+86,"Billable days in the fourth quarter were 65 compared with 63 days in the third quarter of 2019 and 64 days in the year ago fourth quarter.
+
+",27,0,0.0
+87,Solutions revenue in the fourth quarter of 2019 increased 15.,10,0,0.0
+88,2% sequentially and by nearly 27% year-over-year to $37.,9,0,0.0
+89,"9 million, representing 38.",4,0,0.0
+90,2% of total revenue. ,4,0,0.0
+91,"For comparison, Solutions revenue was 32.",6,0,0.0
+92,1% of total revenue in the fourth quarter of 2018. ,10,0,0.0
+93,"The increase in IT Solutions revenue reflects continued new business momentum in Europe driven in part by realized synergies from the acquisition of Tech-IT in early 2019.
+
+",27,0,0.0
+94,Staffing revenue in the fourth quarter of 2019 was $61.,10,0,0.0
+95,"4 million, or 61.",4,0,0.0
+96,"8% of total revenue, a decline of 4.",8,0,0.0
+97,5% sequentially and 2.9% year-over-year. ,6,0,0.0
+98,Revenue from IBM in the fourth quarter was $21.,9,0,0.0
+99,"4 million, or 21.",4,0,0.0
+100,"6% of total revenue, compared with $21.",7,0,0.0
+101,"3 million, or 21.",4,0,0.0
+102,"9% of total revenue, in the third quarter of 2019, and $20.",12,0,0.0
+103,1 million or 21.,4,0,0.0
+104,5% of total revenue in last year's fourth quarter. ,10,0,0.0
+105,"No other client represented more than 10% of revenue during the fourth quarter or for the full year of 2019.
+
+",20,0,0.0
+106,We have been working with IBM over the past several months to renew our contract. ,15,1,0.066667
+107,"The contract has been extended on an interim basis to May 1, 2020 as the terms and conditions of a longer-term extension continue to be negotiated. ",26,0,0.0
+108,Direct costs as a percentage of revenue were 79.,9,0,0.0
+109,6% in the fourth quarter of 2019 compared with 80.,10,0,0.0
+110,"7% in the third quarter of 2019, and 81% of revenue in the year-ago quarter.
+
+",15,0,0.0
+111,The GAAP operating margin in the fourth quarter of 2019 was 2.,12,0,0.0
+112,5% compared with 1.,4,0,0.0
+113,"6% in the third quarter of 2019, and negative 0.",10,0,0.0
+114,8% in the year-ago quarter. ,5,0,0.0
+115,"The non-GAAP operating margin in the fourth quarter of 2019, which excludes acquisition-related expenses, was 3.",16,0,0.0
+116,1% compared with 2.,4,0,0.0
+117,4% in the third quarter of 2019 and 0.,9,0,0.0
+118,4% in the year-ago quarter. ,5,0,0.0
+119,The GAAP and non-GAAP operating margins in the fourth quarter of 2019 were at the highest level in four years. ,20,0,0.0
+120,"The effective income tax rate in the fourth quarter of 2019 was 34%, compared with 33.",16,0,0.0
+121,"5% in the third quarter of 2019.
+
+",7,0,0.0
+122,GAAP net income in the fourth quarter of 2019 was $1.,11,0,0.0
+123,7 million or $0.,4,0,0.0
+124,"12 per diluted share, which included $0.",7,0,0.0
+125,02 per share in acquisition-related expenses and again were at the highest level in four years. ,16,0,0.0
+126,This compared with net income in the third quarter of 2019 of $0.,13,0,0.0
+127,9 million or $0.,4,0,0.0
+128,"06 per diluted share, which included $0.",7,0,0.0
+129,04 per share in acquisition-related expenses. ,6,0,0.0
+130,GAAP net loss in the year ago fourth quarter was $5.,11,0,0.0
+131,3 million or $0.,4,0,0.0
+132,"39 per share, which included $0.",6,0,0.0
+133,06 per share in acquisition-related and severance expenses as well as $0.,12,0,0.0
+134,"36 per diluted share in tax-related items.
+
+",7,0,0.0
+135,"CTG's total head count at the end of the fourth quarter was approximately 3,950 compared with 4,350 at the end of the third quarter of 2019 and 4,158 at the end of the year ago fourth quarter. ",41,1,0.02439
+136,The year-over-year head count decrease primarily reflects a reduction in staffing revenue I mentioned earlier as we transition away for some lower margin Staffing business. ,25,0,0.0
+137,"Approximately 90% of our fourth quarter 2019 head count was billable.
+
+",11,1,0.090909
+138,Turning to our balance sheet. ,5,0,0.0
+139,Cash and cash equivalents at the end of the fourth quarter were $10.,13,0,0.0
+140,8 million and we had $5.,6,0,0.0
+141,"3 million of outstanding long-term debt, resulting in net cash of $5.5 million. ",14,0,0.0
+142,Capital expenditures in the fourth quarter of 2019 were $1.,10,0,0.0
+143,"2 million, compared with $583,000 in the third quarter of 2019 and $371,000 in the fourth quarter of 2018.
+
+",21,0,0.0
+144,"As outlined in this morning's press release, we published guidance for the full-year 2020, which highlights our expectation to realize increased operating profits and continued year-over-year earnings growth – earnings per share growth. ",33,0,0.0
+145,"Specifically for the full year, we anticipate revenue to be in the range between $380 million and $400 million and GAAP net income to be in the range between $0.32 and $0.",33,0,0.0
+146,38 per diluted share. ,4,0,0.0
+147,"Excluding acquisition-related expenses, we expect non-GAAP net income for the full year to be in the range between $0.42 and $0.",22,0,0.0
+148,"48 per diluted share.
+
+",4,0,0.0
+149,"In support of these objectives, we have recently taken advantage of select opportunities to aggressively transition away from less profitable Staffing business as we accelerate our shift towards an increased mix of higher margin Solutions business. ",36,0,0.0
+150,"Specific to the 2020 first quarter, we expect a three fewer billable days than the fourth quarter of 2019 and near-term headwinds associated with the transition away from the lower margin Staffing business will result in revenue of approximately $87 million. ",41,0,0.0
+151,"However, because of an improved mix of business and operating performance, we expect earnings per share for the first quarter of 2020 to increase by approximately 50% over the first quarter of 2019.
+
+",33,0,0.0
+152,"As indicated by our comments on today's call, we are very pleased with the team's focused execution on our strategy over the last year, which contributed to our exceptional results for both the fourth quarter and the full-year 2019. ",41,0,0.0
+153,"As we progress throughout 2020, we believe our ongoing actions to transform the company and focus on being a solution-centric enterprise will lead to further improvement in our operating results and result in another strong year for CTG.
+
+",38,3,0.078947
+154,"Greg, could you please manage our question-and-answer session?
+
+",8,0,0.0
+155,"Hi, good morning and nice results from the quarter. ",9,0,0.0
+156,"First question I had, it doesn't look like it from the fourth quarter performance. ",15,0,0.0
+157,But have you seen any sort of impact on your business from either the macro uncertainty or the coronavirus [ph] fears? ,21,2,0.095238
+158,"(22:55) Just curious how your customer base, and in particular some of the health care providers that you serve, are responding to things in terms of better sales cycles, given all these factors?
+
+Hi, Kevin. Good morning. ",38,0,0.0
+159,"No, we haven't seen any specific effect of what's happening around the coronavirus. ",15,0,0.0
+160,"But obviously, we are monitoring what happens and where we have close conversations with all of our main clients. ",19,0,0.0
+161,"At this moment, there's nothing to report.
+
+Great. ",9,0,0.0
+162,"And just turning to some of the changes you've made within your North American sales organization, wondering if you could provide a little bit more detail just in terms of how your sales capacity might look coming into this year versus where you were a quarter ago, any sort of changes in terms of incentive, in terms of the incentive plan? ",62,3,0.048387
+163,"And what, if any, disruption you might anticipate from some of the efforts you've made?
+
+",16,1,0.0625
+164,"Well, if you look to our sales team a year ago, we had different sales teams divided over the lines of business. ",22,0,0.0
+165,"What we have done now is we brought everybody together in one sales team under the same leadership using the same sales process, same KPIs, and as you mentioned, also same incentive program. ",33,0,0.0
+166,We don't see disruption. ,5,0,0.0
+167,We just see continued evolution as our incentive programs are fully in line with our transition to a solutions-centric organization. ,20,0,0.0
+168,"So, we are focusing our incentive program to reward Solutions business and make sure that all members of the sales team are focusing to sell our Global Solutions in all parts of our business.
+
+",34,0,0.0
+169,"And as we said, we're committed to grow our sales team. ",12,0,0.0
+170,Now we have a strong structure. ,6,0,0.0
+171,"We have one process one, one set of KPIs. ",9,0,0.0
+172,It's all in the ONE CTG approach. ,8,0,0.0
+173,"Now, we're ready to grow that team further with the business, to grow our Solutions business [ph] first – fast (25:18).
+
+Understood. ",23,0,0.0
+174,"And just in terms of the strong Solutions growth within the fourth quarter, it seemed like a lot of that came out of the Tech-IT organization or maybe the acquisitions you've made over the past two years. ",38,2,0.052632
+175,"Could you just add a little bit more in terms of any sort of synergies that you're seeing from the – for instance, are you seeing success in selling those services into the old CTG base or vice versa? ",39,0,0.0
+176,"Just any more color would be helpful.
+
+",7,0,0.0
+177,"Yes, we're actually seeing it in both directions. ",9,0,0.0
+178,"We've seen the former CTG Luxembourg clients where we were selling now the Tech-IT services, so hardware, software, cloud services. ",21,0,0.0
+179,And we've also opened up the Tech-IT clients for the CTG services. ,13,0,0.0
+180,"We're sharing consultants, we are answering RFPs together. ",9,0,0.0
+181,"And frankly, we are answering RFPs that none of us could have answered on our own before. ",17,1,0.058824
+182,"And we're winning several contracts because of the combination.
+
+",10,1,0.1
+183,And that's the purely financial part of it. ,9,0,0.0
+184,"Obviously, if you look at being able to provide end-to-end IT Solutions, [ph] not with only (26:38) in Luxembourg but all those solutions we can provide in to our clients in Europe, in Belgium, in France too. ",38,0,0.0
+185,"That creates a very different competitive positioning going forward.
+
+All right. Great. ",12,0,0.0
+186,And then just a couple of questions on the staffing side of the business. ,14,2,0.142857
+187,You guys mentioned that you had identified some more lower margin staffing work that you're not going to undertake this year. ,22,0,0.0
+188,Can you quantify how much of a headwind to growth that is in your fiscal 2020 guidance? ,17,0,0.0
+189,"And whether your guidance currently contemplates everything you anticipate forgoing for this year or if you're still evaluating other opportunities that might not fit CTG going forward?
+
+Hi, Kevin. ",30,2,0.066667
+190,This is John. ,3,0,0.0
+191,"We have not quantified the specific amount that we have disengaged from so far to-date, but it is a fairly significant portion. ",22,0,0.0
+192,You may recall from my comments during the call that we were down sequentially in Staffing revenue and down year-over-year. ,20,1,0.05
+193,And that's a direct result from taking a look at opportunities to understand the work in front of us. ,20,0,0.0
+194,How does – what is that work? ,6,0,0.0
+195,What is the client? ,4,0,0.0
+196,What are the long-term prospects? ,5,0,0.0
+197,"How does it fit into our solutions-centric plan and disengage from it?
+
+",12,0,0.0
+198,"So although we haven't disclosed a specific amount, that is what's directly driving the decrease sequentially and year-over-year in Staffing. ",22,1,0.045455
+199,I will tell you that we do anticipate that we will continue to look very critically at engagements as they come due. ,22,0,0.0
+200,We have anticipated that we would disengage from a variety of work in 2020 like we did at the end of the second half or the end of 2019. ,29,1,0.034483
+201,"And all of that is already worked into the guidance that we provided.
+
+Got it. ",15,0,0.0
+202,"And then just on the IBM relationship, you mentioned you have an extension through May here as you negotiate a longer-term agreement. ",22,0,0.0
+203,"I think for the past renewal, or maybe the past two, it's been more sort of kind of a one-year extension. ",22,1,0.045455
+204,"Can you just talk about any sort of changes you'd anticipate in this construct in terms of either the duration or the scope of services that you're providing?
+
+Yeah. ",31,1,0.032258
+205,I don't think that we're looking at a significant change of scope of services that we're providing. ,20,0,0.0
+206,"Typically in previous renewals, and you'd mentioned this, that they – IBM starts at negotiation process within the last three months or the last quarter or so before an expiration. ",30,0,0.0
+207,And we did start talking to them about the things that they were thinking and the opportunities that they wanted to see in a new engagement. ,26,0,0.0
+208,"And at this point in time as you know, as I'm sure you're aware, there's been some changes on the IBM side of the fence as well with leadership.
+
+",32,0,0.0
+209,And so the process has gone relatively slowly. ,8,0,0.0
+210,We're – we have a great relationship or great conversation with them. ,12,0,0.0
+211,"I have no concerns about the extension of the contract, but for now it's been extended for four months to May 1. ",23,0,0.0
+212,"And as we continue to negotiate the terms and conditions going forward, we expect it to be in place. ",19,0,0.0
+213,"And I can't say it will be the same as it's been in the past, but we feel good about all the discussions we've had to-date.
+
+All right. ",31,0,0.0
+214,"Well, thank you for taking the questions. ",7,1,0.142857
+215,"Congrats on the strong finish to 2019 and good luck here in 2020.
+
+Thanks.
+
+",14,0,0.0
+216,"And at this time, there are no further questions.
+
+",9,1,0.111111
+217,"Thank you, Greg. ",3,0,0.0
+218,"We were pleased to close out a very successful year with strong fourth quarter results.
+
+",15,0,0.0
+219,"How far are you along? That's it?
+
+Mr. ",9,0,0.0
+220,"Culligan, please go ahead.
+
+Okay. ",5,0,0.0
+221,"We were pleased to close out a very successful year with strong fourth quarter results, which included earnings at a multi-year high. ",22,0,0.0
+222,"I extend my appreciation to the entire CTG team for their dedication and efforts without which our accomplishments of the past year would not have been possible.
+
+",27,1,0.037037
+223,"Entering 2020, growth of our IT Solutions business will continue to serve as a fundamental driver of profitability improvements. ",19,1,0.052632
+224,"We are actively working to accelerate the transformation of our business and further expand CTG's Global Solutions offerings, which will enable us to deliver value to our clients, while also capitalizing on the increasing mix of higher margin business.
+
+",40,0,0.0
+225,"Focused execution on our strategic plan will remain paramount to achieving our objectives of increased profitability and sustainable long-term growth, both of which we believe are fundamental to our priority of successfully unlocking significant value for CTG shareholders.
+
+",38,5,0.131579
+226,"As always, I want to thank you for participating on today's conference call and for your continued support of CTG. ",21,2,0.095238
+227,"Greg, you may now disconnect.
+
+Thank you. ",7,1,0.142857
+228,"Ladies and gentlemen, that does conclude your conference for today. ",10,0,0.0
+229,Thank you for your participation and for using AT&T Teleconferencing. ,11,0,0.0
+230,You may now disconnect.,4,1,0.25

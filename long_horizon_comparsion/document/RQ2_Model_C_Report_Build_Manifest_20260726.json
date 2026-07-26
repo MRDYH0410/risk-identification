@@ -1,0 +1,44 @@
+{
+  "report": "C:\\MRDYH\\paper\\risk identification\\code\\document\\codex third round\\RQ2_Model_C_Methodology_and_Results_CN_20260726.docx",
+  "source_primary_conclusion": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\output\\model_c_primary\\model_c_primary_conclusion.json",
+  "source_sensitivity_conclusion": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\output\\model_c_primary\\model_c_sensitivity_conclusion.json",
+  "figures": [
+    "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\model_c_primary\\figure_mc_01_primary_joint_advantage.png",
+    "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\model_c_primary\\figure_mc_03_development_candidate_16_20q.png",
+    "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\figures_output\\model_c_primary\\figure_mc_04_current_state_trajectory.png"
+  ],
+  "primary_classification": "PRIMARY_MODEL_C_HYPOTHESIS_NOT_SUPPORTED",
+  "developmental_supportive_cells": [
+    {
+      "event_time_band": "16-20",
+      "target_lead_q": 18.0,
+      "auc": {
+        "Model_A": 0.6986046511627907,
+        "Model_B": 0.6411627906976745,
+        "Model_C": 0.8153488372093024,
+        "Model_C_Late": 0.7409302325581395,
+        "Model_C_Hybrid": 0.7886046511627907
+      },
+      "joint_iut_p": 0.010599470026498675,
+      "minimum_auc_gain": 0.11674418604651171,
+      "paired_comparisons": [
+        {
+          "comparison": "Model_C-Model_A",
+          "auc_difference": 0.11674418604651171,
+          "ci95_low": 0.020000000000000018,
+          "ci95_high": 0.2160465116279069,
+          "one_sided_p": 0.010599470026498675
+        },
+        {
+          "comparison": "Model_C-Model_B",
+          "auc_difference": 0.17418604651162795,
+          "ci95_low": 0.08232558139534885,
+          "ci95_high": 0.2723255813953488,
+          "one_sided_p": 9.99950002499875e-05
+        }
+      ]
+    }
+  ],
+  "cleanup_files": 107,
+  "cleanup_bytes": 257517207
+}

@@ -1,0 +1,727 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to Fred Callon, Chairman and CEO. ",15,0,0.0
+1,"Please go ahead.
+
+",3,0,0.0
+2,We may also discuss non-GAAP financial measures such as discretionary cash flow. ,12,0,0.0
+3,Reconciliation and calculation schedules for such non-GAAP financial measures are available on our first quarter 2012 results news release and our filings with the SEC and can be referenced there on our website at www.callon.,36,0,0.0
+4,"com for subsequent review.
+
+",4,0,0.0
+5,"Thank you, Joe. ",3,0,0.0
+6,I'll start the call this morning with a few comments on the company and then turn the call over to Gary for an operations update. ,26,0,0.0
+7,Bob will then discuss our financial results for the quarter and then we will open the call up for question-and-answer. ,20,0,0.0
+8,During our operations update in February we discussed the evolution of our Permian operations into a horizontal program that combined elements of being both a fast follower in the Wolfcamp B and the early mover in the Cline shale. ,39,0,0.0
+9,"We continue to progress our execution on the timeline we presented at that time and we're looking forward to our drilling results in the coming quarters.
+
+",27,0,0.0
+10,In terms of recent activity on that front as well as our broader Permian operations I'd like to highlight the following. ,22,0,0.0
+11,Our first quarter 2012 Permian basin production increased nearly 150% compared to the first quarter of 2011 as our vertical Wolfberry program evolves. ,23,0,0.0
+12,"As discussed previously we are currently hydrating that vertical program and complementing our legacy Permian drilling focus with near-term horizontal initiatives which we expect will further improve our capital efficiency and growth potential in the basin.
+
+",36,2,0.055556
+13,During April 2012 we accepted delivery of a fit-for-purpose drilling rig under a two-year contract to support the horizontal drilling program we initiated for the Wolfcamp Shale on our Southern Midland Basin properties and for the Cline in the northern part of the basin. ,44,1,0.022727
+14,"We spot our first Wolfcamp B horizontal well on April 20 at East Bloxom and we are currently on schedule with our anticipated time line.
+
+",25,1,0.04
+15,We expect to finish drilling of this horizontal oil well by the end of May and fracture stimulate the well in June. ,22,1,0.045455
+16,We have commenced production on four wells drilled to-date at the Pecan Acres field. ,14,0,0.0
+17,The first two wells have demonstrated initial 24-hour production rates of 200 barrels of oil equivalent a day and are averaging 90% oil. ,23,0,0.0
+18,The other two wells are currently flowing back to cover all results from this field are exceeding initial type curve expectations. ,21,0,0.0
+19,"After finalizing our drilling locations following additional technical work we began the Permian process and initial infrastructure work for one vertical and three horizontal wells we plan to drill on our Borden County acreage starting in July.
+
+",37,0,0.0
+20,Moving to our offshore operations as announced in February our Medusa and Habanero fields will be experiencing scheduled downtime. ,19,0,0.0
+21,"While this – will cause a drag on production growth in 2012, we expect that 2013 production from these combined fields will be back to levels approaching what we experienced in 2008, following the completion of the Habanero number two sidetrack.
+
+",40,1,0.025
+22,"In addition, we are scheduled to review future drilling locations at our Medusa Field with our partners this month and are excited about the incremental opportunities that our Deepwater position continues to provide.
+
+",33,0,0.0
+23,"On the financial side, we are pleased to report that we foresee a commitment letter for a $200 million credit facility with a maturity of July 2014. ",27,2,0.074074
+24,"In addition, our borrowing base would be increased to $60 million under the letter agreement doubling the level that was in place in 2010. ",24,0,0.0
+25,"We view this liquidity and conservative capital structure as a significant asset for the execution of our new initiatives in the Permian, as well as for the pursuit of additional acquisition opportunities to grow and complement our core onshore areas of operation.
+
+",42,0,0.0
+26,"I'll now turn the call over to Gary to discuss operations.
+
+",12,0,0.0
+27,"Thank you, Fred, and good morning. ",6,0,0.0
+28,I'll start with the Permian production update focusing on our first four Pecan Acres wells. ,16,0,0.0
+29,"The first two wells had peak production rates of 200 gross barrels of oil equivalent per day each, and we now have all four wells flowing back through the tank battery. ",31,0,0.0
+30,"Average production for the last week from all four wells was 723 gross barrels oil equivalent per day, with the last two wells continuing to clean up following fracture stimulation.
+
+",30,0,0.0
+31,Production is 90% oil and 10% gas. ,7,0,0.0
+32,"Early results are exceeding our type curve for the area and validate our expectations for 150,000 barrels of oil equivalent per well. ",23,0,0.0
+33,We have drilled the fifth well and are currently drilling the sixth well. ,13,0,0.0
+34,"The fifth, sixth and seventh wells are being drilled from the same surface pad and are scheduled to be fracture stimulated in July.
+
+",23,0,0.0
+35,The balance of our vertical Permian program has been focused on our Bloxom and Carpe Diem fields stimulating 11 wells since the beginning of the year as we continue to work down our inventory of wells waiting on completion. ,39,0,0.0
+36,"Net production from the Permian basin is now averaging 1,500 net barrels oil equivalent per day or 12% higher than 2011 year-end exit rate.
+
+",25,0,0.0
+37,Moving to our new drilling initiatives in the Permian basin. ,10,0,0.0
+38,We mobilized our new generation drilling rig to our Bloxom field in Upton County and spud our first horizontal well on April 20. ,23,0,0.0
+39,"We have drilled and set intermediate and are currently drilling the curve section of the well in preparation for drilling 7,500 feet of horizontal section.
+
+",26,0,0.0
+40,We are currently on track to complete the drilling in May and fracture stimulate the well in June. ,18,2,0.111111
+41,"The six contiguous sections of East Bloxom are ideally situated to accommodate a lateral length of 7,500 feet with a north-south orientation and a minimum of 30 fracture stimulation stages. ",31,0,0.0
+42,"A full development program at Bloxom has the potential to include 24 horizontal wells on 160 acre spacing.
+
+",18,0,0.0
+43,"Recent industry results suggest IP rates of 350 to 1,000 barrels of oil equivalent per day with EURs ranging from 350 to 500,000 barrels of oil equivalent per well.
+
+",31,0,0.0
+44,We expect the first two wells to cost $7.,9,0,0.0
+45,5 million to drill and complete as we work through new rigs start up issues as well as build crew continuity and teamwork on the new rig. ,27,0,0.0
+46,Future wells are expected to cost $6.,7,0,0.0
+47,5 million per well as we enter the program development phase. ,11,0,0.0
+48,"We plan to drill two Wolfcamp B wells at East Bloxom prior to moving the rig to our newly acquired acreage in Borden County.
+
+",24,0,0.0
+49,"As previously announced we recently acquired 14,500 contiguous net acres in Borden County, which we believe to be prospective in horizontal Cline development. ",24,1,0.041667
+50,"We estimate that our 100% operating position in Borden County has the potential for approximately 120 horizontal Cline wells with up to 7,500 feet horizontal laterals.
+
+",27,1,0.037037
+51,"Cline wells in the Midland Basin are currently estimated that they will have EURs of 350,000 to 600,000 barrels oil equivalent per day with IPs ranging from 300 to 700 barrels oil equivalent per day. ",37,0,0.0
+52,"We expect to be drilling the initial vertical well in Borden County in July or August followed by three horizontal Cline wells across the acreage position to fully define our target zones prior to moving the drilling rig back to Bloxom to drill the remaining horizontal wells.
+
+",47,0,0.0
+53,"This allows us to compare early performance of our Bloxom wells with other industry Wolfcamp results prior to full field development, and it allows us to plan for optimum development of our newly acquired acreage in 2013. ",37,0,0.0
+54,"Assuming successful evaluation of the Borden acreage, our plan envisions a two-rig horizontal program starting in 2013 with the opportunity to ramp up activities as necessary to efficiently develop the assets.
+
+",31,0,0.0
+55,"Moving to the Gulf of Mexico, natural gas production from our East Cameron Block 257 Field remains shut in due to a pipeline leak in a section of line upstream of East Cam 257. ",34,1,0.029412
+56,Stingray Pipeline Company is working through the regulatory requirements to abandon the damaged section of the pipeline upstream of East Cam 257. ,22,1,0.045455
+57,"Once this process is complete, production is now expected to be restored by year end 2012. ",16,0,0.0
+58,"Prior to the pipeline failure East Cam 257 contributed gas production of 1,800 net MCF per day.
+
+",18,0,0.0
+59,"Regarding our deepwater properties, we have received final confirmation that the planned downtime at Medusa will begin May 15. ",19,0,0.0
+60,"Production is scheduled to be down for 28 days due to planned construction activities on the West Delta 143 oil pipeline system.
+
+",22,0,0.0
+61,"At Habanero, the scheduled 60 days of downtime to accommodate construction activities on Shell's Auger platform has been scheduled to begin June 15. ",24,1,0.041667
+62,"These fields contributed 1,500 net barrels oil equivalent per day and 500 net barrels oil equivalent per day in the first quarter of 2012 from Medusa and Habanero respectively.
+
+",30,0,0.0
+63,"Finally in the Gulf of Mexico the drilling of the Habanero number two sidetrack targeting up dip proved undeveloped reserve volumes remains on track to commence during the fourth quarter of 2012 with first production targeted for first quarter 2013.
+
+",40,0,0.0
+64,"Turning to our quarterly comparisons, our net production in the first quarter of 2012 averaged 4,308 barrels oil equivalent per day, which was comprised of 62% oil and 38% natural gas and NGLs. ",34,0,0.0
+65,"This compares to production in the fourth quarter of 2011of 4,652 barrels oil equivalent per day, which was 58% oil and 42% natural gas and NGLs.
+
+",27,0,0.0
+66,"The negative variance in the first quarter of 2012 is due to downtime associated with East Cam 257 and the Haynesville well, and declines related to the Medusa A-1 well. ",30,0,0.0
+67,"These declines were partially offset by growth in the Permian basin.
+
+",11,0,0.0
+68,"Production in the first quarter of 2011 averaged 4,713 barrels oil equivalent per day, which was comprised of 47% oil and 53% natural gas and NGLs. ",27,0,0.0
+69,"The negative variance in the first quarter of 2012 is due to downtime in the Haynesville well and downtime on East Cam 257 partially offset by growth in the Permian basin.
+
+",31,0,0.0
+70,"On the expense side, LOE including severance for the first quarter of 2012 was $8.",15,0,0.0
+71,8 million or $22.41 per Boe. ,7,0,0.0
+72,This includes the negative effects of a $2.,8,1,0.125
+73,9 million cost associated with a remedial work over to restore production at the Haynesville well due to interference from an offset well. ,23,1,0.043478
+74,"Including this one-time event, LOE would have been $15.10 per Boe.
+
+",12,0,0.0
+75,LOE including severance for the fourth quarter of 2011 was $4 million or $9.40 per Boe. ,17,1,0.058824
+76,This includes the positive effects of a $1.,8,0,0.0
+77,2 million credit associated with the downward adjustment of a prior accrual on two legacy assets. ,16,0,0.0
+78,Actual cash costs for the fourth quarter was $5.,9,0,0.0
+79,2 million or $12.26 per Boe. ,7,0,0.0
+80,Prior LOE expenses was associated with the Haynesville remediation work and added wells in the Permian basin. ,17,0,0.0
+81,LOE during the first quarter of 2011 was $5 million or $11.89 per Boe. ,15,0,0.0
+82,"Prior LOE in the first quarter of 2012 was associated with the Haynesville remediation work and added operated wells in the Permian basin.
+
+",23,0,0.0
+83,"Now turning to our 2012 guidance, our current estimate for 2012 capital expenditures remains unchanged at $139 million. ",18,0,0.0
+84,"As I highlighted earlier our non-operated production from East Cam 257 will be delayed longer than we anticipated, when we initially issued guidance for the first quarter and full-year 2012. ",30,1,0.033333
+85,"Due to this deferral of gas production and additional declines from two of our non-operated shelf properties and Medusa, we are currently estimating full year production to range between 4,500 and 5,000 net barrels oil equivalent per day.
+
+",40,0,0.0
+86,"Production for the second quarter 2012 will be impacted by the continued downtime at East Cam 257 and the planned downtime at Medusa and Habanero is expected to range between 4,000 and 4,400 net barrels oil equivalent per day. ",41,2,0.04878
+87,LOE including severance taxes guidance for the year remains unchanged at $28 million to $32 million guidance for 2012. ,19,0,0.0
+88,"This range includes the $3 million of remediation costs we incurred to restore production at the Haynesville well.
+
+",18,0,0.0
+89,"While we have experienced some unforeseen operational events at our Haynesville and East Cam 257 properties that have been outside our control, I'm excited about the production growth potential and opportunities for improved capital efficiency from our core focus areas, including horizontal drilling initiatives in the Midland Basin as well as the productive capacity available from further exploitation of our deepwater assets in the Gulf of Mexico.
+
+",68,4,0.058824
+90,"Importantly, we have established a strong working relationships and credibility with service providers and landowners in the Permian Basin required to be a successful operator and feel we are well-positioned to deliver on continued growth in that region. ",38,2,0.052632
+91,"In addition, our technical and A&D teams remain focused on growth opportunities in the Permian Basin along with bolt-on acquisitions that complement our current asset base and firmly established footprint in the basin.
+
+",34,0,0.0
+92,"I will now turn the call over to Bob Weatherly, our Executive Vice President and CFO.
+
+",16,1,0.0625
+93,"Thank you, Gary. ",3,0,0.0
+94,"Before I review our first quarter 2012 results of operations and provide guidance for the second quarter of 2012, I would like to highlight a few points regarding our liquidity and capital structure as we continue to pursue our growth initiatives.
+
+",41,0,0.0
+95,"As Fred mentioned earlier, we recently received a commitment to increase the size of our secured credit facility from $100 million to $200 million and an increase in our borrowing base with Regions Bank to $60 million from $45 million. ",40,1,0.025
+96,"The maturity has also been extended to July 31, 2014. ",10,0,0.0
+97,We are of course pleased with this increase in our liquidity and believe this shows further confidence in Callon's successful transition from an offshore focused company to an onshore operator. ,31,0,0.0
+98,"The facility remains undrawn at the present.
+
+",7,0,0.0
+99,"In addition, our capital structure is in a solid position. ",10,0,0.0
+100,Total debt to trailing 12 months EBITDA is 1.,9,0,0.0
+101,1 times and total debt to book capitalization is 35%. ,10,0,0.0
+102,"Overall, we believe our current financial position and operating cash flow provides us with a high degree of flexibility as we execute on our horizontal drilling and acreage evaluation initiatives in 2012, 2013.
+
+",33,1,0.030303
+103,"However, we will not be complacent and will continue to monitor opportunities to accelerate our growth plans through drilling or acquisition opportunities. ",22,3,0.136364
+104,"We have several options for funding, such accelerated growth and we'll continue to evaluate them as needed.
+
+",18,0,0.0
+105,Now let me discuss the first quarter 2012 results of operations as we reported in yesterday's earnings release. ,19,0,0.0
+106,"For the quarter ended March 31, 2012 oil and gas revenue totaled 29.",13,0,0.0
+107,"3 million, an increase of 15% over the first quarter 2011 revenues, up 25.4 million. ",16,0,0.0
+108,"Net income was $500,000 or $0.",7,0,0.0
+109,"01 per diluted share.
+
+",4,0,0.0
+110,"Excluding the impact of the remediation operations at our Haynesville well that Gary discussed, we estimate that earnings per share for the first quarter of 2012 could have been $0.",30,1,0.033333
+111,06 per diluted share. ,4,0,0.0
+112,This is compared to first quarter of 2011 net income of 4.,12,0,0.0
+113,2 million or $0.,4,0,0.0
+114,"12 per diluted share.
+
+",4,0,0.0
+115,The realized average price per barrel of oil received during the first quarter of 2012 increased 14% to $106.,19,0,0.0
+116,84 compared to $93.,4,0,0.0
+117,78 for the corresponding quarter 2011. ,6,0,0.0
+118,"First quarter's realized price continued to reflect the pricing benefit we enjoy from our offshore oil production which reflects LLS comparable pricing.
+
+",23,0,0.0
+119,"Conversely the average price received during the first quarter of 2012 for 1,000 cubic feet of natural gas decreased 21% to $3.",23,0,0.0
+120,92 compared to $4.,4,0,0.0
+121,95 for the corresponding quarter of 2011. ,7,0,0.0
+122,"However, given the NGL content of our offshore and Permian natural gas volumes our realized price on a per Mcfe basis was 56% greater than the NYMEX average for the first quarter of 2012.
+
+",34,0,0.0
+123,On a combined commodity basis realized prices during the first quarter of 2012 of $74.,15,0,0.0
+124,73 represent a 25% increase over the corresponding 2011 first quarter realized prices on a Boe basis. ,17,0,0.0
+125,Compared to the first quarter of 2011 oil production increased 20% in the first quarter of 2012. ,17,0,0.0
+126,"However natural gas production decreased 33% period over period resulting in a net 8% decrease in production on an equivalent basis.
+
+",21,0,0.0
+127,Oil production was up primarily as a result of higher production from our Permian basin properties which as Fred mentioned earlier are up 150% period over period. ,27,0,0.0
+128,As we have previously discussed gas production in the first quarter was negatively impacted by downtime experienced at our Haynesville and East Cam 257 wells. ,25,0,0.0
+129,"Overall our production for the quarter was 62% oil, 38% natural gas which includes natural gas liquids.
+
+",17,0,0.0
+130,"Our first-quarter 2012 results include $300,000 of unrealized hedge related benefits including 230,000 related to our collar contracts designated as hedges for accounting purposes and $70,000 unrealized mark-to-market adjustments related to our 2013 oil collar contracts which have elected not to designate for accounting purposes.
+
+",48,3,0.0625
+131,"As we discussed in our recently filed 2011 Form 10-K we elected to discontinue hedge accounting on future derivative contracts, which will result in mark-to-market adjustments flowing through our statement of operations compared to other comprehensive income as with our designated accounting hedges.
+
+",43,1,0.023256
+132,"In terms of our risk management program we currently have approximately 1,650 barrels of oil per day for the remainder of 2012 hedged with a weighted average ceiling and floor of approximately $92.50 and $123.50 respectively.
+
+",39,4,0.102564
+133,"For 2013 we currently have 1,300 barrels of oil per day hedged with an average ceiling and floor of approximately $90 and a $116 respectively. ",26,3,0.115385
+134,"We continue to monitor available hedging positions and has been our practice in the past, we have a target of hedging approximately 50% of our anticipated proven production.
+
+",28,1,0.035714
+135,"Presently we have no natural gas or NGL hedges in place for either '12 or '13.
+
+",16,0,0.0
+136,Lease operating expense increased to $8.,6,0,0.0
+137,"8 million for the three-month period ended March 31, 2012, compared to $5 million for the same period in 2011. ",20,0,0.0
+138,"As noted the increase was almost entirely due to $3 million associated with the remediation work required at our Haynesville gas wells as discussed.
+
+",24,1,0.041667
+139,Also there was $1.,4,0,0.0
+140,5 million of cost attributable to an almost doubling in our well count to 78 operated producing wells in the Permian Basin. ,22,1,0.045455
+141,"These two increases were partially offset by a $600,000 decline in LOE at our deepwater property.
+
+",17,0,0.0
+142,"On a Boe basis for 2012, depreciation, depletion and amortization or DD&A was $31.",15,1,0.066667
+143,"09 per barrel, equivalent, an increase of 35% over the first quarter of 2011. ",14,0,0.0
+144,"This increase is due primarily to a normalization of our DD&A rate over the past three years following the significant reduction in our DD&A rate beginning in 2009, following an impairment charge we recorded at the end of 2008. ",41,0,0.0
+145,"In addition, ongoing development costs increases primarily in the Permian contributed to the year-over-year rate increase.
+
+",16,0,0.0
+146,General and administrative expenses net of amounts capitalized increased to $5 million in the first quarter of 2012 from $4.,20,0,0.0
+147,2 million for the same period of 2011. ,8,0,0.0
+148,"The increase relates primarily to non-cash accruals of mark-to-market adjustments for certain liability-based incentive compensation instruments.
+
+",16,0,0.0
+149,Interest expense on Callon's debt obligation increased 26% to $2.,11,0,0.0
+150,"6 million for the first quarter of 2012, compared to $3.",11,0,0.0
+151,5 million for the same period of 2011. ,8,0,0.0
+152,The decrease relates to the redemption of $31 million principal of our senior notes during March 2011. ,17,0,0.0
+153,"Please review our earnings release for further results of operations details for the first quarter of 2012.
+
+",17,0,0.0
+154,"Now, I'll take a minute to discuss guidance for the second quarter and full year 2012. ",17,0,0.0
+155,"As Gary mentioned earlier, we project daily production for the full year to be 4,500 to 5,000 barrels equivalent per day with oil accounting for approximately 61% of the projected production, including NGLs, we expect total liquids production to be in excess of 70% for 2012.
+
+",48,0,0.0
+156,"For the second quarter, we are projecting a range of 4,000 to 4,400 barrels equivalent per day. ",19,0,0.0
+157,We are projecting general and administrative expenses to be in a range of $18 million to $20 million for the full year 2012 and $4.,25,0,0.0
+158,6 million to $5.,4,0,0.0
+159,1 million for the second quarter. ,6,0,0.0
+160,Interest expense is forecast to be $11 million to $12 million for the year and $2.,16,0,0.0
+161,"7 million to $3 million for the second quarter.
+
+",9,0,0.0
+162,"For the full year 2012, the amortization of the deferred credit, which was recorded as a reduction to interest expense will approximate $2.",23,0,0.0
+163,6 million to $3 million. ,5,0,0.0
+164,"We are projecting a D&A rate of $29 to $32 per Boe for the full year, and the second quarter should be in the range of $32 to $33 per barrel equivalent. ",33,0,0.0
+165,"Please refer to our guidance press release, which provides additional details regarding guidance for the second quarter and full year of 2012. ",22,0,0.0
+166,"This guidance will be posted on our website in the Investors section.
+
+",12,0,0.0
+167,"At this point, I believe we will open the meeting for questions.
+
+",12,1,0.083333
+168,Our first question comes from Neal Dingmann of SunTrust. ,9,0,0.0
+169,"Please go ahead.
+
+",3,0,0.0
+170,"Good morning guys.
+
+Good morning.
+
+",5,0,0.0
+171,"Good morning Neal.
+
+",3,0,0.0
+172,"Just trying to get an idea – of you know getting maybe from you or Fred just on the guidance, couple of questions around maybe the Pecan Acres obviously the initial production looked quite good I thought on those wells. ",39,0,0.0
+173,"I was wondering number one if production continues on those wells is there thoughts about accelerating that side and just wondering on the guidance that's out there, sort of how much you are included in this play in that guidance?
+
+",41,0,0.0
+174,"Yeah, Neal we're very happy with the initial results of the wells. ",13,0,0.0
+175,They're doing quite well. ,5,0,0.0
+176,200 barrels oil equivalent per day per well is quite good. ,11,0,0.0
+177,We've got indications that even they may well be performing a little higher than that. ,16,0,0.0
+178,But in the early production stage if you recall was a little delayed because we had a gas pipeline delay and we had to shut the initial wells in again to frac the two wells that were next to them. ,40,2,0.05
+179,"So, we're getting close to a 30-day rate on the first two wells and they seem to be holding in there even after 30 days at about 175 to 200 barrels oil equivalent per day. ",36,0,0.0
+180,"So we're pretty excited about that.
+
+",7,0,0.0
+181,"As far as acceleration of this play, we don't plan to because we've got one vertical rig operating today. ",21,0,0.0
+182,And we will continue to operate that rig at Pecan Acres. ,11,0,0.0
+183,And we're happy with our 50% position there. ,9,0,0.0
+184,We're happy with our working relationship with our other partner. ,11,0,0.0
+185,"And we're really happy with the – really the reputation and the relationship that we've worked out with the City of Midland.
+
+",23,0,0.0
+186,The way we're doing things our permits are getting approved in a timely manner and we seem to be well received by the land owners or the homeowners there and the nearby residential area. ,35,0,0.0
+187,"So, we'll just keep one rig active for those two sections for the rest of this year as well as into next year.
+
+Okay. ",25,0,0.0
+188,"Go ahead, I'm sorry.
+
+Go ahead. That's fine.
+
+",10,0,0.0
+189,"And then really just the follow-up I had before I turn it over, is just on the Borden County. ",19,0,0.0
+190,"What would you say, Gary as far as I know you're targeting both that Wolfcamp B and the Cline Shale. ",21,0,0.0
+191,"Again is it something you see already for the seismic that you'll -- I guess the question is how will you tackle sort of both of those or how do you see that playing out?
+
+",36,0,0.0
+192,"Again just for clarification Neal, we're targeting the Wolfcamp B and the current well that we're drilling in Upton County and we're really excited about the potential for the Wolfcamp B and Upton County simply based on all the great results that we've seen in Northern Upton County and even on the adjoining rig and in Irion County.
+
+",62,0,0.0
+193,So we see significant potential in Wolfcamp B there. ,9,0,0.0
+194,We're excited about even additional layers of Wolfcamp development in that area. ,13,0,0.0
+195,"As far as to your question about Borden County, the extensive mapping that we've done throughout the northern part of the Midland Basin has us pretty excited about the analogy and the similarities that the Cline has in Borden County to the good results being reported from the Cline production in Glasscock County.
+
+",54,1,0.018519
+196,"The section that we have in the Cline is thicker in Borden County and at least the petrophysical analysis that we've done, it has a higher porosity. ",28,0,0.0
+197,"So we have even a higher target for original oil in place in Borden County, so we expect some very good results there. ",23,0,0.0
+198,"Also in the Borden County there are a couple of operators that are targeting Wolfcamp horizontal development, and we're actively watching that. And St. ",25,0,0.0
+199,"Mary's is actually focused on horizontal development of the Mississippian line, which is below the Cline, and we're actively watching that.
+
+",23,0,0.0
+200,"When we drill our first vertical well, Neal, we'll take cores into Wolfcamp, and we'll take whole cores in the Cline. ",23,0,0.0
+201,We'll likely take side wall cores in the Mississippian. ,10,0,0.0
+202,And we'll drill that first vertical well all the way to the Ellenberger on an established high that we see on the seismic data. ,25,0,0.0
+203,"So we'll know a lot more after we drill that first well, and certainly after we get results later in the year from our first horizontal well in the Cline. ",31,0,0.0
+204,"But we're primarily focused on the Cline initially, but we see opportunity for multiple levels of horizontal development in that area also.
+
+",23,0,0.0
+205,"That's great color. Thanks, Gary.
+
+Thank you.
+
+",8,0,0.0
+206,The next question comes from Richard Tullis of Capital One Southcoast. ,11,2,0.181818
+207,"Please go ahead.
+
+",3,0,0.0
+208,"Thank you, good morning. ",4,0,0.0
+209,"Gary what's the current well cost for those Wolfberry verticals?
+
+",11,0,0.0
+210,The Wolfberry verticals that we're seeing right there at Pecan Acres are right around – a vertical well is costing us about $2.4 million. ,25,0,0.0
+211,Now at Pecan Acres just for full transparency we're having to drill a couple of wells that are deviated wells simply in order to access the reserves under some of the established areas that have been developed in the homeowners' area. ,42,1,0.02381
+212,"And those deviated wells are costing us about $400,000 more. ",11,0,0.0
+213,So it's about $2.,5,0,0.0
+214,4 million for a vertical and $2.,7,0,0.0
+215,"8 million for a deviated well.
+
+Okay. ",7,0,0.0
+216,"And what percentage do you expect the deviated wells to make up of say that – what do you have about 129 locations – potential locations left to drill?
+
+",27,1,0.037037
+217,"Well, at Pecan Acres we have about 25 locations yet to drill.
+
+Okay.
+
+",13,0,0.0
+218,"We have the 129 locations just throughout all of our remaining Wolfberry legacy production, and again we've migrated our current activities simply to Pecan Acres because we see that to be our best value opportunity today. ",37,1,0.027027
+219,"Of the 25 wells at Pecan Acres I would say six of them will be deviated wells.
+
+Okay. ",18,0,0.0
+220,"What's the oil-gas split you're seeing in that initial production from those couple of wells you just drilled?
+
+",20,0,0.0
+221,It's primarily oil. ,4,0,0.0
+222,"It's 90% oil, Richard. ",5,0,0.0
+223,So we're pretty excited about. ,6,0,0.0
+224,"It as the production gets further in the life we'd expect it to get a little gassier, but we're excited about the 90% oil that we're getting today.
+
+",31,0,0.0
+225,"I guess for the year, Richard, what I'd say is that once – as we're going through the downtime for Medusa, what we plan to do is actually go in and do some remedial work on the A1 well which I referenced in my discussion earlier. ",47,1,0.021277
+226,"The A1 well is a well similar to the A6, which we talked about late last year, that has a plug set between the T4C and the T4B. ",28,0,0.0
+227,"Late February that well made a few solids, so they restricted the rate on that well. ",16,1,0.0625
+228,We expect to go in and clean that well out with coiled tubing and reset that isolation plug during the downtime. ,21,0,0.0
+229,"With that resetting of that plug, we would hope to be able to open that choke back up, eliminate the fines of production and then increase production from that well. ",30,1,0.033333
+230,"Hopefully it would have up to maybe a 600-barrel oil per day increase gross which is important to us.
+
+",19,0,0.0
+231,Beyond that we don't have much else planned for Medusa this year. ,13,0,0.0
+232,So the important thing about the A1 workover with the coiled tubing that would give us some confidence that that might be the preferred route to repair the A6 which is what we talked about later which has had the most significant impact on our production this year. ,48,0,0.0
+233,"And if we can get all the partners on board and actually excited about the low mechanical risk associated with doing the coiled tubing work and setting those plugs for coiled tubing, we could potentially restore production on the A6 which is a significant impact to us. ",47,1,0.021277
+234,"If you recall late last year or third quarter we actually lost about 4,000 gross barrels a day from that well because of a similar issue. ",27,0,0.0
+235,And we don't – it's a little premature talking about this because it's still being discussed with the partners. ,21,0,0.0
+236,"But you asked what might happen in order to get us to that number and that's possible.
+
+",18,1,0.055556
+237,"The A6 upgrade is included in that million barrel potential for the year?
+
+",13,0,0.0
+238,"No, it was not. ",4,0,0.0
+239,"We had not planned to do anything in the A6.
+
+Okay.
+
+",11,0,0.0
+240,"At the time when we put the guidance together.
+
+Okay.
+
+",10,0,0.0
+241,"And then Habanero, of course, we still have Habanero planned to do a re-drill late this year, of the number two well, to get that up dip and we still haven't changed the timing for that well. ",38,0,0.0
+242,But the timing for that well may potentially move up a month. ,12,0,0.0
+243,"But if it does then perhaps we will get to that number or exceed it.
+
+Okay. ",16,1,0.0625
+244,And then finally for me Gary could you give the details on the Haynesville remediation work. ,16,0,0.0
+245,"I mean, what are your options there and what is the payback expectations?
+
+",13,0,0.0
+246,"Well, first of all we're very disappointed that we actually had to do it at all. ",17,0,0.0
+247,"When we got – when we realized that we had been impacted by a fracture stimulation job on offset lease, unfortunately that just happened. ",23,0,0.0
+248,"It was our only well producing on the lease and we elected to go ahead and do the work over to restore production and preserve the lease.
+
+",27,0,0.0
+249,We expected and in our guidance we had about $1 million net to Callon to do that work. ,18,0,0.0
+250,We got into a difficult fishing job. ,7,0,0.0
+251,These are very difficult remediation jobs. ,6,0,0.0
+252,"They're high pressure still high temperature you have to take lots of the safety precautions to maintain well control.
+
+",20,0,0.0
+253,"Got into a very difficult fishing job on that well, it took us significantly more time and effort to get that work done. ",23,0,0.0
+254,The good thing is we successfully completed the work. ,9,0,0.0
+255,"Finished it without anyone getting hurt and we were able to restore production which on some of these wells that have been impacted by fracture stimulations from offset wells I guess from the research that we've done – we had done and the things that we had heard from the Corporation Commission was that many wells sometimes don't even – you are not even able to restore production.
+
+",68,2,0.029412
+256,We've got it back. ,5,0,0.0
+257,It came on like we expected. ,6,0,0.0
+258,It's performing similar to the way it was expected to perform prior to the impact from the fracture stimulation. ,20,0,0.0
+259,It's currently producing 2.,5,0,0.0
+260,5 million cubic feet a day and casing pressure is still pretty high. ,13,0,0.0
+261,So we're going to watch the casing pressure to continue to decline for another month or so then we will put a packer and tubing in the ground. ,29,1,0.034483
+262,"And finish that complete job the way we had it planned.
+
+",11,0,0.0
+263,"So again, we are very regretful that they ever happened but once we got into the work over, got into the fishing job we had to finish it. ",28,0,0.0
+264,Cost significantly more than we expected and just to work – I think you asked about a payout expectation. ,18,0,0.0
+265,"The work over itself will payout given current forecast to gas prices in about five years.
+
+",16,2,0.125
+266,What it did was preserve the lease for us for future development and these are 7 Bcf wells that are in the heart of the Haynesville development. ,27,0,0.0
+267,"But we've seen some appreciation in gas price.
+
+",9,0,0.0
+268,"Our development plan is to come back to here once prices resume or at least are restored to some level that justifies the future development of those wells but 7 Bcf for another six wells provide significant reserve opportunity as well as growth potential for us in the future.
+
+",49,0,0.0
+269,"All right, Gary. ",3,0,0.0
+270,Appreciate the color. ,3,0,0.0
+271,"Thanks a bunch.
+
+Yes.
+
+",4,0,0.0
+272,Our next question comes from Hsulin Peng of Robert W. Baird. ,11,2,0.181818
+273,"Please go ahead.
+
+",3,0,0.0
+274,"Good morning, everyone. ",3,0,0.0
+275,This is Hsulin. ,3,0,0.0
+276,"So question, I want to make sure I heard you right. ",11,0,0.0
+277,So right now you are running one rig for Wolfcamp and Wolfcamp B and also the Cline Shale and did you say that you are thinking about running two rigs in 2013? ,32,0,0.0
+278,"So that's number one and number two is how do you think about balancing the CapEx need with the financing liquidity that you – currently you have?
+
+",27,0,0.0
+279,"Yes Hsulin, thanks for the question. ",6,0,0.0
+280,We are running -currently running two rigs. ,7,0,0.0
+281,One targeted on vertical Wolfcamp development at Pecan Acres and one targeted on Wolfcamp B development at Upton County and then later in the year to horizontal Cline development in Borden County. ,32,0,0.0
+282,"We have enough inventory of wells at Pecan Acres to carry this rig forward for another year, so through 2013. ",20,0,0.0
+283,As well as given success at Borden County we will be looking to pick up a second horizontal rig very similar to the new generation rig that we currently have in order to operate two horizontal rigs in 2013. ,39,0,0.0
+284,"So, in summary, two rigs throughout 2012, one vertical one horizontal; three rigs throughout 2013, one vertical and two horizontal. ",20,0,0.0
+285,"Bob you want to address the issue of capital and liquidity?
+
+Sure. ",12,0,0.0
+286,"I think that if you plan for success which is what Gary is talking about, I think we'd run two horizontal rigs, if we wind up being very successful in Borden County and we want to move ahead. ",39,0,0.0
+287,"I think the end result of being successful in seeing anywhere near the flow rates that we are seeing on the horizontal wells that are – that Gary is planning on now, plus the impact, Gary has alluded to, at both Habanero and Medusa in '13 returning or exceeding the previous levels of course, and Pecan Acres production. ",57,0,0.0
+288,We look for a significant increase or you would anticipate a significant increase in production in cash flow into '13 that would go largely towards helping funding an increased CapEx budget. ,31,1,0.032258
+289,"Additionally, we'll set – we'll monitor it in terms of what our plan becomes probably looking at it in the third quarter after we -- late third quarter after we get some of these results and then we'll -- but I think we will be in good shape to finance the program as we go into '13 and even into '14.
+
+Okay. Got it. ",66,1,0.015152
+290,And then two other quick questions. ,6,0,0.0
+291,Can you just give us your current or your Permian exit rate currently and also the oil differential potential? ,19,0,0.0
+292,"Because I noticed that this quarter was a bit lower than before, and I was wondering if that was a function of higher Permian oil production so the oil differential came down? ",32,0,0.0
+293,"And how should we think about the rest of 2012 with that?
+
+",12,0,0.0
+294,"Yeah, Hsulin, as far as production rate goes we exited 2011 right at 1,300 net barrels of oil equivalent per day. ",22,0,0.0
+295,"We averaged in the month of April 1,500 net barrels of oil equivalent per day from the Permian basin. ",20,0,0.0
+296,"That included an impact of around 1 million cubic feet of gas that was shut-in or curtailed because our DCP in our Bloxom field had a compressor station that went down, so we were curtailed at Bloxom. ",37,3,0.081081
+297,So we had probably a little bit higher than that real production capacity we're just telling you what we actually produced for the month of April. ,27,0,0.0
+298,"We're excited about the growth potential, continued growth potential in Pecan Acres, so we see continued growth in the Permian, especially with the expected results of our Bloxom wells coming on in June and July.
+
+",36,0,0.0
+299,"As far as the question about differentials, I am not sure...
+
+",11,0,0.0
+300,"Yeah, give me your question again about differentials, Hsulin.
+
+",9,0,0.0
+301,"I think this quarter, or the first quarter the oil differential was lower than -- you guys usually get a pretty decent premium because of the LS pricing, but this quarter was lower. ",33,0,0.0
+302,"So I was wondering if that's a function of the increase of oil – Permian oil production using certain, valuating the differential less and how should we think about 2012 going forward, should we anticipate a lower differential going forward?
+
+",40,1,0.025
+303,"Yeah, I think that the question is, is yes, the Permian production which is we've talked about being up significantly and we look for that to continue hopefully with our – we plan on it with particularly production out of Pecan Acres and the growth we see. ",47,0,0.0
+304,So we look for more Permian oil so therefore on an overall basis we anticipate seeing the differentials come down fourth quarter. ,22,0,0.0
+305,The pricing we get LLS comparable pricing we get offshore particularly in the first quarter of this year was up I think I've noticed lately that it has tended to come back off a little bit. ,37,0,0.0
+306,"But I think it will continue to have a positive impact on us throughout the year.
+
+Okay. Sounds good. Thank you.
+
+Thank you.
+
+",23,1,0.043478
+307,The next question comes from Dan Morrison of Global Hunter. ,10,1,0.1
+308,"Please go ahead.
+
+",3,0,0.0
+309,"Thanks and good morning.
+
+Good morning.
+
+",6,0,0.0
+310,Could you provide a little color on the assumptions that are embedded in your guidance for the horizontal drilling. ,19,5,0.263158
+311,I mean you've got considerable amount of capital and activity tied up in those programs. ,16,0,0.0
+312,"What are you all kind of baking into your guidance?
+
+",10,0,0.0
+313,"I can tell you what we expect from those wells and about when they're coming on, Dan, but we are expecting at least the way we forecast it was 600 barrels a day IPs for the two Bloxom wells coming on in late June and July. ",47,0,0.0
+314,And then later in the year the Borden County wells we have those IP's at 500 barrels a day. ,20,0,0.0
+315,"So, last half of the year impacted by two good wells at Bloxom. ",13,0,0.0
+316,"Last quarter of the year impacted by additional wells coming on in Borden County.
+
+Okay. Perfect thanks.
+
+",17,0,0.0
+317,The next question comes from Rhys Williams of Johnson Rice. ,10,1,0.1
+318,"Please go ahead.
+
+",3,0,0.0
+319,"Good morning, gentlemen. ",3,0,0.0
+320,"I was just wondering if you could talk about the speed of completions at the Permian with Halliburton and how many fracs you are getting off per month and as well as if you're looking to expand the agreement with Halliburton to your horizontal wells.
+
+",46,0,0.0
+321,"Yeah, Rhys, we've actually been continuing to – as we've actually migrated our vertical program and – just to Pecan Acres we've actually slowed our development plan or at least the rate of drilling in our vertical program. ",39,2,0.051282
+322,We've begun to work off our inventory of wells that we mentioned last year that we thought we'd be finished sometime about this year given the pace of development. ,31,2,0.064516
+323,"We fracture stimulated a total of 15 wells year to date, so it was four wells a month January, February, March, and then it was three wells in April. ",29,0,0.0
+324,And we only have a couple of wells in our legacy program remaining to fracture stimulate. ,16,0,0.0
+325,"And then we'll just be focused on the new wells at Pecan acres.
+
+",14,0,0.0
+326,We're very happy with the relationship we've had with Halliburton. ,12,0,0.0
+327,"They've done us a very good job, keeping us on pace and working that inventory down. ",17,0,0.0
+328,"We have discussed extending that agreement to make certain that we cover our horizontal development program, and they will actually fracture stimulate our first well at Bloxom and our second well at Bloxom.
+
+",33,1,0.030303
+329,We're very encouraged by the interest that other pumping services companies have actually expressed in working with us. ,19,0,0.0
+330,"The reputation we've developed in the Permian basin of planning the work, efficiently executing the work and allowing the pumping services group to come in and efficiently do their job and move on to the next job has kind of gotten out.
+
+",43,0,0.0
+331,We've been approached by three other companies recently suggesting that they want to be part of that agreement in the future as we continue to grow and expand in the Permian Basin. ,33,1,0.030303
+332,We are having meetings with those other companies to see what type of bundled services they can provide as well as the full discount opportunities that they can give us for those bundled services. ,34,0,0.0
+333,"So we've got some real competition coming to us now, given our future growth potential in the Permian, so we're excited about that.
+
+All right. Thank you.
+
+",29,0,0.0
+334,The next question comes from Liam Kelly of Howard Weil. ,10,1,0.1
+335,"Please go ahead.
+
+",3,0,0.0
+336,Good morning gentlemen. ,3,0,0.0
+337,"I was just hoping – I was wondering if you could expound on what caused the downtime at your East Cam 257 field for this past quarter?
+
+Sure, Liam. ",28,1,0.035714
+338,"I guess what happened in, I think it was October of last year, we experienced a minor pipeline leak. ",19,0,0.0
+339,"It was a gas pipeline leak in the Gulf of Mexico, and our East Cam 257 pipeline is owned and operated by Stingray Pipeline Company, and upstream of East Cam 257 are two additional assets that flow through that section of line and then it gets to East Cam 257 and then goes on to the market.
+
+",57,0,0.0
+340,Stingray Pipeline Company repaired that section of line upstream of 257 three different times. ,14,0,0.0
+341,And it's failed in the same place immediately after the repair. ,12,1,0.083333
+342,"We had hoped as we had developed guidance for 2012 that those repairs would work, and so we had expected that asset to be back online by the end of the first quarter. ",33,0,0.0
+343,"Stingray has now said that hey, we are going to abandon that upstream section of line, and then we're going to tie back in the pipeline system at East Cam 257, so that we can then operate after the – after they efficiently and effectively abandon the upstream section.
+
+",49,3,0.061224
+344,"What's taken some time is to get FERC approval and then independent of FERC approval is the BSEE approval, which is the new regulatory agency in the Gulf of Mexico, to abandon that upstream section of line. ",38,10,0.263158
+345,So they can't do the remedial work to hook us backup until that's finished. ,16,0,0.0
+346,"It looks like that's going to take a few months, and then it'll take some time to abandon the line and then cut and cap and then hook back in 257. ",33,1,0.030303
+347,"So we're now expecting that to come on at the end of the year.
+
+Okay. Great. ",17,0,0.0
+348,Thank you very much. ,4,0,0.0
+349,That's great color. ,4,0,0.0
+350,Just a second question from me. ,6,1,0.166667
+351,"We were kind of looking this morning at your press release on the 24-hour IPs from your vertical Pecan Acres wells and taking a first blush at those, were kind of modest rates for a 24-hour rate, but now hearing your commentary on the kind of – your thoughts for the 30 day – production for a 30-day average IP would be in the 175 to 200 range. ",66,0,0.0
+352,"I mean, those are really quite impressive compared to other nearby vertical Wolfberry operators. ",14,0,0.0
+353,"Can you just kind of expound on why you're getting so – seeing so far a decline in those wells or maybe why – just in case you – whether you were choking back production for the first 24 hours or whatever it might be?
+
+No. ",44,1,0.022727
+354,"Again, as I mentioned, we were somewhat delayed in getting those wells on because of a couple of different issues. ",20,1,0.05
+355,But we're pretty excited about this area. ,8,0,0.0
+356,"We see this area as the potential easily for 150,000 barrels of oil equivalent per well and perhaps even higher. ",21,1,0.047619
+357,"If we look at the surrounding area there are some very good wells that are just offsetting these leases, and I believe at least the early results of our – the early results we're seeing from the four wells that are currently producing are going to achieve those similar type results.
+
+",51,0,0.0
+358,It's a good area for a Wolfberry development. ,9,0,0.0
+359,It's been undeveloped for some time. ,7,0,0.0
+360,"We're glad to have it, and I think we as the operator, we can efficiently get it done even though we're in the city of Midland proper and working through the city of Midland permitting process. ",38,4,0.105263
+361,So we have the potential here to exceed our expectations. ,10,0,0.0
+362,We're just being cautious. ,5,0,0.0
+363,"We've got four wells down, we're happy with those four wells and hopefully we'll give even better results sometime in the future.
+
+Okay, great. ",27,0,0.0
+364,"And then just, how do you think of the – what's your targeted 30 day IP for the Pecan Acres. ",20,0,0.0
+365,I know for your legacy acreage it's kind of 75 to 120 Boe per day. ,16,0,0.0
+366,"Is it closer to that 175 to 200 mark where you're thinking of in terms of type that 150 Boe type curve for the first three days or is it closer to 75 to 120 that you're targeting?
+
+",40,0,0.0
+367,"I think will be in excess of 150.
+
+Okay.
+
+",9,0,0.0
+368,"So if that helps you.
+
+",5,0,0.0
+369,That's great. ,3,0,0.0
+370,And sorry one last question from me. ,7,0,0.0
+371,"I was just wondering if you guys had any kind of incremental commentary in your plans for your Permian acreage in Crockett and Glasscock counties?
+
+",25,0,0.0
+372,"We're watching the Crockett County acreage, the 2,200 net acres that we have in Crockett County. ",18,0,0.0
+373,We are encouraged about having that because we actually see Wolfcamp potential heading that direction. ,15,0,0.0
+374,"We actually acquired that acreage with our initial purchase in 2009 and we're just kind of watching activity move toward us.
+
+",22,0,0.0
+375,"ConocoPhillips is actually starting their drilling program and permitting process which is, and they're immediately to the east of us. ",21,3,0.142857
+376,"So we are going to continue to watch what they do.
+
+",11,0,0.0
+377,"We see Wolfcamp potential in the area on the logs, but we would like for at least to see some well results as it moves that direction. ",27,0,0.0
+378,"I think we've told in some of the various meetings we've had we have actually said that we kind of see that maybe on the edge of Wolfcamp B potential even though we see the good well results.
+
+",40,1,0.025
+379,"We see the Wolfcamp B organic, rich Wolfcamp B kind of gradating into a dolomite in that direction which may well still produce given the types of results that we are seeing in other areas of the basin. ",38,1,0.026316
+380,"So we are still on our wait-and-see mode in our Crockett County acreage but we're excited about where it's located.
+
+",22,0,0.0
+381,"As far as Glasscock County, we only have a small interest in – well, we only have a small acreage position in Glasscock County. ",23,0,0.0
+382,It's 320 acres. ,4,0,0.0
+383,"It's certainly prospective for vertical Wolfcamp, Wolfberry production, we see that area as very similar to Pecan Acres as being 150,000 barrels oil equivalent per day well for vertical development, but we also see that acreage as highly perspective for horizontal Cline development.
+
+",45,0,0.0
+384,"If we get an opportunity even – we'll actually think about moving our Pecan Acres rig over to drill at least one well on that acreage late this year or early next year, just to again fully define the potential there then we'll get right back to Pecan Acres, but it's a small position. ",56,0,0.0
+385,"We're excited about having it, because we see it as highly prospective. ",13,0,0.0
+386,"We wish we just had more.
+
+",6,0,0.0
+387,That's great. ,3,0,0.0
+388,Thank you very much. ,4,0,0.0
+389,It sounds like your Permian acreage is really coming on nicely. ,11,0,0.0
+390,It's a great job there. ,6,0,0.0
+391,"Thank you very much, gentlemen.
+
+Thank you.
+
+",7,0,0.0
+392,Our next question is from Dan Morrison of Global Hunter. ,10,1,0.1
+393,"Please go ahead.
+
+Thanks. ",4,0,0.0
+394,One quick follow-up. ,3,0,0.0
+395,I know it's getting late here. ,7,0,0.0
+396,"But, Devon on their call announced a Wolfcamp horizontal in Southeastern Ector County. ",13,0,0.0
+397,"Could you comment on how that relates to your acreage in Midland and if you've got any Ector County acreage in proximity there?
+
+",24,1,0.041667
+398,"Yeah, Dan thanks for that. ",5,0,0.0
+399,"That well is located about six miles due north of our 100% operated 640 acres in Ector County, the Kayleigh field. ",21,0,0.0
+400,So we're excited about seeing that well result. ,9,0,0.0
+401,It was a relatively short horizontal and had a nice IP. ,11,0,0.0
+402,"You can scale that up to a 5,000 or a 5,500 foot lateral and see some pretty good results.
+
+",21,0,0.0
+403,They are currently drilling another well that's even closer to Kayleigh and so we're kind of anxious to see the results of that. ,25,0,0.0
+404,The well results that they announced is 10 miles South of our Carpe Diem acreage in Western Midland County. ,19,0,0.0
+405,"And -- so we have 85% of four sections there.
+
+",10,0,0.0
+406,We know that a couple other companies are talking about drilling a Wolfcamp horizontal soon near our Carpe Diem acreage. ,20,0,0.0
+407,"As we map the Wolfcamp, we see it as prospective certainly in Northern Midland County. ",15,0,0.0
+408,So moving it further north is exciting to us. ,9,0,0.0
+409,We're glad to have the acreage position that we have. ,11,0,0.0
+410,"And we see that as certainly prospective in the acreage position that we currently hold.
+
+Great, thanks.
+
+",17,0,0.0
+411,This concludes our question-and-answer session. ,5,0,0.0
+412,"I would like conference back over to Fred Callon for any closing remarks.
+
+",13,0,0.0
+413,Once again we appreciate everyone taking time to call in. ,10,0,0.0
+414,"In the meantime if anyone has any questions, please do not hesitate to give us a call. ",17,3,0.176471
+415,Thanks so much.,3,0,0.0

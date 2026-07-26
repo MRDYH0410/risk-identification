@@ -1,0 +1,1167 @@
+{
+  "status": "PASS",
+  "rq1_unchanged": true,
+  "changed_groups": [],
+  "changed_key_files": [],
+  "changed_reports": [],
+  "before": {
+    "groups": {
+      "rq1_finance_code": {
+        "root": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\finance_identification",
+        "files": 9,
+        "bytes": 43008,
+        "manifest_sha256": "a1a366794ae77ed0f48d53f4a8b6a4d70236c63eac95155d4c796094dae0cc1c",
+        "records": [
+          {
+            "path": "finance_identification/__init__.py",
+            "bytes": 0,
+            "mtime_ns": 1783671546782241200,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "finance_identification/build_data_contract.py",
+            "bytes": 7694,
+            "mtime_ns": 1784735236817340400,
+            "sha256": "77947c1d7e2ddcac96d98a2d3078122b0a3d47450a1dc1ccbf1beee208587cf9"
+          },
+          {
+            "path": "finance_identification/build_model_a_features.py",
+            "bytes": 6395,
+            "mtime_ns": 1784735408311498400,
+            "sha256": "4bb3ff5d6f1b46a8ff54d3c864b13952e5dde702617420a9daec1e1ce2cbc190"
+          },
+          {
+            "path": "finance_identification/calc_default_point_distance.py",
+            "bytes": 8125,
+            "mtime_ns": 1784735367577993500,
+            "sha256": "33426dac9da829ab43fbb01b5a99593304f0ab5b8ff1fcbc4464573958b5428f"
+          },
+          {
+            "path": "finance_identification/calc_firm_return_1y.py",
+            "bytes": 3676,
+            "mtime_ns": 1784735261986341200,
+            "sha256": "3be982ca3e655bf4e22830f5ad5a5d5203b8c5baaca268de2a958dde15849f60"
+          },
+          {
+            "path": "finance_identification/calc_market_return_1y.py",
+            "bytes": 6070,
+            "mtime_ns": 1783671546755822300,
+            "sha256": "d214f49970c1a3e3106630c19c638cb8eadc34fda3ee88e5d29987ff6226b130"
+          },
+          {
+            "path": "finance_identification/calc_ratio_controls.py",
+            "bytes": 4334,
+            "mtime_ns": 1784735295524282600,
+            "sha256": "c3eb01841147949fff4adc43df3f4920c12736fbd86d7b91e23d709feabc63b4"
+          },
+          {
+            "path": "finance_identification/calc_treasury_rate.py",
+            "bytes": 2466,
+            "mtime_ns": 1784735318348436600,
+            "sha256": "b2d8aee142ca8261e1dfb2420eb3b5cd1ef573413b88880f6d33a2332fefec3e"
+          },
+          {
+            "path": "finance_identification/common.py",
+            "bytes": 4248,
+            "mtime_ns": 1784735188293202300,
+            "sha256": "6cf6054d62f2673dbcbc4552a65c149614eb300a06abfe86b26bf08109c519e9"
+          }
+        ]
+      },
+      "rq1_text_code": {
+        "root": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\identification",
+        "files": 12,
+        "bytes": 155731,
+        "manifest_sha256": "5750e21956887359792cbf9a24a9b2f5b40f2795747c61bfb656d711e14885d9",
+        "records": [
+          {
+            "path": "identification/build_cutoff_text_features.py",
+            "bytes": 7677,
+            "mtime_ns": 1784735461188977900,
+            "sha256": "99d0b731e3aa66bf69da61e49ff6dbf687953507900dd6baebb4a9d311336591"
+          },
+          {
+            "path": "identification/finbert_semantic_upgrade.py",
+            "bytes": 5967,
+            "mtime_ns": 1784977225811826600,
+            "sha256": "30b0c024f026d7b658c5e355c33b3b67dfb26c8b9131ff6b1dae69c2bd69dc04"
+          },
+          {
+            "path": "identification/light_risk_classifier.py",
+            "bytes": 24930,
+            "mtime_ns": 1783671629319172500,
+            "sha256": "e3eb3ae9a01ffdb4643cc7208af1f9355f43154f615eba23eabb689d0aeda6c6"
+          },
+          {
+            "path": "identification/MLM_light_risk_classifier.py",
+            "bytes": 49536,
+            "mtime_ns": 1784977492462416900,
+            "sha256": "9fab473d21031224a2d6259ba1a875497cab357bf6f0a6cbda1ea9701c5e178e"
+          },
+          {
+            "path": "identification/stats_performance/__init__.py",
+            "bytes": 77,
+            "mtime_ns": 1784535032913451500,
+            "sha256": "c6514c37dd0bd9cb0816f45bfe1ab7fa4c924b86f0c42b29ffaa17d720aeb3a9"
+          },
+          {
+            "path": "identification/stats_performance/__main__.py",
+            "bytes": 157,
+            "mtime_ns": 1784535032925560000,
+            "sha256": "3358d2293e1fc31e9301cd33dcdba15fcf01e9756f50c8c8b5198b5d9cb49729"
+          },
+          {
+            "path": "identification/stats_performance/config.py",
+            "bytes": 4059,
+            "mtime_ns": 1784535032937604300,
+            "sha256": "ff5d3165f8b4277eb55b60e07f6c7f1233e33125f0cdd3657bdcc58da5462b57"
+          },
+          {
+            "path": "identification/stats_performance/figures.py",
+            "bytes": 8033,
+            "mtime_ns": 1784535032955843000,
+            "sha256": "64ec9aa9b797acbecc936e6b691cfc0788c15f54fc7e0cacb2ca1432d23ce094"
+          },
+          {
+            "path": "identification/stats_performance/io_utils.py",
+            "bytes": 7932,
+            "mtime_ns": 1784535032946769700,
+            "sha256": "d90fef5e65ee7eb7963842b15a5c678d9631b204009157cd6d4fbf0e316584d6"
+          },
+          {
+            "path": "identification/stats_performance/run_a_mij_stats.py",
+            "bytes": 12095,
+            "mtime_ns": 1784535032968186400,
+            "sha256": "3bb9723728a134ae1896e5f3575bfbdb1bb0c749856a5d5d85551a2b7fd43d8e"
+          },
+          {
+            "path": "identification/stats_performance/stats_analysis.py",
+            "bytes": 11943,
+            "mtime_ns": 1784535032951779000,
+            "sha256": "96563bf542142bb6a8c597c513403245535b33f5fafbd0f348c9aadffab6eb24"
+          },
+          {
+            "path": "identification/stats_performance/wordclouds.py",
+            "bytes": 23325,
+            "mtime_ns": 1784535032961687100,
+            "sha256": "abc047632bbcda38d4b420648f532889add903397c206ce3abc83e026b5eac17"
+          }
+        ]
+      },
+      "rq1_combination_code": {
+        "root": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\combine_identification",
+        "files": 3,
+        "bytes": 45585,
+        "manifest_sha256": "e0cfab258f5b02c73651b93de1a68a308e6adc590cf197a5ee180b1d2770e9d6",
+        "records": [
+          {
+            "path": "combine_identification/__init__.py",
+            "bytes": 0,
+            "mtime_ns": 1783671546487592800,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "combine_identification/build_model_c_features.py",
+            "bytes": 40705,
+            "mtime_ns": 1784738383163090500,
+            "sha256": "2963e234b9e4372bde446e7ac37f1bb85c0651b1c54e934d942d642c1d0217f8"
+          },
+          {
+            "path": "combine_identification/common.py",
+            "bytes": 4880,
+            "mtime_ns": 1784735477147609400,
+            "sha256": "78d9a805c2921be7a92ceb78a1c80a9088e1c23894366fb3330a19051e6bfe18"
+          }
+        ]
+      },
+      "rq1_comparison_code_and_outputs": {
+        "root": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\compare_prediction",
+        "files": 61,
+        "bytes": 18261728,
+        "manifest_sha256": "291d8a277f88f231cdc95a9515d68b42b010e245b2f3c1ce656e8b0f902ea4f1",
+        "records": [
+          {
+            "path": "compare_prediction/__init__.py",
+            "bytes": 0,
+            "mtime_ns": 1783671546633028600,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "compare_prediction/common.py",
+            "bytes": 14904,
+            "mtime_ns": 1784735580316837400,
+            "sha256": "6227375335419406bc43db672ebbb349f932c00ea33934a24644ac227203cdf3"
+          },
+          {
+            "path": "compare_prediction/explain/__init__.py",
+            "bytes": 62,
+            "mtime_ns": 1784611507336684000,
+            "sha256": "0a98128e952bf47641b480870a9533c80e52049910502aa9547586f257031bee"
+          },
+          {
+            "path": "compare_prediction/explain/plot_attribution_multiview.py",
+            "bytes": 13879,
+            "mtime_ns": 1784788707767475400,
+            "sha256": "583544520e075fd731222af25feecca19f6f02a79fb53fea0cd02bc8920e881c"
+          },
+          {
+            "path": "compare_prediction/explain/plot_three_learner_attribution.py",
+            "bytes": 5398,
+            "mtime_ns": 1784791530775735000,
+            "sha256": "b0e439e76ca13dade64573a8997ae2819671ce893207d3dbdc06961f0e6d4791"
+          },
+          {
+            "path": "compare_prediction/explain/run_three_learner_attribution.py",
+            "bytes": 18887,
+            "mtime_ns": 1784788562539411400,
+            "sha256": "4dcf2781b2110199bb46bf7b35e3c9a294c1efdd689bf1190f726459fa268a69"
+          },
+          {
+            "path": "compare_prediction/input/build_comparison_inputs.py",
+            "bytes": 8879,
+            "mtime_ns": 1784735589310710500,
+            "sha256": "8ca6ffa6589594fab92472015f671a7a938a17e59ad7d6f7230f174fa979c020"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures/figure_01_modality.png",
+            "bytes": 72958,
+            "mtime_ns": 1784791538625437000,
+            "sha256": "fd5106775f286bf8877c066f940d55d314dec943d2182e3aad84f2586e328861"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures/figure_06_cross_modal_joint_priority.png",
+            "bytes": 389705,
+            "mtime_ns": 1784791539564722400,
+            "sha256": "2007c28f9f6a1c0e894ec3f689afe3de0a970918c1f2936962fd0c26e686643d"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures_multiview/figure_02_financial_fingerprint.png",
+            "bytes": 262434,
+            "mtime_ns": 1784791440810655100,
+            "sha256": "06a10fa3245989f8382d6cce954bd522fa69e21e8da3d3527ff6b447bf48a52c"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures_multiview/figure_03a_role_winners.png",
+            "bytes": 165831,
+            "mtime_ns": 1784791441351261100,
+            "sha256": "f27560588e052e95092062dcc059ece2173c7bee968c9b01692b67484288e00f"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures_multiview/figure_03b_theme_profiles.png",
+            "bytes": 875343,
+            "mtime_ns": 1784791442206283000,
+            "sha256": "dcafa097fcc002916581400f1a8e5402c5618efd135845c61779d1a577af52e0"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures_multiview/figure_04_role_theme_fingerprints.png",
+            "bytes": 450344,
+            "mtime_ns": 1784791443917721200,
+            "sha256": "39dc444a4290454095e3ae688e147fde2a47b51876216f58021c5224570164e0"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures_multiview/figure_07_cross_modal_network.png",
+            "bytes": 571490,
+            "mtime_ns": 1784791444444955000,
+            "sha256": "3fbf1febe8ac460b375d833eab203650a63ba145e75ef2a8e89e6d39807b0213"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/importance_by_split.csv",
+            "bytes": 1889953,
+            "mtime_ns": 1784791390718628800,
+            "sha256": "8d6ef5e22381c05916bc05b19c4ce027fa3534bcb531d4f672c93c6fb9bde8c6"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/importance_summary.csv",
+            "bytes": 90927,
+            "mtime_ns": 1784791390731645900,
+            "sha256": "211472b517b265d2393d1660d73ea6d6ba52a2e54c129f8e52646b69b906d066"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/run_summary.json",
+            "bytes": 285,
+            "mtime_ns": 1784791390732650800,
+            "sha256": "730ff2ca7bac897859573fc8fba236c442190fef15c0833a267e0b6189bff49a"
+          },
+          {
+            "path": "compare_prediction/output/finbert_semantic_final/figures/figure_combined_increment.png",
+            "bytes": 79222,
+            "mtime_ns": 1784789996050350500,
+            "sha256": "b9f3a0bd61ce5006b35f13dd51782a933d6a7900eb40c0a22d86e6a1a38d4f2f"
+          },
+          {
+            "path": "compare_prediction/output/finbert_semantic_final/figures/figure_prediction_accuracy.png",
+            "bytes": 77000,
+            "mtime_ns": 1784789995777220600,
+            "sha256": "cf1444139bc9d0dd5fa1b59a7e4f5c71ef82597a9085ba692a903c4290cde3e8"
+          },
+          {
+            "path": "compare_prediction/output/finbert_semantic_final/metrics_by_split.csv",
+            "bytes": 73551,
+            "mtime_ns": 1784789966765510900,
+            "sha256": "b50de8888a9b960fc4535251acfefe4a6cd96f01f8440f61d81d006891e4d29f"
+          },
+          {
+            "path": "compare_prediction/output/finbert_semantic_final/metrics_summary.csv",
+            "bytes": 6871,
+            "mtime_ns": 1784789966767854800,
+            "sha256": "29e35431cf48f5eed530eeb0ab8275f6c349819b20edf9a9ea12e4a91fb760c0"
+          },
+          {
+            "path": "compare_prediction/output/finbert_semantic_final/predictions.csv",
+            "bytes": 1924645,
+            "mtime_ns": 1784789966861176000,
+            "sha256": "db89b2596a431ef58e05055544c99884244f7deab7b3e26aefda47febb7370df"
+          },
+          {
+            "path": "compare_prediction/output/finbert_semantic_final/run_summary.json",
+            "bytes": 343,
+            "mtime_ns": 1784789966863350700,
+            "sha256": "efeb415c42f06616f5f1241ceff31e5a0f9f0ed19e3b9c256c91cb7585d66ad6"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/common_sample.csv",
+            "bytes": 26374,
+            "mtime_ns": 1784738399250504900,
+            "sha256": "09435cf5266ae634adb7391ee2a522f5feafd5d8ba53b988cc15986051847438"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/company_documents.csv.gz",
+            "bytes": 6475374,
+            "mtime_ns": 1784792011622976400,
+            "sha256": "32223de09063b0f434e34bfcfad0f092b7b110a617869f7ff594afb06fdc3981"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/comparison_input_summary.json",
+            "bytes": 1383,
+            "mtime_ns": 1784738399273812200,
+            "sha256": "0f2bb4fc31ea26cdbdbf5106b9873b846e9403e25c0c900ecd6f5628fef1ed77"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/feature_manifest.csv",
+            "bytes": 9260,
+            "mtime_ns": 1784738399265937100,
+            "sha256": "2cb74138a4953d8c04a2dcc5fb21ce54b7c1f02d4cf5f6f8651239165ceac301"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/model_a_comparison.csv",
+            "bytes": 48509,
+            "mtime_ns": 1784738399253511400,
+            "sha256": "0e0138cb994fcfeca9e9a25564763b58de34785256478901610b863bf8db5c1d"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/model_b_comparison.csv",
+            "bytes": 102566,
+            "mtime_ns": 1784738399257517300,
+            "sha256": "d3e9d9f2e93508c346935da7857b34d07fad462e551ddf67492cfc8913196e63"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/model_c_comparison.csv",
+            "bytes": 124701,
+            "mtime_ns": 1784738399263932600,
+            "sha256": "89dfddf68fb5605ffe7a11eff8aacb9182cab996732daf4c56704d4f8b3d324e"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/figures/figure_03_confusion_selected.png",
+            "bytes": 260573,
+            "mtime_ns": 1784789616292999200,
+            "sha256": "4789d0aef90c28678c59d7a8d026b3c4c09752a866e9ed79a0bec6b3d7e6fb88"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/figures/figure_04_precision_recall_selected.png",
+            "bytes": 289392,
+            "mtime_ns": 1784789616774443600,
+            "sha256": "795bf6990f0ebc2886888fc241ffc6775d434ec4b8b8769294901f973024ebf6"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/figures/figure_05_roc_selected.png",
+            "bytes": 272923,
+            "mtime_ns": 1784789617286845200,
+            "sha256": "8e68c6beb10c94e1aec4520ff98eb5b93141411025ee9776c2d3e6de5a4a953b"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/figures/figure_06_true_probability_histograms.png",
+            "bytes": 123744,
+            "mtime_ns": 1784789617772799000,
+            "sha256": "8f6654e0da376fe468e8e78243ff397640284e9bfcdd4c12ac7175c18cd577f8"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/figures/figure_07_true_probability_violins.png",
+            "bytes": 239798,
+            "mtime_ns": 1784789618184663100,
+            "sha256": "a531a60436c1f89e7d74abbede5b531b2d7706b6d6fb5f968e1eaa77791ecaf6"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/metrics_by_split.csv",
+            "bytes": 45235,
+            "mtime_ns": 1784789117243121800,
+            "sha256": "fb87e571b13fd9f5f9d2e87fd6314c8da1e5ec9cd4197adafe2b277c436e66d0"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/metrics_summary.csv",
+            "bytes": 4293,
+            "mtime_ns": 1784789117245131800,
+            "sha256": "f7f8d3087311291a107f9a5d50d0394e6a0af414bb6f850aaf152ca5f2e5872a"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/predictions.csv",
+            "bytes": 1171174,
+            "mtime_ns": 1784789117300996500,
+            "sha256": "c4b93bc4e11318e64452febefb346dbc73e92527b946df8ecc33e75d899fe838"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/run_summary.json",
+            "bytes": 309,
+            "mtime_ns": 1784789117302028900,
+            "sha256": "17767339034a07dbdb2996459af0bc451e292e078a38a0512b99cb97d02b5567"
+          },
+          {
+            "path": "compare_prediction/output/splits/repeated_stratified_splits.csv",
+            "bytes": 215602,
+            "mtime_ns": 1784738399270945600,
+            "sha256": "641cd4fdd2349b4804357f144fd920d44332a19c44f721a59ccd12bf3c74d930"
+          },
+          {
+            "path": "compare_prediction/output/splits/split_summary.csv",
+            "bytes": 906,
+            "mtime_ns": 1784738399270945600,
+            "sha256": "9c5a0091bf2029baea940af0ee88d3bef73d007fa2f9d4a03d016cfbb923943d"
+          },
+          {
+            "path": "compare_prediction/plot_finbert_results.py",
+            "bytes": 1864,
+            "mtime_ns": 1784785446695934900,
+            "sha256": "39e426df3f86befac02fd06156748fad01ad6e80b042cb64a4d913de66b5a8c1"
+          },
+          {
+            "path": "compare_prediction/plot_selected_prediction_diagnostics.py",
+            "bytes": 5175,
+            "mtime_ns": 1784789602809144900,
+            "sha256": "2a1f9247c427691cd10d89b0d40ed10b89bdeb302fee918b1949e8604ca95bb3"
+          },
+          {
+            "path": "compare_prediction/README.md",
+            "bytes": 2350,
+            "mtime_ns": 1784790644519246200,
+            "sha256": "0e2195558c38d01e2962c6964170d125687221909b48c9fcc470ca043986930e"
+          },
+          {
+            "path": "compare_prediction/run_finbert_semantic_comparison.py",
+            "bytes": 7907,
+            "mtime_ns": 1784788460451138000,
+            "sha256": "8e3f9e9bc8fec271dfc54087be3029ee21d0eabb8d49a340967c56fb1bfb4862"
+          },
+          {
+            "path": "compare_prediction/single_explain/__init__.py",
+            "bytes": 50,
+            "mtime_ns": 1784795341744766600,
+            "sha256": "9c30702f0497aba4118bb086096d3c2cda15d609a3b998eb7604da9a1064d270"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_01_modality.png",
+            "bytes": 68790,
+            "mtime_ns": 1784795772046354000,
+            "sha256": "f82a88b9e8bd24bb3d46b2f621bf42793c9ed34231b57098c78ac70929629a33"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_02_financial_fingerprint.png",
+            "bytes": 148756,
+            "mtime_ns": 1784795772425720800,
+            "sha256": "3eb4cff904cdfa4fb8ad020264ac20502096b23cba79c4abac3b8c8583b62b62"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_03_role_winners.png",
+            "bytes": 94369,
+            "mtime_ns": 1784795772713832700,
+            "sha256": "7940f4eb0a0de969a834b26f01312554f6bbd22ebaf988b633bbce5d3e343db6"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_04_theme_profiles.png",
+            "bytes": 355006,
+            "mtime_ns": 1784795773132410900,
+            "sha256": "e1e6f04f0ebe3f4e3db0fd0bbc95292c7add88b0708a0bf0fa3294ac54456fdd"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_05_role_theme_fingerprints.png",
+            "bytes": 209799,
+            "mtime_ns": 1784795773825942500,
+            "sha256": "2125e8b7896349d47ba57691525b92354385a6d64accc2ffc7e597320b129831"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_06_cross_modal_joint_priority.png",
+            "bytes": 145139,
+            "mtime_ns": 1784795774167238900,
+            "sha256": "b2beb5666cdd48254344efe4f4abe71ee08e5896b00fdaf084dc6e749184b883"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_07_cross_modal_network.png",
+            "bytes": 171469,
+            "mtime_ns": 1784795774466123600,
+            "sha256": "f7d99757c165684655871ccd83d8d0506f4335a7bf50784efb5a2537adc9efb0"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/importance_by_split.csv",
+            "bytes": 579998,
+            "mtime_ns": 1784796133654533300,
+            "sha256": "f3d7d2e6054de70bc91d768a34311f81bdf722c991b427cfdf5580bdb1c2fdf2"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/importance_summary.csv",
+            "bytes": 30068,
+            "mtime_ns": 1784796133665927400,
+            "sha256": "963d202856689b9cda2948b50a3226d2335598b8b61d0cb28c0405a1fa8f02ef"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/report_statistics.json",
+            "bytes": 1075,
+            "mtime_ns": 1784795774479900800,
+            "sha256": "3b3ab2197fd0ea9ce218c2ccba14d0b4ec420b2827c4c1191eeacd324e03e391"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/run_summary.json",
+            "bytes": 282,
+            "mtime_ns": 1784796133665927400,
+            "sha256": "882ed9dc0f7430e803468e94d6480445fbc7bdfcc0cf80dfcf51943aba757206"
+          },
+          {
+            "path": "compare_prediction/single_explain/plot_ensemble_attribution.py",
+            "bytes": 16975,
+            "mtime_ns": 1784795765182849200,
+            "sha256": "9105e916e04c35e29fda75f705f8b7fd3b66e56034dd3021dabd92c96e78327b"
+          },
+          {
+            "path": "compare_prediction/single_explain/README.md",
+            "bytes": 936,
+            "mtime_ns": 1784795490882859100,
+            "sha256": "4155e69a905efff3a87de8982c94ced390c248b6fd9da4bef3ff46c532ba05e3"
+          },
+          {
+            "path": "compare_prediction/single_explain/run_ensemble_attribution.py",
+            "bytes": 14350,
+            "mtime_ns": 1784796124093817000,
+            "sha256": "b97aa17cee50ee15e5bddddd6eafaba3126b871c1ad7d22503388fb5cb5ffeb5"
+          },
+          {
+            "path": "compare_prediction/tfidf_text_features.py",
+            "bytes": 2343,
+            "mtime_ns": 1784791982669814900,
+            "sha256": "b3d3893ce967ac5fe3224b6a690519c21e21b10e89f9198e6e59655f7dd94ef9"
+          }
+        ]
+      }
+    },
+    "key_files": {
+      "sentences_scored_llm_ctx_finbert.csv": {
+        "path": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\identification\\output\\sentences_scored_llm_ctx_finbert.csv",
+        "bytes": 426326082,
+        "mtime_ns": 1784614379440198300,
+        "sha256": "8c1b39528befab74ec732c220463b1122778f13751c8f935f66314be6e94127a"
+      },
+      "data_contract.csv": {
+        "path": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\finance_identification\\output\\data_contract.csv",
+        "bytes": 23878,
+        "mtime_ns": 1784735620101950900,
+        "sha256": "e488896aace20bbf216b1a2fe316c30d045edcfe431d3202683014fe73cdbabb"
+      }
+    },
+    "reports": {
+      "4. Prediction_Module_Evaluation_Report_updated_final.docx": {
+        "path": "C:\\MRDYH\\paper\\risk identification\\code\\document\\codex sec round\\three_learner_update\\4. Prediction_Module_Evaluation_Report_updated_final.docx",
+        "bytes": 1261489,
+        "mtime_ns": 1784791567797822600,
+        "sha256": "9d37e2f614a400b69d5c4c92674aa25055a5f9002cb185c5bb20c7d07368836e"
+      },
+      "5. Attribution_Analysis_Report_updated_final.docx": {
+        "path": "C:\\MRDYH\\paper\\risk identification\\code\\document\\codex sec round\\three_learner_update\\5. Attribution_Analysis_Report_updated_final.docx",
+        "bytes": 2620093,
+        "mtime_ns": 1784791568089590000,
+        "sha256": "26aad42d483685cc04c4a1e18d26e1d1f469654229f8d4c2d4c7ad77c2369857"
+      },
+      "6.Single_Model_Attribution_Analysis_Report_updated.docx": {
+        "path": "C:\\MRDYH\\paper\\risk identification\\code\\document\\codex sec round\\single_ensemble_attribution\\6.Single_Model_Attribution_Analysis_Report_updated.docx",
+        "bytes": 1101104,
+        "mtime_ns": 1784796008955430000,
+        "sha256": "0f3151c41fbaad8d203bf672b3803da8fa9a44466555fce4154f5a265371dc78"
+      }
+    }
+  },
+  "after": {
+    "groups": {
+      "rq1_finance_code": {
+        "root": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\finance_identification",
+        "files": 9,
+        "bytes": 43008,
+        "manifest_sha256": "a1a366794ae77ed0f48d53f4a8b6a4d70236c63eac95155d4c796094dae0cc1c",
+        "records": [
+          {
+            "path": "finance_identification/__init__.py",
+            "bytes": 0,
+            "mtime_ns": 1783671546782241200,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "finance_identification/build_data_contract.py",
+            "bytes": 7694,
+            "mtime_ns": 1784735236817340400,
+            "sha256": "77947c1d7e2ddcac96d98a2d3078122b0a3d47450a1dc1ccbf1beee208587cf9"
+          },
+          {
+            "path": "finance_identification/build_model_a_features.py",
+            "bytes": 6395,
+            "mtime_ns": 1784735408311498400,
+            "sha256": "4bb3ff5d6f1b46a8ff54d3c864b13952e5dde702617420a9daec1e1ce2cbc190"
+          },
+          {
+            "path": "finance_identification/calc_default_point_distance.py",
+            "bytes": 8125,
+            "mtime_ns": 1784735367577993500,
+            "sha256": "33426dac9da829ab43fbb01b5a99593304f0ab5b8ff1fcbc4464573958b5428f"
+          },
+          {
+            "path": "finance_identification/calc_firm_return_1y.py",
+            "bytes": 3676,
+            "mtime_ns": 1784735261986341200,
+            "sha256": "3be982ca3e655bf4e22830f5ad5a5d5203b8c5baaca268de2a958dde15849f60"
+          },
+          {
+            "path": "finance_identification/calc_market_return_1y.py",
+            "bytes": 6070,
+            "mtime_ns": 1783671546755822300,
+            "sha256": "d214f49970c1a3e3106630c19c638cb8eadc34fda3ee88e5d29987ff6226b130"
+          },
+          {
+            "path": "finance_identification/calc_ratio_controls.py",
+            "bytes": 4334,
+            "mtime_ns": 1784735295524282600,
+            "sha256": "c3eb01841147949fff4adc43df3f4920c12736fbd86d7b91e23d709feabc63b4"
+          },
+          {
+            "path": "finance_identification/calc_treasury_rate.py",
+            "bytes": 2466,
+            "mtime_ns": 1784735318348436600,
+            "sha256": "b2d8aee142ca8261e1dfb2420eb3b5cd1ef573413b88880f6d33a2332fefec3e"
+          },
+          {
+            "path": "finance_identification/common.py",
+            "bytes": 4248,
+            "mtime_ns": 1784735188293202300,
+            "sha256": "6cf6054d62f2673dbcbc4552a65c149614eb300a06abfe86b26bf08109c519e9"
+          }
+        ]
+      },
+      "rq1_text_code": {
+        "root": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\identification",
+        "files": 12,
+        "bytes": 155731,
+        "manifest_sha256": "5750e21956887359792cbf9a24a9b2f5b40f2795747c61bfb656d711e14885d9",
+        "records": [
+          {
+            "path": "identification/build_cutoff_text_features.py",
+            "bytes": 7677,
+            "mtime_ns": 1784735461188977900,
+            "sha256": "99d0b731e3aa66bf69da61e49ff6dbf687953507900dd6baebb4a9d311336591"
+          },
+          {
+            "path": "identification/finbert_semantic_upgrade.py",
+            "bytes": 5967,
+            "mtime_ns": 1784977225811826600,
+            "sha256": "30b0c024f026d7b658c5e355c33b3b67dfb26c8b9131ff6b1dae69c2bd69dc04"
+          },
+          {
+            "path": "identification/light_risk_classifier.py",
+            "bytes": 24930,
+            "mtime_ns": 1783671629319172500,
+            "sha256": "e3eb3ae9a01ffdb4643cc7208af1f9355f43154f615eba23eabb689d0aeda6c6"
+          },
+          {
+            "path": "identification/MLM_light_risk_classifier.py",
+            "bytes": 49536,
+            "mtime_ns": 1784977492462416900,
+            "sha256": "9fab473d21031224a2d6259ba1a875497cab357bf6f0a6cbda1ea9701c5e178e"
+          },
+          {
+            "path": "identification/stats_performance/__init__.py",
+            "bytes": 77,
+            "mtime_ns": 1784535032913451500,
+            "sha256": "c6514c37dd0bd9cb0816f45bfe1ab7fa4c924b86f0c42b29ffaa17d720aeb3a9"
+          },
+          {
+            "path": "identification/stats_performance/__main__.py",
+            "bytes": 157,
+            "mtime_ns": 1784535032925560000,
+            "sha256": "3358d2293e1fc31e9301cd33dcdba15fcf01e9756f50c8c8b5198b5d9cb49729"
+          },
+          {
+            "path": "identification/stats_performance/config.py",
+            "bytes": 4059,
+            "mtime_ns": 1784535032937604300,
+            "sha256": "ff5d3165f8b4277eb55b60e07f6c7f1233e33125f0cdd3657bdcc58da5462b57"
+          },
+          {
+            "path": "identification/stats_performance/figures.py",
+            "bytes": 8033,
+            "mtime_ns": 1784535032955843000,
+            "sha256": "64ec9aa9b797acbecc936e6b691cfc0788c15f54fc7e0cacb2ca1432d23ce094"
+          },
+          {
+            "path": "identification/stats_performance/io_utils.py",
+            "bytes": 7932,
+            "mtime_ns": 1784535032946769700,
+            "sha256": "d90fef5e65ee7eb7963842b15a5c678d9631b204009157cd6d4fbf0e316584d6"
+          },
+          {
+            "path": "identification/stats_performance/run_a_mij_stats.py",
+            "bytes": 12095,
+            "mtime_ns": 1784535032968186400,
+            "sha256": "3bb9723728a134ae1896e5f3575bfbdb1bb0c749856a5d5d85551a2b7fd43d8e"
+          },
+          {
+            "path": "identification/stats_performance/stats_analysis.py",
+            "bytes": 11943,
+            "mtime_ns": 1784535032951779000,
+            "sha256": "96563bf542142bb6a8c597c513403245535b33f5fafbd0f348c9aadffab6eb24"
+          },
+          {
+            "path": "identification/stats_performance/wordclouds.py",
+            "bytes": 23325,
+            "mtime_ns": 1784535032961687100,
+            "sha256": "abc047632bbcda38d4b420648f532889add903397c206ce3abc83e026b5eac17"
+          }
+        ]
+      },
+      "rq1_combination_code": {
+        "root": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\combine_identification",
+        "files": 3,
+        "bytes": 45585,
+        "manifest_sha256": "e0cfab258f5b02c73651b93de1a68a308e6adc590cf197a5ee180b1d2770e9d6",
+        "records": [
+          {
+            "path": "combine_identification/__init__.py",
+            "bytes": 0,
+            "mtime_ns": 1783671546487592800,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "combine_identification/build_model_c_features.py",
+            "bytes": 40705,
+            "mtime_ns": 1784738383163090500,
+            "sha256": "2963e234b9e4372bde446e7ac37f1bb85c0651b1c54e934d942d642c1d0217f8"
+          },
+          {
+            "path": "combine_identification/common.py",
+            "bytes": 4880,
+            "mtime_ns": 1784735477147609400,
+            "sha256": "78d9a805c2921be7a92ceb78a1c80a9088e1c23894366fb3330a19051e6bfe18"
+          }
+        ]
+      },
+      "rq1_comparison_code_and_outputs": {
+        "root": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\compare_prediction",
+        "files": 61,
+        "bytes": 18261728,
+        "manifest_sha256": "291d8a277f88f231cdc95a9515d68b42b010e245b2f3c1ce656e8b0f902ea4f1",
+        "records": [
+          {
+            "path": "compare_prediction/__init__.py",
+            "bytes": 0,
+            "mtime_ns": 1783671546633028600,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          {
+            "path": "compare_prediction/common.py",
+            "bytes": 14904,
+            "mtime_ns": 1784735580316837400,
+            "sha256": "6227375335419406bc43db672ebbb349f932c00ea33934a24644ac227203cdf3"
+          },
+          {
+            "path": "compare_prediction/explain/__init__.py",
+            "bytes": 62,
+            "mtime_ns": 1784611507336684000,
+            "sha256": "0a98128e952bf47641b480870a9533c80e52049910502aa9547586f257031bee"
+          },
+          {
+            "path": "compare_prediction/explain/plot_attribution_multiview.py",
+            "bytes": 13879,
+            "mtime_ns": 1784788707767475400,
+            "sha256": "583544520e075fd731222af25feecca19f6f02a79fb53fea0cd02bc8920e881c"
+          },
+          {
+            "path": "compare_prediction/explain/plot_three_learner_attribution.py",
+            "bytes": 5398,
+            "mtime_ns": 1784791530775735000,
+            "sha256": "b0e439e76ca13dade64573a8997ae2819671ce893207d3dbdc06961f0e6d4791"
+          },
+          {
+            "path": "compare_prediction/explain/run_three_learner_attribution.py",
+            "bytes": 18887,
+            "mtime_ns": 1784788562539411400,
+            "sha256": "4dcf2781b2110199bb46bf7b35e3c9a294c1efdd689bf1190f726459fa268a69"
+          },
+          {
+            "path": "compare_prediction/input/build_comparison_inputs.py",
+            "bytes": 8879,
+            "mtime_ns": 1784735589310710500,
+            "sha256": "8ca6ffa6589594fab92472015f671a7a938a17e59ad7d6f7230f174fa979c020"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures/figure_01_modality.png",
+            "bytes": 72958,
+            "mtime_ns": 1784791538625437000,
+            "sha256": "fd5106775f286bf8877c066f940d55d314dec943d2182e3aad84f2586e328861"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures/figure_06_cross_modal_joint_priority.png",
+            "bytes": 389705,
+            "mtime_ns": 1784791539564722400,
+            "sha256": "2007c28f9f6a1c0e894ec3f689afe3de0a970918c1f2936962fd0c26e686643d"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures_multiview/figure_02_financial_fingerprint.png",
+            "bytes": 262434,
+            "mtime_ns": 1784791440810655100,
+            "sha256": "06a10fa3245989f8382d6cce954bd522fa69e21e8da3d3527ff6b447bf48a52c"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures_multiview/figure_03a_role_winners.png",
+            "bytes": 165831,
+            "mtime_ns": 1784791441351261100,
+            "sha256": "f27560588e052e95092062dcc059ece2173c7bee968c9b01692b67484288e00f"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures_multiview/figure_03b_theme_profiles.png",
+            "bytes": 875343,
+            "mtime_ns": 1784791442206283000,
+            "sha256": "dcafa097fcc002916581400f1a8e5402c5618efd135845c61779d1a577af52e0"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures_multiview/figure_04_role_theme_fingerprints.png",
+            "bytes": 450344,
+            "mtime_ns": 1784791443917721200,
+            "sha256": "39dc444a4290454095e3ae688e147fde2a47b51876216f58021c5224570164e0"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/figures_multiview/figure_07_cross_modal_network.png",
+            "bytes": 571490,
+            "mtime_ns": 1784791444444955000,
+            "sha256": "3fbf1febe8ac460b375d833eab203650a63ba145e75ef2a8e89e6d39807b0213"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/importance_by_split.csv",
+            "bytes": 1889953,
+            "mtime_ns": 1784791390718628800,
+            "sha256": "8d6ef5e22381c05916bc05b19c4ce027fa3534bcb531d4f672c93c6fb9bde8c6"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/importance_summary.csv",
+            "bytes": 90927,
+            "mtime_ns": 1784791390731645900,
+            "sha256": "211472b517b265d2393d1660d73ea6d6ba52a2e54c129f8e52646b69b906d066"
+          },
+          {
+            "path": "compare_prediction/output/attribution_three_learners/run_summary.json",
+            "bytes": 285,
+            "mtime_ns": 1784791390732650800,
+            "sha256": "730ff2ca7bac897859573fc8fba236c442190fef15c0833a267e0b6189bff49a"
+          },
+          {
+            "path": "compare_prediction/output/finbert_semantic_final/figures/figure_combined_increment.png",
+            "bytes": 79222,
+            "mtime_ns": 1784789996050350500,
+            "sha256": "b9f3a0bd61ce5006b35f13dd51782a933d6a7900eb40c0a22d86e6a1a38d4f2f"
+          },
+          {
+            "path": "compare_prediction/output/finbert_semantic_final/figures/figure_prediction_accuracy.png",
+            "bytes": 77000,
+            "mtime_ns": 1784789995777220600,
+            "sha256": "cf1444139bc9d0dd5fa1b59a7e4f5c71ef82597a9085ba692a903c4290cde3e8"
+          },
+          {
+            "path": "compare_prediction/output/finbert_semantic_final/metrics_by_split.csv",
+            "bytes": 73551,
+            "mtime_ns": 1784789966765510900,
+            "sha256": "b50de8888a9b960fc4535251acfefe4a6cd96f01f8440f61d81d006891e4d29f"
+          },
+          {
+            "path": "compare_prediction/output/finbert_semantic_final/metrics_summary.csv",
+            "bytes": 6871,
+            "mtime_ns": 1784789966767854800,
+            "sha256": "29e35431cf48f5eed530eeb0ab8275f6c349819b20edf9a9ea12e4a91fb760c0"
+          },
+          {
+            "path": "compare_prediction/output/finbert_semantic_final/predictions.csv",
+            "bytes": 1924645,
+            "mtime_ns": 1784789966861176000,
+            "sha256": "db89b2596a431ef58e05055544c99884244f7deab7b3e26aefda47febb7370df"
+          },
+          {
+            "path": "compare_prediction/output/finbert_semantic_final/run_summary.json",
+            "bytes": 343,
+            "mtime_ns": 1784789966863350700,
+            "sha256": "efeb415c42f06616f5f1241ceff31e5a0f9f0ed19e3b9c256c91cb7585d66ad6"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/common_sample.csv",
+            "bytes": 26374,
+            "mtime_ns": 1784738399250504900,
+            "sha256": "09435cf5266ae634adb7391ee2a522f5feafd5d8ba53b988cc15986051847438"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/company_documents.csv.gz",
+            "bytes": 6475374,
+            "mtime_ns": 1784792011622976400,
+            "sha256": "32223de09063b0f434e34bfcfad0f092b7b110a617869f7ff594afb06fdc3981"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/comparison_input_summary.json",
+            "bytes": 1383,
+            "mtime_ns": 1784738399273812200,
+            "sha256": "0f2bb4fc31ea26cdbdbf5106b9873b846e9403e25c0c900ecd6f5628fef1ed77"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/feature_manifest.csv",
+            "bytes": 9260,
+            "mtime_ns": 1784738399265937100,
+            "sha256": "2cb74138a4953d8c04a2dcc5fb21ce54b7c1f02d4cf5f6f8651239165ceac301"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/model_a_comparison.csv",
+            "bytes": 48509,
+            "mtime_ns": 1784738399253511400,
+            "sha256": "0e0138cb994fcfeca9e9a25564763b58de34785256478901610b863bf8db5c1d"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/model_b_comparison.csv",
+            "bytes": 102566,
+            "mtime_ns": 1784738399257517300,
+            "sha256": "d3e9d9f2e93508c346935da7857b34d07fad462e551ddf67492cfc8913196e63"
+          },
+          {
+            "path": "compare_prediction/output/prepared_inputs/model_c_comparison.csv",
+            "bytes": 124701,
+            "mtime_ns": 1784738399263932600,
+            "sha256": "89dfddf68fb5605ffe7a11eff8aacb9182cab996732daf4c56704d4f8b3d324e"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/figures/figure_03_confusion_selected.png",
+            "bytes": 260573,
+            "mtime_ns": 1784789616292999200,
+            "sha256": "4789d0aef90c28678c59d7a8d026b3c4c09752a866e9ed79a0bec6b3d7e6fb88"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/figures/figure_04_precision_recall_selected.png",
+            "bytes": 289392,
+            "mtime_ns": 1784789616774443600,
+            "sha256": "795bf6990f0ebc2886888fc241ffc6775d434ec4b8b8769294901f973024ebf6"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/figures/figure_05_roc_selected.png",
+            "bytes": 272923,
+            "mtime_ns": 1784789617286845200,
+            "sha256": "8e68c6beb10c94e1aec4520ff98eb5b93141411025ee9776c2d3e6de5a4a953b"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/figures/figure_06_true_probability_histograms.png",
+            "bytes": 123744,
+            "mtime_ns": 1784789617772799000,
+            "sha256": "8f6654e0da376fe468e8e78243ff397640284e9bfcdd4c12ac7175c18cd577f8"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/figures/figure_07_true_probability_violins.png",
+            "bytes": 239798,
+            "mtime_ns": 1784789618184663100,
+            "sha256": "a531a60436c1f89e7d74abbede5b531b2d7706b6d6fb5f968e1eaa77791ecaf6"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/metrics_by_split.csv",
+            "bytes": 45235,
+            "mtime_ns": 1784789117243121800,
+            "sha256": "fb87e571b13fd9f5f9d2e87fd6314c8da1e5ec9cd4197adafe2b277c436e66d0"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/metrics_summary.csv",
+            "bytes": 4293,
+            "mtime_ns": 1784789117245131800,
+            "sha256": "f7f8d3087311291a107f9a5d50d0394e6a0af414bb6f850aaf152ca5f2e5872a"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/predictions.csv",
+            "bytes": 1171174,
+            "mtime_ns": 1784789117300996500,
+            "sha256": "c4b93bc4e11318e64452febefb346dbc73e92527b946df8ecc33e75d899fe838"
+          },
+          {
+            "path": "compare_prediction/output/selected_prediction_diagnostics/run_summary.json",
+            "bytes": 309,
+            "mtime_ns": 1784789117302028900,
+            "sha256": "17767339034a07dbdb2996459af0bc451e292e078a38a0512b99cb97d02b5567"
+          },
+          {
+            "path": "compare_prediction/output/splits/repeated_stratified_splits.csv",
+            "bytes": 215602,
+            "mtime_ns": 1784738399270945600,
+            "sha256": "641cd4fdd2349b4804357f144fd920d44332a19c44f721a59ccd12bf3c74d930"
+          },
+          {
+            "path": "compare_prediction/output/splits/split_summary.csv",
+            "bytes": 906,
+            "mtime_ns": 1784738399270945600,
+            "sha256": "9c5a0091bf2029baea940af0ee88d3bef73d007fa2f9d4a03d016cfbb923943d"
+          },
+          {
+            "path": "compare_prediction/plot_finbert_results.py",
+            "bytes": 1864,
+            "mtime_ns": 1784785446695934900,
+            "sha256": "39e426df3f86befac02fd06156748fad01ad6e80b042cb64a4d913de66b5a8c1"
+          },
+          {
+            "path": "compare_prediction/plot_selected_prediction_diagnostics.py",
+            "bytes": 5175,
+            "mtime_ns": 1784789602809144900,
+            "sha256": "2a1f9247c427691cd10d89b0d40ed10b89bdeb302fee918b1949e8604ca95bb3"
+          },
+          {
+            "path": "compare_prediction/README.md",
+            "bytes": 2350,
+            "mtime_ns": 1784790644519246200,
+            "sha256": "0e2195558c38d01e2962c6964170d125687221909b48c9fcc470ca043986930e"
+          },
+          {
+            "path": "compare_prediction/run_finbert_semantic_comparison.py",
+            "bytes": 7907,
+            "mtime_ns": 1784788460451138000,
+            "sha256": "8e3f9e9bc8fec271dfc54087be3029ee21d0eabb8d49a340967c56fb1bfb4862"
+          },
+          {
+            "path": "compare_prediction/single_explain/__init__.py",
+            "bytes": 50,
+            "mtime_ns": 1784795341744766600,
+            "sha256": "9c30702f0497aba4118bb086096d3c2cda15d609a3b998eb7604da9a1064d270"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_01_modality.png",
+            "bytes": 68790,
+            "mtime_ns": 1784795772046354000,
+            "sha256": "f82a88b9e8bd24bb3d46b2f621bf42793c9ed34231b57098c78ac70929629a33"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_02_financial_fingerprint.png",
+            "bytes": 148756,
+            "mtime_ns": 1784795772425720800,
+            "sha256": "3eb4cff904cdfa4fb8ad020264ac20502096b23cba79c4abac3b8c8583b62b62"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_03_role_winners.png",
+            "bytes": 94369,
+            "mtime_ns": 1784795772713832700,
+            "sha256": "7940f4eb0a0de969a834b26f01312554f6bbd22ebaf988b633bbce5d3e343db6"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_04_theme_profiles.png",
+            "bytes": 355006,
+            "mtime_ns": 1784795773132410900,
+            "sha256": "e1e6f04f0ebe3f4e3db0fd0bbc95292c7add88b0708a0bf0fa3294ac54456fdd"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_05_role_theme_fingerprints.png",
+            "bytes": 209799,
+            "mtime_ns": 1784795773825942500,
+            "sha256": "2125e8b7896349d47ba57691525b92354385a6d64accc2ffc7e597320b129831"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_06_cross_modal_joint_priority.png",
+            "bytes": 145139,
+            "mtime_ns": 1784795774167238900,
+            "sha256": "b2beb5666cdd48254344efe4f4abe71ee08e5896b00fdaf084dc6e749184b883"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/figures/figure_07_cross_modal_network.png",
+            "bytes": 171469,
+            "mtime_ns": 1784795774466123600,
+            "sha256": "f7d99757c165684655871ccd83d8d0506f4335a7bf50784efb5a2537adc9efb0"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/importance_by_split.csv",
+            "bytes": 579998,
+            "mtime_ns": 1784796133654533300,
+            "sha256": "f3d7d2e6054de70bc91d768a34311f81bdf722c991b427cfdf5580bdb1c2fdf2"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/importance_summary.csv",
+            "bytes": 30068,
+            "mtime_ns": 1784796133665927400,
+            "sha256": "963d202856689b9cda2948b50a3226d2335598b8b61d0cb28c0405a1fa8f02ef"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/report_statistics.json",
+            "bytes": 1075,
+            "mtime_ns": 1784795774479900800,
+            "sha256": "3b3ab2197fd0ea9ce218c2ccba14d0b4ec420b2827c4c1191eeacd324e03e391"
+          },
+          {
+            "path": "compare_prediction/single_explain/output/run_summary.json",
+            "bytes": 282,
+            "mtime_ns": 1784796133665927400,
+            "sha256": "882ed9dc0f7430e803468e94d6480445fbc7bdfcc0cf80dfcf51943aba757206"
+          },
+          {
+            "path": "compare_prediction/single_explain/plot_ensemble_attribution.py",
+            "bytes": 16975,
+            "mtime_ns": 1784795765182849200,
+            "sha256": "9105e916e04c35e29fda75f705f8b7fd3b66e56034dd3021dabd92c96e78327b"
+          },
+          {
+            "path": "compare_prediction/single_explain/README.md",
+            "bytes": 936,
+            "mtime_ns": 1784795490882859100,
+            "sha256": "4155e69a905efff3a87de8982c94ced390c248b6fd9da4bef3ff46c532ba05e3"
+          },
+          {
+            "path": "compare_prediction/single_explain/run_ensemble_attribution.py",
+            "bytes": 14350,
+            "mtime_ns": 1784796124093817000,
+            "sha256": "b97aa17cee50ee15e5bddddd6eafaba3126b871c1ad7d22503388fb5cb5ffeb5"
+          },
+          {
+            "path": "compare_prediction/tfidf_text_features.py",
+            "bytes": 2343,
+            "mtime_ns": 1784791982669814900,
+            "sha256": "b3d3893ce967ac5fe3224b6a690519c21e21b10e89f9198e6e59655f7dd94ef9"
+          }
+        ]
+      }
+    },
+    "key_files": {
+      "sentences_scored_llm_ctx_finbert.csv": {
+        "path": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\identification\\output\\sentences_scored_llm_ctx_finbert.csv",
+        "bytes": 426326082,
+        "mtime_ns": 1784614379440198300,
+        "sha256": "8c1b39528befab74ec732c220463b1122778f13751c8f935f66314be6e94127a"
+      },
+      "data_contract.csv": {
+        "path": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\finance_identification\\output\\data_contract.csv",
+        "bytes": 23878,
+        "mtime_ns": 1784735620101950900,
+        "sha256": "e488896aace20bbf216b1a2fe316c30d045edcfe431d3202683014fe73cdbabb"
+      }
+    },
+    "reports": {
+      "4. Prediction_Module_Evaluation_Report_updated_final.docx": {
+        "path": "C:\\MRDYH\\paper\\risk identification\\code\\document\\codex sec round\\three_learner_update\\4. Prediction_Module_Evaluation_Report_updated_final.docx",
+        "bytes": 1261489,
+        "mtime_ns": 1784791567797822600,
+        "sha256": "9d37e2f614a400b69d5c4c92674aa25055a5f9002cb185c5bb20c7d07368836e"
+      },
+      "5. Attribution_Analysis_Report_updated_final.docx": {
+        "path": "C:\\MRDYH\\paper\\risk identification\\code\\document\\codex sec round\\three_learner_update\\5. Attribution_Analysis_Report_updated_final.docx",
+        "bytes": 2620093,
+        "mtime_ns": 1784791568089590000,
+        "sha256": "26aad42d483685cc04c4a1e18d26e1d1f469654229f8d4c2d4c7ad77c2369857"
+      },
+      "6.Single_Model_Attribution_Analysis_Report_updated.docx": {
+        "path": "C:\\MRDYH\\paper\\risk identification\\code\\document\\codex sec round\\single_ensemble_attribution\\6.Single_Model_Attribution_Analysis_Report_updated.docx",
+        "bytes": 1101104,
+        "mtime_ns": 1784796008955430000,
+        "sha256": "0f3151c41fbaad8d203bf672b3803da8fa9a44466555fce4154f5a265371dc78"
+      }
+    }
+  }
+}

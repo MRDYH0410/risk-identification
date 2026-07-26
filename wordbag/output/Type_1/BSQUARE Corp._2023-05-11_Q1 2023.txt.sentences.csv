@@ -1,0 +1,129 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Question & Answer Section
+
+Thank you, Ralph, and good afternoon, investors. ",10,0,0.0
+1,"Today, I'll be providing an overview of our financial results for the first quarter of 2023. ",17,0,0.0
+2,Most of my comparisons will be to the fourth quarter of 2022. ,12,0,0.0
+3,I'll let you know when I'm comparing to other periods. ,12,0,0.0
+4,I'll start with a review of our income statement and then move to a discussion of our balance sheet. ,20,0,0.0
+5,Total revenue for the first quarter was approximately $8.,9,0,0.0
+6,"1 million, which was an increase of $200,000 or 2% from the fourth quarter. ",15,0,0.0
+7,The Partner Solutions segment drove the increase as revenue from the Edge to Cloud segment was flat quarter-over-quarter. ,18,0,0.0
+8,"The favorable revenue results drove a total increase in gross profit of $49,000.
+
+",14,0,0.0
+9,"Let's take a look at our revenue and gross profit results at a segment level, starting first with Partner Solutions. ",21,0,0.0
+10,"Partner Solutions revenue increased $190,000 or 3% quarter-over-quarter. ",9,0,0.0
+11,The increase was largely due to one additional shipping day in the first quarter compared to the fourth quarter. ,19,0,0.0
+12,Daily average sales were flat quarter-over-quarter. ,6,0,0.0
+13,"Commensurate with the revenue increase, Partner Solutions gross profit increased $34,000. ",12,0,0.0
+14,Gross margin rate improved 10 basis points driven by customer and product mix. ,13,0,0.0
+15,"In the Edge to Cloud segment revenue was $874,000, which was in-line with the fourth quarter. ",17,0,0.0
+16,"Some favorability and cost of revenue drove a 180 basis point improvement in gross margin rate, resulting in a small increase in the segment's gross profit.
+
+",27,0,0.0
+17,Turning our attention now to expenses. ,6,0,0.0
+18,Total operating expenses were $1.,5,0,0.0
+19,"7 million, which was a $1 million decrease from the fourth quarter. ",12,0,0.0
+20,"Of this improvement to $200,000 was due to restructuring charges that were recorded in the fourth quarter and did not recur in the first quarter. ",26,0,0.0
+21,"The rest of the quarter-over-quarter improvement or $800,000 was driven by decreases in our selling general and administrative or SG&A costs. ",23,0,0.0
+22,Marketing expenses were the most notable driver of the decrease. ,10,0,0.0
+23,"In the fourth quarter of 2022, we incurred professional fees related to the completion of a significant overhaul and upgrade of our website. ",23,0,0.0
+24,"Also marketing related, in the first quarter, we recognized a larger amount of cooperative rebate from Microsoft as compared to the fourth quarter.
+
+",23,0,0.0
+25,The other driver of the quarter-over-quarter decrease in SG&A costs with labor and benefits due in part to the reduction in force action that was executed in December 2022. ,30,0,0.0
+26,Research and development expenses were up very slightly quarter-over-quarter. ,9,0,0.0
+27,"As you may recall, during the third quarter of 2022, we implemented an investment strategy intended to take advantage of rising interest rates while maintaining a focus on liquidity. ",29,0,0.0
+28,"Our Q1 results include $360,000 of interest income. ",9,0,0.0
+29,We intend to continue investing our cash reserves for the foreseeable future until there is an alternative use of the reserves that will produce a higher return for our shareholders. ,30,1,0.033333
+30,"We are utilizing a laddered investment strategy, staggering maturity dates so that the portions of our portfolio mature at regular intervals. ",21,0,0.0
+31,This strategy ensures that our liquidity is readily accessible and available to fund strategic growth investments. ,16,0,0.0
+32,"Overall, loss from operations for the quarter was $448,000 compared to the fourth quarter loss from operations of $1.5 million. ",22,0,0.0
+33,This $1 million improvement was primarily driven by the decrease in operating expenses discussed earlier. ,15,0,0.0
+34,"Net loss for the quarter was $71,000, less than a penny per diluted share, which was a significant improvement over the fourth quarter net loss of $1.",28,0,0.0
+35,2 million or $0.,4,0,0.0
+36,"06 per diluted share.
+
+",4,0,0.0
+37,Turning now to the balance sheet. ,6,0,0.0
+38,"Cash, cash equivalents, restricted cash and short term investments totaled $34 million on March 31, 2023, a decrease of $1.",20,0,0.0
+39,"7 million compared to December 31, 2022, $400,000 of the cash decrease was driven by share repurchases. ",18,0,0.0
+40,"$500,000 of the cash decrease was due to annual prepaid items, including corporate insurance. ",15,0,0.0
+41,"And the balance of the change or $800,000 was primarily timing related stemming from changes in our working capital account balances. ",22,0,0.0
+42,"As a reminder, we announced a plan to repurchase up to $5 million worth of our common stock. ",18,0,0.0
+43,The plan is intended to return value to our shareholders without compromising our ability to pursue organic growth or strategic alternatives. ,21,0,0.0
+44,"During the first quarter of 2023, the company repurchased approximately 304,000 shares for $400,000. ",16,0,0.0
+45,"In total, we have repurchased approximately 483,000 shares for $600,000.
+
+",12,0,0.0
+46,"This concludes my summary of our first quarter results, and I'll turn it back to Ralph now.
+
+",18,0,0.0
+47,"Thank you, Sheryl. ",3,0,0.0
+48,"While it was great to see Partner Solutions revenue up slightly quarter-over-quarter, we have seen a long term trend of revenue decline that worsened with the onset of COVID. ",29,2,0.068966
+49,We anticipate that this trend will continue. ,7,0,0.0
+50,"Unlike other Microsoft software distributors who also sell hardware, our Partner Solutions revenue is very much tied to the success of Microsoft's Windows IoT operating system in the embedded market and their ability to effectively compete with Linux and Android. ",41,0,0.0
+51,"Microsoft software distributors who also sell hardware aren't as concerned with which operating system their customer chooses, nor are they as concerned about preserving software margin. ",27,0,0.0
+52,Our primary competitive advantage among distributors is our technical expertise and superior business services. ,14,0,0.0
+53,"We will continue to use these qualities as a differentiator, especially with new customers who need our help configuring the Windows IoT operating systems for new products. ",27,0,0.0
+54,"However, we anticipate the year-over-year partner solutions revenue decline will continue. ",11,1,0.090909
+55,Our immediate objective is to maximize the segment by preserving margins and attempting to minimize revenue decay. ,17,0,0.0
+56,The Edge to Cloud segment continues to be a stable source of revenue and contribution margin for us. ,18,0,0.0
+57,The bulk of the business derives from a handful of large customers who have long-term contracts with us that generate revenue from a mix of software licensing and professional services. ,30,4,0.133333
+58,"Our SquareOne product was informed by these customers and we hope in the future to incorporate components of SquareOne into these customers solution when they're up for renewal or when they're ready to upgrade their systems.
+
+",38,0,0.0
+59,"Turning to SquareOne, the shift in positioning to a solution accelerant that we discussed in our last earnings call has broadened the scope of our conversations, allowing us to improve engagement with potential customers and partners. ",36,0,0.0
+60,It's important to note that the shift in positioning isn't a shift in business model. ,17,0,0.0
+61,"The model assumes that revenue will be a mix of non-recurring or NRE, software services, software licensing and potentially operations services. ",21,1,0.047619
+62,"We anticipate the gross margin mix of the square one model will settle above 50%.
+
+",15,2,0.133333
+63,SquareOne offers a very well-defined set of extensible device management software components that allow us to tailor SquareOne to the unique needs of customers without having to create a new product for each one. ,34,0,0.0
+64,"Leading with this capability has been the difference in engagement and response from potential customers.
+
+",15,0,0.0
+65,"Turning now to the business more broadly with the head count reductions we made in December of 2022 and a revenue plan that considers the realities I covered earlier, we are running the company as efficiently as possible. ",38,2,0.052632
+66,"With that as a backdrop, the board and leadership team have been evaluating all options for creating shareholder value. ",19,0,0.0
+67,There have been a number of questions recently from shareholders about the options we are contemplating. ,16,0,0.0
+68,"So let me expand on that to the extent that I can now.
+
+",13,0,0.0
+69,Partner Solutions line of business generates cash and could be a valuable complement to the right organization. ,17,0,0.0
+70,"Our edge, the cloud and SquareOne lines together could be the basis for a business focused solely on device operations. ",20,0,0.0
+71,We could use our cash to make complementary acquisitions that could accelerate revenue growth. ,14,0,0.0
+72,"We could make a special dividend, cash dividend to shareholders. ",10,0,0.0
+73,"But that decision, including the timing and the amount, is a function of the other options we're considering. ",19,0,0.0
+74,"I don't have anything specific to share today, but I wanted shareholders to know the breadth and extent of the options under consideration We are not going to do is to continue to dissipate cash to fund the status quo. ",41,0,0.0
+75,None of us came here just to collect a paycheck. ,10,0,0.0
+76,We are aggressively pursuing options for organic and inorganic growth. ,10,0,0.0
+77,"And if we can't drive growth, we will seek to return value to shareholders in other ways. ",18,3,0.166667
+78,"Again, I don't have a specific timeline, but I expect it is more likely measured in months and quarters than in years. ",23,0,0.0
+79,"In the meantime, we will continue to operate the business as efficiently as possible like we did in the first quarter, as evidenced by our $1 million improvement and loss from operations.
+
+",32,2,0.0625
+80,"Before we take questions, there are a couple of administrative matters to discuss. ",13,2,0.153846
+81,"As you may know, we filed our definitive proxy earlier this month and the annual shareholder meeting will take place at 11 AM Pacific Daylight Time on June 15. ",29,1,0.034483
+82,"Of the items to be voted on there, there are two that I would like to call out: First, we are asking for approval of our proposal to declassify the Board of Directors. ",33,0,0.0
+83,Declassification requires a change to our articles of incorporation. ,9,1,0.111111
+84,"So we are asking shareholders to approve the restated articles of incorporation, which combine into a single document all revisions previously approved by shareholders and the concurrent proposed change to declassify the board. ",33,1,0.030303
+85,Declassification is the only substantive change to the articles. ,9,0,0.0
+86,We are asking for approval. ,5,0,0.0
+87,"Declassification of directors if approved will start next year and we'll continue with each class over the next three years.
+
+",21,1,0.047619
+88,The second item I'd like to highlight is the vote on our slate of Class 1 directors. ,18,0,0.0
+89,"That includes the re-election of Bob Chamberlin, who also serves as audit committee chair and the election of Richard Karp, a new director. ",23,0,0.0
+90,"If passed, Richard will take our director count to six. ",10,2,0.2
+91,"Other matters to be voted on are well-covered in the proxy, so I won't take time here.
+
+",18,0,0.0
+92,"With that, operator, please open the line for questions. ",9,1,0.111111
+93,"While people are signaling to ask questions, please remember that if you'd like to arrange a follow up conversation, send an email to investorrelations@bsquare.com.
+
+",27,1,0.037037
+94,"Thank you very much, sir. ",5,0,0.0
+95,"Ladies and gentlemen, this does conclude today's conference. ",9,0,0.0
+96,Thank you very much for joining us. ,7,0,0.0
+97,You may now disconnect your lines.,6,1,0.166667

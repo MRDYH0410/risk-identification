@@ -1,0 +1,664 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I would now like to hand the conference over to Mr. ,11,0,0.0
+1,"Martin Perez de Solay, Managing Director and CEO. ",8,0,0.0
+2,"Please go ahead.
+
+",3,0,0.0
+3,Thank you and welcome everybody for joining us to the Allkem Half Year Financial Results for the 2022 Financial Year. ,20,0,0.0
+4,"Today, I will reflect back on the half year's activities and operations and also provide commentary on our development assets and our growth pipeline. ",25,1,0.04
+5,"Also joining us today we have CFO, Neil Kaplan, who will discuss our financial results; and Chief Sales and Marketing Officer, Christian Cortes.
+
+",23,0,0.0
+6,"Moving on to the summary slide on slide 4, as you can see, we have delivered exceptional results across the multiple areas of the business since merging with Galaxy. ",29,0,0.0
+7,"It should be noted that the results presented today include those for the former Galaxy assets for the period 25 August to 31st December, 2021. ",25,0,0.0
+8,The merger was transformational for the company as it created an unparalleled development profile and positioned us to deliver high quality products with the scale and flexibility required by our customers. ,31,3,0.096774
+9,"It also comes at a time of tremendous growth for the lithium industry as the world transitions to a net-zero carbon economy.
+
+",22,0,0.0
+10,The merged entity entered the ASX/S&P 100 index during the period and achieved a record half year revenue of $192.,22,0,0.0
+11,3 million with strong prices for both spodumene and lithium carbonate. ,11,0,0.0
+12,Cost management has been a major focus across the business. ,10,0,0.0
+13,"And despite material inflationary pressures, both Mt Cattlin and Olaroz have delivered significant operating margins with excellent operational performance.
+
+",19,0,0.0
+14,"Most importantly, we achieved this because our teams across the group successfully and safely produced high quality lithium products that continue to meet the requirements and specifications of our long-term customers.
+
+",31,0,0.0
+15,We also achieved significant advancements at all our development assets across the globe with both Olaroz Stage 2 and Naraha to commission this calendar year. ,25,0,0.0
+16,"During the period, we achieved a gross profit margin of 62% across the business with a record result for both Mt Cattlin and Olaroz.
+
+",24,0,0.0
+17,The EBITDAIX margin across the business for the period was 51%. ,11,0,0.0
+18,"With two revenue-generating operations and $450 million cash on our balance sheet, we are in a strong financial position to further advance Sal de Vida and James Bay while exploring project finance opportunity for these Tier 1 assets.
+
+",38,0,0.0
+19,"Moving on to slide 5, we have steadily advanced our sustainability performance and transparency over the years. ",17,0,0.0
+20,"And during the half year, we were pleased to announce – we were pleased to publish our fifth sustainability report and retain our position in the Dow Jones Sustainability Indices Australia Index. ",31,0,0.0
+21,Sustainability is a core driver of our business. ,8,0,0.0
+22,"And in the industry we work, our strategy focuses on three aspects, safe and sustainable operations, thriving communities, and responsible products that promote the transition to a net-zero carbon future.
+
+",30,0,0.0
+23,We continue to operate within our COVID-19 Bio-security Protocol to ensure we keep our people safe and our business operating. ,20,0,0.0
+24,The half year period results in a rolling 12-month TRIFR of 3.,12,0,0.0
+25,6 for the group. ,4,0,0.0
+26,"We have rolled out group-wide health, safety and environmental standards for the merger and will continue to implement a number of initiatives across our sites.
+
+",25,3,0.12
+27,"We have a designated Shared Value team that works with our local communities to ensure a regular communication and the creation of long-term benefits across areas such as education, health and local production. ",33,0,0.0
+28,We also have a local hire and procurement philosophy. ,9,0,0.0
+29,We have now submitted our second Modern Slavery Statement to the Australian Government and conducted training on human rights to employees across the company. ,24,0,0.0
+30,"We're also committed to the reduction of our global greenhouse emissions and the transition to our business to achieve net zero across our Scope 1 and Scope 2 emissions by 2035.
+
+",32,2,0.0625
+31,"Moving on to our operations and starting with Mt Cattlin in Western Australia, we concluded the calendar year with excellent results both operationally and financially. ",25,0,0.0
+32,"From the date of the merger, 25 August to 31 December, 2022 (sic) [25 August to 31 December, 2021] (00:20:37), Mt Cattlin generated approximately $115 million in revenue from the sale of 96,871 tonnes of spodumene concentrate averaging 5.",42,0,0.0
+33,7% lithium oxide which was in line with customer requirements. ,10,0,0.0
+34,"In the same period 71,500 tonnes of spodumene concentrate was produced, concluding the half year period with production of 120,156 dry metric tonnes.
+
+",25,0,0.0
+35,Excellent operational performance was achieved due to favorable head grade and improved processing rates and recoveries. ,16,0,0.0
+36,Front-end ore sorters also continued to make a positive contribution treating material from low-grade ore stockpiles. ,16,0,0.0
+37,"As a result, the cash cost of production was only $335 per tonne over this period, beating previous guidance.
+
+",19,0,0.0
+38,"In the second half of financial year 2022, we expect to produce 80,000 to 90,000 dry metric tonnes as we return to life of mine average head grade, bringing the financial year 2022 total production to 200,000 and 210,000 dry metric tonnes. ",46,0,0.0
+39,We will also commence an exploration drilling program in March to test high potential areas around current mineralization that may lead to an extension of the life of mine. ,29,1,0.034483
+40,"Pricing for the March quarter is expected to be approximately $2500 per tonne CIF for 6% lithium oxide and continues to improve as we move for the June quarter.
+
+",29,1,0.034483
+41,Moving to the next slide. ,5,0,0.0
+42,"At Olaroz, we continue to produce high-quality lithium chemicals in line with our targets and customer requirements. ",17,1,0.058824
+43,"6466 (sic) [6446] (00:22:50) tonnes of lithium carbonate were produced in the half year, which was 6% higher than the prior corresponding period. ",25,0,0.0
+44,"Of that, 54% (sic) [63%] (00:23:01) production was battery grade compared to 29% in the prior corresponding period. ",20,0,0.0
+45,Cash cost of goods sold is a key focus and remains highly competitive despite the higher proportion of battery grade production. ,21,0,0.0
+46,"Higher labor and other costs arising from inflation materially exceeding the peso devaluation and increased gas prices.
+
+",17,0,0.0
+47,"Sales volume of 5,915 tonnes was down by 24%, reflecting a decision in 2020 to reduce excess inventory at the time of significant market softness and uncertainty arising from COVID-19. ",31,0,0.0
+48,"Revenue of approximately $66 million reflects a 143% increase from the prior corresponding period, largely due to average FOB pricing increasing by 218% to $11,095 per tonne. ",28,1,0.035714
+49,"Encouragingly, our realized pricing will increase by a further 125% in the June half of the year to $25,000 per tonne, delivering material operational cash flow.
+
+",27,0,0.0
+50,"The Olaroz 2 expansion will deliver up to 25,000 tonnes of additional capacity and is well advanced with first production anticipated by the second half of this calendar year, subject to any COVID-related delays bringing the Olaroz leasing facility to a capacity over 40,000 tonnes per annum. ",49,2,0.040816
+51,"By 31 December 2021, Stage 2 has reached 68% completion with 91% of pond construction activity completed and the soda ash and carbonation plants being 37% and 43% complete respectively. ",30,0,0.0
+52,"We have two line plants operational and a third one under construction, which will deliver significantly increased capacity as we pump more brine to feed the expanded pond system. ",29,0,0.0
+53,"Construction, commissioning, and operation of assets associated with brine handling and concentration are progressing in line with expectations. ",18,0,0.0
+54,"Capital expenditure for Stage 2 at 31 December 2021 was $266 million excluding VAT and working capital from a total CapEx estimate of $365 million to $380 million as updated in the December quarter results.
+
+",35,0,0.0
+55,"I will now hand over to Neil to discuss the financial results for the Group.
+
+",15,1,0.066667
+56,"Thanks, Martin and a good morning and evening to all. ",10,0,0.0
+57,First up is the consolidated Group profit and loss. ,9,0,0.0
+58,"Please note that the result from the Galaxy assets is only recorded and consolidated from 25th August 2021, the date the merger occurred. ",23,0,0.0
+59,"Given the merged entity and substantially increased pricing for both lithium carbonate and spodumene, record revenues of $192 million were achieved with a record gross profit of $118 million and EBITDAIX of $98 million.
+
+",34,0,0.0
+60,"Mt Cattlin had revenue of $115 million from sales of 96,871 tonnes at an average selling price of $1,186 a tonne CIF, whilst Olaroz revenue was approximately $66 million from sales of 5,915 tonnes with an average lithium carbonate FOB price of $11,095 a tonne in first half FY 2022, compared to $3,492 a tonne in the prior corresponding period, a 218% increase.
+
+",68,0,0.0
+61,"Cash cost of goods sold increased by 20% at Olaroz due to higher production of battery grade than the prior corresponding period 54% (sic) [63%] (00:26:59) versus 29% higher labor and other costs arising from the devaluation of the Argentine peso of approximately 7% versus inflation of approximately 20% and increased gas prices.
+
+",55,0,0.0
+62,A bridge of Olaroz' and Mt Cattlin's EBITDAIX from FY 2021 to FY 2022 can be seen in an upcoming slide increased to $18.,25,0,0.0
+63,5 million in first half FY 2022 versus $11.,9,0,0.0
+64,"1 million in first half FY 2021, mainly due to inclusion of the Mt Cattlin operation. ",16,0,0.0
+65,Amortization of customer contracts of $13.,6,0,0.0
+66,"4 million arising on the purchase price allocation related to the merger in line with underlying shipments is shown separately in this P&L, whilst in the financial statements is included in the depreciation and amortization number. ",37,0,0.0
+67,"This is a once-off charge.
+
+",5,0,0.0
+68,Acquisition costs of $12.,4,0,0.0
+69,8 million and an inventory adjustment due to the purchase price allocation on merger are both one-off charges. ,18,0,0.0
+70,Net finance costs of $9.,5,0,0.0
+71,9 million are lower mainly due to reduced interest rates and the reduced Mizuho Stage 1 loan principal outstanding balance. ,20,0,0.0
+72,Income taxes has been largely impacted by foreign currency movements and high inflation in Argentina. ,15,0,0.0
+73,"This resulted in a profit after tax of $13 million versus a $29 million loss in the prior corresponding period.
+
+",20,0,0.0
+74,Moving on to the next slide. ,6,0,0.0
+75,"This slide details the movement in Olaroz and Mt Cattlin EBITDAIX, excluding corporate costs, from first half FY 2021 to first half FY 2022. ",24,0,0.0
+76,"As you can see, the main factors in this result were substantial increases in the sales price, strong management of costs despite the increased percentage of battery products sold, lower tonnes produced, and inflation outrunning devaluation. ",36,0,0.0
+77,"These combined to deliver a record EBITDAIX from operations of $106.3 million.
+
+",13,0,0.0
+78,"Moving to the next slide, this slide details the movement of Mt Cattlin's EBITDAIX, excluding corporate costs, from first half FY 2021 to first half FY 2022. ",28,0,0.0
+79,"As can be noted, it is mainly sales price and sales volume increases that have been the main drivers of the record EBITDAIX from operations of $71 million.
+
+",28,0,0.0
+80,"Moving to the next slide, this slide details the underlying net profit after tax. ",14,0,0.0
+81,In moving from the statutory net profit after tax of $13 million on a 100% basis to an underlying record net profit after tax of $57.,26,3,0.115385
+82,"1 million, we have made [Technical Difficulty] (00:29:54) as detailed on the slide, which reflects a very strong business performance.
+
+",22,0,0.0
+83,One-off charges related to the merger and related purchase price allocation totaled $38.,13,0,0.0
+84,"6 million, whilst the Argentine tax charge related to devaluation and high inflation was $23.",15,0,0.0
+85,"8 million, with offsetting charges related to the tax effect of the purchase price allocation of $7.",17,0,0.0
+86,7 million and $13.,4,0,0.0
+87,"2 million related to income generated in the financial instruments market.
+
+",11,0,0.0
+88,"Moving to the next slide, segment reporting is included in the statutory financial statements in Note 1. ",17,1,0.058824
+89,The key points to note are: record revenues at both Mt Cattlin and Olaroz of $114.,16,0,0.0
+90,9 million and $65.,4,0,0.0
+91,"6 million, respectively; record EBITDAIX at both Mt Cattlin and Olaroz of $71 million and $35.",16,0,0.0
+92,"3 million, respectively; one-off pre-tax charges related to the merger of $38.",12,0,0.0
+93,6 million; a tax charge mainly related to ForEx movements and high inflation impacts in Argentina of $23.8 million. ,20,0,0.0
+94,Statutory net profit after tax was AUD 13 million. ,9,1,0.111111
+95,"However, the underlying net profit after-tax was $57 million.
+
+",9,0,0.0
+96,"Moving to the next slide, this slide details the consolidated group balance sheet at 31 December 2021. ",17,0,0.0
+97,The key points to note are a healthy cash position of $450 million with cash increasing mainly due to the merger and strong operational cash flow. ,26,0,0.0
+98,Various balance sheet items have increased due to the merger with PP&E increasing by approximately $1.,17,0,0.0
+99,"5 billion due to the purchase price allocation as well as $49 million related to Olaroz Stage 2 expansion spend.
+
+",20,0,0.0
+100,Goodwill of $530 million was recognized on the Galaxy merger attributable to deferred tax liabilities on valuation uplifts for James Bay and Sal de Vida. ,25,0,0.0
+101,The net deferred tax liability increase is mainly due to the Galaxy valuation and the effect of inflation and devaluation in Argentina. ,22,0,0.0
+102,"Non-current loans and borrowings increased due to project finance for Stage 2, partially offset by Stage 1 project loan repayment.
+
+",20,0,0.0
+103,The project finance loan has reduced from $191.,8,0,0.0
+104,"9 million to approximately $57 million at 31 December, and in less than two weeks will have reduced approximately $48 million. ",21,1,0.047619
+105,"The drawdown of the $180 million from Mizuho for the Stage 2 expansion was completed during the half with repayments to commence in September 2022.
+
+",25,0,0.0
+106,"Moving to the next slide, cash generated from operations resulted in a positive $57.",14,0,0.0
+107,"6 million, mainly driven by higher average sales prices. ",9,0,0.0
+108,"In detailing some of the main movements, cash acquired on the business combination relates to cash acquired due to the merger of nearly $210 million. ",25,0,0.0
+109,"The purchase of property, plant and equipment mainly relates to Stage 2 expansion CapEx and Sal de Vida.
+
+$13.",19,0,0.0
+110,2 million relates to income generated in the financial instruments market. ,11,0,0.0
+111,"Proceeds from borrowings is represented mainly by the final drawdown of project financing for Olaroz Stage 2 and loans from the SDJ outside shareholder, Toyota Tsusho Corporation. ",27,0,0.0
+112,Cash and cash equivalents at 31 December were approximately $450 million with $133.,13,0,0.0
+113,"2 million of guarantee funds related to Olaroz, Naraha and a Sales de Jujuy supplier.
+
+",15,0,0.0
+114,"In summary, a robust lithium market has resulted in record revenue, gross profit and EBITDAIX, with costs kept under control and improved operational efficiencies. ",24,0,0.0
+115,"We have reduced Stage 1 Mizuho debt by approximately $144 million following the next repayment in March 2022, and continue to generate material operating cash flow, leaving the company well positioned for 2022 and the future.
+
+",36,0,0.0
+116,"Thank you, and I will now pass you back to Martin.
+
+",11,0,0.0
+117,"Thank you, Neil. ",3,0,0.0
+118,"On slide 17 (sic) [slide 18] (00:34:33), construction activities at Naraha lithium hydroxide plant are mostly complete. ",19,0,0.0
+119,"This facility is the first in its kind in Japan and fits into our long-term strategy to provide not only scale, but product flexibility to meet customer preferences and also market demand.
+
+",32,0,0.0
+120,Site training and pre-commissioning works have commenced for the feedstock – with the feedstock from the Olaroz Stage 1 facility. ,19,0,0.0
+121,Mechanical completion is expected by March quarter 2022 with first production to follow later this half following COVID-related border restrictions in Japan. ,22,1,0.045455
+122,"There is a growing need for lithium hydroxide domestically in Japan as it is required for the high-end battery technology and we will strategically market this product with our joint venture partner Toyota Tsusho Corporation.
+
+",35,0,0.0
+123,"On slide 18 (sic) [slide 19] (00:35:26), this Tier 1 project with competitive – I'm sorry, Sal de Vida is a Tier 1 project with competitive capital and operating cost estimates and a superior brine chemistry that readily upgrades to battery-grade lithium carbonate. ",45,0,0.0
+124,"Construction of the ponds and brine distribution network for Stage 1 commenced just a month after receiving final environmental permits from the provincial government in December.
+
+",26,0,0.0
+125,All production wells have been completed for Stage 1. ,9,0,0.0
+126,"Brine production and general infrastructure and early works are progressing.
+
+",10,0,0.0
+127,The on-site piloting program has delivered excellent results to date and activities will continue this year to train staff and support operational readiness for commercial production. ,26,3,0.115385
+128,"Commissioning and first production are expected by second half calendar year 2023 and studies are progressing to expand Stage 1 to 15,000 tonnes per annum from the current 11000 tonnes per annum.
+
+",33,0,0.0
+129,"At the James Bay project, we achieved a significant milestone late last year with the release of the feasibility study and maiden ore reserves. ",24,0,0.0
+130,The results demonstrate lowest quartile development capital and unit operating costs. ,11,0,0.0
+131,The operation is also projected to generate a pre-tax NPV of $1.,12,0,0.0
+132,4 billion using a conservative long-term spodumene price of around $1000 per tonne. ,13,0,0.0
+133,"The study details a 321,000 tonnes per annum operation utilizing clean renewable energy, conventional mining methods and a process flow sheet with a 2 million tonne per annum plant design similar to the Mt. Cattlin operation. ",37,0,0.0
+134,This project is strategically located near high electric vehicle growth regions and will play a very important role in the North American market. ,23,0,0.0
+135,"This project is unique in that it utilizes a sustainable source of hydropower to provide approximately 45% of site power needs, which will predominantly be used in the processing plant, fixed infrastructure and selected mobile equipment.
+
+",36,2,0.055556
+136,"Basic engineering has commenced alongside the procurement process, and preparation of construction permits for other works is underway. ",18,0,0.0
+137,"In early January, the first drilling rig mobilized to site, and drilling has commenced as part of the sterilization and resource extension drilling program. ",24,0,0.0
+138,Positive stakeholder engagement continued with all community and government stakeholders. ,10,0,0.0
+139,And completion and release of the feasibility study will allow environmental and social impact assessment and impact and benefit agreement and other regulatory approvals to progress towards completion. ,28,7,0.25
+140,"Allkem expects construction activity at the James Bay project commenced in the third quarter calendar year 2022 with commissioning to follow in the first half of calendar year 2024.
+
+",29,0,0.0
+141,"Moving on to the market, as we know global electric vehicle adoption is robust and is becoming revolutionary across the globe, as major economists make significant commitments to a net-zero carbon future through their energy supply and transport. ",38,1,0.026316
+142,"New supply, particularly for lithium is critical to meet this market demand. ",12,0,0.0
+143,There has been significant build-out capacity throughout the lithium-ion supply chain. ,11,0,0.0
+144,Forecast global lithium-ion battery cell production capacity for 2031 rose to 5.,12,0,0.0
+145,"1 gigawatt hour – 5,137 gigawatt hour in January 2022, an approximately 60% increase over 12 months.
+
+",17,0,0.0
+146,"Last year alone, we experienced tremendous pricing momentum in raw materials and chemicals, which increased the profitability of our business. ",20,0,0.0
+147,"Taking a closer look at the business, our customers are showing a strong preference to enter long-term supply agreements to reduce their exposure to a forecast supply deficit. ",28,3,0.107143
+148,"Throughout calendar year 2021, our sales volume of lithium carbonate and spodumene concentrate have mostly been to customers with supply contracts of one to three-year tenure. ",26,1,0.038462
+149,"In the December half year, contracted prices were gradually adjusted upwards to reflect the tightening market conditions across the supply chain.
+
+",21,2,0.095238
+150,"At Mt Cattlin, volumes are contracted and prices negotiated quarterly on a cargo basis with reference to spot pricing. ",19,4,0.210526
+151,The average realized price increased by 126% during the reported period. ,11,0,0.0
+152,"And in the current March quarter, indicative prices – pricing of 43,500 – indicative pricing for 43,500 tonnes of shipments is $2,500 CIF for 6% lithium oxide.
+
+",28,0,0.0
+153,"As mentioned, price momentum upwards continue and we are reflecting – and we are receiving offers for future shipments in line with the current spot pricing that is being reported by brokers and agencies. ",33,0,0.0
+154,"At Olaroz, pricing for lithium carbonate contracts during calendar 2021 were approximately one-third linked to average monthly spot indices, one-third with annual fixed price agreements in late 2020 and one-third linked to contract indices with quarterly adjustments.
+
+",37,4,0.108108
+155,"In 2022, annual contracts that previously had a fixed price will be linked to contract indices with an average bimonthly adjustments. ",21,2,0.095238
+156,"Therefore, we have moved away from the fixed pricing, maintain our exposure to spot pricing and increased our exposure to contract indices, which are moving upwards in line with the spot pricing. ",32,3,0.09375
+157,"During the reporting period, average realized price increased by 58%. ",10,0,0.0
+158,"Lithium carbonate prices for the second half financial year 2022 are expected to be $25,000 per tonne FOB basis, up 125% for the – on the first half of financial year 2022, up 25% from our previous guidance.
+
+",38,0,0.0
+159,"At Allkem, we measure our success by our performance and sustainability, product quality, customer focus and cost leadership and growth. ",20,0,0.0
+160,We are focused on sustainable operations and development and continual improving product quality and cost leadership as part of our customer focus. ,22,0,0.0
+161,"We have been working closely with our customers since the start of our operations and we'll continue to do this as we expand our customer profile alongside with our unique growth pipeline with world-class assets.
+
+",36,0,0.0
+162,We remain a very strong – we remain in a very strong financial position with two revenue-generating operations and a number of project finance opportunities. ,24,0,0.0
+163,"Our key focus areas for this year are to continue delivering sustainable operations at Mt Cattlin and Olaroz, commissioning Naraha and Olaroz Stage 2 and advanced Sal de Vida construction and James Bay basic engineering.
+
+",35,0,0.0
+164,"As mentioned, we will be providing a strategic review of our development projects in March. ",15,3,0.2
+165,"In this, we will provide detail around plans to deliver our material growth assets as our customers and the industry, supply-demand profile to 2030 is very supportive on developing projects, as soon as possible.
+
+Hello. ",35,1,0.028571
+166,"Hi, Martin and Neil. ",4,0,0.0
+167,Thanks for the opportunity. ,4,0,0.0
+168,"Martin, first one is on prices. ",6,0,0.0
+169,"So from the quarterly report today, we basically have the spot prices rise 47%. ",14,0,0.0
+170,"You had the contract prices for Japan, Korea, China rise about 66%. ",12,1,0.083333
+171,You flagged about a 25% increase today to your guidance for this half. ,13,0,0.0
+172,How should we think about prices in general? ,8,0,0.0
+173,"Firstly, why are you getting a lower uplift? ",8,0,0.0
+174,I thought most of the contracts were moving to flexible pricing now with a two-month lag. ,16,0,0.0
+175,"And if it is all flexible, should we expect prices to be materially higher in the two months to come or the months to come? ",25,0,0.0
+176,"That's the first one. Thanks.
+
+",6,0,0.0
+177,"Thank you, Rahul. ",3,0,0.0
+178,"I will ask Christian to answer your questions, since he's more up to speed on the marketing.
+
+Sure. Thanks. Hi, Rahul. ",22,1,0.045455
+179,Thank you for your question. ,5,0,0.0
+180,So the guidance that we recently upgraded is particularly focused on what we can see on the indices that we're pricing our product towards to. ,26,0,0.0
+181,It's a bit early for us to comment beyond the current quarter. ,13,0,0.0
+182,"As such, the $25,000 tonne price is something that we can comfortably estimate based on the indices prices. ",19,0,0.0
+183,"That means, as we move into the following quarter and those indices are effectively opted, we'll be able to provide further commentary with regards to incremental pricing for the next quarter, i.e.",34,0,0.0
+184,", the fourth quarter of the financial year.
+
+Okay. ",8,0,0.0
+185,"So – but it's fair to say that there's...
+
+",10,0,0.0
+186,"As we indicated, Rahul...
+
+",4,0,0.0
+187,"Sorry, go ahead. ",3,0,0.0
+188,"Sorry, go ahead.
+
+Yeah. ",4,0,0.0
+189,"Rahul, if you look at the pricing guidance for the second half of the year of $25,000 per tonne, that's about a 127% increase for the first half of the year. ",33,0,0.0
+190,"That's a significant increase.
+
+Yeah, yeah. ",7,0,0.0
+191,"No, I completely understand that. Okay. Perfect. ",7,0,0.0
+192,Look I might follow up with another one on pricing later on. ,12,0,0.0
+193,But second question was for Neil. ,6,1,0.166667
+194,"Neil, the cash tax paid zero for the period. ",9,0,0.0
+195,"Can you perhaps provide a bit of guidance as to how we should be thinking about it for the half to come and perhaps stepping into next year in terms of tax losses, et cetera? Thanks.
+
+Sure. Thanks Rahul. ",39,2,0.051282
+196,"Look, firstly, you've got to consider the Argentine tax law and regulations requires taxes be calculated in the local currency, pesos, as opposed to the SDJ functional currency of US dollars. ",32,1,0.03125
+197,"This means as the peso devalues against the USD, the deferred tax liability position of SDJ is going to increase resulting in a non-cash tax expense, in addition Argentine tax law and regulation of other tax measures as a consequence of high inflation, which provides some limited relief against the full impact of inflation. ",54,6,0.111111
+198,So -basically – and this inflationary adjustment also results in a non-cash tax expense are being recognized. ,16,0,0.0
+199,"So out of that tax charge that you see of approximately $29 million you've got $24 million of it as a direct result of the devaluation of the Argentine peso and high inflation.
+
+",34,1,0.029412
+200,"As far as the – and then sorry, let me just stay on Argentina for a moment. ",16,0,0.0
+201,"As the prices remain this sort of – these sorts of levels, we were forecasting FY 2025 where we would probably be paying taxes. ",23,1,0.043478
+202,"If they remain at these sort of levels, there's a very strong chance we may have to pay taxes in Argentina. ",22,1,0.045455
+203,So that's as far as Argentina goes. ,8,0,0.0
+204,"As far as Australia there was in that $29 million about, a little over $5 million derived from Australian taxable profits, the Australia – the Galaxy side of the business that bring along a whole bunch of tax losses.
+
+",38,1,0.026316
+205,"However, the Australian tax laws restrict the rate at which we can use these losses in our Australian tax consolidated groups, given it's based in terms of an available fraction, I won't get too technical, but it's a fraction that we can use. ",46,1,0.021739
+206,"So we get to use all of them, but more on a delayed basis, which resulted in us having to pay taxes at these very high lithium prices. ",28,0,0.0
+207,"So, hopefully, that's answered, Rahul, what you require, if you want to get into more detail on it, certainly happy to have a separate call.
+
+Sure, Neil. ",28,0,0.0
+208,Just one follow-up because I did miss part of that. ,10,0,0.0
+209,"So FY 2025, you said was the initial expectation of paying taxes. ",12,0,0.0
+210,But you think it might be FY 2024 given where lithium prices is. ,13,0,0.0
+211,"Is that what I...
+
+Yes. ",5,0,0.0
+212,"For Argentina, Rahul. ",3,0,0.0
+213,"For Argentina, so the second part I was just talking about was Australia. ",13,0,0.0
+214,"I mean, this certainly is what we've put into our financial statements right now reflects management's estimates of the amount at the half year. ",26,0,0.0
+215,And this will be looked at the full year given the tax expense right now is really affected by non – was also affected by non-deductible transaction costs associated with the merger. ,31,0,0.0
+216,So Argentina FY 2025 was initial brought back to FY 2024. ,11,0,0.0
+217,And Argentine – and Australian taxes we expect to pay probably towards the end of the year due to the available fraction following the merger and how the tax losses of Galaxy can be used. ,34,0,0.0
+218,"I don't know if you heard all of that when I went through it.
+
+Yes, I have.
+
+Yes. Good. Okay.
+
+Yes. Perfect. ",23,0,0.0
+219,That's very clear. ,4,0,0.0
+220,Thank you very much. ,4,0,0.0
+221,That's my two. ,4,0,0.0
+222,"I'll come back with any others later. Thanks.
+
+Thanks Rahul.
+
+Thank you. ",13,0,0.0
+223,Your next question comes from Hayden Bairstow from Macquarie. ,9,1,0.111111
+224,"Please go ahead.
+
+",3,0,0.0
+225,Good morning or evening gents. ,5,0,0.0
+226,"Just a couple of questions on CapEx and – well, one on CapEx and one on Sal de Vida, just on the increase for Olaroz I mean, how do we think about just broader cost pressures and the potential impact on Sal de Vida? ",43,1,0.023256
+227,"And will that have to be revised, either the CapEx budgets or timing on development, just given the pressures you're seeing there?
+
+",23,3,0.130435
+228,"And then just on James Bay; just interested in your development options there, I mean, there's a couple of other players up in that region. ",26,0,0.0
+229,Is there any sort of potential tie-up with downstream processing that's being investigated? ,14,0,0.0
+230,"Are you looking at this purely as a standalone development with maybe longer term, your own standalone downstream plant as well? Thanks.
+
+",22,2,0.090909
+231,"Thank you, Hayden for your question. ",6,0,0.0
+232,"With regards to the CapEx increase in Olaroz, which was released jointly with the December quarter figures about a month ago that increase in CapEx, as we explained responded to COVID-related delays, inflationary pressures on steel, and other important parts of equipment. ",42,2,0.047619
+233,It also related to increased labor costs in Argentina and lower devaluation rate which increased the capital cost. ,18,0,0.0
+234,"So, more or less there's a detailed explanation in the December quarter [ph] where they (00:52:15) answer to those three factors.
+
+",24,0,0.0
+235,"We are looking into the overall CapEx for Sal de Vida as we're looking into an expansion of the project from the current 10,700 tonnes to 15,000 tonnes, and those numbers will be released along with the results from the study. ",44,1,0.022727
+236,But I don't foresee any surprises. ,7,0,0.0
+237,And costs – and capital intensity for Sal de Vida will be along the very competitive rates and comparable to what we are seeing in Olaroz and other projects. ,28,0,0.0
+238,"As I said before, we are finalizing that study.
+
+",9,0,0.0
+239,"With regards to the James Bay question, yes, there's a significant movement in the industry in Quebec. ",18,0,0.0
+240,"I'm having meetings with provincial authorities over there, and there are lots of discussions going around about potential teams up. ",21,0,0.0
+241,"But I will tell you, very preliminary at this stage. ",10,0,0.0
+242,"We have our project with our own stand-alone facility, but I'm of the view that larger scale brings lower cost to all parties. ",24,0,0.0
+243,"So, if there's an opportunity to do something there, we'll look into it in more detail, but our project – our stand-alone project is quite strong from a financial and operational point of view. ",35,0,0.0
+244,"And if any team-up improves the returns there, we shall look into it.
+
+Okay, great. ",15,1,0.066667
+245,"Thanks for that.
+
+Thank you. ",5,0,0.0
+246,Your next question comes from Jack Gabb from Bank of America. ,11,1,0.090909
+247,"Please go ahead.
+
+Thanks. ",4,0,0.0
+248,One question on the markets and then one just question on Mt Cattlin. ,13,0,0.0
+249,"Just in terms of the market, Christian, I think I remember asking back when you gave the $20,000 a tonne guidance for your spread in pricing, and I think you said at that time that your spread in pricing was sort of $15,000 to $35,000 a tonne. ",50,0,0.0
+250,"Just curious with the updated guidance that you've given today, what does your spread in pricing look like? ",19,0,0.0
+251,"And I guess what I'm asking is, does the increase reflect just an increase at the top end and you're still selling some material at $15,000 a tonne, or is it sort of a broader brush?
+
+",39,0,0.0
+252,Thank you Jack for your question. ,6,0,0.0
+253,"First one will be answered by Christian, the second one by Keith Muller, who manages the Mt Cattlin assets.
+
+",19,2,0.105263
+254,"Hi, Jack, thank you for your question. ",7,0,0.0
+255,"With regards to the price spread within our existing contracts, the spread has increased predominantly on the top side. ",19,3,0.157895
+256,We had already started delivering volumes at the bottom range. ,10,0,0.0
+257,"So, that really doesn't change. ",6,0,0.0
+258,"However, as the price index from different agencies was updated towards the end of January, we were able to push that top range higher. ",24,0,0.0
+259,"So, I would probably say the spread is looking more like $15,000 to $45,000 for the existing quarter.
+
+Perfect, thanks.
+
+",22,2,0.090909
+260,"And I'll take the second question, Jack. ",8,1,0.125
+261,"Just in terms of the exploration at Mt Cattlin, we intend a 32,000-meter drill program over the next 6 to 8 months starting in March. ",26,0,0.0
+262,"Out of that 32,000, 30,000 will be localized to the immediate pit expansion. ",15,0,0.0
+263,"And yes, we are targeting a lower grade at the moment. ",11,0,0.0
+264,Our reserve cut-off is at 0.4%. ,7,0,0.0
+265,"So with these prices, we are evaluating if there's any benefit in dropping that bottom cut-off grade. ",18,0,0.0
+266,"2,000 meters that we'll be drilling is in exploration leases around the vicinity of Mt Cattlin, so not directly associated with an immediate expansion, but more so with a greenfield valuation of what else is in the vicinity.
+
+Perfect. Thanks. ",42,0,0.0
+267,"And just on that potential grade cut-off reduction, have you got any sensitivity as to how many tonnes that could bring into the pit?
+
+",24,0,0.0
+268,"Not at the moment, no, Jack. ",6,0,0.0
+269,"Look, we first have to do the drilling to firm up and convert those resources to reserves before we can further evaluate the effect of cut-off grade.
+
+Perfect. Make sense. ",30,0,0.0
+270,"That's all from me. Thanks, guys.
+
+Thank you. ",9,0,0.0
+271,Your next question comes from Reg Spencer from Canaccord. ,9,1,0.111111
+272,"Please go ahead.
+
+",3,0,0.0
+273,"Thank you, Reg, for your question. ",6,0,0.0
+274,Christian can answer the details of the questions. ,8,1,0.125
+275,"However, you have seen a significant increase in the second half of the year in the price guidance that we are giving. ",22,0,0.0
+276,"Christian, if you could please go through the details?
+
+Yeah, Martin. Hi, Reg. ",13,0,0.0
+277,"So, you have two questions. ",5,1,0.2
+278,I'll address the first one about the contracts. ,9,1,0.111111
+279,We have successfully moved towards flexible pricing arrangements across our portfolio. ,11,0,0.0
+280,"However, I did point out last time during the quarterly call that a couple of our customers were still getting product associated with their fiscal year 2021 volume/prices. ",29,0,0.0
+281,"So, that's coming to an end this quarter. ",9,0,0.0
+282,"And as we move to the last quarter of our financial year or the second quarter of the calendar year, we're effectively moving everything to flexible pricing. ",28,0,0.0
+283,"So, that would then help to answer the second question with regards to guidance or prices for the following quarter. ",20,1,0.05
+284,"Considering the nature of floating pricing mechanisms we have, it will certainly be, I guess, a reflection as to what the prices on these indices will look like in the next month or two. ",34,1,0.029412
+285,"If they continue to be revised up, then I would expect that we'll capture some of that growth in the [indiscernible] (00:59:41) following quarter.
+
+Excellent. Thanks, Christian. ",30,0,0.0
+286,That's useful. ,3,0,0.0
+287,My next question relates to Naraha. ,6,1,0.166667
+288,"So, that looks like it's on schedule to be commissioned this quarter. ",13,0,0.0
+289,Will you guys provide some kind of guidance as to the pricing structure at which product will be sold to the joint venture in Japan and just so we can get an understanding of how that relationship between Naraha and SDJ might work? ,43,0,0.0
+290,"There's no way of transfer pricing, right? ",8,0,0.0
+291,"This is going to be arm's length pricing, but is – I guess where I'm going with the question, are the profits more likely to be at the Olaroz level or will there be some kind of lower pricing to Naraha and those profits be at the Naraha joint venture?
+
+",51,2,0.039216
+292,"Well, thank you, Reg. ",4,0,0.0
+293,"As you said, pricing is going to be arm's length. ",11,0,0.0
+294,And the pricing at which Olaroz will sell the product to Naraha will be based on market. ,17,1,0.058824
+295,"So, it's going to be market pricing for the product going from Olaroz to Naraha. ",16,0,0.0
+296,And profitability would be on lithium carbonate in Olaroz. ,9,0,0.0
+297,And the upgrade from technical grade carbonate to battery grade hydroxide profitability will stay in Naraha. ,16,0,0.0
+298,"That's the way the pricing and the profit between both operations will be.
+
+Okay, okay. So understood. ",18,0,0.0
+299,"So, just on that Martin, is there a benefit in sending lower spec? ",13,0,0.0
+300,It would obviously be a lower spec product and it will be priced accordingly based on whatever industry is moving at that particular type. ,24,2,0.083333
+301,"And so, the profit uplift will come down to your conversion costs and whatever you can get hydroxide for in Japan and Korea or in Japan?
+
+Exactly. ",27,3,0.111111
+302,This is part of the strategy to increase the value added to our products. ,14,0,0.0
+303,We were firm believers that the spread between hydroxide and carbonate will grow and has been impacted by some particular events during this year. ,24,1,0.041667
+304,"But in the long run, we trust profitability from hydroxide will be significant. ",13,0,0.0
+305,"And that's what we are doing by growing our production and the value chain by getting into more complex molecules delivering the solutions that the customers need.
+
+Excellent. Thanks, Martin. ",31,0,0.0
+306,"I'll pass it on.
+
+Thank you. ",7,0,0.0
+307,Your next question comes from Lachlan Shaw from UBS. ,9,1,0.111111
+308,"Please go ahead.
+
+",3,0,0.0
+309,"Good morning, good evening, Martin, Neil and Christian. ",8,0,0.0
+310,Thanks so much. ,3,0,0.0
+311,"So, just a question on Olaroz Stage 1. ",8,0,0.0
+312,"Can you just remind us of your thinking around the battery grade, technical grade split going forward? ",17,0,0.0
+313,I do know you had higher OpEx with the higher battery grade split in the half. ,16,0,0.0
+314,What should we be thinking about that split going forward to Stage 1? ,13,0,0.0
+315,And specifically how should we sort of take forward the OpEx related to that? ,14,0,0.0
+316,"I've got a second question I'll come back to it.
+
+",12,1,0.083333
+317,"Well, thank you very much for your question. ",8,0,0.0
+318,The answer on that is that going forward you should see a split similar to what we've seen in this quarter slightly a 50%-50% – slightly higher than 15% in battery grade. ,33,0,0.0
+319,"But around this level until Stage 2 comes into production and as we increase production from Stage 2, we may change the split of product within Stage 1. ",28,0,0.0
+320,"Currently, this product split maximizes the production capacity from Olaroz as well as the price and also enables us to meet our customer contracts.
+
+",24,1,0.041667
+321,"With regards to the costs, they came down in the December quarter from what they were in the June quarter. ",20,0,0.0
+322,We expect them to be around this range for the second half of the year still depending on the devaluation of inflation rates in Argentina. ,25,1,0.04
+323,"In the last two quarters, we've been impacted by higher inflation than devaluation rate, which impacted on the costs. ",20,0,0.0
+324,"It's not a significant number in the costs, but it moves the number around a bit. ",17,0,0.0
+325,Roughly 55% of our costs are peso based and 45% are dollar based and the impact in the way in which we see the cost evolving. ,26,1,0.038462
+326,"But from a product split, you should see something similar to what you are seeing because that enables us to maximize productivity and meet the customer contracts we have.
+
+Great. Thank you. ",32,1,0.03125
+327,And then second question from me. ,6,1,0.166667
+328,So just on Mt Cattlin and again looking at the OpEx line there the borders are opening in WA shortly. ,20,0,0.0
+329,Do you expect to see some benefit to the cost line in terms of that border opening? ,17,0,0.0
+330,"How much of that cost that we saw in the December half do we take forward? Thank you.
+
+Thank you. ",20,0,0.0
+331,We'll let Keith answer your question in more detail. ,10,1,0.1
+332,But clearly the opening of the border in the second from March 3 will enable us to better manage our cost basis. ,22,1,0.045455
+333,"Keith, please if you can provide more details.
+
+Certainly. Thanks. ",10,0,0.0
+334,The majority of that escalated cost is associated with the higher stripping ratio that we are seeing over the next 12 months. ,22,0,0.0
+335,Very little of that cost is associated with the impact of COVID. ,12,0,0.0
+336,"If anything, that has actually suppressed the expenditure as we struggle to get a workforce in out of the tight WA market. ",22,0,0.0
+337,"So, we've slightly mined less than what we anticipated. ",10,0,0.0
+338,"So, I wouldn't expect that our expenditure will go down. ",11,0,0.0
+339,"If anything, it will go slightly up as we are now capable of increasing our mining volumes and sustaining the production levels.
+
+Thank you.
+
+Thank you. ",26,0,0.0
+340,Your next question comes from Glyn Lawcock from Barrenjoey. ,9,1,0.111111
+341,"Please go ahead.
+
+",3,0,0.0
+342,"Thank you very much, Glyn. ",5,0,0.0
+343,I will ask Christian to answer your questions. ,8,0,0.0
+344,"On inventories, we are seeing pressure from customers to secure products. ",11,0,0.0
+345,But Christian can be more detailed around the inventories. ,9,0,0.0
+346,"And Christian, Keith if there's any detail we can give Glyn around the shipping logistics from Western Australia?
+
+Hi, Glyn. ",21,0,0.0
+347,"Yes, in fact we do have conversations with customers and I guess potential customers throughout the value chain. ",18,0,0.0
+348,"I guess if we just quickly start with converters, I think that it's probably the most obvious one that the delays on incremental production are just effectively not being able to capture some of the lack of utilization in Chinese conversion capacity. ",43,5,0.116279
+349,"So, that is quite evident. ",5,0,0.0
+350,We certainly get a lot of queries from none of the customers for any product really. ,16,0,0.0
+351,"And the conversations have really changed towards the requirements around cut-off grade and specifications, which obviously gives you an understanding that they're effectively trying to get whatever they can get.
+
+",31,1,0.032258
+352,"As we move up the value chain, particularly with cathode customers, I think traditionally speaking cathode customers either in Japan, South Korea or China have different sourcing strategies. ",28,0,0.0
+353,Those that usually pick up volumes and fixed volumes for the year have come back with additional volumes and that's in response to just higher demand of their own production into the battery supply chain. ,36,0,0.0
+354,"So, that's where we're seeing some of those requirements or requests having to be I guess turned down because we simply don't have the ability to provide them with further volumes to the ones that we have already agreed to.
+
+",43,3,0.069767
+355,"And you had a question around shipping and logistics, the situation in the current quarter has become a lot better. ",20,2,0.1
+356,"I think whilst you still have those restrictions that need to be addressed on the quarantine protocols, the supply has improved. ",21,2,0.095238
+357,There are more vessels. ,4,0,0.0
+358,"The rates are also more competitive than what they were in the previous half, but it is a little bit of – we have to monitor this every time we look at securing vessels, because the situation can change quite rapidly as we have seen in the past.
+
+",47,0,0.0
+359,"So Christian, just maybe going back to the inventory position, if I could just ask a follow-up, and thanks for all that color. ",23,0,0.0
+360,"Do you have any insight – I mean you're obviously further down the chain, like we asked this – we talked about this back four weeks ago but the OEMs – the actual car manufacturers talking to them, do you have a sense of what their biggest fear is? ",47,2,0.042553
+361,"I mean it sounds like obviously the converters and the battery manufacturers can't get enough lithium, but is that transpiring all the way through the chain?
+
+Yeah. ",28,0,0.0
+362,"Glyn, we've seen a lot more active behaviors from certain OEMs that have traditionally [indiscernible] (01:12:17) supply with battery or cathode manufacturers. ",25,0,0.0
+363,A few of them are playing a more active role at assisting wherever they can stepping in and trying to basically secure supply in the current year whereas previous conversations were more about long-term security of supply. ,37,2,0.054054
+364,"So I think that just again reinforces that the concern is there for the whole value chain now as is contrary to what was probably six months ago.
+
+Okay. ",29,3,0.103448
+365,"And I know it's early, but is there anything changing as a result of what's happening in Europe, from what you can see talking to customers?
+
+",28,0,0.0
+366,"Well, most of our customers are in Asia, Glyn. ",9,0,0.0
+367,As a reality we have limited volume into Europe. ,9,0,0.0
+368,"At the moment, that has been predominantly for industrial applications. ",10,0,0.0
+369,I suspect there will be obviously an impact on industrial activity in Europe and that may – that might mean that some of those volumes won't be there in the next six months. ,33,1,0.030303
+370,"However, our ability to place products with our existing customer book in Asia is quite strong. ",16,0,0.0
+371,"So I don't think we would have any issues to reallocate product that we have to.
+
+Okay. ",18,0,0.0
+372,"Thanks very much for the color.
+
+",6,0,0.0
+373,"[indiscernible] (01:13:56)
+
+Thank you. ",6,0,0.0
+374,There are no further phone questions at this time. ,9,0,0.0
+375,We will now move on to Webcast questions. ,8,0,0.0
+376,"The first question is, in the disaggregation of the group's revenue from customers, there is $4.",17,0,0.0
+377,6 million in revenue for Olaroz from Europe. ,8,0,0.0
+378,"Is that for battery-grade lithium carbonate?
+
+",6,0,0.0
+379,"Neil, can you please answer that one?
+
+",7,0,0.0
+380,"I can pick that [indiscernible] (01:14:24)
+
+Okay. ",9,0,0.0
+381,"Thank you, Christian. Yes.
+
+",4,0,0.0
+382,"Look, the – as I was just explaining to Glyn a minute ago, most of the volumes that we sell into Europe are for industrial customers. ",25,0,0.0
+383,It will probably be somewhere between 70% to 75% industrial customers. ,11,1,0.090909
+384,"The remaining goes into customers that produce electrolyte cells.
+
+Thank you. ",11,0,0.0
+385,"Your next webcast question reads, for Olaroz there is a net loss despite the huge price increase for lithium. ",19,1,0.052632
+386,As in FY 2020 this is largely due to income tax expense. ,12,0,0.0
+387,"Is this likely to continue into the future?
+
+",8,0,0.0
+388,Thank you very much. ,4,0,0.0
+389,"Neil, you can answer this one please.
+
+Yes. ",8,0,0.0
+390,So it all depends – it all comes back to exactly what I explained a little bit earlier as far as devaluation and high inflation. ,24,1,0.041667
+391,"We expect those numbers to some extent start equaling each other, but there will be an effect as that continues with the high inflation rate and high devaluation. ",28,3,0.107143
+392,"The tax charge has to be booked, hence it's a non-cash charge, but it does have to be booked in the opposite side of the accounting entries on the balance sheet where it affects the deferred tax liability.
+
+Thank you. ",41,0,0.0
+393,Your next question. ,3,1,0.333333
+394,"What do you think is the ceiling on carbonate and spodumene pricing that the market can realistically absorb?
+
+",18,0,0.0
+395,Thank you for the question. ,5,0,0.0
+396,It's quite an interesting one. ,6,0,0.0
+397,"Christian you may give some color, but we have seen the price increasing every quarter over the last year, so difficult to set a ceiling. ",25,2,0.08
+398,"Christian, you may have some more detailed views here.
+
+",9,0,0.0
+399,Thank you Martin. ,3,0,0.0
+400,I can't really comment on what the ceiling may look like. ,12,0,0.0
+401,But what I can I guess share is that the elasticity for lithium prices has obviously been a lot wider than what we thought before in previous years. ,28,0,0.0
+402,"Now to provide some color, the impact on pricing on lithium with regards to the total cost of the vehicle and therefore the potential incremental cost of the electric vehicle to the end customer is probably not as significant as most people would think. ",44,3,0.068182
+403,The reality is an average electric vehicle will take approximately 40 kilos of lithium into their batteries. ,17,0,0.0
+404,"So if we were to effectively look at the price run that lithium chemicals have experienced over the past year, the incremental cost to a battery pack has probably been in the range of $1,000 to $2,000 per vehicle. ",41,3,0.073171
+405,"And so when you're looking at an average price of a vehicle somewhere around $50,000 the incremental cost of having such a significant increase – yeah, such a significant increase in pricing is not that significant and we haven't seen a slowdown in demand even after some of the OEMs have lifted their prices for the 2022 year.
+
+",60,3,0.05
+406,"So I think just to sum that up, I don't think I have a view on what the limits or the ceiling pricing would be. ",26,4,0.153846
+407,"I can only conclude that the overall demand is not really being reduced as a result of having an incremental cost of $1,000 to $2,000 on the vehicle.
+
+Thank you. ",32,0,0.0
+408,That does conclude our time for questions. ,7,1,0.142857
+409,I'll now hand back to Mr. ,7,0,0.0
+410,"Perez de Solay for closing remarks.
+
+",6,0,0.0
+411,Thank you everyone for joining us today. ,7,0,0.0
+412,"For further inquiries, please contact our Investor Relations team, who will also respond to any additional questions submitted on the webcast today. ",22,3,0.136364
+413,"Thank you very much.
+
+Thank you. ",6,0,0.0
+414,That does conclude our conference for today. ,7,0,0.0
+415,Thank you for participating. ,4,0,0.0
+416,You may now disconnect.,4,1,0.25

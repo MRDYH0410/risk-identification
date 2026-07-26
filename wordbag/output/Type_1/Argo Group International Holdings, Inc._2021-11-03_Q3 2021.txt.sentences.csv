@@ -1,0 +1,551 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I will now hand over to your host Greg Charpentier, AVP of Investor Relations and Corporate Finance. ",17,1,0.058824
+1,"Greg, over to you.
+
+",4,0,0.0
+2,"Thank you, and good morning. ",5,0,0.0
+3,Welcome to Argo Group's conference call for the third quarter of 2021. ,13,0,0.0
+4,"After the market closed last night, we issued a press release on our earnings, which is available on the Investors section of our website at www.argogroup.",27,0,0.0
+5,com and was filed with the SEC. ,7,0,0.0
+6,"Presenting on today's call is Kevin Rehnberg, Chief Executive Officer; and Scott Kirk, Chief Financial Officer. ",17,0,0.0
+7,"As the operator mentioned, this call is being recorded.
+
+",9,0,0.0
+8,Also note that we will be referencing certain non-GAAP financial information. ,11,1,0.090909
+9,"More information regarding these non-GAAP measures are provided in our earnings release.
+
+",12,0,0.0
+10,"I will now turn the call over to Kevin Rehnberg, Chief Executive Officer of Argo Group.
+
+",16,0,0.0
+11,"Good morning and thank you for the introduction, Greg. ",9,0,0.0
+12,Welcome to everyone on the call. ,6,0,0.0
+13,I'm happy to speak today about the strong results we reported. ,12,0,0.0
+14,Our operating earnings per share was $0.,7,0,0.0
+15,"91 for the third quarter, despite elevated catastrophe losses the industry experienced. ",12,0,0.0
+16,Argo's annualized operating return on common equity was 7.3%. ,11,0,0.0
+17,Our loss ratio improved 9.,5,1,0.2
+18,8 points to 64.,4,0,0.0
+19,"0% for the third quarter and reflects lower catastrophe losses and an improved underlying loss ratio, which is directly attributable to the strategic direction we have implemented at Argo.
+
+",29,3,0.103448
+20,"We continue to make progress on reducing expenses, implementing our growth plan, and the actions we are implementing are starting to come through in our financial performance as we remain focused on pursuing profitable growth, improved underwriting margins, reduced volatility, and disciplined expense management. ",44,1,0.022727
+21,"I'm particularly proud of the results achieved given the elevated catastrophe losses facing the insurance industry this quarter.
+
+",19,0,0.0
+22,"Over the past year, we have highlighted our strategy to reduce the volatility of our underwriting results and allocate capital to businesses with more stable returns. ",26,1,0.038462
+23,This was evident in the most recent quarter as our efforts to reduce property catastrophe exposure led to a significant improvement in our results. ,24,0,0.0
+24,We made the decision to exit our reinsurance operations in 2020 as we actively adjusted our insurance business to significantly reduce volatility. ,22,0,0.0
+25,"Given the tougher conditions the reinsurance market has experienced recently, we are very happy with the direction we have taken.
+
+",20,0,0.0
+26,We continue to increase attachment points and reduce limits across multiple areas of our portfolio. ,15,1,0.066667
+27,"In our US excess casualty portfolio, during the first nine months of 2021, the average attachment point was up 26%, while the limits are down 11% compared to the same period in 2020. ",33,2,0.060606
+28,Our D&O portfolio average limits have continued to decrease as well. ,12,2,0.166667
+29,"And over the past two years, commercial primary and excess limits have decreased by 45% and 11%, respectively. ",18,3,0.166667
+30,"Importantly, this leads to increased underwriting profitability while, at the same time, limiting volatility.
+
+",14,0,0.0
+31,We continue to execute on our priority of becoming a leading US-focused specialty insurer. ,14,0,0.0
+32,"This quarter, we executed on several transactions to exit underperforming or non-strategic businesses, including the recent announcement to sell our Brazil operations, Argo Seguros; and we closed on the sale of our contract P&C business in October. ",38,2,0.052632
+33,"Now, our business is comprised of three main platforms: our US Operations, which represent two-thirds of our business on a go-forward basis; followed by Syndicate 1200; and Bermuda Insurance.
+
+",29,0,0.0
+34,US specialty risks are regularly placed in the Lloyd's market and Bermuda. ,13,0,0.0
+35,"In these platforms, we are focused on US specialty risks and we are targeting business in which we have demonstrated our expertise. ",22,1,0.045455
+36,"Our Bermuda Insurance business has an impressive long-term track record generating underwriting profits in 9 of the last 10 years; and we have taken numerous actions in Syndicate 1200 on the business to optimize this portfolio and are starting to see them come through on our financial results.
+
+",48,0,0.0
+37,"On the investment side, we reported very strong results, driven by a significant contribution from our alternative investments portfolio. ",19,0,0.0
+38,We adjusted our portfolio to target – targeted asset allocations based on a study conducted at the end of last year. ,20,0,0.0
+39,Our bond portfolio is more heavily weighted to short durations due to the profile of our liabilities. ,17,0,0.0
+40,A portfolio with shorter duration for us of three years and A+ credit quality positions Argo well in an inflationary environment. ,21,0,0.0
+41,"We also continue to hold allocations in equities and alternatives.
+
+",10,0,0.0
+42,"In terms of underlying growth, our top line in the quarter continued to reflect our focus on growth areas. ",19,0,0.0
+43,"Overall, gross premium was down 1.",6,0,0.0
+44,6% in the quarter. ,4,0,0.0
+45,"The decrease in gross written premiums is attributable to the businesses we are exiting, plan to exit, or have sold, including sales of Ariel Re in November 2020, contract binding in October 2021, and businesses in Italy, Malta, and the US grocery business. ",43,0,0.0
+46,"In the ongoing businesses, premiums grew approximately 17% during the third quarter of 2021 when compared to the third quarter of 2020. ",22,0,0.0
+47,US growth was 3.,4,0,0.0
+48,"7% in the third quarter of 2021.
+
+",7,0,0.0
+49,"Premium growth continues to be driven by businesses we highlighted in March as grow and invest businesses, and those include Argo Pro, Casualty, Construction, Environmental, Inland Marine, and Surety. ",29,1,0.034483
+50,"These businesses, which represent nearly two-thirds of our US Operations gross written premium, were up approximately 20% in total during the quarter. ",22,0,0.0
+51,"And more importantly, these businesses remain highly profitable with the combined ratios in the 80s and minimal catastrophe losses. ",19,0,0.0
+52,"There was meaningful top line impact from our decisions to reduce exposure in property and underperforming business units.
+
+",18,0,0.0
+53,"On a year-to-date basis, these actions have limited top line growth by over $60 million but have improved overall profitability. ",20,0,0.0
+54,"In the US, we continue to see solid rate increases in the mid-single digits on average. ",16,0,0.0
+55,"This is a bit less than the increase we experienced over the last couple quarters, but we feel very good about the rates we're getting and direction of our margins. ",31,0,0.0
+56,"Our grow and invest businesses outpace the US average, increasing in the high-single digits range.
+
+",15,0,0.0
+57,"Turning to International, reported gross premiums were down about 10% in the third quarter due to the impact of businesses we are exiting, plan to exit, or have sold including the sale of Ariel Re in November 2020 and the plan to exit businesses in Italy and Malta. ",48,0,0.0
+58,"In the ongoing businesses, excluding the increased share of Syndicate 1200's capacity, gross written premiums were up approximately 19% primarily due to the higher rates. ",26,0,0.0
+59,"Of this growth, rate increases and exposure from lines with attractive market conditions each contributed approximately one-half of that growth.
+
+",20,0,0.0
+60,"Pricing continued to be strong in the quarter, with rate increases averaging 11% in International and continue to remain broad-based. ",20,0,0.0
+61,"Over the past three years, cumulative rate change for Syndicate 1200 has been 32% and approximately 110% for Bermuda Insurance. ",20,0,0.0
+62,"We believe these businesses are well-positioned to continue to generate favorable underlying margins, and market conditions remain attractive across most of our platform. ",23,0,0.0
+63,"We will continue to de-emphasize or take strategic actions in lines where we believe market conditions are not attractive or where we do not have a competitive advantage.
+
+",28,2,0.071429
+64,"Now, turning to expenses. ",4,0,0.0
+65,We continue to make progress towards driving efficiency in our operations. ,11,0,0.0
+66,"On a year-to-date basis, our non-acquisition expense ratio continues to decrease and we are making meaningful progress in several areas. ",20,0,0.0
+67,We have reduced our real estate footprint as we have embraced a hybrid and flexible work environment. ,17,0,0.0
+68,"Including the divested businesses, our head count has decreased by 16% or 248 employees since July 2020. ",17,2,0.117647
+69,"Additionally, we have consolidated, renegotiated, or eliminated a number of contracts with outside vendors with additional significant savings to be realized going forward. ",23,5,0.217391
+70,"We continue to target a 36% expense ratio for the full year 2022.
+
+",13,0,0.0
+71,"Overall, I'm very pleased with our results for the quarter and the progress we've been able to make on our strategic objectives. ",24,0,0.0
+72,"I will now turn the call over to Scott to discuss our results in more detail.
+
+Yes. ",17,0,0.0
+73,"Thank you, Kevin, and good morning, everybody. ",7,0,0.0
+74,"We reported strong earnings during the third quarter of 2021, driven by reduced catastrophe losses, an improved combined ratio, and a strong contribution from alternative investments. ",26,0,0.0
+75,The combination of these factors resulting in operating earnings per diluted share of $0.,14,0,0.0
+76,"91 and an annualized operating return on common equity of 7.3%.
+
+",12,0,0.0
+77,I'll turn first to our consolidated operating results. ,9,0,0.0
+78,Gross written premiums decreased by 1.,6,0,0.0
+79,6% in the third quarter of 2021. ,7,0,0.0
+80,"However, allowing for the impact of previously announced sales and exits, premiums are up approximately 17% during the third quarter of 2021.
+
+",22,0,0.0
+81,"Now, while reported gross written premiums decreased, net written and net earned premium both grew at approximately 9% for the quarter. ",21,0,0.0
+82,"As we discussed previously, the key drivers of the net premium growth are related to the sale of Ariel Re and our increased ownership percentage of Syndicate 1200's capacity. ",30,0,0.0
+83,"We expect net premium growth to continue to outpace the change in gross written premium for the balance of this year.
+
+",21,0,0.0
+84,"The third quarter and the year-to-date [ph] base of our (00:10:55) retention ratio, calculated as net written premiums divided by gross written premiums, increased 7 points to 67% and 61%, respectively. ",33,0,0.0
+85,"This is primarily a result of the increased retention in our International segment, resulting mainly from the sale of Ariel Re, where we retained very little of the risk on a net basis and our increased participation in Syndicate 1200's results. ",42,0,0.0
+86,"The US segment also contributed to the retention increase due to shifts in business mix towards focused lines of business where we retained more of the [ph] risks in that (00:11:26).
+
+",33,0,0.0
+87,"In the third quarter of 2021, we reported a loss ratio of 64%, down nearly 10 points from 73.",19,1,0.052632
+88,8% during the prior year period. ,6,0,0.0
+89,The improvement reflected lower CAT loss ratios losses and improved ex-CAT current accident year loss ratio. ,16,1,0.0625
+90,"Our CAT losses totaled $27 million or just under 6 points of the combined ratio on the third quarter of 2021, of which $24 million related to natural catastrophes and $3 million related to the impact from COVID. ",38,2,0.052632
+91,"This result compares favorably to catastrophe losses of $71 million or 16 points on the combined ratio on the prior year quarter, which included $54 million related to natural catastrophes and $17 million related to the COVID-19 pandemic.
+
+",38,1,0.026316
+92,"As Kevin mentioned, the successful implementation of our strategy to reduce property CAT-related exposures has resulted in a significant reduction in catastrophe losses despite elevated industry CAT losses during the quarter.
+
+",31,1,0.032258
+93,Unfavorable reserve development totaled $6 million in the third quarter of 2021. ,12,0,0.0
+94,This was driven by a $7 million one-time accounting adjustment in our International segment. ,14,0,0.0
+95,The prior year quarter included $1.,6,0,0.0
+96,6 million of adverse reserve development. ,6,1,0.166667
+97,The ex-CAT current accident year loss ratio came in at 57.,11,1,0.090909
+98,"1% in the third quarter, which represents 30-basis-point improvement from the prior year quarter. ",14,0,0.0
+99,"The improvement reflects the impact of continued rate increases, as well as the benefits from our re-underwriting actions.
+
+",18,0,0.0
+100,Turning now to expenses. ,4,0,0.0
+101,Our expense ratio was 36.,5,0,0.0
+102,3% in the third quarter of 2021 and was flat compared to the prior year quarter. ,16,0,0.0
+103,Both our acquisition expense and general and administrative expense ratio were in line with Q3 2020. ,16,0,0.0
+104,"Importantly, however, this marks the third consecutive quarter of improvement in our expense ratio, and our year-to-date expense ratio now stands at 37.3%.
+
+",24,0,0.0
+105,"As we said previously, the improvement in the expense ratio was not going to be linear, and we remain committed to 36% expense ratio target in 2022. ",27,0,0.0
+106,"In the quarter, we also incurred $8 million in non-operating expenses, mainly related to the reduction in our real estate footprint, and we expect the benefits to begin to materialize in the expense ratio in 2022.
+
+",36,0,0.0
+107,Turning now to our segment results. ,6,0,0.0
+108,"In the US, gross written premiums were up 3.",9,0,0.0
+109,7% compared with third quarter 2020. ,6,0,0.0
+110,"The growth in the period was driven by our grow and invest businesses that include Argo Pro, Casualty, Construction, Environmental, Inland Marine, and Surety. ",24,1,0.041667
+111,"Now, while gross written premiums increased just under that 4%, net written premiums and net earned premiums in the US increased by 7% and 8%, respectively, versus the prior year quarter.
+
+",31,0,0.0
+112,"It's worth noting that after adjusting for the fronting business that we write in the US, our retention ratio was 72% in the quarter and 68% on a year-to-date basis. ",31,0,0.0
+113,The US segment reported underwriting income of $15 million and a combined ratio of 95.,15,0,0.0
+114,4% in the third quarter of 2021. ,7,0,0.0
+115,"The loss ratio decreased 6 points to 63%, mainly driven by a reduction in catastrophe losses. ",16,1,0.0625
+116,The expense ratio of 32.,5,0,0.0
+117,4% decreased 50 basis points from the prior quarter and was driven by an improvement in both the acquisition ratio and the general and administrative expense ratio. ,27,0,0.0
+118,"Improvement in the acquisition ratio was primarily related to changes in business mix, and the improvement in the G&A ratio was due to the increased net earned premiums and the execution of expense reduction initiatives.
+
+",36,0,0.0
+119,"Turning now to our International segment, gross written premiums declined 10% in the third quarter of 2021 due to the previously announced business exits, with the largest decrease in property lines. ",31,0,0.0
+120,This was partially offset by higher rates and increased participation in Syndicate 1200's capacity. ,15,0,0.0
+121,"International net written premium and net earned premium increased by 13% and 12%, respectively, versus the prior year quarter. ",19,0,0.0
+122,"The increases was primarily driven by growth in Syndicate 1200 due to changes in ceded reinsurance, rate increases achieved over the last several quarters, and our increased share of the Syndicate's results, partially offset by the impact of business exits and $5 million of reinstatement premiums in the current quarter. ",51,0,0.0
+123,The reinstatement premiums are mainly related to the CAT events that occurred in the third quarter of 2021. ,18,0,0.0
+124,"Our reinstatement premiums were $700,000 in the third quarter of 2020.
+
+",12,0,0.0
+125,"International segment reported an underwriting loss of just under $5 million in the third quarter of 2021, compared to an underwriting loss of $23 million in the prior year quarter. ",30,0,0.0
+126,The combined ratio decreased 13 percentage points to 102.,9,0,0.0
+127,8% in the third quarter of 2021. ,7,0,0.0
+128,"This decline was primarily driven by the reduced catastrophe losses and continued remediation efforts and rate increases [ph] only through the results (00:16:37).
+
+",25,1,0.04
+129,Current accident year ex-CAT loss ratio was 51.,8,1,0.125
+130,"6%, which increased 130 basis points from the prior year quarter. ",11,0,0.0
+131,"The relative increase compared to last year was primarily driven by the impact of reinstatement premiums on the denominator, net earned premiums, in the third quarter of 2021. ",28,0,0.0
+132,"CAT losses during the third quarter of 2021 of $17 million are 11% – 11 points of the combined ratio, but compared to CAT losses of $45 million [ph] are (00:17:07) 31 points of the combined ratio on the prior year. ",42,3,0.071429
+133,"Losses in the current year third quarter included natural catastrophe losses generated mainly by Hurricane Ida, as well as a reduced level of losses related to COVID-19. ",27,1,0.037037
+134,The expense ratio of 39.,5,0,0.0
+135,"5% increased 80 basis points from the prior year quarter, driven by the reinstatement premiums associated with the CAT losses in the quarter.
+
+",23,0,0.0
+136,"Moving on to investments, we reported net investment income of $46 million in the quarter. ",15,0,0.0
+137,"The result included $24 million of income from alternative investments, principally mark-to-market gains on our private equity and hedge fund investments. ",21,0,0.0
+138,"Now, although we are certainly pleased with this result, we recognize that the outperformance of alternative investments from the last quarter – last five quarters may not continue for an extended period and could revert back to long-term historical norms.
+
+",39,2,0.051282
+139,"Net investment income for the remainder of our portfolio was $22 million in the quarter, which was down 3.",19,0,0.0
+140,5% from the prior year quarter. ,6,0,0.0
+141,"This decline reflects the de-risking actions over the last two years, as well as the lower overall yield available in the market. ",22,0,0.0
+142,Our book value per share was $50.,7,0,0.0
+143,"01 as of September 30, and this is flat including dividends compared in the second quarter of 2021.
+
+",18,0,0.0
+144,"And finally, let me talk about capital. ",7,0,0.0
+145,"On our second quarter call, we mentioned that our required Funds at Lloyd's position was in the range of £300 million to £350 million at the end of 2020. ",30,0,0.0
+146,This figure has decreased to around £290 million. ,8,0,0.0
+147,Let me say that again. ,5,0,0.0
+148,This figure has decreased to around £290 million at the end of the third quarter due to a combination of improved results in our International segment and reduced funding requirements for Syndicate 1910. ,33,0,0.0
+149,"A little under half of this is provided by Argo Re.
+
+",11,0,0.0
+150,"And we continually monitor our capital levels, determining whether to put it to work in the attractive opportunities we see in the marketplace, and against what we need from a regulatory and rating agency perspective. ",35,3,0.085714
+151,"As we've said in the past and it holds true now, if we have excess capital after meeting these requirements, we will look to return this to shareholders.
+
+Hey. Thanks. Good morning.
+
+",33,2,0.060606
+152,"Good morning, Matt.
+
+",3,0,0.0
+153,"Kevin, I just have – I just had a high-level question for you. ",12,0,0.0
+154,"Back in March, I guess, at the Investor Day, it sounded like you largely had the team on the field, if you will, in terms of the business going forward. ",30,1,0.033333
+155,"I think there was – there could be some nips and tucks around the edges, but the big pieces were in place.
+
+",21,0,0.0
+156,"Since then, obviously Brazil was sold. ",6,0,0.0
+157,"While you guys haven't said anything, it's been widely reported in the press that Syndicate 1200 is going through a sale – has been put up for sale. ",29,0,0.0
+158,Is my interpretation from the Investor Day right? ,8,0,0.0
+159,"Do you have the big pieces on the field that you want, or are there potentially still big moves to be made? ",22,0,0.0
+160,"Just trying to get a picture of kind of what Argo is going to look like going forward at this point?
+
+Yeah. ",22,0,0.0
+161,"That's a – thanks, Matt. ",5,0,0.0
+162,"The – at Investor Day, and this is a good time to update it, and it's part of the reason we put the supplement out for some updates on what is remaining because there's been so many pieces that moved around. ",42,0,0.0
+163,"So, as I mentioned in my remarks, we are in three places now, effectively. ",14,0,0.0
+164,"We're in the US, we're in Bermuda, and we're in Syndicate 1200. ",15,0,0.0
+165,"I'm not going to comment on the market rumors because we don't do that.
+
+",16,0,0.0
+166,"But the point of having the supplement information was to give everybody a sense of what the underlying remaining ongoing businesses look like in there, and what the performance has been on those. ",33,0,0.0
+167,"Because we've spent a lot of time working through things, and we believe that the potential for continued good results out of what we are down to is in line with our returns. ",34,0,0.0
+168,"And I would suggest that we are in a position where every business we remain in is in no different position than the others have been or, since I was running the US, all the US businesses have been. ",39,0,0.0
+169,"If there's an opportunity to make a profit and have some good opportunities for growth given environmental outlook and how we're performing and what our resources are, we'll do so. ",33,0,0.0
+170,And the business leaders understand that. ,6,0,0.0
+171,"So, I think it was time to help clear out the noise. ",12,0,0.0
+172,"Now, there's going to still be some noise in the results of these things we've recently gotten out of, but this gives you a sense of what it looks like. ",32,0,0.0
+173,"So, hopefully, that helps.
+
+Yeah. ",5,0,0.0
+174,"And I think – I appreciate you can't comment on rumors, but would it be safe that I'm hearing you right that at least, as it stands today, Lloyd's Syndicate 1200 is, you consider, an ongoing business?
+
+Absolutely. Yeah. ",41,1,0.02439
+175,"I mean, that's why – look, if you go to the supplement and look at page 5 on the pro formas, they're – what's left in there is actually good and we still have some things that we're moving out of and we're still getting [ph] right (00:22:56). ",53,0,0.0
+176,"So, like I said, it's all about capital and opportunities. ",11,0,0.0
+177,"And the US businesses that haven't made it – and there's been a lot of them, right. ",18,0,0.0
+178,"We've pushed out almost $1 billion over the last 10 years in businesses that didn't work out for one reason or another and still continue to grow it.
+
+",30,1,0.033333
+179,"So, those things are going to apply to lines of business. ",11,0,0.0
+180,And we very recently announced in the Syndicate that we're getting out of the North American binders business and the property business. ,23,0,0.0
+181,"So, those will have a significant impact on the volatility as we go forward.
+
+Okay, great. ",16,1,0.0625
+182,Thank you for the color. ,5,0,0.0
+183,"I appreciate it.
+
+Yeah. Thank you.
+
+",6,0,0.0
+184,"Thank you, Matt. ",3,0,0.0
+185,Our next question is from Greg Peters from Raymond James. ,10,1,0.1
+186,"Greg, your line is now open.
+
+Good morning. ",8,0,0.0
+187,"This is Alex Bolton calling in for Greg Peters.
+
+Oh. ",10,0,0.0
+188,"Good morning, Alex.
+
+Yeah. Good morning. ",6,0,0.0
+189,"Maybe just first, if you could provide a little more color around the reserve development, maybe the $7 million accounting adjustment.
+
+Yeah. ",22,1,0.045455
+190,"So, I'm going to let Scott take this one because it's an accounting issue. ",16,0,0.0
+191,"So, Scott, why don't you jump in here, please?
+
+Yeah. Thanks, Alex. ",13,0,0.0
+192,It's Scott here. ,4,0,0.0
+193,"Look, that was the result of remediation efforts that have been undertaken through the first nine months of the year. ",20,2,0.1
+194,"There's really nothing more to say, other than that.
+
+",10,0,0.0
+195,"Yeah, so they're not actually targets; those are actual numbers and that's why we put them out there. ",20,0,0.0
+196,"And the – what we're intending to show is that it's on a trend upwards and we'll continue that way based on some reduction in exposure but, more importantly, the reduction in the volatility lines which are heavily property-weighted and had sort of an outsized share of reinsurance, relative to what's remaining.
+
+Okay. Great. ",57,0,0.0
+197,"And then, lastly, maybe just – can you touch on maybe your confidence of the rate environment, maybe into 2022?
+
+Yeah. Sure. ",21,0,0.0
+198,"We are seeing rate that is consistent with what we're hearing from our competitors and brokers in the lines we participate in, right, we're sort of solidly there or right in the middle of the pack. ",38,0,0.0
+199,"In some instances, we may be a little above or a little below. ",13,2,0.153846
+200,"But there are areas – it's certainly not as strong as it was in the previous year, but it's still good and it's still above what we've experienced for loss cost increases and what we are hearing others talk about in terms of the increases for loss cost.
+
+",51,0,0.0
+201,"So, the fact that inflation's on the horizon, the competitive environment is still pretty strong, I think we're going to continue to see rates moving up and certain lines are going to drive it heavily. ",37,0,0.0
+202,"But it'll – there's – we're not looking at or expecting an abatement right now.
+
+Okay, great. ",18,0,0.0
+203,"I appreciate the answers.
+
+Great. Thank you.
+
+Hi. ",8,0,0.0
+204,"Good morning and thank you for taking my questions.
+
+Yeah. ",10,2,0.2
+205,"Good morning, Casey.
+
+Yeah. ",4,0,0.0
+206,"My first question kind of relates to – clearly, successfully, you took down the property and/or wind exposure and it resulted in a much better outcome this quarter. ",28,1,0.035714
+207,"Are you kind of satisfied where you are or is it that sort of underwriting strategy and structural strategy to take that wind exposure down even more when we get to the catastrophe season in 2022?
+
+Yeah. ",37,1,0.027027
+208,Really good question. ,3,1,0.333333
+209,"We are – I'm both satisfied and continuing to move forward, right, to answer it very specifically. ",17,0,0.0
+210,"So, we had anticipated that we would reduce the exposures over the course of the year, over the course of the year and a half and we managed to get there faster than we hoped, partly just through driving ourselves out of some of these lines.
+
+",46,0,0.0
+211,"And so, we're not surprised where we ended up based on what we talked about in June. ",18,0,0.0
+212,"But the actions I just talked about earlier today, including things like not going forward in the North American binders business, not writing the D&F book for US lines out of Syndicate 1200, the sale of the contract finding book, and then a continued reduction in our property exposure across the board, what's happening is we're focusing on what we're good at; and we're really good at casualty lines, and so we're putting all our resources there. ",83,1,0.012048
+213,"And so, the expectation is that there'd be a continuation of exposure reduction. ",14,0,0.0
+214,What that means to the net really depends on what reinsurance program we can buy going forward. ,17,0,0.0
+215,"But it's – we are happy with the direction we're going in, and we're continuing to work on it.
+
+Yeah. Got it. Thank you. ",26,0,0.0
+216,"Secondly, I hate to get too far afield but we're getting near the end of 2021. ",17,0,0.0
+217,"So, from a modeling perspective, we, unfortunately, have to start thinking about 2023. So...
+
+Yes.
+
+...",15,2,0.133333
+218,"would you expect the downward trend in the expense ratio to continue in 2023 and would that come primarily from expected earned premium growth or from continued expense actions?
+
+",29,1,0.034483
+219,"So, we've tried to give some color on the expenses for so far, right? ",15,0,0.0
+220,And I think the key one is that we've reduced the overall head count of the organization by 16%. ,20,0,0.0
+221,"And what we've said before was that, look, this is going to – as we get out of different things and places, we need less of the infrastructure to support it, right, or we have lines that are not performing well. ",41,0,0.0
+222,"So, that will continue as we continue to take actions that move us out of some of the things that are still underway or they get finalized. ",27,2,0.074074
+223,"So, there's an element of that.
+
+",7,0,0.0
+224,"But at the same time, we're putting a lot of resource into growing the businesses that make a lot of sense. ",22,0,0.0
+225,"So, on the head count side, I think we've really done a lot and we'll continue to manage that well. ",22,0,0.0
+226,"Relative to outside services, we – because of the consolidation of the organization, we were able to get rid of multiple contracts or things that were duplicative and that has significant savings. ",31,5,0.16129
+227,"And then, we'll have some continued effort on the real estate side as we move forward and continue to work in the post-pandemic environment.
+
+",25,0,0.0
+228,"So, we'll continue to do that. ",7,0,0.0
+229,We're not just going to sit back and hope it all happens through earned premium growth. ,17,0,0.0
+230,There will be an impact from that. ,7,0,0.0
+231,"But the targets of eliminating things that are unprofitable, redundant or unnecessary will absolutely continue to be a cultural hallmark. ",20,3,0.15
+232,"And I think it bodes well for us as we translate that into some of the real life experiences that we're – everyone's dealing with the great resignation and with some of the employment inflation that's going on.
+
+",40,1,0.025
+233,"So, I think all of those things factor into it. ",10,0,0.0
+234,"And we – with the mix of business, we're going to see an uptick most likely in our acquisition costs because of the lines we got out of, and that will have an impact too. ",35,0,0.0
+235,"But again, it's something we'll watch very closely and stay after.
+
+Okay. ",14,0,0.0
+236,I have I have two more questions for you. ,9,0,0.0
+237,"And I think these are these are questions that are confronting a lot of organizations these days.
+
+Yeah.
+
+",18,3,0.166667
+238,"My first question is, how do you have to manage differently in order to create culture in an environment where a lot of your employees are not on site?
+
+Yeah.
+
+",30,0,0.0
+239,I'll bring that first question out. ,7,0,0.0
+240,"I mean, it's just a difficult issue. ",8,1,0.125
+241,"I'm curious what your thoughts are.
+
+",7,0,0.0
+242,"Yeah, it's a difficult and great issue to talk about. ",11,1,0.090909
+243,"So, there's two pieces to this. ",7,0,0.0
+244,"For the folks who've been around a while and have worked together, it's really not that hard, it's – people go through personal issues at times. ",28,0,0.0
+245,"But for those of us who have worked closely together for a while, it's not that difficult. ",18,1,0.055556
+246,"But we have a lot of new employees, right, and someone – we've got people who have joined and never met anybody or we've got people who've joined and had limited interaction.
+
+",34,0,0.0
+247,"So we're taking an approach based on businesses or regions of trying to find a way to connect people, whether it's through Zoom meetings, whether it's through some kind of fun event that people can do, or whether it's actually getting together if that's possible. ",50,0,0.0
+248,And all three of those things have happened. ,8,0,0.0
+249,"It's imperfect but we're looking to what others are doing, what outside resources are there, and there's a lot of communication going on. ",26,0,0.0
+250,"So, the business is going in the right direction but it's something that we watch and work on every day.
+
+",21,0,0.0
+251,"The reemergence of the off-site potluck, I think, is where we're going to end.
+
+Yeah.
+
+",16,0,0.0
+252,"And here's my last question...
+
+",6,0,0.0
+253,"They've got some pretty creative stuff people are doing.
+
+",10,0,0.0
+254,"So, here's my last question. ",6,0,0.0
+255,I think that investors really appreciate the strategic streamlining and the much tighter focus of the business effort. ,18,0,0.0
+256,"And whatever you can do to continue that and even tighten it further, I think, investors really like it. ",19,1,0.052632
+257,But is there a piece that's missing? ,8,0,0.0
+258,Is there something that you would add here that you don't have that you think could be highly accretive or strategically important? ,23,0,0.0
+259,"And I think it would be helpful to communicate that just so that it didn't catch investors by surprise and feel like a strategic change.
+
+Okay. ",27,0,0.0
+260,"No, that's a good point and it's well-taken. ",10,0,0.0
+261,"Let me just start to answer that question by saying that the feel of the business and the leaders that are left running what we have is better than I've ever seen, right. ",34,3,0.088235
+262,"And on the International side, we've got people that are clear on what their direction is, and they're excited about it, and they know what lanes they're in, and they're the ones who have been doing the business that's been the underlying piece, that's been successful where they've remediated it. ",57,1,0.017544
+263,"So, they feel good. ",4,0,0.0
+264,"On the US side, our last operating review, I have never been to one that was as good, focused, solid with opportunities, optimism, happy about where we are in the marketplace and how it's working with our technology. ",39,0,0.0
+265,"So, I walked away from that meeting feeling great.
+
+",9,0,0.0
+266,"And that translates into, we're a US specialty carrier. ",10,0,0.0
+267,"So, there's some – a number of specialty lines we are not in. ",13,0,0.0
+268,And I have a group of executives dedicated to research on some lines that some of us have hands-on experience at multiple companies and know the market. ,27,0,0.0
+269,"And it's getting to the point, in some of these areas, where we can find people with the right fit, culturally, who understand what we're about from an underwriting standpoint and exposure standpoint and have the right market contacts. ",41,0,0.0
+270,"And so you may see, in the future, us entering a few areas that we haven't been in or haven't been in for a while.
+
+All right. ",29,3,0.103448
+271,"Well, I'm way over my quota for asking questions, so I'll stop there. ",15,1,0.066667
+272,But thank you for taking my questions. ,7,2,0.285714
+273,"I appreciate it.
+
+Yeah. ",4,0,0.0
+274,"We appreciate your interest. Thanks.
+
+",5,0,0.0
+275,"Thank you, Casey. ",3,0,0.0
+276,Our next question comes from Ron Bobman from Capital Returns. ,10,2,0.2
+277,"Ron, your line is now open.
+
+Hi. ",7,0,0.0
+278,Thanks a lot and good morning. ,6,0,0.0
+279,"I have a question about...
+
+Hey. ",6,0,0.0
+280,"Good morning, Ron.
+
+Hi. ",4,0,0.0
+281,"You gave us, I think, again, sort of specificity on the expense ratio estimate for next year, 2022. ",18,0,0.0
+282,"And I recognize an estimate or guidance for a loss ratio is far more complicated, particularly with the mix changes. ",20,2,0.1
+283,"And, of course, sort of the changing loss environment, which no one ever knows. ",14,1,0.071429
+284,"But how long – I'm trying to, maybe you plan on giving us greater specificity at some point between now and the start of next year. ",26,1,0.038462
+285,"So, maybe you could sort of let us know maybe, is there any intention to provide some loss ratio guidance for next year?
+
+",23,2,0.086957
+286,"But maybe separate and apart, how long will these mix changes and the exits of certain geographies and/or markets or lines of business or books of business be sort of a friction or a drag on the loss ratio and, thus, the combined ratio? ",45,2,0.044444
+287,"And I know you've laid out sort of what the underlying combines are on the go-forward...
+
+Yeah.
+
+...mix. ",19,0,0.0
+288,But that's really what I'm getting at. ,9,0,0.0
+289,"Can you help there, please?
+
+Yeah. Yes. ",7,0,0.0
+290,"So, we have traditionally not given guidance. ",7,0,0.0
+291,"However, the last two years, in the fourth quarter call, we have given some sort of direction about where we thought the business would go on a combined basis. ",29,0,0.0
+292,"So, while we haven't given the expense – the loss ratio specifically, we're probably going to do the same thing. ",21,1,0.047619
+293,"And since we've been pretty candid about what the expense ratio is, the loss ratio is pretty easy to define. ",21,2,0.095238
+294,"So, it's premature right now to talk about what that would be. ",13,0,0.0
+295,But I think your point about before the end of the year is we'll try to find a way. ,20,0,0.0
+296,"If we can do it that early, we will. ",9,0,0.0
+297,"If not, we'll do it when we did the – when we do the fourth quarter call.
+
+",17,0,0.0
+298,"But secondarily and more importantly, to your point about what I'll refer to as noise that is going to continue to come, we will do our best to quantify that. ",31,1,0.032258
+299,And it was really hard last year just given the magnitude of different moving parts. ,15,0,0.0
+300,And you got to see what happens based on our nets being almost – between $50 million and $60 million for CAT at the early part of the year and then dropping down to where they are now. ,37,0,0.0
+301,"So, I mean, in between, I know some people were frustrated because we couldn't tell them exactly what it was because it was moving. ",25,1,0.04
+302,But I think the numbers that we have are a bit more discrete and we'll try to do our best about timelines on certain things. ,26,0,0.0
+303,"It's a good request, and we'll work on that for you because that noise is complicated. Yeah.
+
+Understood, understood. ",21,0,0.0
+304,"Moving afield, the contribution in the quarter – the underwriting contribution from a profit or loss, how did Syndicate 1200 and how did Argo Bermuda contribute to either operating income or underwriting profits in the third quarter or year-to-date? ",38,1,0.026316
+305,"Separately, not lumped together as International.
+
+",6,0,0.0
+306,"Yeah, we haven't broken that out and I don't think we're going to set a precedent here. ",20,0,0.0
+307,"But on the International lines, from an operating income, you can see on – in the release, it was $7.4 million. So...
+
+",22,0,0.0
+308,"In the past, you've commented on Syndicate 1200's underwriting profitability. ",12,0,0.0
+309,"How did that do in the quarter?
+
+",7,0,0.0
+310,"Scott, do you have the final number there?
+
+",8,0,0.0
+311,"Ron, can you just – could you run the question by me again? ",12,0,0.0
+312,"Exactly – what were you looking for exactly?
+
+",7,0,0.0
+313,"Was Syndicate 1200, from an underwriting perspective, profitable in the quarter?
+
+",11,0,0.0
+314,"Look, you can see that the contribution overall was not huge, so we're in and around a breakeven or thereabout.
+
+Okay. Okay, thanks. Yeah and...
+
+",26,0,0.0
+315,"I can't be too much more specific than that because I don't want to [indiscernible] (00:41:08).
+
+",20,0,0.0
+316,"But as a reminder, we didn't announce we're getting out of North American binders and the D&F business, which was impacted by Ida. ",26,0,0.0
+317,"So, those are – I'm just pointing out facts. ",9,0,0.0
+318,"I'm not trying to make excuses for it, right. ",10,0,0.0
+319,"We're focused on what's the underlying business going forward.
+
+Okay. ",12,0,0.0
+320,"I'm not sure – okay, I can ask offline. ",9,0,0.0
+321,I'm not sure I fully understand the last comment. ,10,0,0.0
+322,"But thank you.
+
+Okay. Thanks.
+
+",5,0,0.0
+323,"Thank you, Ron. ",3,0,0.0
+324,"We have no further questions, so we'll hand back over to Kevin for any closing remarks.
+
+Yeah. ",18,0,0.0
+325,Thank you to everyone for joining us today. ,8,0,0.0
+326,"I want to thank the employees for the great work they've been doing to get us where we're going, the shareholders for supporting us, regulators and rating agencies for your interest in us, and anyone else who's part of the family here. ",45,2,0.044444
+327,"Appreciate your interest and look forward to seeing you soon. Thanks.
+
+",11,0,0.0
+328,Thank you all for joining today's call. ,8,0,0.0
+329,You may now disconnect.,4,1,0.25

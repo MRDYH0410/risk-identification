@@ -1,0 +1,325 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I'll turn the conference over to Mr. ,8,0,0.0
+1,"Jim Culligan, Director of Investor Relations. ",6,0,0.0
+2,"Please go ahead, sir.
+
+",4,0,0.0
+3,"Thank you, John, and good morning, everyone. ",7,0,0.0
+4,"With me on today's call are Bud Crumlish, CTG's President and Chief Executive Officer; and John Laubacker, Senior Vice President and Chief Financial Officer.
+
+",26,0,0.0
+5,"Also, the company's press release and management's statements during this call will include discussions of certain adjusted non-GAAP measures and financial information. ",24,1,0.041667
+6,"These financial measures and a reconciliation of GAAP to non-GAAP results are provided in both today's press release and the related Form 8-K.
+
+",24,0,0.0
+7,"With that, I will turn the call over to Bud for his opening remarks.
+
+",14,1,0.071429
+8,"Thanks, Jim, and good morning to everyone joining us on the call. ",12,0,0.0
+9,"As evidenced by our recent news events, 2018 has started out highly productive and exciting for CTG as a company, as well as for our employees.
+
+",26,0,0.0
+10,"Beginning with a brief recap of our financial results, first quarter revenue exceed the high end of our guidance range and grew almost 11% sequentially and 7% year-over-year to $82.8 million. ",32,0,0.0
+11,"The sequential and year-over-year improvement was primarily driven by continued strength in our existing business in Europe, including a partial quarter of revenue contribution from SOFT COMPANY. ",27,0,0.0
+12,"First quarter operating margin was largely in line with our expectations and we continue to be focused on driving incremental operational improvements.
+
+",22,0,0.0
+13,"Despite incurring additional costs associated with the acquisition, the integration of SOFT COMPANY, as well as near-term expenses related to the accelerated onboarding of resources at our largest staffing client, which occurred in the last week of the quarter, we achieved earnings per share at the midpoint of our guidance. ",50,0,0.0
+14,"In addition to our solid financial results, we demonstrated tangible progress, as well as increased traction across all areas of our business.
+
+",22,0,0.0
+15,Increasing our new business activity and growing momentum is consistent with our plan. ,13,0,0.0
+16,It reflects an initial return on the investments and strategic actions we've taken to strengthen CTG's sales organization over the past 18 months. ,25,0,0.0
+17,"As we continue to execute against our strategic plan, we will realize further meaningful contribution from both recent and ongoing new business wins.
+
+",23,3,0.130435
+18,"During the quarter, we also began the process of integrating SOFT COMPANY, our recent acquisition in France. ",17,0,0.0
+19,"The integration is going extremely well, the acquired business is also performing well, and we remain confident in the value and future potential of this business as part of our effort to expand CTG's platform and presence in Europe.
+
+",40,0,0.0
+20,"Separately, and as part of our ongoing commitment to increase shareholder value, earlier this week, we completed the company's previously announced tender offer resulting in the purchase of approximately 10% of CTG's outstanding shares. ",36,0,0.0
+21,"The board also recently expanded our existing share repurchase authorization by an additional $10 million to further complement the tender offer and provide additional capacity for future potential open market purchases.
+
+",31,0,0.0
+22,"Now, I will provide specific updates on our Staffing and Solutions business, as well as make a few comments on our strategic focus areas of Europe, healthcare and diversified industrials. ",30,0,0.0
+23,"Beginning with staffing, accounting for approximately 69% of total revenue, our results in this business have reflected certain cross-currents consistent with the last few quarters. ",25,0,0.0
+24,Continued momentum on our new business efforts has mostly been offset by ongoing weakness at a few of our largest staffing clients. ,22,2,0.090909
+25,"We experienced similar dynamics in the first quarter where consolidated revenue, excluding three of our largest staffing clients, grew an impressive 15.2% year-over-year.
+
+",24,0,0.0
+26,"As highlighted in this morning's press release, we were recently designated as the sole service provider for incremental new business at our largest client. ",25,0,0.0
+27,Note this win is an addition to being selected as the preferred provider for a new division at this longstanding client that we highlighted last quarter. ,26,0,0.0
+28,"Specific to the newest portion of the business awarded to CTG, we were asked by this client to deliver on an accelerated schedule to begin transitioning head count from a previous provider.
+
+",32,0,0.0
+29,Our team successfully executed on the first phase of these transitions during the last week of the quarter. ,18,0,0.0
+30,"And in early April, we completed the second phase of this aggressive ramp of head count in support of the client. ",21,0,0.0
+31,"More generally, within our staffing business, our strategy remains focused on key geographies and leveraging areas where CTG has strong existing market presence.
+
+",23,0,0.0
+32,"As part of our ongoing efforts to build, refine and optimize the sales organization, we announced the appointment of Susan Tidswell in February to lead our North America sales efforts and staffing. ",32,0,0.0
+33,"We saw meaningful improvement in our pipeline during the first quarter, including broader penetration at several recently secured new clients. ",20,0,0.0
+34,"Importantly, our recent progress of both new and existing clients provides us with the increasing confidence that our combined ramp of new business wins will contribute to net growth in our staffing business beginning in the second quarter.
+
+",38,2,0.052632
+35,"Turning to solutions, revenue for the first quarter grew 7.",10,0,0.0
+36,7% sequentially and 10.,4,0,0.0
+37,4% year-over-year to $25.,4,0,0.0
+38,3 million or approximately 31% of total revenue. ,8,1,0.125
+39,This is the second consecutive quarter of growth in our solutions business and marks what we believe is the beginning of a new and sustainable trend as we continue to convert our growing pipeline of engagements into revenue-generating business. ,39,0,0.0
+40,"The key contributors to growth in the quarter included meaningful traction in our core IT service desk and application management solutions, as well as our quality assurance and testing offerings, particularly in Europe.
+
+",33,0,0.0
+41,"In support of achieving our longer term financial targets, one of our key objectives continues to be increasing our higher margin solutions business as a percent of total revenue. ",29,0,0.0
+42,"Notably, both CTG's organic business in Belgium and Luxembourg and the business we acquired with SOFT COMPANY are comprised of a higher mix of solutions versus staffing. ",28,0,0.0
+43,"As such, we expect continued growth in Europe to be a primary contributor towards an increased mix of solutions business over time.
+
+",22,0,0.0
+44,"More broadly within solutions, we have continued to cultivate significant interest and receive positive feedback in our Application Advantage solution from both new and existing clients. ",26,0,0.0
+45,"In addition to actively pursuing an increasing number of Application Advantage engagements, our dedicated global solutions team is working to build out and finalize the capabilities for our next solutions offering.
+
+",31,0,0.0
+46,"Consistent with our strategy, this new offering is specifically designed to meet the needs of clients by providing a tangible return on investment in the form of value efficiency and lower cost. ",32,0,0.0
+47,"We plan to formally launch this solution before mid-year and I look forward to providing more details about this offering next quarter.
+
+",22,0,0.0
+48,"Now, I'll turn to our three focus areas of Europe, healthcare and diversified industrials. ",15,0,0.0
+49,"Our European business once again performed exceptionally well, demonstrating continued momentum in the quarter. ",14,0,0.0
+50,"Demand was particularly strong across the financial services sector, as well as with our European ministries clients.
+
+",17,0,0.0
+51,"During the quarter, the team secured multiple incremental wins for our testing services and general data protection regulation or GDPR offerings. ",21,1,0.047619
+52,We also signed our 10th EMR implementation in Europe. ,9,0,0.0
+53,"Our pipeline of new opportunities grew substantially and our seasoned teams in Belgium and Luxembourg are actively submitting a number of proposal responses with large European institutions.
+
+",27,0,0.0
+54,"As part of our early integration efforts with SOFT COMPANY, we have completed an initial alignment of a respected sales team which is a critical first step towards better understanding the collected needs of our clients. ",36,0,0.0
+55,We continue to be excited by this highly synergistic combination of complementary capabilities and offerings. ,15,0,0.0
+56,"Together, we will benefit from increased scale, as well as a single platform in Europe, from which CTG can deliver a more expansive suite of solutions to our clients.
+
+",29,0,0.0
+57,"In healthcare, following our actions and significant effort to reposition this area of our business over the last year, our refined strategy is beginning to demonstrate clear evidence of progress. ",30,0,0.0
+58,"Since year end, our reinvigorated sales organization, led by Rob Barras, has secured new and expanded engagements for our application management, service desk solutions and implementation offerings.
+
+",27,0,0.0
+59,Highlighting these recent wins is an [ph] Epic (00:10:26) implementation with a notable U.S. ,17,0,0.0
+60,"hospital system that is expected to begin in Q2, and meaningful application management engagements: one, being with a tier 1 hospital; another, with a highly-ranked university medical center. ",28,0,0.0
+61,"Both of these engagements are expected to begin ramping mid-year.
+
+",10,0,0.0
+62,"Value-based care is driving healthcare providers to do more with less, resulting in increased demand for managed services, especially in the areas of partial IT outsourcing. ",26,0,0.0
+63,"As the industry increasingly embraces value-based care, we are continuing to adapt our strategy in healthcare to directly align with this prevailing trend.
+
+",23,0,0.0
+64,"During the first quarter, we launched a new sales campaign targeted specifically at securing partial IT outsourcing engagements. ",18,0,0.0
+65,Two of the three wins that I just mentioned reflect the initial success of this campaign. ,16,0,0.0
+66,Our team is now working to roll out more direct solutions focused around value-based care in the second half of the year. ,22,0,0.0
+67,"As our investments in sales and recruiting within health solutions continue to gain traction in the coming quarters, we will be positioned to further leverage our strong and well-established delivery capability, which CTG is known for, across a larger number of healthcare clients.
+
+",43,0,0.0
+68,"Our diversified industrial business also performed well during the quarter, as we finalized multiple contracts for work across the oil and gas industry, as well as for a unique logistical solution required by a top-tier food and beverage client. ",39,4,0.102564
+69,"Highlighting these new wins was a multimillion-dollar three-year managed service contract with one of the world's largest energy companies.
+
+",20,0,0.0
+70,"Today, over half of our diversified industrials business is concentrated in Alaska where the largely energy-dependent economy has continued to struggle compared to the broader, more robust U.S. economy. ",30,0,0.0
+71,"As a result, we are increasingly focused on leveraging the unique skills and experience of our solutions architects and software engineers to expand into other geographies and adjacent industries with new, high value consulting solutions.
+
+",35,0,0.0
+72,"In conclusion, as I have outlined, we had a strong start to 2018, including solid financial results, as well as evidence that our strategy is working and our growth initiatives are increasingly gaining traction. ",34,0,0.0
+73,"Since the beginning of the year, we successfully converted pipeline opportunities into new contracted work across all areas of our business. ",21,2,0.095238
+74,"In staffing, we were awarded incremental new business at our largest client within health solutions. ",15,0,0.0
+75,We secured three significant wins in the U.S. ,9,0,0.0
+76,"and signed our 10th EMR implementation in Belgium.
+
+",8,0,0.0
+77,Diversified industrials finalized multiple new contracts. ,6,0,0.0
+78,"In Europe, we delivered another impressive quarter of organic growth and secured a number of new projects with large financial institutions. ",21,0,0.0
+79,"We also successfully completed a highly synergistic and immediately accretive acquisition of SOFT COMPANY which we expect to further accelerate CTG's growth in the coming quarters.
+
+",27,0,0.0
+80,"Additionally, we've maintained and further demonstrated our commitment to maximizing shareholder value in 2018. ",15,1,0.066667
+81,"In only the last two months, we proposed to declassify CTG's Board of Directors. ",15,0,0.0
+82,"Also, the board expanded our existing share repurchase authorization by $10 million. ",12,0,0.0
+83,"Earlier this week, we completed the previously announced tender offer, resulting in the company's purchase of 1.",18,0,0.0
+84,5 million shares representing approximately 10% of CTG's outstanding shares. ,11,0,0.0
+85,"Going forward, our focus will remain on executing our strategic plan and continuing to convert our robust pipeline into new contracted business.
+
+",22,1,0.045455
+86,I also want to emphasize that driving operational efficiencies and improvement continues to be a fundamental part of our strategic plan. ,21,0,0.0
+87,We've made a number of significant investments to strengthen our sales organization over the past few quarters in advance of the top line growth that we anticipate going forward. ,30,0,0.0
+88,"As these past investments increasingly contribute to revenue growth, they will produce incremental operating leverage and earnings in support of achieving our longer term goals and financial targets.
+
+",28,3,0.107143
+89,"I'll now turn the call over to John for a more detailed revenue of our first quarter financial results and guidance.
+
+",22,0,0.0
+90,"Thank you, Bud. ",3,0,0.0
+91,"Good morning, everyone. ",3,0,0.0
+92,We appreciate you joining us on today's conference call. ,10,0,0.0
+93,"As we indicated in this morning's news release, consolidated revenue in the first quarter was $82.",17,0,0.0
+94,"8 million, compared with $74.",5,0,0.0
+95,"6 million in the fourth quarter of 2017 and $77 million in the first quarter of 2017.
+
+",17,0,0.0
+96,First quarter 2018 revenue included $1.,6,0,0.0
+97,"5 million from a change in accounting related to the new revenue recognition guidelines, which requires revenue we previously recorded on a net basis to now be recorded on a gross basis for billable subcontractors. ",35,1,0.028571
+98,Revenue in the quarter also included a $3.,8,0,0.0
+99,8 million favorable currency translation. ,5,0,0.0
+100,"Billable days in the first quarter were 64, compared with 63 days in the fourth quarter of 2017 and 64 days in the year ago quarter.
+
+",26,0,0.0
+101,Staffing revenue in the first quarter was $57.,8,0,0.0
+102,"5 million, representing an increase of 12.",7,0,0.0
+103,4% sequentially and 6.,4,0,0.0
+104,"3% year-over-year, primarily due to the mid-quarter addition of SOFT COMPANY. ",11,0,0.0
+105,Solutions revenue was $25.,4,0,0.0
+106,3 million in the first quarter of 2018 and increased 7.,11,0,0.0
+107,7% sequentially and 10.,4,0,0.0
+108,4% compared to the year ago quarter. ,7,0,0.0
+109,"Excluding revenue from SOFT COMPANY and the three large staffing clients we have referenced in previous releases, total revenue in the first quarter increased 8.",25,0,0.0
+110,5% from the fourth quarter of 2017 and 15.,9,0,0.0
+111,"2% from the first quarter of 2017.
+
+",7,0,0.0
+112,Revenue from IBM in the first quarter was $18.,9,0,0.0
+113,9 million or 22.,4,0,0.0
+114,"8% of total revenue, compared with $18.",7,0,0.0
+115,5 million or 24.,4,0,0.0
+116,"8% in the fourth quarter of 2017, and $20.",9,0,0.0
+117,3 million or 26.,4,0,0.0
+118,4% of total revenue in last year's first quarter. ,10,0,0.0
+119,Revenue from Lenovo in the first quarter was $6.,9,0,0.0
+120,7 million or 8.,4,0,0.0
+121,"1% of total revenue, compared with $7 million or 9.",10,0,0.0
+122,"4% in the fourth quarter of 2017, and $9.",9,0,0.0
+123,4 million or 12.,4,0,0.0
+124,2% of total revenue in the first quarter of 2017. ,10,0,0.0
+125,Direct costs as a percentage of revenue were 80.,9,0,0.0
+126,"8% in the first quarter, compared with 79.",8,0,0.0
+127,7% in the fourth quarter of 2017 and 81.,9,0,0.0
+128,"5% of revenue in the year ago quarter.
+
+",8,0,0.0
+129,"GAAP net income in the first quarter of 2018 was $422,000 or $0.",14,0,0.0
+130,"03 per diluted share, which includes $0.",7,0,0.0
+131,03 per share in acquisition-relation expenses. ,6,0,0.0
+132,"Non-GAAP net income, excluding this item, was $889,000 or $0.",11,0,0.0
+133,"06 per diluted share compared with non-GAAP net income in the fourth quarter of 2017 of $865,000 or $0.",20,0,0.0
+134,06 per diluted share. ,4,0,0.0
+135,"GAAP net income in the first quarter of 2017 was $751,000 or $0.",14,0,0.0
+136,"05 per diluted share.
+
+",4,0,0.0
+137,"Following the acquisition of SOFT COMPANY, which relies heavily on billable subcontractors, we have now revised how we define and calculate head count in order to report all billable consultants, including both employees and subcontractors. ",35,2,0.057143
+138,"Based upon this new approach, CTG's head count at the end of the first quarter was approximately 3,650, which compared with 3,400 at the end of the fourth quarter of 2017 and 3,500 at the end of the first quarter of 2017. ",46,1,0.021739
+139,"Approximately 90% of our first quarter 2018 head count was billable which is consistent with previous levels.
+
+",17,1,0.058824
+140,"Turning to our balance sheet, cash and short-term investments at the end of the first quarter were $11.",18,0,0.0
+141,"2 million, and we had $9 million of outstanding long-term debt at quarter end. ",14,0,0.0
+142,"Capital expenditures in the 2018 first quarter were $800,000. ",10,0,0.0
+143,"In April 2018, subsequent to quarter end, the company borrowed $22.",11,0,0.0
+144,"4 million against the cash surrender value of its life insurance policies, primarily to return capital to shareholders through the Dutch Auction tender offer, fund the acquisition of SOFT COMPANY, and for general working capital purposes.
+
+",36,0,0.0
+145,"Late last year, we consolidated our Buffalo-based employees in our corporate headquarters. ",12,0,0.0
+146,"In February, we closed on the $1.",7,0,0.0
+147,8 million sale of a vacated building. ,7,0,0.0
+148,"We recorded a gain of less than $100,000 from the sale in the first quarter of 2018. ",18,0,0.0
+149,We estimate that our consolidation into a single building could save as much as $0.,15,0,0.0
+150,02 per diluted share in annual operating expenses going forward. ,10,0,0.0
+151,CTG's tangible book value at the end of the first quarter was $5.,14,0,0.0
+152,"15 per share.
+
+",3,0,0.0
+153,"The company successfully closed its recent tender offer on Monday, April 16. ",12,0,0.0
+154,"As a result, we expect to purchase an aggregate of approximately 1.",12,1,0.083333
+155,5 million shares of CTG common stock at a price of $8.,12,0,0.0
+156,85 per share for an aggregate cost of approximately $13.,10,1,0.1
+157,"5 million, excluding fees and expenses. ",6,0,0.0
+158,"Subsequent to the completed tender offer, the company will have approximately $9 million remaining under our previously expanded repurchase authorization. ",20,1,0.05
+159,"With the successful closing of the tender offer, the company will have now purchased 19% of total outstanding shares over the past 17 months.
+
+",24,1,0.041667
+160,"Turning to our guidance, we anticipate total revenue in the second quarter of 2018 to be in the range from $87 million to $91 million. ",25,1,0.04
+161,"In addition, we expect second quarter GAAP net income to be in the range from $0.05 to $0.",19,0,0.0
+162,"09 per diluted share, and non-GAAP net income, excluding acquisition-related amortization, to be in the range from $0.06 to $0.",21,0,0.0
+163,10 per diluted share. ,4,0,0.0
+164,"There are 64 billing days in the second quarter of 2018, the same number as in the second quarter of 2017.
+
+",21,0,0.0
+165,"For the full year 2018, we anticipate revenue to be in the range from $343 million to $357 million. ",19,0,0.0
+166,Full year GAAP net income is expected to be from $0.25 to $0.,14,0,0.0
+167,"37 per diluted share, and non-GAAP net income to be in the range from $0.30 to $0.",18,0,0.0
+168,"42 per diluted share.
+
+",4,0,0.0
+169,"With that, we will now open the call for questions. ",10,2,0.2
+170,"John, can you please manage our question-and-answer session? Thank you.
+
+",10,0,0.0
+171,"Good morning, Vince.
+
+Hey, Bud. ",5,0,0.0
+172,"Your staffing side, you seem to have done a nice job adding a new business in the U.S. and Europe. ",21,0,0.0
+173,"Curious, could you comment on the margin profile of that business versus historical levels?
+
+",14,0,0.0
+174,"As I said, it's fairly consistent to [indiscernible] (00:21:28) where it's been historically. ",17,0,0.0
+175,"Nothing substantially different at this point. And...
+
+",7,0,0.0
+176,"And did I hear you correct, in terms of the EMR business in Europe, you've got a pipeline building there. ",21,0,0.0
+177,"And if so, how substantial is that?
+
+",7,0,0.0
+178,"Well, yeah, we're definitely building a pipeline in Europe for the EMR business and these are going to be multi-year engagements. ",22,1,0.045455
+179,"I mean, there's only – and think about it, [ph] there's still going (00:21:55) so many resources over there and the hospitals are moving a certain pace. ",30,0,0.0
+180,"So, we expect to be in this, doing this probably over the next three or five years. ",17,0,0.0
+181,And they're substantially smaller than the U.S. ,9,0,0.0
+182,"implementations but we have a tremendous relationship with the – actually, the university system that actually developed the software and it's going really well. ",24,0,0.0
+183,"So, we're excited about adding another one to the queue.
+
+",11,0,0.0
+184,"So, are things [indiscernible] (00:22:23) starting to move there in the broader market in Europe, could you give us some color on that?
+
+",25,2,0.08
+185,"I would say yes, I think they are. ",8,0,0.0
+186,"I think there's – especially, for example, in Luxembourg, there's financial institutions, and some of this has to do with – not right now, but Brexit. ",26,0,0.0
+187,There's a lot of discussions and conversations going about where some things are going to move and we think that's going to be a plus. ,27,0,0.0
+188,I think they're starting to get geared up for that. ,11,0,0.0
+189,"So, we see high demand and it's – certainly, our challenge is really finding qualified people and certainly retain them because the market's really strong.
+
+",26,0,0.0
+190,An important driver for the SOFT acquisition was the cross-sell opportunities with the addition of the French footprint. ,18,0,0.0
+191,"Is it too early to tell or you're hearing anything positive from the client base?
+
+",16,0,0.0
+192,"I think it's really early on in the whole thing, but I mean, there's a lot – taking two sales teams between what we personally had in SOFT COMPANY sales team, they're really excited about the opportunities that they're bringing into their clients. ",46,0,0.0
+193,"It's just – we just closed on it 60 days ago, so they're getting acclimated and they're trying to do – really doing a comp plan and things like that, what can we bring in to the clients that we have today. ",43,0,0.0
+194,"But they are very excited and I know we've gotten some comments from several clients that they really like these additional solution offerings that we can bring to them.
+
+Okay. ",31,0,0.0
+195,I'll go back in the queue. Thank you. ,9,0,0.0
+196,"Good – nice quarter.
+
+",3,0,0.0
+197,"And allowing a few moments to the presenters, we have no further questions coming in.
+
+Okay, John. ",17,1,0.058824
+198,Thank you very much. ,4,0,0.0
+199,"Before closing out today's call, I would like to acknowledge the entire CTG team and their contribution towards the progress that we've made over the past several quarters in support of growing the business and delivering increased shareholder value.
+
+",41,0,0.0
+200,Our first quarter results represent the initial return from the investments we made over this past year to strengthen our sales organization and new business activities. ,26,0,0.0
+201,"And we expect to continue converting our solid pipeline of opportunities into meaningful engagements and contracted business with both new and existing clients.
+
+",23,1,0.043478
+202,"We've also strengthened our presence in Europe with the acquisition of SOFT COMPANY, further capitalizing on CTG's consistently strong performance in that region. ",25,0,0.0
+203,"And most recently, we continue to demonstrate our commitment to create shareholder value to the execution of the tender offer, as well as the increased authorization of our share repurchase program.
+
+",31,2,0.064516
+204,"With that, I would personally like to thank all of you for joining us on today's call and for your continued support of CTG. ",25,0,0.0
+205,We look forward to reporting on our continued progress next quarter. ,11,0,0.0
+206,"John, you may now disconnect the call. ",7,1,0.142857
+207,Thank you very much.,4,0,0.0

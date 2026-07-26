@@ -1,0 +1,307 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"raw transcript
+
+Avid Technology, Inc.
+
+",5,0,0.0
+1,"Q2 2005 Earnings Call
+
+Jul. ",5,0,0.0
+2,"21, 2005
+
+Company
+
+
+Ticker
+
+
+Event Type
+
+
+Date
+
+
+www .",8,0,0.0
+3,"Ca ll St r eet . com
+
+•
+
+21 2. 9 31 . ",10,0,0.0
+4,"65 1 5 •
+
+C op yr i g ht © 20 0 5 C a ll S tr ee t
+
+1
+
+Operator: Good day and welcome everyone to the Avid Technology Second Quarter Earnings
+
+Results Conference Call. ",36,0,0.0
+5,Today's call is being recorded. ,6,0,0.0
+6,"For opening remarks and introductions, I
+
+would like to turn the call over to the Director of Investor Relations, Mr. Dean Ridlon. ",22,0,0.0
+7,"Please go
+
+ahead sir.
+
+",4,0,0.0
+8,"Dean Ridlon, Director of Investor Relations
+
+Thank you and good afternoon everyone. ",12,0,0.0
+9,"I'm Dean Ridlon, Avid Technology Inc’s Investor
+
+Relations Director. ",11,0,0.0
+10,I would like to welcome you to today’s call. ,10,0,0.0
+11,"Before we begin, please note that
+
+Reform Act of 1995, including statements about the status of Avid’s proposed acquisition of
+
+Pinnacle Systems Inc, projected growth of existing or new markets and anticipated results of
+
+operations during 2005 and 2006. ",40,2,0.05
+12,"There are number of factors that could cause actual events or
+
+results to differ materially from those indicated by such statements, such as the possibility that the
+
+Pinnacle acquisition will not close or if that the closing it will be delayed. ",41,3,0.073171
+13,"Competitive factors
+
+including pricing pressures, fluctuating currency exchange rates, adverse changes in general
+
+economic or market conditions, particularly in the content creation industry. ",23,1,0.043478
+14,"Delays in product
+
+shipments, market acceptance of Avid's existing and new products, and other important events and
+
+factors disclosed previously and from time-to-time in Avid's filings with the US Securities and
+
+Exchange Commission, including with respect to the transaction with Pinnacle, the joint proxy
+
+statements perspective filed by Avid with the SEC on June 14, 2005. ",58,2,0.034483
+15,"In addition, our forward-
+
+looking statements represent our estimates only as of today, July 21, 2005, and should not be
+
+relied upon as representing our views as of any subsequent date. ",31,0,0.0
+16,"Avid undertakes no obligation to
+
+During this call, we will be referring to non-GAAP financial measures. ",16,1,0.0625
+17,"These non-GAAP measures
+
+are not prepared in accordance with Generally Accepted Accounting Principles. ",13,0,0.0
+18,"The most directly
+
+comparable financial measures calculated in accordance with GAAP and a reconciliation of these
+
+GAAP measures to these non-GAAP measures are contained in the press release announcing this
+
+quarter's results and available in the investor's section of our website, www.avid.com. ",46,0,0.0
+19,"In a moment
+
+I will hand the call over to Paul Milbury, our CFO who will provide a detailed review of this quarter’s
+
+financial results, and then David Krall, our President and CEO, will discuss the trends and
+
+opportunities we see in the markets we serve. ",47,1,0.021277
+20,"Finally Paul will come and update our financial
+
+and Paul would be happy to take your questions. ",17,1,0.058824
+21,"I would now like Paul to review the numbers in
+
+detail.
+
+",11,0,0.0
+22,"Paul Milbury, Chief Financial Officer
+
+Thank you, Dean, and good afternoon everyone. ",12,0,0.0
+23,"Before I get into the results, I would like to remind
+
+everyone that our earnings press release, which is posted on our website includes both GAAP and
+
+non-GAAP financial statements and tables reconciling the two sets of numbers. ",38,0,0.0
+24,"During my remarks
+
+I will be referring primarily to the non-GAAP numbers. ",12,0,0.0
+25,"So I encourage you to refer to the financial
+
+statements to reconcile back to the GAAP numbers.
+
+",17,0,0.0
+26,"In line with our announcement last Wednesday, Q2 revenues were $160.1 million. ",13,0,0.0
+27,"Video revenues
+
+were $95 million down approximately $10 million from Q1 reflecting the recognition of lower
+
+broadcast revenue to the new product delays and lower postproduction revenue. ",27,0,0.0
+28,"Audio revenues
+
+were $65.",4,0,0.0
+29,"1 million, up nearly $4 million sequentially as both Digidesign and M-Audio continued to
+raw transcript
+
+Avid Technology, Inc.
+
+",19,1,0.052632
+30,"Q2 2005 Earnings Call
+
+Jul. ",5,0,0.0
+31,"21, 2005
+
+Company
+
+
+Ticker
+
+
+Event Type
+
+
+Date
+
+
+www .",8,0,0.0
+32,"Ca ll St r eet . com
+
+•
+
+21 2. 9 31 . ",10,0,0.0
+33,"65 1 5 •
+
+C op yr i g ht © 20 0 4 C a ll S tr ee t
+
+2
+
+perform solidly. ",22,0,0.0
+34,"Revenues in the quarter were also impacted by unfavorable foreign currency
+
+translations. ",12,0,0.0
+35,The foreign exchange impact reduced revenues by approximately $2.,9,0,0.0
+36,"6 million
+
+sequentially.
+
+",3,0,0.0
+37,Gross margins declined from 57.2% in Q1 to 55.5% in Q2. ,13,1,0.076923
+38,"The major negative impacts came from
+
+currency, promotional activity and reduced volume. ",12,0,0.0
+39,"As you can see in the financial statements
+
+attached to our press release, non-GAAP operating expenses were $73.",18,0,0.0
+40,2 million or 45.,4,0,0.0
+41,"8% of
+
+revenue in Q2 excluding amortization and stock based compensation related to the M-Audio
+
+acquisition. ",16,0,0.0
+42,"The sequential increase from Q1 primarily represents the expenses associated with
+
+our participation in this year’s National Association of Broadcasters trade show partially offset by
+
+favorable currency impact on expenses.
+
+",31,0,0.0
+43,"Non-GAAP operating income excluding amortization and stock based compensations related to the
+
+M-Audio acquisition was $15.",16,0,0.0
+44,5 million or 9.,4,0,0.0
+45,7% of revenue. ,3,0,0.0
+46,"Non-GAAP operating profit for our video
+
+segment was $7.",9,0,0.0
+47,1 million or 7.,4,0,0.0
+48,"5% of revenue and non-GAAP operating profit for our audio segment
+
+was 8.",13,0,0.0
+49,5 million or 13% of revenue. ,6,0,0.0
+50,Interest in other income net was $1.,7,0,0.0
+51,"2 million for the quarter.
+
+",5,0,0.0
+52,"Our non-GAAP provisions for income taxes which excludes $172,000 of tax benefit related to
+
+amortization was $857,000, excluding the amortization related tax benefit and stock-based
+
+compensation related to the M-audio acquisition and acquisition-related amortization, non-GAAP
+
+net income for Q2 was $15.",43,0,0.0
+53,9 million or $0.,4,0,0.0
+54,"43 per diluted share on 37 million shares outstanding.
+
+",9,0,0.0
+55,"GAAP earnings per share were $0.37.
+
+",7,0,0.0
+56,Cash increased during the quarter by approximately $16 million to 192.6 million. ,13,0,0.0
+57,"Day sales
+
+outstanding at the end of the quarter increased to 56 and our inventory turnover was 4.5 times.
+
+",20,0,0.0
+58,"I will back you shortly to update our guidance for the balance of 2005, and full year 2006. ",18,0,0.0
+59,"But now I
+
+would like to turn the call over to David for discussion of the trends and opportunities in each of our
+
+businesses.
+
+",24,0,0.0
+60,"David Krall, President and Chief Executive Officer
+
+Thanks Paul. ",9,0,0.0
+61,"Before I discuss the opportunities we see in our main business segments, I would
+
+like to give a quick update on where we stand with the Pinnacle acquisition. ",28,0,0.0
+62,"The shareholder
+
+meetings for both Avid and Pinnacle are scheduled for next Wednesday July 27th. ",15,0,0.0
+63,"We expect the
+
+review from the European regulators to be completed sometime by mid-August. ",14,0,0.0
+64,"If the shareholders
+
+and European regulators approve the merger we therefore should be able to close by mid-August.
+
+",18,1,0.055556
+65,"As we move through the final stages of this process, we are all looking forward to putting our
+
+integration plan into effect and tapping into the many opportunities that this acquisition presents to
+
+us.
+
+",34,0,0.0
+66,Now let’s turn to our results and the discussion of our market opportunities. ,14,0,0.0
+67,"As Paul just detailed
+
+this quarter’s results were negatively impacted by new product delays in our core broadcast market,
+
+as well as the negative effects of foreign currency movements. ",30,1,0.033333
+68,"While these product delays have
+
+shifted out revenues in our broadcast business. ",12,1,0.083333
+69,"The demand for our broadcast products remains
+
+robust. ",8,0,0.0
+70,"As indicated by our sequential increase in broadcast orders and backlog.
+
+",11,0,0.0
+71,"Looking at our business and its entirety, the fundamental growth indicators in each of markets we
+
+serve are still pointing in the right direction. ",24,0,0.0
+72,"I could spend a half hour talking about each area of our
+
+business, but I will be brief. ",18,2,0.111111
+73,"Suffice to say that in video postproduction, the transition from standard
+
+definitions to high def continues to represent significant potential for Avid. ",22,0,0.0
+74,"And there is a great deal
+
+of data supporting our belief that this transition is still in its early phases. ",20,0,0.0
+75,"This opportunity
+
+standard’s a wide range of applications and customer segments from event videographers and
+
+documentary filmmakers to editors working on a feature films and primetime television dramas at
+
+full service post facilities. ",34,0,0.0
+76,There has been a major increase in the amount of HD content being,13,0,0.0

@@ -1,0 +1,302 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,Thank you and good morning. ,5,0,0.0
+1,"Welcome to Argo Group's Conference call for the third quarter ended September 30, 2022. ",15,0,0.0
+2,"After the market closed last night, we issued a press release on our earnings, which is available in the Investor section of our website argogroup.",25,0,0.0
+3,"com and was filed with the SEC.
+
+",7,0,0.0
+4,"Presenting on today's call is Tom Bradley, Argo Group Executive Chairman and Chief Executive Officer, and Scott Kirk, Chief Financial Officer. ",22,0,0.0
+5,"As the operator mentioned, this call is being recorded.
+
+",9,0,0.0
+6,Also note that we'll be referencing certain non-GAAP financial information. ,11,0,0.0
+7,"More information regarding these non-GAAP financial measures is provided in our earnings release.
+
+",13,0,0.0
+8,"I will now turn the call over to Tom.
+
+",9,1,0.111111
+9,"Thank you, Andrew, and thank you to everyone, for joining us today. ",12,0,0.0
+10,"For the past two years, we have transformed Argo better positioning the company to advance our business strategies. ",18,0,0.0
+11,"In September, we announced the sale of our Lloyd's operation, which marks a significant milestone in Argo becoming a focused, pure play US specialty insurer. ",26,0,0.0
+12,"Importantly, this transaction further simplifies our corporate structure and enables greater focus on our diverse portfolio of profitable and scalable US specialty businesses.
+
+",23,0,0.0
+13,"In addition, the announced US loss portfolio transfer with Enstar will help provide protection against potential future reserve volatility. ",19,1,0.052632
+14,We believe these transactions will strengthen and de-risk our balance sheet and better position the company to evaluate additional strategic opportunities. ,21,2,0.095238
+15,"We are fully committed to maximizing shareholder value and remain focused on our strategic review process for the benefit of all Argo shareholders.
+
+",23,1,0.043478
+16,"Turning to the third quarter, we've reported operating earnings of $0.",12,0,0.0
+17,44 per common share and an ex-CAT current accident year combined ratio of 93.4%. ,15,0,0.0
+18,"Our performance continues to benefit from earned premium growth in attractive business lines, lower expenses and lower catastrophe losses despite Hurricane Ian. ",22,0,0.0
+19,We also continue to be encouraged by the increasing investment income from our fixed income portfolio driven by higher reinvestment rates. ,21,0,0.0
+20,Our US operations generated a strong current accident year performance with a 1.,13,0,0.0
+21,9 percentage point improvement in the segment's current accident year loss ratio compared to a year ago. ,18,1,0.055556
+22,"This improvement was driven by disciplined underwriting, lower CAT losses and positive rate continuing to earn through. ",17,1,0.058824
+23,"While our thoughts are with those impacted by Hurricane Ian, we are pleased with the company's quarterly CAT losses decreased year-over-year for the sixth straight quarter despite elevated industry CAT losses.
+
+",32,0,0.0
+24,Our total CAT losses of $23.,6,0,0.0
+25,4 million in the quarter were down 14% from third quarter last year. ,13,0,0.0
+26,Our US operations accounted for just $4.,7,0,0.0
+27,"2 million of these losses, which did not reach our US CAT reinsurance retention levels. ",15,1,0.066667
+28,Our remaining CAT losses were in the international segment. ,9,0,0.0
+29,"In contrast to broader industry trends, Argo's CAT losses for the nine months of 2022 are nearly 60% lower than the same period last year while these losses in our US operations were down over 70%. ",37,2,0.054054
+30,"The success of our volatility reduction efforts through exiting businesses with property CAT exposure is evident in these results.
+
+",19,2,0.105263
+31,We are also particularly pleased with the continued success of our ongoing cost reduction efforts. ,15,0,0.0
+32,The expense ratio improved 0.,5,0,0.0
+33,"9 percentage points from the prior year third quarter, or 1.",11,0,0.0
+34,5 percentage points after adjusting for the reinstatement premiums. ,9,0,0.0
+35,"Through nine months, we have lowered total expenses by over $35 million and reduced the expense ratio 1.",18,0,0.0
+36,7 percentage points to 35.6%. ,6,0,0.0
+37,"Our expense reduction efforts have successfully helped streamline our operations and we remain confident there are opportunities to further reduce costs and improve the expense ratio in the future.
+
+",29,0,0.0
+38,We continue to feel good about the pricing gains we are seeing across our portfolio businesses. ,16,0,0.0
+39,"We are achieving both rate and premium growth in many lines, with particular strength in casualty, environmental and inland marine. ",20,0,0.0
+40,"While there are some pockets of great softness in the portfolio, most notably public company D&O, we remain disciplined in our underwriting approach. ",24,0,0.0
+41,"Consistent with the first half of the year, rates increased in the mid-single digits across the vast majority of our businesses. ",21,0,0.0
+42,"Importantly, the average rates were achieving continue to trend above low costs expectations.
+
+",13,0,0.0
+43,"We remain focused on executing our business strategies, building upon our performance through the first nine months of 2022 and further enhancing the company's position for 2023. ",28,0,0.0
+44,"As I have said, we are fully committed to the strategic review process and we continue as a board, along with our financial and legal advisors, to actively consider a wide range of options for Argo.
+
+",36,3,0.083333
+45,"I will now turn the call over to Scott to discuss third quarter results in more detail.
+
+",17,0,0.0
+46,"Thank you, Tom, and good morning, everyone.
+
+",7,0,0.0
+47,Operating earnings for the third quarter were $15.,8,0,0.0
+48,5 million and $89.,4,0,0.0
+49,8 million for the nine months in 2022. ,8,0,0.0
+50,"These results reflect our continued efforts to reduce CAT losses, maintain expense discipline and grow earned premiums in our ongoing businesses. ",21,1,0.047619
+51,These favorable trends were partially offset by the lower contribution from alternative investment portfolio compared to a year ago. ,19,0,0.0
+52,While we reported positive operating earnings of $15.,8,0,0.0
+53,"5 million for the quarter, our net loss attributable to common shareholders was $51.4 million. ",16,0,0.0
+54,The difference is primarily attributable to net realized investment losses of $44.,12,0,0.0
+55,7 million and a $28.,5,0,0.0
+56,5 million impairment of goodwill and intangible assets associated with the previously announced sale of our Lloyd's operation. ,19,0,0.0
+57,Included in the net realized investment losses was $34.,9,0,0.0
+58,"2 million of impairment losses related to the assets that will be transferred upon closing of the LPT.
+
+",18,0,0.0
+59,"Before I provide more detail on the results, I wanted to update you on the US LPT transaction with Enstar. ",20,0,0.0
+60,We received the final regulatory approval yesterday and expect the transaction to close imminently. ,14,0,0.0
+61,The results for the quarter therefore do not include the circa $100 million net of tax charge in connection with the LPT as we'd originally anticipated per our Q2 earnings call. ,32,1,0.03125
+62,"Now, we expect to record this charge in the fourth quarter this year. ",13,0,0.0
+63,"And with regards to the loss corridor in the LPT, as we previously mentioned, Argo will retain $75 million of losses above the $746 million of reserves transferred.
+
+",28,0,0.0
+64,"By way of update through the nine months ended September 30, 2022, we have recognized $37.",16,0,0.0
+65,"7 million of prior year development that falls within the retained loss corridor, leaving a $37.",16,1,0.0625
+66,3 million of the corridor remaining until we reach the $275 million covered layer of the LPT. ,17,0,0.0
+67,"In addition, we expect to transfer just over $500 million of remaining reserves upon closing of the LPT transaction.
+
+",19,0,0.0
+68,"Looking at the consolidated results in more detail, reported gross written premiums decreased 14.",14,0,0.0
+69,"2% from the prior third year quarter, primarily driven by businesses the company has exited. ",15,0,0.0
+70,"Gross written premiums in our ongoing business, however, were in line with the prior year third quarter. ",17,0,0.0
+71,"As Tom mentioned, we have seen positive rate trend across several areas in our portfolio. ",15,0,0.0
+72,"Net earned premiums were $455 million, compared to $487.",9,0,0.0
+73,5 million in the third quarter last year. ,8,0,0.0
+74,This includes $12.,3,0,0.0
+75,"5 million of reinstatement premiums, primarily associated with CAT losses, compared to $5.",13,0,0.0
+76,"6 million of reinstatement premiums in the third quarter last year.
+
+",11,0,0.0
+77,"In our ongoing business, however, net earned premiums grew over 13%. ",11,0,0.0
+78,"We are retaining more risk net on the businesses we feel are most attractive, resulting in net earned premiums outpacing gross written premiums on both our reported and ongoing basis. ",30,1,0.033333
+79,Our loss ratio increased 1.,5,1,0.2
+80,7 percentage points to 65.,5,0,0.0
+81,"7% in the third quarter, driven mainly by net adverse prior year reserve development of $11.",16,0,0.0
+82,9 million or 2.,4,0,0.0
+83,"6 percentage points on the loss ratio.
+
+",7,1,0.142857
+84,The current accident year ex-CAT loss ratio 58% increased 90 basis points in the prior year third quarter. ,18,1,0.055556
+85,"However, when you adjust for the reinstatement premiums, the current accident year ex-CAT loss ratio for the third quarter of 2022 was 56.",23,1,0.043478
+86,"4%, which is in line with the prior year third quarter. ",11,0,0.0
+87,"The loss ratio also benefited from lower year-over-year CAT losses, which totaled $23.",13,4,0.307692
+88,4 million or 5.,4,0,0.0
+89,1 percentage point on the loss ratio in the third quarter of 2022. ,13,1,0.076923
+90,This result compares favorably to CAT losses of $27.,9,0,0.0
+91,3 million or 5.,4,0,0.0
+92,"6 percentage points on a loss ratio in the prior year third quarter.
+
+",13,1,0.076923
+93,"Turning to expenses, our expense ratio was 35.",8,0,0.0
+94,"4%, a 90-basis-point improvement compared to the prior year third quarter. ",11,0,0.0
+95,This reduction was primarily driven by an 80-basis-point improvement in the G&A expense ratio and reflects $9.,18,0,0.0
+96,9 million decrease in G&A expenses when compared to the third quarter last year. ,15,0,0.0
+97,"And when adjusting for the reinstatement premiums, the expense ratio for the third quarter of 2022 was 34.",18,0,0.0
+98,"4%, an improvement of 150 basis points from a year ago.
+
+",11,0,0.0
+99,Moving on to the segment results. ,6,0,0.0
+100,US operations generated underwriting income of $9.,7,0,0.0
+101,3 million and a combined ratio of 97.2%. ,9,0,0.0
+102,"Gross written premiums in our ongoing business were in line with the third quarter of 2021, while earned premiums increased approximately 13% in our ongoing business. ",26,0,0.0
+103,The loss ratio increased 2.,5,1,0.2
+104,9 percentage points to 65.,5,0,0.0
+105,9% in the third quarter compared to the same period last year. ,12,0,0.0
+106,The increase was primarily driven by the net adverse prior year reserve development of $16.,15,0,0.0
+107,"2 million, which was primarily attributable to losses from businesses we have exited.
+
+",13,1,0.076923
+108,The current accident year ex-CAT loss ratio of 59.,9,1,0.111111
+109,7% was broadly in line with the prior year quarter. ,10,0,0.0
+110,Catastrophe losses of $4.,4,0,0.0
+111,2 million or 1.,4,0,0.0
+112,3 percentage points on a loss ratio decreased nearly 60% from a year ago. ,14,1,0.071429
+113,The expense ratio of 31.,5,0,0.0
+114,3% decreased 110 basis points from the prior year third quarter. ,11,0,0.0
+115,This improvement was due to a 2.,7,0,0.0
+116,"8 percentage point reduction in the G&A expense ratio, partially offset by higher acquisition expense ratio.
+
+",17,0,0.0
+117,"Turning to the international operations, the segment reported an underwriting loss of $3.",13,1,0.076923
+118,"5 million, driven by the CAT losses and the reinstatement premiums from Hurricane Ian in the quarter. ",17,0,0.0
+119,This compares to a $4.,5,0,0.0
+120,6 million loss in the third quarter last year. ,9,0,0.0
+121,The loss ratio increased 2 percentage points to 65.,9,1,0.111111
+122,3% in the third quarter of 2022. ,7,0,0.0
+123,CAT losses in our international operations were $19.,8,0,0.0
+124,2 million during the third quarter of 2022 or 15.,10,0,0.0
+125,3 percentage points on the loss ratio. ,7,1,0.142857
+126,These results compared to CAT losses of $17.,8,0,0.0
+127,3 million or 10.,4,0,0.0
+128,5 percentage points on the loss ratio in the prior year third quarter. ,13,1,0.076923
+129,The current quarter benefited from net favorable prior year reserve development of $4.,13,0,0.0
+130,"4 million, compared to $2 million of net adverse development a year ago.
+
+",13,0,0.0
+131,The current accident year ex-CAT loss ratio of 53.,9,1,0.111111
+132,5% increased 1.,3,0,0.0
+133,9 percentage points year-over-year. ,4,0,0.0
+134,"However, adjusting for the reinstatement premiums, current academic year ex-CAT loss ratio was 48.",14,1,0.071429
+135,"9%, an improvement of 110 basis points. ",7,0,0.0
+136,The expense ratio of 37.,5,0,0.0
+137,5% decreased 2 percentage points from the third quarter of 2021. ,11,0,0.0
+138,"This improvement was due to a 4 percentage point reduction in the acquisition expense ratio, partially offset by a 2 percentage point increase in the G&A expense ratio. ",29,0,0.0
+139,"Adjusting for the reinstatement premiums, the expense ratio for the third quarter of 2022 was 34.",16,0,0.0
+140,"4%, an improvement of 3.",5,0,0.0
+141,"9 percentage point year-over-year.
+
+",4,0,0.0
+142,"Moving on to investments, we generated net investment income of $34 million in the current year third quarter, compared to $46.",21,0,0.0
+143,"1 million a year ago, with the decrease due to lower returns from our alternative investments. ",16,0,0.0
+144,"Now, all down from the prior year third quarter, the alternative investment portfolio continued to generate positive net investment income. ",20,0,0.0
+145,"As we've said, alternative investment returns might continue to be challenged over the next few quarters given the continued volatility in the markets. ",24,0,0.0
+146,"We are, however, encouraged by the increased investment income from our fixed income portfolio, which grew approximately 24% compared to the third quarter 2021 and approximately 10% from the second quarter of this year.
+
+",34,0,0.0
+147,Our reinvestment yields were hovering around 1.,7,0,0.0
+148,"75% at the end of 2021 for an average single-A bond, compared to above 4.",15,0,0.0
+149,5% for short-term US securities. ,5,0,0.0
+150,We continue to hold a relatively short duration portfolio at 2.,11,0,0.0
+151,"7 years, including cash. ",4,0,0.0
+152,These shorter duration positions as well in a rising interest rate environment. ,12,0,0.0
+153,"Now, as we expect duration to shorten further, we anticipate the future change in the level of unrealized investment losses from interest rate movements to be less volatile.
+
+",28,2,0.071429
+154,"Now, let me talk about capital. ",6,0,0.0
+155,Book value per share was $33.,6,0,0.0
+156,"72 as of September 30, 2022, decreased 10.",8,0,0.0
+157,"4% from June 30, with the decrease driven largely by changes in accumulated other comprehensive income. ",16,0,0.0
+158,The change in AOCI is mainly attributable to unrealized investment losses in our fixed income portfolio of $75.,18,1,0.055556
+159,9 million net of tax for the quarter. ,8,0,0.0
+160,"For the nine month period in 2022, we have approximately $340 million of unrealized losses net of tax from the investment portfolio included in AOCI.
+
+",25,3,0.12
+161,"Given our shorter duration investment portfolio, we would anticipate the unrealized investment losses arising from interest rate movements to unwind over approximately three years as securities reach maturity. ",28,1,0.035714
+162,"At the same time, we will also see higher interest rates continue to benefit investment income. ",16,1,0.0625
+163,"Excluding AOCI, book value per share was $43.",8,0,0.0
+164,"23 at the end of the third quarter 2022, a decrease of 3.",13,0,0.0
+165,9% from June 30. ,4,0,0.0
+166,"And in closing, we continue to engage in regular communication and maintain strong relationships with our rating agencies and regulators. ",20,0,0.0
+167,"Most recently, S&P reaffirmed our A-minus strong financial strength rating.
+
+",11,0,0.0
+168,"And with that, I would now like to hand the call back to Tom.
+
+",14,0,0.0
+169,"Thank you, Scott. ",3,0,0.0
+170,"And before we open the call for questions, I'd like to briefly address matters related to our upcoming annual meeting and one of our shareholders, Capital Returns Management.
+
+",29,3,0.103448
+171,"Last week, we filed a definitive proxy statement and accompanying blue proxy card and other relevant materials with the SEC in connection with the solicitation of proxies for the annual meeting. ",31,0,0.0
+172,"As I hope we have made very clear to you today and over the past several months, Argo's board is actively overseeing a robust strategic review process to maximize value for our shareholders, which includes exploring a potential sale, merger or strategic transaction. ",44,0,0.0
+173,"At the same time, Argo has made significant progress in repositioning the company for growth and increase profitability.
+
+",18,0,0.0
+174,"Today, Argo is a focused, pure-play US specialty insurer with over $2 billion in premium and renewed momentum, better positioned to drive our business strategies and evaluate further strategic opportunities to drive value.
+
+",33,0,0.0
+175,Argo consistently engages with its shareholders and appreciates their ideas and input towards maximizing shareholder value. ,16,0,0.0
+176,"In keeping with this, for more than a year, the Argo board and management team have engaged with Capital Returns in an attempt to foster constructive dialogue and hear their views. ",31,0,0.0
+177,"Despite this outreach and the significant progress we have made, Capital Returns has nominated two director candidates to stand for election at our 2022 Annual Meeting.
+
+",26,0,0.0
+178,"Pursuant to our established policies, the board's nominating and corporate governance committee formally interviewed both of Capital Returns nominees and concluded that neither candidate offers any incremental skills or experience that would be additive to the current board or to its ongoing strategic review process. ",46,0,0.0
+179,"In fact, we believe they would diminish the board's overall capabilities and expertise.
+
+",14,1,0.071429
+180,"As such, the board presented its recommended slate of director nominees in our definitive proxy materials, encouraging shareholders to use the blue proxy card and vote for all of the Argo nominees. ",32,0,0.0
+181,"Any and all details related to our Annual Meeting can be found in our public filings on our IR web page.
+
+",21,0,0.0
+182,"With that, I'd like to hand the call back over to the operator for any questions.
+
+Morning. How are you? ",21,0,0.0
+183,"I did want to touch on one thing.
+
+Hi, John.
+
+",10,0,0.0
+184,"Maybe get your thoughts, you're talking a lot about changing the portfolio business development. ",15,1,0.066667
+185,I guess could you take a deeper dive into what has actually changed in the US operations? ,17,1,0.058824
+186,"I mean, I get it holistically, you sold Lloyd's, you're focused on the US, but what specifically in the US is now changing or improving versus, let's call it two years ago, a year-and-a-half ago, when the company had its first sort of strategic review of its underwriting business?
+
+Yeah. ",53,0,0.0
+187,"Thank you, John, for that. ",5,0,0.0
+188,"Yeah, the biggest single change that we've kind of referred to is property, not only deemphasizing it, but specifically reducing our exposure there as not only as a capital management exercise, but as a profitability exercise. ",37,1,0.027027
+189,"We had we had poor results and not the right capabilities to do that, so we sold off some of those businesses and just dropped out of others. ",28,0,0.0
+190,"I think the other significant change would be rationalization of some of the programs in our program segment, again, to actively manage programs and where we see we don't have a future visibility into profitability, we've taken action to remediate or exit those programs.
+
+",46,3,0.065217
+191,"Scott, anything you want to add?
+
+No, John. ",8,0,0.0
+192,"I'd just also add that obviously we've been, actively looking at the level of expenses we've incurred in the business. ",23,0,0.0
+193,"And over the last 18 months or so, you've seen a significant reduction there. ",15,0,0.0
+194,It's a great profitability lever for us. ,8,0,0.0
+195,"And look, we continue to be active and execute on those opportunities.
+
+All right. Great. Thank you.
+
+",17,0,0.0
+196,"Thank you, John.
+
+Thanks, John.
+
+",5,0,0.0
+197,"Thank you, operator. ",3,0,0.0
+198,"In closing, our third quarter performance continue to benefit from the execution on our strategic priorities, including growth in our most attractive lines of business, reduced underwriting volatility and lower expenses. ",31,2,0.064516
+199,"Catastrophe losses declined year-over-year, despite elevated industry losses, highlighting the success of our strategy of reducing volatility through exiting businesses with property CAT exposure. ",24,1,0.041667
+200,"Our LPT and Lloyd's transactions will strengthen and de-risk our balance sheet as we have delivered on our core strategy of becoming a focused, pure-play US specialty insurer. ",29,2,0.068966
+201,"And finally, we are unwavering in our commitment to evaluate additional strategic alternatives, including the potential sale or merger of the company that will deliver on our goal of maximizing value for all shareholders. ",34,2,0.058824
+202,"We are pleased by the progress of our strategic review and the level of interest in Argo to-date.
+
+",18,0,0.0
+203,"Thank you, everyone, for your time and for your interest in Argo. Good day.
+
+",14,0,0.0
+204,This concludes today's conference call. ,6,0,0.0
+205,Thank you for your participation. ,5,0,0.0
+206,You may now disconnect your lines.,6,1,0.166667

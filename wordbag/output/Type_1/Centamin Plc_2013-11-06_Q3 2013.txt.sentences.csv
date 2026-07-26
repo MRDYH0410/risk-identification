@@ -1,0 +1,90 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Hello, are we on the line now operator?
+
+Yes, sir. ",10,0,0.0
+1,"You are live in the call.
+
+Hi, guys.
+
+Hi, James. ",10,0,0.0
+2,"Sorry, I should have mentioned James and everyone, I have Andrew Pardey with me as well, it's not just me.
+
+Hi, Andrew.
+
+Hi.
+
+",24,0,0.0
+3,And just on the Stage 4 timing just so I can make sure that I've got this right. ,19,0,0.0
+4,"You've got $7 million left to spend and that includes all the costs for the upgraded mining fleet so that's all in about $7 million left to spend and on the Stage 4 when would you expect to start commissioning and start ramping up assuming that you get all the necessary permits in place?
+
+Yeah, James. ",58,1,0.017241
+5,There is $7 million left to spend at the Stage 4 budget. ,12,0,0.0
+6,"There is some fleet component incorporated in that Stage 4, roughly $55 million out of the $325 million is for open pit mining fleet. ",24,2,0.083333
+7,"Beyond the Stage 4 allocation, there's another $80 million of CapEx of which we spent roughly $70 million to-date. ",20,1,0.05
+8,"So, as a roundabout, $15 million left to spend in total. ",11,0,0.0
+9,"So, that's – yeah, that's the remaining.
+
+",8,0,0.0
+10,"So, the total budget would be for the Stage 4 plus the fleet expansion, so around $400 million, $405 million. ",20,0,0.0
+11,"And just to clarify that a bit further as well, we do break out the CapEx spend in the MD&A. ",21,3,0.142857
+12,"In the notes to the MD&A, there's a bit of a detail there on where the capital was spent in the nine months to date between those various cost centers, which is essentially the Stage 4 CapEx, the open pit fleet beyond the Stage 4, the ongoing fleet build up, then the underground development, the open pit development and the sustaining CapEx, so, you get all those numbers broken out in that.
+
+Thanks Andy. ",76,0,0.0
+13,"Just on the timing, when you'd expect to start ramping up with the – to the 10 million tons?
+
+",19,0,0.0
+14,The plan is we'll have the plant operating at capacity in the second half of next year. ,18,0,0.0
+15,"First half of the year we'll be ramping it up and by middle of the year we'll have it up it to the designed capacity.
+
+Okay. ",28,0,0.0
+16,"One more question, a more general one on the court cases, both in terms of the license area and in terms of the fuel subsidy, is there anymore, I read the MD&A briefly, but is there any more detail you can give us on likely timings, I was under the impression there was a court case going to be on the 19 of November, is that likely to be largely procedural, or would that be a decision made one way or the other or some kind of recommendation, if there's any color you could give us, would be appreciated?
+
+Sure, James. ",103,6,0.058252
+17,"Look, in both cases, there is no time table, so we don't know the end result and that's always been the case really. ",25,0,0.0
+18,"The next hearing in the concession agreement appeal is on the 19, but we have no indication that a judgment will be forthcoming on that day. ",26,3,0.115385
+19,We are expecting it to be procedural. ,7,0,0.0
+20,"So, we still remain in the process, and we still have no clear idea of when the final ruling will be made. ",22,1,0.045455
+21,"However, the last hearing did move the appeal up to the Merits Circuit, so there is progress. ",17,3,0.176471
+22,"That Merits Circuit, which is a division of the Supreme Administrative Court, is the Circuit that will make the final rulings. ",21,4,0.190476
+23,"So, we are making progress towards resolution of this appeal, but as yet we don't know when that final ruling will come.
+
+Thank you. ",25,3,0.12
+24,"One last question, just in terms of starting to split the profit share with the government, you mentioned in the MD&A that you'd be looking to do that in Pharaoh Gold Mines next financial year which is June to June as I understand it. ",46,0,0.0
+25,"Would it be going straight to 50-50, or would that be sort of a sliding scale where they take 10%, 20%, 30%, and also would you be looking to recoup the dividends that have already been paid out, this year, or last year, in Pharaoh Gold Mines financial year to the government or is that just a matter still open to discussion?
+
+",62,0,0.0
+26,You're talking about the $8.,6,0,0.0
+27,"2 million there with the [indiscernible] (5:46).
+
+Yeah, exactly.
+
+",10,0,0.0
+28,"Yeah, that was an advance that was made and we calculated that by adjusting the cost recovery model at our own discretion. ",22,0,0.0
+29,"The recovery of those costs that we moved essentially to the right will come in time, so we will recover those that advance payments through the cost recovery mechanism in essence.
+
+",31,2,0.064516
+30,"And, the sliding scale question. ",5,0,0.0
+31,"Yeah, the standard term of the – terms of the profit-sharing agreement do provide for a sliding scale, whereby there's an additional 10% to us in the first two years of profit-share, and then that moves down to 5%. ",39,3,0.076923
+32,"So, effectively it's a 40% to the government in the first two years, and then 45% for two years thereafter and then it moves to 50-50. ",27,0,0.0
+33,"That's all provided for in the standard in the Concession Agreement, and that is set together with the fact that cost-recovery is ongoing was after profit-share commences, means you do get a phased increase if you like a phasing in as a profit-share will steady built-up over several years towards that steady state.
+
+",54,0,0.0
+34,"Thanks for the color, Andy. ",5,0,0.0
+35,I appreciate it. ,3,0,0.0
+36,"Good luck guys, I'll get off and let someone else go.
+
+",12,0,0.0
+37,"There appears to be no further questions or comments at this time. Please continue.
+
+Okay. ",15,0,0.0
+38,"Well, that was short and sweet. ",6,0,0.0
+39,"But if there are any questions that anybody has and would like to ask them offline, then please do get in touch [indiscernible] (7:52). ",25,0,0.0
+40,"Hopefully, you've all got my contact details, or you'll find them on the website, if not, or on the release. ",22,0,0.0
+41,"But otherwise thanks very much for joining us and you all have a good day. Cheers. Thank you.
+
+Thank you.
+
+",20,0,0.0
+42,"Ladies and gentlemen, that does conclude our conference for the day. ",11,0,0.0
+43,Thank you for participating. ,4,0,0.0
+44,You may all disconnect.,4,0,0.0

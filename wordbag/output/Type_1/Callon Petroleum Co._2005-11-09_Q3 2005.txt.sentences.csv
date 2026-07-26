@@ -1,0 +1,296 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"raw transcript
+
+Callon Petroleum Co.
+
+",5,0,0.0
+1,"Q3 2005 Earnings Call
+
+Nov. ",5,0,0.0
+2,"9, 2005
+
+Company
+
+
+Ticker
+
+
+Event Type
+
+
+Date
+
+
+www .",8,0,0.0
+3,"Ca ll St r eet . com
+
+•
+
+21 2. 9 31 . ",10,0,0.0
+4,"65 1 5 •
+
+C op yr i g ht © 20 0 4 C a ll S tr ee t
+
+1
+
+Operator: Ladies and gentlemen, thank you for standing by. ",29,0,0.0
+5,"Welcome to the Callon Petroleum
+
+the conference over to Fred Callon, Chairman and Chief Executive Officer. ",16,0,0.0
+6,"Please go ahead, sir.
+
+Fred L. ",6,0,0.0
+7,"Callon, Chairman and Chief Executive Officer
+
+Good morning. ",8,0,0.0
+8,Thanks for taking the time to call in for our third quarter conference call. ,14,0,0.0
+9,"We’ll
+
+begin this morning as usual with a few comments by Terry Trovato who heads our Investor
+
+Relations.
+
+",19,0,0.0
+10,"Terry Trovato, Investor Relations
+
+Thank you, Fred. ",7,0,0.0
+11,"We’d like to remind everyone that some of the comments made during this
+
+the Securities Exchange Act of 1934. ",20,0,0.0
+12,"These comments, which include discussion of the
+
+Company’s financial position, reserve estimates and business strategy, reflect management’s views
+
+as of this date. ",24,0,0.0
+13,"No assurance can be given that these events will occur or that the projections will
+
+be attained. ",17,2,0.117647
+14,"There are a variety of factors that may cause actual results to differ materially from the
+
+Company’s expectation. ",19,1,0.052632
+15,"Many of these factors are identified under Risk Management or Risk
+
+Factors in Callon’s Annual Report on Form 10-K and other reports filed with the Securities and
+
+qualified by these factors.
+
+Fred?
+
+Fred L. ",35,3,0.085714
+16,"Callon, Chairman and Chief Executive Officer
+
+Thank you, Terry. ",9,0,0.0
+17,"As everyone knows, our third quarter results were dramatically affected by the
+
+one-two punch inflicted by Katrina and Rita. ",19,2,0.105263
+18,"Although our major production facilities came through
+
+these two horrific events with relatively modest damage, the downstream pipelines and processing
+
+facilities which handle the vast majority of our crude oil and natural gas suffered extensive damage.
+
+",36,2,0.055556
+19,"This forced us to defer over 20 MMcfe of production per day during the third quarter and this is why
+
+our actual production during the third quarter totaled only 41.3 MMcfe/d. ",33,2,0.060606
+20,"Had we not been affected
+
+by these two weather-related catastrophic events, overall production would have fallen well within
+
+our third quarter guidance of 58 – 64 MMcfe/d.
+
+",27,1,0.037037
+21,"According to the Mineral Management Service, as of Monday of this week, 51.",13,0,0.0
+22,"5% of oil production
+
+and 45% of natural gas production in the Gulf of Mexico was still offline. ",18,0,0.0
+23,"We are currently
+
+producing approximately 13 MMcfe/d from our shallow Miocene – primarily from our shallow
+
+Miocene gas in the Mobile area. ",22,0,0.0
+24,"However, over the next 30 – 60 days, we estimate our situation
+
+will return to pre-Katrina rates as we bring our fields back online and start ramping up production.
+
+",28,1,0.035714
+25,Let’s go through the major properties. ,7,0,0.0
+26,"At Medusa, we’re currently producing only 1,000 barrels a
+
+day. ",12,0,0.0
+27,We’re using about 700 MMcf of gas for fuel there. ,11,0,0.0
+28,"We expect the Medusa Field to be brought
+
+back online by the end of this month. ",16,0,0.0
+29,"It’ll come on at a somewhat reduced rate – we’re estimating
+
+50% – and that should increase during the month of December so that we’re back to pre-Katrina
+
+rates by the end of the month. ",36,1,0.027778
+30,"Prior to the hurricanes, production from Medusa Field was
+
+averaging 34,000 barrels of oil and 35 MMcf of gas a day.
+",22,0,0.0
+31,"raw transcript
+
+Callon Petroleum Co.
+
+",5,0,0.0
+32,"Q3 2005 Earnings Call
+
+Nov. ",5,0,0.0
+33,"9, 2005
+
+Company
+
+
+Ticker
+
+
+Event Type
+
+
+Date
+
+
+www .",8,0,0.0
+34,"Ca ll St r eet . com
+
+•
+
+21 2. 9 31 . ",10,0,0.0
+35,"65 1 5 •
+
+C op yr i g ht © 20 0 4 C a ll S tr ee t
+
+2
+
+At our Habanero Field, we expect to begin producing again within the next two weeks, produce at
+
+approximately 65% of capacity, increasing to 100% by the end of December. ",49,0,0.0
+36,"Prior to the
+
+hurricanes, production from Habanero was averaging 13,700 barrels of oil and 22.",16,0,0.0
+37,"2 MMcf of natural
+
+gas a day.
+
+",7,0,0.0
+38,"Our Highland 119 Field currently is shut in but is scheduled to come back online during early
+
+December at some curtail rate for the first 30 days, returning to full production by the end of the
+
+month. ",37,2,0.054054
+39,"Prior to the hurricanes, this field was producing 19.",9,0,0.0
+40,"5 MMcf of natural gas and 350 barrels of
+
+oil a day.
+
+",12,0,0.0
+41,"And at our two discoveries, North Padre Island Block 913 and East Cameron 90 Field, at North
+
+Padre 913, production should commence by the middle of next month and, at East Cameron, we
+
+expect production to begin in the next two to three weeks. ",44,0,0.0
+42,"The North Padre Island 913 we expect
+
+initial production to be 15 MMcf of gas a day and, at East Cameron 90, about 7.5 MM a day. ",28,0,0.0
+43,"We
+
+own a 50% interest at North Padre Island 913 and 61.",12,0,0.0
+44,"7% in the East Cameron 90 Field.
+
+",7,0,0.0
+45,"Our recent discovery at West Cameron Block 295 should commence production in early December.
+
+",14,0,0.0
+46,We expect an initial production rate of 31 MMcf gas a day and we have a 20.,17,0,0.0
+47,"5% working interest
+
+there.
+
+",4,0,0.0
+48,"Also, our Highland 73 Prospect is being completed as a discovery but because of weather-related
+
+damage to downstream processing facilities, production is not expected to commence until early in
+
+the second quarter of next year. ",35,1,0.028571
+49,"Initial flow rates are expected to be 21 MMcf/d and we own a
+
+28.",15,0,0.0
+50,"7% working interest.
+
+",3,0,0.0
+51,"The Company’s Northwest Bayou Cruckshane[ph] Exploratory Prospect was unsuccessful here in
+
+the third quarter. ",16,0,0.0
+52,"We owned a 25% working interest in the well.
+
+",9,0,0.0
+53,We are currently drilling two wells. ,6,0,0.0
+54,"We suspended drilling operations at our West Cameron 295 #3
+
+Well prior to each hurricane; however, drilling resumed during the last week of September.
+
+",24,1,0.041667
+55,"Currently, the well is being sidetracked at 13,433 feet and has a proposed total depth of 16,175
+
+feet. ",20,0,0.0
+56,It should reach its objective during the next 30 days. ,10,0,0.0
+57,"Reserve potential here is 26 Bcf.
+
+",6,0,0.0
+58,Semerex[ph] is the operator and we own a 20.,10,0,0.0
+59,"5% working interest.
+
+",3,0,0.0
+60,"Our Highland 165 #1 Exploratory Well has spud and should reach total depth during January.
+
+",15,0,0.0
+61,Estimated reserves here are 21 Bcf and we own a 23.,11,0,0.0
+62,"3% working interest.
+
+",3,0,0.0
+63,"In addition to these two wells, we plan to spud five more prospects before the end of the year.
+
+",19,0,0.0
+64,"We’re moving a rig today at our Highland Prospect in Cameron Parish, Louisiana. ",14,0,0.0
+65,"Highland is a
+
+lower Biocene[ph] planoline[ph] prospect with a 28 Bcf most likely reserve target. ",17,0,0.0
+66,"The initial
+
+exploratory well will be drilled to 12,000 feet. ",11,0,0.0
+67,"We’re drilling a well-defined four-way closure with
+
+three stacked objectives, one of which is up-depth[ph] to a show[ph]. ",21,0,0.0
+68,"Callon is operating and we
+
+own a 30% working interest.
+
+",10,0,0.0
+69,"At Highland Block 8540, we’ll be drilling a well to 9,300 feet, testing a Pleistocene bright spot with
+
+about 9.",22,0,0.0
+70,7 Bcf of reserve potential. ,5,0,0.0
+71,"We’ve got a 60% working interest and Walter[ph] Oil & Gas is
+
+the operator.
+
+",15,0,0.0
+72,"In our North Bob Prospect at Mississippi Canyon 860 is scheduled to spud in just a few weeks with
+
+Chevron/Texaco as the operator. ",24,0,0.0
+73,"Our latest information indicates a spud date around November
+
+24. ",10,0,0.0
+74,"The well will be drilled a total depth of 27,100 feet and should reach that depth during the
+
+second quarter of next year. ",24,1,0.041667
+75,"The well will be drilled by the Discover Deep Seas which is currently
+
+drilling Chevron’s Jack Prospect at Walker Ridge 758. ",22,0,0.0
+76,"Estimated reserves, as we’ve told you
+
+before, are 4 – 800 MMBls and we own a 3.",17,0,0.0
+77,3% working interest.,3,0,0.0

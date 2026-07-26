@@ -1,0 +1,627 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I will now turn the conference over to Gretta Miles, Carrols's Controller. ",13,1,0.076923
+1,Please go ahead. ,3,0,0.0
+2,"You may begin at this time.
+
+",6,2,0.333333
+3,"With that, I will now turn the call over to our President and CEO, Paulo Pena. Paulo?
+
+",17,1,0.058824
+4,"Thanks, Gretta, and good morning, everyone. ",6,0,0.0
+5,We appreciate your time and interest in Carrols. ,8,0,0.0
+6,"As I mentioned on our May call, I have been focusing our leaders on a few early initiatives; one, raising the bar on operational excellence and overall guest experience; two, improving productivity and stemming turnover by motivating and engaging our restaurant team members; and three, turning around our most challenged locations using a proven playbook that most of our restaurants already employ. ",62,5,0.080645
+7,We are already achieving considerable traction with each of these areas. ,11,0,0.0
+8,"I'm confident that you will see our efforts begin to pay off in our financial results over the next several quarters.
+
+",22,0,0.0
+9,"On our first initiative, operational excellence and the overall guest experience, we began by focusing on improving speed, service and food quality. ",22,0,0.0
+10,Our early efforts have been validated by our guest satisfaction metric at our Burger King restaurants. ,16,0,0.0
+11,Our score has improved steadily and is now at its highest since early last year. ,15,1,0.066667
+12,"We also outperformed the Burger King system by approximately 10% on this metric this past quarter.
+
+",16,1,0.0625
+13,"This is a positive accomplishment in the current environment, one that we intend to build on as we move forward. ",20,0,0.0
+14,"As you would expect, satisfied customers are more likely to return to our restaurants more frequently leading to higher traffic. ",20,0,0.0
+15,So improving this metric is a priority for us. ,9,0,0.0
+16,"On speed of service, we implemented team member challenges this summer to improve drive-thru times across all of our restaurants. ",20,1,0.05
+17,"We have already seen results, reducing wait times to below 2021 and 2020 levels.
+
+",14,0,0.0
+18,"Turning to our second initiative, productivity improvements. ",7,0,0.0
+19,We are focusing on motivating and engaging our restaurant team members to bring out their very best. ,17,2,0.117647
+20,"We've improved staffing levels at our restaurants, allowing us to gradually expand our store hours. ",16,0,0.0
+21,"In fact, we have returned to nearly full operations at virtually all of our restaurants.
+
+",15,2,0.133333
+22,We have also done this while minimizing overtime and premium pay. ,11,0,0.0
+23,"We are experiencing a strong flow of qualified job applicants that is now above pre-COVID levels, allowing us to upgrade our restaurant staff. ",23,0,0.0
+24,"Stronger teams lead to enhanced operating execution and a better guest experience.
+
+",12,0,0.0
+25,"Lastly, on our third initiative, turning around our underperforming restaurants. ",10,0,0.0
+26,We are focused on quickly identifying opportunities for improvement. ,9,0,0.0
+27,"We then mobilized special teams to bring these restaurants up to Carrols' operating standards through specific plans of action and are carefully monitoring the results on an ongoing basis.
+
+",29,0,0.0
+28,"In our highest performing restaurants, the common attribute is typically the quality of the local team supported by excellent restaurant and district managers. ",23,0,0.0
+29,"So when we find restaurants that aren't performing at their potential, this is typically where we focus first. ",19,0,0.0
+30,"We seek to ensure that the team is well trained, well supported and operating in accordance with the processes and procedures we have identified.
+
+",24,0,0.0
+31,"As I mentioned back in May, my team and I are developing a detailed strategy for the business. ",18,1,0.055556
+32,It will challenge the status quo. ,6,2,0.333333
+33,And we are confident that it will drive meaningful change to generate profitable growth. ,14,1,0.071429
+34,"This plan is coming into focus and I look forward to sharing it with you when it's ready.
+
+",19,0,0.0
+35,"In the meantime, let's dig into our second quarter results. ",11,0,0.0
+36,I'll cover the operating highlights and Tony will cover the financials. ,12,0,0.0
+37,We'll also share some thoughts on the second half of 2022. ,12,0,0.0
+38,Comparable Burger King restaurant sales rose 2.,7,0,0.0
+39,"8%, which is on top of the 12.",8,0,0.0
+40,6% increase from the prior year quarter. ,7,0,0.0
+41,Average check growth was 9.,5,0,0.0
+42,"8%, which reflected menu price increases and lower promotional activity. ",10,0,0.0
+43,"The overall performance was offset by a traffic decline of 6.4%.
+
+",12,2,0.166667
+44,Turning to our Popeyes restaurants which represented 5% of total revenues in the second quarter. ,15,0,0.0
+45,Comparable restaurant sales increased 2% versus a decrease of 5.,10,0,0.0
+46,3% during the same period in the previous year. ,9,0,0.0
+47,"Our two greatest cost headwinds, labor and commodities, both had significant impact on our adjusted EBITDA and margins compared to the prior year quarter.
+
+",24,0,0.0
+48,Pricing as well as many optimizations skewed towards full-priced items mitigated both headwinds somewhat at our Burger King restaurants. ,19,0,0.0
+49,"We were able to decrease promotional activity, thereby aiding profitability. ",10,0,0.0
+50,"We are seeing greater digital and print coupon usage, but the coupons have been designed to be more profitable to us than they have been in the past.
+
+",28,0,0.0
+51,Our Burger King restaurants had cumulative menu price increases of approximately 9.,12,0,0.0
+52,"5% over the past 12 months, including actions we took in early May and in late June. ",17,0,0.0
+53,"Notably, while traffic in Q2 still trailed Q2 2021, it improved by 110 basis points sequentially over Q1 of this year despite higher pricing. ",24,0,0.0
+54,"We are cautiously optimistic that our disciplined incremental approach to pricing is working and that customers looking for value can find it within our menu.
+
+",25,1,0.04
+55,"Anecdotally, our conversations with customers on pricing have been constructive. ",10,0,0.0
+56,"While they certainly do not like paying higher prices for their favorite menu items, so far they seem unsurprised by it and rather expect it given general inflationary trends. ",29,0,0.0
+57,"In September, we expect to take another modest price increase as we begin to lap last year's actions.
+
+",19,0,0.0
+58,Turning to labor. ,3,0,0.0
+59,Average hourly wage rates for our team members before overtime increased by 10% during the second quarter compared to Q2 2021. ,21,0,0.0
+60,This represented an improvement from the 13.,7,0,0.0
+61,6% increase we experienced during Q1 of this year. ,9,0,0.0
+62,"We expect to see hourly wage increases in the mid to high single digit range for the rest of this year as we lap the beginning of the increases experienced in the third quarter of 2021.
+
+",36,0,0.0
+63,"On cost of sales, commodity prices have remained elevated for four consecutive quarters. ",13,0,0.0
+64,Beef represents about a quarter of our commodity basket and has an outsized impact on this line overall. ,18,0,0.0
+65,"In Q1, beef costs were up 31.",7,0,0.0
+66,9% over Q1 2021. ,4,0,0.0
+67,"In Q2, they moderated to 19.",6,0,0.0
+68,3% relative to Q2 2021. ,5,0,0.0
+69,"Commodity inflation overall in Q2, inclusive of higher beef costs, was 18.",12,0,0.0
+70,9% over Q2 2021. ,4,0,0.0
+71,"This was up from the 17% we reported for the last quarter over Q1 2021.
+
+",15,0,0.0
+72,We mentioned in May that commodity inflation would likely remain elevated and we think that still holds true. ,18,1,0.055556
+73,"That said, there are signs that the worst might be behind us. ",12,0,0.0
+74,Beef costs have fallen on a per pound basis by $0.01 or $0.,14,0,0.0
+75,02 per week for over a month and are now the lowest they have been since March. ,17,1,0.058824
+76,"This is despite the seasonally high beef demand typically experienced during the summer grilling season.
+
+",15,0,0.0
+77,Inflationary pressures seem to be subsiding across most of our commodity basket. ,12,0,0.0
+78,Our food purchasing cooperative just reduced their 2022 inflation projections for the first time in six months. ,17,0,0.0
+79,"Still, we continue examining every aspect of our operations to find opportunities to better manage costs. ",16,0,0.0
+80,"It seems prudent to manage for an ongoing inflationary environment even if the rate of inflation moderates from its recent highs.
+
+",21,0,0.0
+81,We have also been working closely with our franchisors at Restaurant Brands International. ,13,0,0.0
+82,"In particular, we are actively partnering with Burger King on a comprehensive plan to drive traffic and improve franchisee economics. ",20,0,0.0
+83,"We are working closely with them to develop and execute a multi-year strategy that addresses restaurant operations, guest experience, employee value proposition, menu, marketing and technology. ",26,0,0.0
+84,Burger King will share details of their plan with franchisees next month. ,12,1,0.083333
+85,"We are eager to partner with them on this important work and we will keep you apprised of our progress.
+
+",20,1,0.05
+86,"Before I turn the call over to Tony to review our second quarter financials, let me make two final points. ",20,0,0.0
+87,"First, we are encouraged that the significant cost inflation that hampered our performance over the past 12 months may be moderating. ",21,0,0.0
+88,"We are not out of the woods yet, but we believe the margin pressures that have been such a headwind over the past year may start to turn now and provide operating leverage going forward. ",35,1,0.028571
+89,"This combined with our focus on improving restaurant performance and our franchisors' initiatives to drive profitability and traffic should benefit our business.
+
+",22,0,0.0
+90,"Second, in the event of a broad economic downturn, history demonstrates that QSR operators outperform other restaurant segments during recessionary periods. ",21,2,0.095238
+91,"This is because many fast, casual and full-service consumers trade down to fast food as they tighten their budgets. ",19,0,0.0
+92,Commodity and labor cost pressures tend to moderate during downturns as well. ,12,1,0.083333
+93,"So whether the macroeconomic environment ahead brings us clear sailing or turbulence, I believe that we are well-positioned.
+
+",18,0,0.0
+94,"I will now pass the call over to our Chief Financial Officer, Tony Hull.
+
+",14,0,0.0
+95,"Thank you, Paulo. ",3,0,0.0
+96,"Beginning with our top line, second quarter total restaurant sales increased 4.1% to $441.",15,0,0.0
+97,9 million compared to $424.,5,0,0.0
+98,5 million in the prior year. ,6,0,0.0
+99,While the overall Burger King comp rose 2.,8,0,0.0
+100,"8%; in terms of the monthly trends, April comparable sales were negative but turned positive in the last two weeks of the month while both May and June generated mid-single-digit comp increases. ",32,2,0.0625
+101,"We believe that April was still impacted by lapping the stimulus payments from last year while May and June were, for the most part, unaffected by this. ",27,1,0.037037
+102,"In July, we continued to see mid-single-digit comparable sales growth.
+
+",10,0,0.0
+103,"In terms of service channels, drive-thru is trending back towards pre-pandemic levels and is now approximately 76% of sales while dining room usage has increased to about 17%. ",28,0,0.0
+104,We believe this trend is due to improved operating hours. ,10,1,0.1
+105,Digital sales increased to 7% of total revenue. ,8,0,0.0
+106,"Delivery sales, in particular, increased 15.",6,0,0.0
+107,"9% compared to the same period last year.
+
+",8,0,0.0
+108,The average check for Burger King delivery rose to $18.22 from $18.,13,0,0.0
+109,"07 sequentially while the average check overall, including delivery, rose to $9.",12,0,0.0
+110,89 this past quarter compared to $9.,7,0,0.0
+111,69 in the first quarter. ,5,0,0.0
+112,"By day-part, lunch, evening and late night were our strongest time periods while breakfast modestly declined given its relatively strong performance last year.
+
+",23,2,0.086957
+113,"On a regional basis for our Burger King restaurants, we saw positive trends in comparable restaurant sales across all regions with the strongest performances in the South and Southeast. ",29,0,0.0
+114,"During the second quarter, we outperformed the US Burger King system in comparable restaurant sales by 230 basis points. ",19,0,0.0
+115,We believe that this is a continuation of many years of system outperformance this past quarter. ,16,0,0.0
+116,"And it was driven by improvement in hours operations and guest experience at our restaurants that we mentioned earlier.
+
+",19,0,0.0
+117,"As far as Popeyes is concerned, we outperformed the Popeyes US system by 170 basis points, which we believe is related to a resumption of normal restaurant operating hours. ",29,1,0.034483
+118,"Because of the inflationary challenges experienced during the second quarter, adjusted EBITDA decreased $14.",14,0,0.0
+119,2 million to $15.,4,0,0.0
+120,1 million while our adjusted EBITDA margin decreased 350 basis points to 3.,13,0,0.0
+121,4% of restaurant sales. ,4,0,0.0
+122,"Cost of food, beverage and packing was 31.",8,0,0.0
+123,"7% as a percentage of net sales and increased 190 basis points primarily because of higher beef, chicken and potato costs. ",21,0,0.0
+124,"These higher commodity costs were partially offset by menu price increases and lower promotional activity.
+
+",15,0,0.0
+125,"As referenced earlier, beef costs are a major driver of our profitability. ",12,0,0.0
+126,Beef averaged $2.,3,0,0.0
+127,"80 per pound during the second quarter, up from $2.",10,0,0.0
+128,35 in the same period last year. ,7,0,0.0
+129,"However, as discussed earlier, beef prices are currently moderating. ",9,0,0.0
+130,We estimate that a $0.,5,0,0.0
+131,30 decrease in beef costs would increase EBITDA by about $14 million on an annual basis or about $4.,19,0,0.0
+132,7 million for $0.,4,0,0.0
+133,"10 decrease in the price per pound we pay for beef, all else remaining equal. ",15,0,0.0
+134,Restaurant labor expense was 33.,5,0,0.0
+135,8% as a percentage of net sales and rose 140 basis points in the second quarter compared to the same quarter a year ago. ,24,0,0.0
+136,Productive labor costs increased $7.,5,0,0.0
+137,"2 million primarily due to higher hourly wage levels relative to last year.
+
+",13,0,0.0
+138,Restaurant rent expense held steady as a percentage of sales compared to the prior year period. ,16,0,0.0
+139,"Other restaurant operating expenses increased 30 basis points due to a number of factors, including insurance premiums, higher repair and maintenance expenses and utility rate increases. ",26,0,0.0
+140,"We also now have smart safes in the majority of our locations that provide for labor efficiencies, faster cash collection and greater security. ",23,0,0.0
+141,But this initiative has added to operating expenses. ,8,0,0.0
+142,"General and administrative expenses basically held constant as a percentage of sales compared to the prior year period.
+
+",18,0,0.0
+143,"Overall, our year-over-year margin pressure improved by 50 basis points sequentially from Q1 to Q2 of 2022. ",17,0,0.0
+144,Our net loss was $26.,5,0,0.0
+145,5 million in the second quarter or $0.,8,0,0.0
+146,52 per diluted share compared to a net loss of $9.,11,0,0.0
+147,6 million or $0.,4,0,0.0
+148,19 per diluted share in the prior year period. ,9,0,0.0
+149,The net loss includes an $18.,6,0,0.0
+150,2 million non-cash impairment charge in the second quarter. ,9,1,0.111111
+151,The charge primarily reflects a write-down of $16.,8,0,0.0
+152,7 million before tax related to the elimination of goodwill assigned to the Popeyes restaurants at the time of their acquisition as part of our Cambridge transaction in May of 2019. ,31,0,0.0
+153,"On an adjusted basis, excluding the impairment charges and certain other non-operating items, second quarter adjusted net loss was $8.",20,1,0.05
+154,9 million or $0.,4,0,0.0
+155,18 per diluted share. ,4,0,0.0
+156,"In the prior year period, adjusted net income was $16,000 or $0.",13,0,0.0
+157,"00 per diluted share.
+
+",4,0,0.0
+158,Free cash flow for the second quarter was a use of $5.,12,0,0.0
+159,7 million compared to a source of $4.,8,0,0.0
+160,2 million in the prior year period. ,7,0,0.0
+161,The greater outflow in this year's second quarter was due to reduced earnings relative to the same period last year and the second six-month interest payment on the senior notes we issued in June 2021 of $8.8 million. ,40,0,0.0
+162,"We expect that the absence of the bond interest payment and certain seasonally strong working capital attributes in the third quarter of 2022 will be beneficial to free cash flow generation in the back half of the year.
+
+",38,0,0.0
+163,We ended the second quarter with cash and cash equivalents of $8.,12,0,0.0
+164,1 million and long-term debt including the current portion and finance lease liabilities of $510.6 million. ,17,0,0.0
+165,There was $27 million of borrowings drawn and $9.,9,0,0.0
+166,6 million of letters of credit issued under our $215 million revolving credit facility at the end of the quarter. ,20,0,0.0
+167,"Including the cash balance, we had $186.",7,0,0.0
+168,"5 million of cash and unused revolver balance at the end of the second quarter of 2022.
+
+",17,0,0.0
+169,We currently believe adjusted EBITDA generated during the third quarter coupled with favorable working capital will enable us to deploy free cash flow to pay down a significant portion of our revolving credit facility by the end of September. ,39,2,0.051282
+170,"As a reminder, our ability to utilize the available balance of $178.",12,0,0.0
+171,"4 million under our revolver at quarter-end is not currently restricted due to any covenants in our senior credit facility.
+
+",20,0,0.0
+172,"Only when more than 35% of the available capacity or $75 million is being used, are we required to be in compliance with our one senior secured leverage ratio in order to borrow under our revolver. ",36,1,0.027778
+173,We were $48 million below that threshold at the end of the quarter and consequently had no covenant requirement or limitation to borrow. ,23,1,0.043478
+174,"We expect that our revolver borrowings will not rise for the foreseeable future to levels that would require measurement of our senior secured leverage ratio.
+
+",25,3,0.12
+175,"We are now forecasting that net capital expenditures for 2022 will be approximately $40 million, a reduced level from $50 million in annual expenditures in 2020 and 2021. ",28,1,0.035714
+176,This reduction was driven by a renewed focus on high ROI projects. ,12,0,0.0
+177,Capital is being deployed for critical maintenance needs and required equipment purchases for our restaurants as well as for completing remodeling projects that began in late 2021. ,27,2,0.074074
+178,"Our CapEx plan also includes six new Burger King restaurants that have or will open during the year, four of which began construction in 2021.
+
+",25,2,0.08
+179,"Any remaining capital generated for the time being is being utilized to repay revolver borrowings, making mandatory amortization payments on our Term Loan B and building our cash balances until we obtain a clearer view of the business environment.
+
+",39,1,0.025641
+180,"We are seeing an improving picture of our business as restaurant sales are performing well, commodities are stabilizing, our labor is being more tightly managed and we are executing better operationally. ",31,0,0.0
+181,"We believe that these trends will result in reduced leverage levels, which coupled with our strong liquidity position and disciplined capital allocation affords us the space to operate given the ongoing uncertainties.
+
+",32,3,0.09375
+182,"And with that, operator, let's go ahead and open the lines for questions.
+
+Great. Thank you. ",17,1,0.058824
+183,I just wanted to start out with a clarification and maybe a little more detail on your outlook for COGS. ,20,0,0.0
+184,"You mentioned that RSI have lowered the 2022 projection, but you didn't say to what. ",16,0,0.0
+185,So we had about 18% commodity inflation in the first half of the year. ,14,0,0.0
+186,"What do you expect for the full year so we can get an idea as to your expectation for a deceleration in the back half?
+
+",25,0,0.0
+187,This is Tony. ,3,0,0.0
+188,"Good morning, Jake. How are you?
+
+Good morning.
+
+",8,0,0.0
+189,We're expecting that Q2 was the highest that we're going to see for the year. ,17,0,0.0
+190,"And as the year progresses, we'll go back to Q1 levels and then we think sort of low to mid-teens in the fourth quarter. ",25,0,0.0
+191,"So as we lap this phenomenon and even though inflation was higher than we thought at the beginning of the year it was going to be, it's trending in the right direction right now.
+
+",35,0,0.0
+192,"And if you look back on – it's interesting if you look back at charts that show what happened to commodities during the 1980s inflation period, you can see that most commodities – at least sort of source commodities like soybean, wheat, corn, that sort of thing – really fell dramatically after they peaked. ",52,0,0.0
+193,So we don't know for sure if that's going to be what happens this time around. ,18,0,0.0
+194,It's always different. ,4,0,0.0
+195,"But we are encouraged that all of our commodities in the basket are moving in the right direction except for one really, which is pork. ",25,0,0.0
+196,"Everything else looks like it's heading in a good direction.
+
+Great. ",12,0,0.0
+197,And then just lastly on that COGS question. ,8,0,0.0
+198,"For the pricing in the third and the fourth quarter that you're taking some, maybe just help us understand what absolute level of year-over-year pricing you're expecting in the third and the fourth quarter?
+
+",36,1,0.027778
+199,We haven't landed on a number yet. ,8,0,0.0
+200,We're working on it. ,5,0,0.0
+201,"When we do price increases, we look carefully at what the competition's doing, what the other Burger King stores in our DMAs are – what levels they're at. ",29,0,0.0
+202,"So we think, for sure, it's going to be very strategic. ",12,0,0.0
+203,"It's not going to be just a blanket type of increase, but it's going to be strategic where we think there's still opportunity. ",26,0,0.0
+204,"And we just don't want to get ahead of the competition.
+
+Great. ",13,0,0.0
+205,"And then, Paulo, one kind of bigger picture question and that's just really Burger King's positioning in this environment. ",21,1,0.047619
+206,"I believe the perception, and I think it's probably somewhat true, is that Burger King has more exposure to a slightly lower income consumer than maybe hamburger QSR as a whole. ",32,3,0.09375
+207,Maybe if you can confirm that and just your perception of how the brand is positioned now versus [indiscernible] (00:24:50) during the last recession maybe from a value platform perspective. ,32,2,0.0625
+208,"Any commentary there would be helpful.
+
+Yeah. Hi, Jake. ",9,0,0.0
+209,"So as I mentioned in the comments, we are working and partnering with Burger King on a number of initiatives across various areas, including marketing and sort of how we approach the coming period and value. ",36,0,0.0
+210,I think that the work that's ongoing there is moving in the right direction and that the brand is well placed. ,22,0,0.0
+211,The architecture of the menu is such that it appeals to consumers that are looking for value. ,17,2,0.117647
+212,"And that if economic conditions lead us to a point where that's where consumers are, I do think that the brand is well-placed and the initiatives that are coming will sit well in that environment.
+
+Great. ",37,2,0.054054
+213,And then the last one real quickly. ,7,0,0.0
+214,"I understand that you're switching out the Ch'King – on the Burger King, you're switching out the Ch'King for the Royal Crispy Chicken sandwich. ",27,0,0.0
+215,And I believe you've been testing it in a handful of markets. ,13,1,0.076923
+216,One question is – I think probably the biggest benefit of this would be margins and operational simplicity. ,17,0,0.0
+217,"But how material an impact would that kind of a change make on your costs, on your margins in the back half of the year? ",25,0,0.0
+218,"And any feedback in terms of the sales impact in test markets for the Royal Crispy Chicken sandwich?
+
+",18,0,0.0
+219,"So just as a general comment, Burger King is constantly working on menu innovation and testing different products. ",18,0,0.0
+220,"And so this is, as you mentioned, a test that has run. ",12,0,0.0
+221,I think we'll see how the next few weeks develop. ,11,0,0.0
+222,The brand is looking to make an announcement soon in terms of what direction we will go. ,17,1,0.058824
+223,"But in terms of the products that are in the pipeline, they have tested positively. ",15,0,0.0
+224,"And we think that any changes that are made will help us in the back half of the year.
+
+Great. ",20,1,0.05
+225,Thanks a lot. ,3,0,0.0
+226,"I appreciate it.
+
+Thanks, Jake.
+
+",5,0,0.0
+227,Our next question comes from the line of Mary Gresla with Bank of America. ,14,1,0.071429
+228,"You may proceed with your question.
+
+Hi. ",7,0,0.0
+229,Thanks for taking my questions. ,5,2,0.4
+230,"So first, you mentioned beef inflation decelerated, but overall commodity inflation accelerated in the quarter. ",15,0,0.0
+231,"Can you just touch on which commodities drove that acceleration?
+
+",10,0,0.0
+232,"Really, it was across the board, Mary. ",7,0,0.0
+233,"The biggest ones were chicken, potatoes, cheese, shortening. ",8,0,0.0
+234,But we had headwinds from all the commodity basket. ,9,0,0.0
+235,"And the beef increase was a third of what, if you add up all the other ones, turned out to be. ",21,0,0.0
+236,"So that's why the overall inflation number went up from Q1 to Q2.
+
+Got it. ",16,0,0.0
+237,"And then on the CapEx reduction, what projects are you delaying or foregoing as a result of that reduction?
+
+",19,1,0.052632
+238,"It's really some remodeling projects that, given the current input costs, the restaurants made less sense as we progressed in the year from an ROI perspective. ",27,0,0.0
+239,So we're just really focused on the high ROI. ,10,0,0.0
+240,"Honestly, for Burger King, we're just completing the remodels we started last year. ",14,0,0.0
+241,We're doing one remodel for Popeyes that we started this year. ,12,0,0.0
+242,And the rest is related to the six restaurants we're opening. ,12,0,0.0
+243,"Again, four those six started last year. ",7,0,0.0
+244,"But the ROIs we've seen for opening restaurants, even in this higher inflationary environment, have been very encouraging. ",19,0,0.0
+245,"But I think we're being super cautious on the remodeling and in constant communication with the BK folks about that given the current environment.
+
+Got it. ",27,1,0.037037
+246,"And lastly, will you just touch on what you expect will be driving that favorable working capital in the third quarter that will allow you to repay your revolver?
+
+Sure. ",30,0,0.0
+247,"Well, I guess the biggest thing is that we've made our two semi-annual coupon payments on our notes by the end of the second quarter. ",26,0,0.0
+248,So we don't have that $8.,7,0,0.0
+249,"8 million number in Q3 or Q4, so that helps. ",10,0,0.0
+250,And the second one is we get rebates from some of our vendors and they mainly come in the third quarter. ,21,0,0.0
+251,"So we generally show positive working capital, if you look back, in third quarter periods because of that. ",18,0,0.0
+252,"So in the income statement, they're spread evenly during the year. ",12,0,0.0
+253,"But from a working capital standpoint, they come twice a year, but the big payment is in April. ",18,0,0.0
+254,"I mean August.
+
+Great. ",4,0,0.0
+255,"Thanks very much.
+
+",3,0,0.0
+256,I didn't mean to say April. ,7,0,0.0
+257,"I meant August, sorry.
+
+Okay, great. ",6,0,0.0
+258,"Thank you very much.
+
+",4,0,0.0
+259,Our next question comes from the line of Fred Wightman with Wolfe Research. ,13,2,0.153846
+260,"You may proceed with your question.
+
+Hey, guys. Good morning. ",10,0,0.0
+261,I just wanted to touch on the top line momentum. ,10,0,0.0
+262,"It looks like if we sort of go back and look at comps on a three-year trend, it decelerated as you moved through the quarter. ",25,0,0.0
+263,"So can you just sort of touch on, A, if that's the case, and B, what you think is driving that? ",22,0,0.0
+264,"Is it the change in the consumer behavior that you're sort of noticing or is it just sort of broader industry-type dynamics?
+
+",23,0,0.0
+265,I don't feel that it decelerated during the quarter. ,10,0,0.0
+266,I actually think they improved during the quarter. ,8,0,0.0
+267,"And then we talked – because I think we were lapping the – at least on a one-year comp, we were lapping the stimulus in April. ",24,0,0.0
+268,"And then we saw, once we were past that, once we lapped that, we saw mid-single digit type comp numbers for May and June and that continued into July. ",29,1,0.034483
+269,"So I think on a three-year comp basis, it's pretty much – we're up in the high single digits in the third quarter on a three-year basis, which is mostly driven by higher average check offset by some traffic loss. ",41,1,0.02439
+270,"But we didn't see any deterioration during the quarter.
+
+Okay. ",11,0,0.0
+271,"I guess just the other comment that you guys made on higher coupon usage, I understand sort of the margin ramifications. ",21,0,0.0
+272,Maybe it's not as dilutive as it would have been previously. ,12,1,0.083333
+273,"But can you just sort of touch on where you're seeing more uptick on that, if there's a big divergence across income cohorts or geographies or sort of where you're seeing the most usage on the coupon side?
+
+",41,0,0.0
+274,I think it's across the board. ,7,0,0.0
+275,"I just think the response to coupons, whether they're digital or paper, has been very strong. ",17,0,0.0
+276,We/Burger King have reduced the number of offers pretty significantly on the coupons. ,14,0,0.0
+277,But the ones that are still out there are getting good traction. ,12,0,0.0
+278,And I think it's pretty much across the board. ,10,0,0.0
+279,"I don't think it's regionally focused, not that I've seen, or focused on any income group or anything like that.
+
+Okay, fair. ",25,0,0.0
+280,And then maybe for Paulo. ,5,0,0.0
+281,"I guess, as you look forward, how would you sort of want people to evaluate the business? ",17,0,0.0
+282,Do you feel like more of the levers here are sort of Carrols-specific in terms of improving some of the turnover and bringing up that lower performing cohort? ,28,0,0.0
+283,Do you feel like this BK brand announcement in September at the franchisee convention is going to be the bigger catalyst? ,21,0,0.0
+284,"What do you sort of view the relative importance of company-specific versus brand-specific?
+
+",13,0,0.0
+285,I think that there are three areas that will provide us operating leverage going forward. ,15,1,0.066667
+286,"From a Carrols-specific, it is the things that we're focused on around continuing to improve operations, lifting the bottom performing restaurants as I mentioned. ",25,0,0.0
+287,"I do think that the work that the Burger King brand is doing and will announce shortly at the convention in September will provide momentum for the brand, which will certainly help us. ",33,4,0.121212
+288,And then the cost headwinds that we mentioned that are moderating. ,11,0,0.0
+289,"I think when you combine all those three, we see the business benefiting in the latter part of the year.
+
+Great. Thank you.
+
+",23,0,0.0
+290,Our next question comes from the line of Jeremy Hamblin with Craig-Hallum Capital Group. ,14,1,0.071429
+291,"You may proceed with your question.
+
+",6,0,0.0
+292,Thanks for taking the call or the questions. ,8,1,0.125
+293,So wanted to come back to beef prices for a minute here. ,12,0,0.0
+294,And it sounds like they're tracking maybe down in the $2.,12,0,0.0
+295,70 a pound range. ,4,0,0.0
+296,I wanted to see if we could get clarification on that. ,11,0,0.0
+297,"And then in terms of thinking about where we can get to by Q4 based on the co-op forecast, are you looking at down to $2.50 a pound? ",29,0,0.0
+298,"I mean, if it's just coming down $0.01 or $0.",12,0,0.0
+299,"02 a week, then that might be a bit too far. ",11,0,0.0
+300,But wanted to get a sense for what the expectations are in there. ,13,0,0.0
+301,"And then as we look at food costs overall, is it better to think about this, if you had 31.",20,0,0.0
+302,"7% in Q2, that it's going to be in the mid-31s again here in Q3 and maybe a slight tick down from there in Q4?
+
+",26,0,0.0
+303,So the answer to your first question is $2.,9,0,0.0
+304,70 is right on the mark where we are right now. ,11,0,0.0
+305,"The answer to your second question is we expect it to track down to more like the $2.60 level, $2.55, $2.",23,1,0.043478
+306,60 level as the year progresses. ,6,0,0.0
+307,"And agree with your assessment on COGS as a percentage of sales in Q3.
+
+Got it. ",16,0,0.0
+308,"And then in thinking about labor here, you've made some pretty nice progress there in making it more efficient. ",20,0,0.0
+309,You're carrying quite a bit of menu price here. ,10,0,0.0
+310,And I think you said that you expected mid-single digit to high single digit hourly wage increases year-over-year for the second half of the year. ,25,0,0.0
+311,"Do you feel like you're in a position where labor as a percent of sales can be flat or slightly lever in the back half of the year?
+
+",29,0,0.0
+312,That'll depend on sales. ,5,0,0.0
+313,"But I think we have the absolute spending on labor as a big area of focus because COVID continues to have repercussions that we've learned to deal with that are still going on, obviously, not from staffing shortages or anything like that anymore. ",44,0,0.0
+314,"But more like how the restaurant managers and how the district managers and how the regional managers sort of cope with how do we optimize staffing at the restaurants.
+
+",29,0,0.0
+315,"So I think we've made a lot of progress on eliminating overtime, eliminating premium pay and getting back to the way the world was pre-COVID. ",26,0,0.0
+316,"In terms of staffing our restaurants, the biggest change that we're seeing is pre-COVID we were at 23, 24 team members per day per store. ",26,0,0.0
+317,"During COVID, obviously, we went down to as low as like 15 team members. ",14,0,0.0
+318,"And as of our last call, it was like at 19 team members, I think. ",15,0,0.0
+319,"But we're now back to 21 team members.
+
+",9,0,0.0
+320,So I think the staffing post-COVID is probably going to stay at this 21 team members level. ,17,2,0.117647
+321,I think we've hit the number that the operators are comfortable with in terms of running the stores. ,19,0,0.0
+322,And they're doing that in a more disciplined basis. ,10,0,0.0
+323,So they really are eliminating – so they're covering the hours. ,11,0,0.0
+324,"They're increasing the hours, but they're doing it with more straight time and better staffing during the peak hours and all that sort of thing.
+
+",27,0,0.0
+325,"So we sort of – again, it's another normalization post-COVID that we're adjusting to because in the first quarter, they were still scrambling to get staffing. ",27,0,0.0
+326,And now the applicant flow has really improved and the quality of team members we can select from is much better than it was. ,24,0,0.0
+327,"So we're just trying to go back to the way it was pre-COVID with a lower staffing requirement to run the stores.
+
+",23,0,0.0
+328,"Just to reinforce Tony's comments, we have a lot of focus and discipline at a restaurant-by-restaurant level ensuring that our labor is very tightly aligned to our demand throughout the day and throughout the week. ",36,0,0.0
+329,"And so we are returning to that discipline that obviously existed at Carrols pre-COVID and that's very much a focus for us now.
+
+Got it. ",26,0,0.0
+330,"In terms of same-store sales here and the mid-single-digit performance in July, do the compares ease from here or do they get a little bit tougher for the remainder of the quarter?
+
+",32,0,0.0
+331,I think that the price component gets tougher because we had some fairly sizable increases in July and August of last year that are going to roll off as the quarter progresses. ,32,0,0.0
+332,But we believe that traffic should ease a little bit because we had some promotions that were pretty aggressive last year through Labor Day. ,24,1,0.041667
+333,And those went away last year. ,6,0,0.0
+334,"So I think the comps, as we lap that, will get easier on traffic. ",14,1,0.071429
+335,"I don't know if that answers your question, but that's kind of the yin and the yang of what we're thinking about.
+
+Yeah. ",26,1,0.038462
+336,"No, I was just talking about the absolute – on an absolute basis. ",12,0,0.0
+337,You guys had a 2.,5,0,0.0
+338,"7% comp in Q3 last year, which was a pretty significant downtick from the first half of the year when you were lapping much easier compares because of the COVID impact in 2020.
+
+",33,0,0.0
+339,"So I was just trying to get a sense of context on the mid-single digit in July, how that kind of compares on a relative basis and what you have going forward in August and September, whether or not the absolute comps in August and September were better or worse than what they were in July of 2021.
+
+",58,0,0.0
+340,"They were better last year because of these promotions.
+
+Okay. All right. ",12,0,0.0
+341,"So a little tougher compares, okay. ",6,0,0.0
+342,And then last thing is just getting a sense for what you're seeing out there. ,16,0,0.0
+343,You've reduced your promos. ,5,0,0.0
+344,What are you seeing out there from the competition? ,9,0,0.0
+345,"Obviously, inflation's pretty rampant everywhere. ",6,0,0.0
+346,"What types of competitive changes are you seeing from promotions or the types of items that you're seeing promoted, changes to bundling, et cetera?
+
+",25,0,0.0
+347,So the industry remains a very competitive environment. ,8,0,0.0
+348,It's hard to sort of pinpoint any specifics. ,9,0,0.0
+349,"Like we mentioned earlier, from a pricing standpoint, we're looking very closely at competition and making sure that we are in line with our competition on a market-by-market basis.
+
+",30,0,0.0
+350,"And then in terms of promotions as well, we do and the brand certainly does keep a close eye on what competitive offers are out there around the country. ",29,0,0.0
+351,And we stay very much aware of what's out there and how our brand plays into the competitive landscape. ,20,0,0.0
+352,"But it's hard to pinpoint any specifics.
+
+",8,0,0.0
+353,"Yeah, I think so far it's been mostly moving out of – pull back on promotions and discounts in this environment because the competition has also done that. ",28,0,0.0
+354,"And so far, that's better to do. ",8,0,0.0
+355,"I think the one thing that each of the major competitors have is sort of a very – the one value meal, the [indiscernible] (00:43:20) meal we have and our competitors have similar type offerings. ",36,0,0.0
+356,"So I think as long as we have one of those and they have one of those, that's sort of where we are right now. ",26,0,0.0
+357,That could change as the – but we don't see any sort of near-term movement on that. ,17,1,0.058824
+358,"But I think everyone's staying pretty disciplined on promos and discounts across the industry right now because they can.
+
+Got it. All right. ",24,0,0.0
+359,"Thanks for the color and good luck in the second half of the year.
+
+Thanks, Jeremy.
+
+",16,0,0.0
+360,Our next question comes from the line of Jake Bartlett with Truist Securities. ,13,1,0.076923
+361,"You may proceed with your question.
+
+It is. ",8,0,0.0
+362,"Yes, I was referring to restaurant-level operating leverage going forward as sales expand and cost headwinds moderate.
+
+Great. ",18,0,0.0
+363,"And then just within that, I looked at labor per operating week just to kind of figure out how that's really trending. ",23,0,0.0
+364,And it looks like it spiked up versus the first quarter. ,11,0,0.0
+365,I think that's seasonal. ,5,0,0.0
+366,"But I'm wondering – is there still any outsized costs in labor in the second quarter, meaning some training or overtime that would moderate from here? ",26,0,0.0
+367,"Or is this kind of a level of spending per operating week that should continue going forward?
+
+",17,0,0.0
+368,There still was some premium pay. ,6,0,0.0
+369,And we were still lapping some increases we gave to our managers or not lapping some increases in managers' pay. ,20,0,0.0
+370,But that lapsed in the third quarter. ,7,0,0.0
+371,And we've operationally taken our – sort of managed our overtime and premium pay down to almost nothing. ,18,0,0.0
+372,"So I think those two things will be beneficial in Q3.
+
+Okay. ",12,0,0.0
+373,"And then lastly, Paulo, you mentioned these new initiatives and focusing on underperforming stores and productivity initiatives. ",17,0,0.0
+374,"When do you think that that should be material or maybe it already has begun, but material to margins? ",19,1,0.052632
+375,I'm just wondering what the opportunity is there. ,9,0,0.0
+376,"Is that a back half of 2022 story or is that really more about 2023 and beyond?
+
+",17,0,0.0
+377,"I think, look, in terms of the initiatives that we deployed over the last couple of months, we are seeing some benefit of what we've started. ",27,0,0.0
+378,"As that gains momentum into the back end of the year, I think we'll see increasing benefit. ",18,0,0.0
+379,"But I think as we go into 2023 and have stabilized the operating environment and these initiatives begin to really take hold, that we'll see more of the benefit.
+
+Okay. ",31,0,0.0
+380,"And sorry, I've got one more. ",7,0,0.0
+381,"And this goes to, I guess, your – probably it's going to be something you'll be able to tell us later. ",22,0,0.0
+382,"But our impression is that part of the turnaround for the Burger King brand is remodels and maybe some incentive or co-investment by RBI, but that's to come. ",29,1,0.034483
+383,But are we going to – do you see a scenario where you enter a really comprehensive remodel program in the next few years? ,23,0,0.0
+384,"Or is that just not something that you want to talk about yet before the announcements from Burger King?
+
+",19,0,0.0
+385,I think it's too early to make comments prior to Burger King's announcement. ,15,0,0.0
+386,"Look, what we'll be doing, what we are doing and will be doing going forward is prioritizing our spend on higher ROI projects. ",24,0,0.0
+387,That's our focus and we're working with Burger King on that. ,13,0,0.0
+388,"And so as we see opportunity to generate higher ROI through remodels and other capital spend, that's where we'll focus our capital.
+
+Yeah...
+
+Great. ",26,0,0.0
+389,"I appreciate it. Sorry, yeah.
+
+",5,0,0.0
+390,I just want to make sure that – I want to emphasize that we've had a lot of discussion with the Burger King folks in Miami about this. ,28,0,0.0
+391,And the whole mindset on remodel has shifted from when the franchise agreement is up to where are you going to get the most bang for your buck by doing a remodel. ,32,0,0.0
+392,Because obviously it helps them because of higher royalties and it helps us because we're spending money on higher ROI projects. ,22,0,0.0
+393,So I think that's something that's already evolved even pre whatever is going to happen in September. ,19,0,0.0
+394,That whole change in philosophy has been a pretty dramatic change over the last – since the beginning of this year. ,20,0,0.0
+395,"So I think that's important to keep in mind in terms of where our activity will be focused going forward.
+
+Great. ",22,1,0.045455
+396,"I appreciate it.
+
+",3,0,0.0
+397,"Ladies and gentlemen, we have reached the end of today's question-and-answer session. ",13,0,0.0
+398,I would like to turn this call back over to Mr. ,11,0,0.0
+399,"Paulo Pena for closing remarks.
+
+",5,0,0.0
+400,"Thank you, operator. ",3,0,0.0
+401,Thank you again for joining us this morning and for your questions. ,12,0,0.0
+402,"Now, I've been in this role for just over four months. ",12,0,0.0
+403,"The more I learn about Carrols, the more optimistic I become about our future and what we can accomplish. ",19,0,0.0
+404,I now better appreciate the strong and seasoned operating leaders we have within this organization. ,15,0,0.0
+405,"And I'm already seeing positive signs that we are on the right path.
+
+",14,0,0.0
+406,My immediate goal is to implement across our organization a new and improved version of basic blocking and tackling appropriate for the current operating environment. ,25,0,0.0
+407,"As we mentioned, in parallel, we are developing our long-term strategic plan in partnership with our franchisors. ",17,0,0.0
+408,I do believe that these assets combined will meaningfully improve the margins and earnings that we generate from our restaurant portfolio. ,21,0,0.0
+409,All of this makes me highly confident in our future. ,10,0,0.0
+410,I like the trajectory that we're on as we seek to generate meaningful long-term value for our shareholders. ,19,0,0.0
+411,"We appreciate your time and I look forward to speaking with you next quarter.
+
+",14,0,0.0
+412,This concludes today's conference. ,5,0,0.0
+413,You may disconnect your lines at this time. ,8,1,0.125
+414,Thank you for your participation. ,5,0,0.0
+415,Enjoy the rest of your day.,6,0,0.0

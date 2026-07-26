@@ -1,0 +1,212 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Good day, and welcome to the BSQUARE Corporation First Quarter 2019 Financial Results Conference Call. ",15,0,0.0
+1,"Today's conference is being recorded.
+
+",6,0,0.0
+2,"At this time, I'd like to turn the call over to Ms. ",13,0,0.0
+3,"Leslie Phillips, Investor Relations. ",4,0,0.0
+4,"Please go ahead, ma'am.
+
+",5,0,0.0
+5,"Now, I'd like to turn the call over to Ralph Derrickson, BSQUARE President and CEO.
+
+",16,0,0.0
+6,"Thank you, Leslie. ",3,0,0.0
+7,"It's a pleasure to speak with you today and participate in this, my first earnings call at BSQUARE. ",19,0,0.0
+8,I would like to thank the board of directors and the team at BSQUARE for the warm welcome they have given me. ,22,0,0.0
+9,"Since arriving on March 11, I have focused on assessing our business, meeting our largest customers, engaging our strategic business partners, and getting to know the team here in Bellevue, in the UK and Taiwan. ",35,0,0.0
+10,"While there are reasons to be optimistic, the reality is the DataV product initiative has not delivered the revenue we projected and our third-party software business has continued to decline.
+
+",30,0,0.0
+11,"Acknowledging the reality of the situation, we are implementing a series of initiatives as part of a program that I call, One Bsquare. ",23,0,0.0
+12,"One Bsquare aligns our sales and marketing, strategic partnerships and product development efforts allowing us to go to market with one solution that balances our Embedded OS and our IoT business. ",31,0,0.0
+13,"Let me explain each of these initiatives.
+
+",7,0,0.0
+14,We will revise our go-to-market strategy. ,6,0,0.0
+15,"In the second half of 2019, we will go to market with a pragmatic edge-to-cloud message and product strategy that builds on our legacy Embedded OS business with a complementary suite of software and services that allow our customers to build and operate the next generation of intelligent devices and systems.
+
+",51,2,0.039216
+16,We believe the next generation of intelligent devices and the systems that they operate within will be cloud aware or cloud-enabled. ,21,3,0.142857
+17,"They will contribute data and distributed intelligence to the system, they will provide new opportunities for lowering operating costs, and they will create the possibility for new revenue streams.
+
+",29,7,0.241379
+18,"Our offering acknowledges that our customers are much earlier in their IoT cloud journey than previously contemplated, and they are looking for guidance on how to get started. ",28,0,0.0
+19,"Helping customers transition from a non-cloud business to a cloud-based business gives us the opportunity to build significant relationships that will keep us closely aligned with our customers, because we will be part of their ongoing operations.
+
+",37,2,0.054054
+20,We will strengthen our strategic partnerships. ,6,1,0.166667
+21,"We will stop marketing DataV as an IoT platform and instead will offer customers a set of IoT solution components, solution accelerators and software engineering services that have been proven to deliver IoT solutions with our early customers, including PACCAR and Itron.
+
+",42,1,0.02381
+22,"By breaking DataV down into components and solution accelerators, we can exploit the unique technology capabilities of our cloud partners and we can align more naturally with their platform marketing messages. ",31,2,0.064516
+23,"This will allow us to expand on our embedded relationship with Microsoft and participate in their Azure programs.
+
+",18,0,0.0
+24,"Similarly, our components and solution accelerators can be aligned to facilitate Amazon's approach to the cloud and their strategy. ",20,0,0.0
+25,We believe this approach gives our customers the opportunity to drive selection of their cloud partner and the confidence that BSQUARE can deliver their solution at scale. ,27,1,0.037037
+26,"We will offer customers an edge-to-cloud product and service suite.
+
+",10,0,0.0
+27,"Building on our legacy Embedded OS business and our third-party software business expertise and our experience with early IoT customers, we will offer software and services that transition customers to the next generation cloud aware operating systems from Microsoft and others, and facilitate our customers' journey to operating those devices in an intelligent environment hosted in the cloud.
+
+",58,2,0.034483
+28,"In the second half of 2019, we will balance our offering between services and solution components, and in most cases, help them establish cloud operations for the first time for their business. ",32,0,0.0
+29,"This will change our revenue mix in future quarters to be a mix of software license and consulting and hosting service revenue as we've seen in our initial group of IoT customers.
+
+",33,1,0.030303
+30,We are retooling sales and marketing. ,6,0,0.0
+31,"In the second half of 2019, we will retool our marketing and sales efforts. ",14,0,0.0
+32,Our website and marketing materials will reflect our new position and solution offering. ,13,1,0.076923
+33,"We will cross-train our sales team to unify our Embedded OS sales and our solution sales' efforts offering customers a complete edge-to-cloud solution, and we will work closely with our strategic cloud partners to ensure their sales and marketing teams understand our capabilities and can help us identify new opportunities supplementing our own lead generation activities.
+
+",56,1,0.017857
+34,"You will see us pull away from the generic IoT hype in the marketplace and instead focus pragmatically on meeting our customers where they are, early in their journey to a cloud-enabled product offering.
+
+",34,0,0.0
+35,We are focused on operating excellence. ,6,0,0.0
+36,Growing revenue and achieving profitability will require discipline and focus. ,10,1,0.1
+37,"We must carefully manage expense, solution staffing, and investment in speculative product initiatives. ",13,0,0.0
+38,"Our revised approach will allow us to learn from the market, building software and solutions incrementally with the validation of actual customer delivery experience.
+
+",24,0,0.0
+39,"In the same way, our first DataV customers helped us identify the reusable components and accelerators. ",16,0,0.0
+40,Our go-forward approach will let us evolve and grow our solutions as our customer base grows. ,16,0,0.0
+41,"While I'm confident these initiatives, when fully implemented over the next months and [audio gap] (00:06:14) quarters, will have a positive impact on revenue growth, we cannot wait and see.
+
+",33,2,0.060606
+42,"On May 9, the board of directors approved my recommendations for reducing expense, including flattening the organization, eliminating redundancy and reductions to the team including five executives. ",27,1,0.037037
+43,"In addition to reducing cost, this structure will allow me to work closely with department leaders to ensure we are working as one team, implementing the One Bsquare initiatives in unison.
+
+",31,5,0.16129
+44,"Last week, we took the difficult step of downsizing our product development team and eliminating speculative development. ",17,0,0.0
+45,"We are rationalizing our cost structure with the initiatives I have outlined today, and anticipate continued refinements in our expense plan as we gain experience and gather feedback from these efforts.
+
+",31,2,0.064516
+46,"Ultimately, for BSQUARE to achieve profitability, we must grow revenue. ",10,0,0.0
+47,"So, I will focus most of my attention on our efforts to increase bookings through our revised sales and marketing activities. ",21,0,0.0
+48,I don't expect the initiatives discussed today will have a significant impact on our results for the next two or three quarters. ,23,1,0.043478
+49,"Until we have improved visibility, we will not provide guidance as to timing of profitability. ",15,0,0.0
+50,"I would expect by year-end, we'll have a better sense of our progress.
+
+",14,0,0.0
+51,"Now, let me turn it over to Peter Biere, our Chief Financial Officer, to discuss the first quarter of 2019 operating results.
+
+",22,0,0.0
+52,"Thank you, Ralph. ",3,0,0.0
+53,And I'll apologize in advance for the cold I'm struggling through. ,13,0,0.0
+54,"Hopefully, you'll understand me. ",5,0,0.0
+55,"First, we'll review our revenue for the first quarter. ",10,0,0.0
+56,Total revenue was $15.,4,0,0.0
+57,"1 million, within the $15 million to $17 million guidance announced in our Q4 2018 earnings call. ",17,0,0.0
+58,"Compared to the prior-year quarter, total revenue was down 27% and down 10% sequentially. ",14,0,0.0
+59,"Reviewing results by revenue grouping, third-party software revenue was $13.",10,0,0.0
+60,"1 million, lower year over year and sequentially.
+
+",8,0,0.0
+61,"The year-over-year decline was primarily driven by the loss of Honeywell's EMEA business, which we announced in our Q1 2018 earnings call. ",23,0,0.0
+62,"Both the year over year and sequential declines are also impacted by softer buying across the portfolio, attributed to the normal quarterly variability we've experienced over the past two years.
+
+",31,1,0.032258
+63,"Proprietary software revenue was $300,000, down 86% year over year and down 77% sequentially. ",15,0,0.0
+64,"The decreases were due primarily to DataV software delivery to Itron in 2018, which triggered Q1 2018 and Q4 2018 revenue recognition for the first three years of this five-year agreement. ",31,0,0.0
+65,Professional engineering services revenue which totaled $1.,7,0,0.0
+66,"7 million was down 38% year over year down 8% sequentially.
+
+",11,0,0.0
+67,The year-over-year decline was a result of a number of traditional services contracts reaching their final delivery point. ,18,2,0.111111
+68,"The sequential decrease was primarily due to several DataV-related contracts delivered during the prior quarter to existing DataV customers.
+
+",19,0,0.0
+69,"Next, I'll discuss gross profit and margins in the first quarter. ",12,0,0.0
+70,Gross profit totaled $2.,4,0,0.0
+71,4 million during the quarter or 16% of revenue. ,9,0,0.0
+72,"First quarter gross profit was down both year over year and sequentially and was within our guidance of 15% to 17% announced on our Q4 2018 earnings call.
+
+",28,0,0.0
+73,"Third-party software gross margin was 15% compared to 18% (sic) [17%] in the prior-year quarter and 17% last quarter, primarily due to a stronger mix of lower margin products in the current quarter.
+
+",33,0,0.0
+74,"Professional engineering services gross profit was 23% compared to 26% in the prior-year quarter and 24% last quarter, all driven by lower margins on certain IoT service contracts.
+
+",28,1,0.035714
+75,"Turning to operating expenses and our bottom-line results in the first quarter, total operating expense for the quarter were $5.",20,0,0.0
+76,"3 million, an improvement of $2.",6,0,0.0
+77,"4 million from the prior-year quarter reflecting the cost reductions we made over the past several quarters.
+
+",17,0,0.0
+78,"Sequentially, operating costs improved by $300,000 when compared to last quarter, excluding the goodwill impairment charge. ",17,1,0.058824
+79,You'll recall from our earnings announcement last quarter that we recorded a one-time non-cash impairment charge of $3.,19,0,0.0
+80,"7 million during the fourth quarter of 2018 to write off the carrying value of goodwill associated with a 2011 acquisition.
+
+",21,0,0.0
+81,We recorded a net loss of approximately $2.,8,0,0.0
+82,8 million or negative $0.,5,1,0.2
+83,"22 per share for the first quarter of 2019, compared to a net loss of $2.",16,0,0.0
+84,4 million or negative $0.,5,1,0.2
+85,19 per share in the year-ago quarter and a net loss of $1.,13,0,0.0
+86,8 million or negative $0.13 (sic) [$0.,8,1,0.125
+87,"14] per share without the goodwill impairment charge for the fourth quarter of 2018.
+
+",14,0,0.0
+88,"Adjusted EBITDAS, a non-GAAP financial measure defined as operating income before depreciation, amortization, stock-based compensation and goodwill impairment, was negative $2.",21,0,0.0
+89,5 million in the first quarter of 2019. ,8,0,0.0
+90,"That's compared to negative $2 million in the year-ago quarter, primarily due to lower revenue year over year and partially offset by lower operating expenses from the cost reductions we took in 2018. ",34,0,0.0
+91,"Please refer to the reconciliation to the comparable GAAP financial measures in our earnings release issued today and posted on our website, bsquare.",23,0,0.0
+92,"com, under Investors.
+
+",3,0,0.0
+93,"Moving to the balance sheet, cash, restricted cash and investments totaled $15.",12,0,0.0
+94,"3 million as of March 31, 2019 down $1.",9,0,0.0
+95,"6 million from December 31, 2018. ",6,0,0.0
+96,"Net cash usage for the quarter, which benefited from lower expense levels more than offset by lower revenues, was lower than expected primarily due to timing of receivables.
+
+",28,0,0.0
+97,Our accounts receivable balance totaled approximately $9.,7,0,0.0
+98,"7 million at March 31, 2019, about $2.",8,0,0.0
+99,3 million of which is due from Honeywell. ,8,0,0.0
+100,"We extend 270-day terms to Honeywell and pay Microsoft for these products in 45 days, so approximately $2 million of this receivable will convert to cash.
+
+",26,0,0.0
+101,"Covering expense reductions, as Ralph mentioned, we have already taken steps to reduce and align expenses with the initiatives discussed. ",20,0,0.0
+102,"We're eliminating 38 positions which reduces our workforce by approximately 25% in the second and third quarters of 2019.
+
+",20,1,0.05
+103,The annualized expense equivalent of these reductions was approximately $4.5 million. ,12,0,0.0
+104,Severance cost associated with the one-time involuntary benefit arrangement will be approximately $1.,13,0,0.0
+105,1 million in cash. ,4,0,0.0
+106,"Approximately half of these cost will be paid out during the second quarter of 2019 and the remaining cost will be paid in subsequent periods.
+
+",25,2,0.08
+107,"Moving to guidance for the second quarter of 2019, as noted in today's press release, we currently have the following expectations: Revenue in the range of $12.",28,0,0.0
+108,5 million to $14.,4,0,0.0
+109,"5 million; blended gross margin in the 15% to 17% range; and there will be a negative impact on cash in the second quarter associated with the one-time severance expense, but an easing in cash utilization in the second quarter as net losses will be moderated by lower operating expense as a result of head count reductions.
+
+",57,3,0.052632
+110,"I'll now turn the call back to Ralph for closing remarks.
+
+",12,0,0.0
+111,"Thank you, Peter. ",3,0,0.0
+112,"Clearly, this is a difficult period for us and I hope the candor of our remarks on this call give you the confidence that we understand the challenges, that we have the willingness to face them honestly, and we have a plan to address them. ",45,4,0.088889
+113,"I believe BSQUARE's reputation as an embedded software and professional service provider, our success with early industrial IoT customers at scale, and our relationships with Microsoft and Amazon provide a strong foundation upon which to build our business moving forward.
+
+",41,1,0.02439
+114,"Our Embedded OS offering coupled with the components and solution accelerators harvested from the prior date of the efforts create a rich platform for addressing our customers' need for a scalable, secure edge-to-cloud solution.
+
+",34,0,0.0
+115,I'm confident that the One Bsquare initiatives outlined here will in time put us back on the track to achieve growth and profitability. ,24,0,0.0
+116,"I'm committed to building a future based on integrity, innovation, collaboration with our customers and partners and fiscal responsibility that builds value for you, our shareholders.
+
+Thank you. ",29,0,0.0
+117,"Moderator, please open the call for questions.
+
+Thank you. ",9,2,0.222222
+118,This is Ralph again. ,4,0,0.0
+119,"Before concluding the call, on behalf of the entire BSQUARE team, I'd like to thank our investors, customers and our business partners for your interest and for your business. ",30,0,0.0
+120,We look forward to reporting back to you next quarter. ,10,0,0.0
+121,"Thank you for joining us.
+
+Thank you. ",7,0,0.0
+122,That does conclude today's conference. ,6,0,0.0
+123,Thank you all for your participation. ,6,0,0.0
+124,You may now disconnect.,4,1,0.25

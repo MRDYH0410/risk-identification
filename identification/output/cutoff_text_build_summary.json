@@ -1,0 +1,11 @@
+{
+  "contract_companies": 149,
+  "sentence_rows": 685478,
+  "document_count": 2870,
+  "text_companies": 149,
+  "a_mij_rows": 2772,
+  "top_sentences_per_firm": 24,
+  "finbert_embedding_dimensions": 3840,
+  "post_cutoff_sentence_rows": 0,
+  "label_used_in_identification": false
+}

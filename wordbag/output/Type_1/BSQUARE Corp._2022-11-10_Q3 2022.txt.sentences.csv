@@ -1,0 +1,219 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,Good day and welcome to the BSQUARE Corporation Third Quarter 2022 Earnings Call. ,13,0,0.0
+1,Today's conference is being recorded. ,6,0,0.0
+2,"At this time, I would like to turn the conference over to Ralph Derrickson, President and CEO. ",17,0,0.0
+3,"Please go ahead.
+
+",3,0,0.0
+4,"Okay, with that out of the way, let's get started. ",11,0,0.0
+5,There are four items on the agenda for our call today. ,11,0,0.0
+6,The first item is the Q3 results. ,7,0,0.0
+7,Chris will take us through what was a tough revenue quarter for us. ,13,0,0.0
+8,"After that, I'll discuss the rationale for our planning priorities for 2023 and our shift from growing revenue to achieving breakeven business operations. ",24,0,0.0
+9,I'll also cover a question that several shareholders have asked me to address and that is what we intend to do with our cash reserves. ,26,3,0.115385
+10,"Finally, we will close with a couple of governance and administrative matters and, of course, we'll have time for questions at the end.
+
+",24,2,0.083333
+11,"Chris, let's get into the Q3 results.
+
+",8,0,0.0
+12,"Thank you, Ralph, and good afternoon, investors. ",7,0,0.0
+13,I am going to take you relatively quickly through the most relevant financial highlights of the quarter. ,17,0,0.0
+14,"While these results are not what we had anticipated, they provide an important backdrop for the change in operating priorities that Ralph just mentioned. ",24,1,0.041667
+15,"Most of my financial comparisons on the call today will be to the second quarter of this year, and if not, I'll indicate where I'm comparing to other periods. ",31,0,0.0
+16,"I'll start with a review of our income statement and then move to a discussion of our balance sheet, specifically changes in our cash balance and recent short-term investments.
+
+",30,0,0.0
+17,Total revenue for the third quarter of 2022 decreased $2 million or 19%. ,13,0,0.0
+18,Partner Solutions decreased $1.,4,0,0.0
+19,"8 million and Edge to Cloud decreased $200,000. ",9,0,0.0
+20,We'll first take a closer look at the results in Partner Solutions. ,13,0,0.0
+21,Revenue in that segment decreased 19% quarter-over-quarter. ,7,0,0.0
+22,"Few large orders in each of the first two quarters bolstered our first half results, but we didn't close similarly large orders in the third quarter. ",27,0,0.0
+23,Our OS licensing customers continue to cite struggles with their supply chains causing delays in product launches and purchasing decisions. ,20,3,0.15
+24,"Further, the threat of recession and increasing interest rates seem to have affected ordering patterns, as our customers have become exceptionally cautious about inventories and near-term demand for their products.
+
+",30,3,0.1
+25,"In the Edge to Cloud segment, total revenue in the quarter was $800,000, down $200,000 or 20%. ",19,0,0.0
+26,The second quarter included one-time revenue stemming from a contract amendment that renewed the relationship with one of our largest customers. ,21,1,0.047619
+27,"As we noted last quarter, this contract amendment both extended our relationship and stabilized revenue recognition with this customer, albeit at a quarterly rate lower than was recorded in the second quarter. ",32,0,0.0
+28,"Overall, we have strong relationships with the customers in this segment and have clear visibility to their needs and plans.
+
+",20,0,0.0
+29,Turning now to gross profit. ,5,0,0.0
+30,"Commensurate with the quarterly revenue decline, total gross profit decreased $500,000, driven again by the Partner Solutions segment. ",19,1,0.052632
+31,"Gross margin rate for that segment was 13%, roughly in line with the second quarter, indicating that the $300,000 decrease in gross profit dollars was fundamentally driven by the 19% revenue decline rather than by pricing or mix changes. ",40,0,0.0
+32,"As we've discussed previously, the cost of revenue in the Edge to Cloud segment tends to be fairly stable, resulting in gross profit dollars moving in correlation with revenue. ",30,0,0.0
+33,"This remained true for the third quarter of 2022, as both segment revenue and gross profit decreased to $200,000 compared to the prior quarter.
+
+",25,0,0.0
+34,"In better news, operating expense controls remain a relative bright spot in our financial picture. ",15,0,0.0
+35,Total operating expenses in the third quarter were $2.,9,0,0.0
+36,"3 million, which was essentially flat to the second quarter. ",10,0,0.0
+37,Both of the expense categories on our income statement were flat quarter-over-quarter. ,12,0,0.0
+38,"Overall, loss from operations for the quarter was $1.",9,0,0.0
+39,"2 million compared to the second quarter loss from operations of $700,000. ",13,0,0.0
+40,Net loss for the quarter was $1.,7,0,0.0
+41,1 million or $0.,4,0,0.0
+42,"05 per diluted share, which was more than the second quarter net loss of $600,000 or $0.",18,0,0.0
+43,03 per diluted share. ,4,0,0.0
+44,"The increased loss was directly attributable to the decrease in revenue.
+
+",11,1,0.090909
+45,Turning now to the balance sheet. ,6,0,0.0
+46,I want to call your attention to an investment strategy we implemented during the quarter. ,15,0,0.0
+47,We purchased $22.,3,0,0.0
+48,1 million in treasury bills to take advantage of rising interest rates while maintaining a focus on liquidity. Approximately $11.,20,1,0.05
+49,4 million was invested in T-bills with a maturity of less than 90 days and is classified as a cash equivalent on the balance sheet. ,25,0,0.0
+50,The remaining investment of $10.,5,0,0.0
+51,7 million had a maturity of just over 90 days and is classified as a short-term investment. ,17,0,0.0
+52,"This laddered investment strategy will continue into the foreseeable future, liquidity of the business, and our ability to deploy cash as needed and warranted has not changed. ",27,0,0.0
+53,"In total, cash, cash equivalents, restricted cash, and short-term investments totaled $37.",12,0,0.0
+54,"1 million on September 30, 2022. ",6,0,0.0
+55,"While this reflects a net cash use of $3 million since December 31, 2021, our liquidity position remains healthy as is the rest of our balance sheet, with mostly current receivables and no debt.
+
+",34,0,0.0
+56,"I'll turn it back to Ralph now to discuss how these financial results have influenced our plans and priorities for 2023.
+
+",22,0,0.0
+57,"Thank you, Chris. ",3,0,0.0
+58,There are no two ways about it. ,7,0,0.0
+59,"Q3 was a difficult quarter, but as I like to say to my team, facts are friendly. ",17,1,0.058824
+60,"So, let's talk about those facts and what we're going to do about them. ",16,0,0.0
+61,"Partner Solutions remains our primary cash-generating business segment and as such, it will continue to be a focus. ",18,0,0.0
+62,The segment has been significantly impacted by supply chain issues and economic conditions that we expect will continue into Q4 and 2023. ,22,1,0.045455
+63,"Earlier this year, we invested in strengthening our customer account management team. ",12,0,0.0
+64,"For reasons we've covered, these investments haven't yet paid off in top line revenue, but they have allowed us to deepen our customer relationships, giving us better visibility into customers' issues, future product development plans and their requirements. ",40,0,0.0
+65,"BSQUARE has a reputation as the premier provider of technical support and customer service, and we will continue to build on that reputation in 2023.
+
+",25,1,0.04
+66,Our Edge to Cloud business provides an important validation of our IoT operating abilities. ,14,0,0.0
+67,"We have continued to work closely with our large customers this year to build a profitable, sustainable business. ",18,0,0.0
+68,"In addition to ongoing consulting work, we provide critical IoT operations services for these customers. ",15,0,0.0
+69,"The segment is also an important source of revenue and cash for us.
+
+",13,0,0.0
+70,"On our last call in August, Chris took you through an in-depth discussion of our SquareOne offering and I reviewed our plan for investing and marketing SquareOne. ",27,0,0.0
+71,"Unfortunately, sales pipeline development has been slower than we modeled in our plan for 2022. ",15,0,0.0
+72,We believe that there are a combination of factors at play. ,11,0,0.0
+73,"First, there were delays in our marketing, which we have now resolved, including launching a new website that reflects our enhanced branding and product messaging. ",25,1,0.04
+74,"Second, we've encountered challenges unseating internally developed, but less robust solutions. ",12,0,0.0
+75,"And lastly, we are finding that prospective customers require longer evaluation cycles for a product that we become a part of their critical operating infrastructure. ",25,1,0.04
+76,We are addressing these issues on a case-by-case basis. ,9,0,0.0
+77,"But the net result is that sales are taking longer than we assumed in our 2022 planning.
+
+",17,1,0.058824
+78,"Based on early selling experience, we continue to refine our sales and marketing strategy. ",14,0,0.0
+79,"With our existing OS licensing customers, we are shifting to a partnership selling model. ",14,0,0.0
+80,We believe SquareOne creates a new revenue opportunity for our OS licensing customers and in turn improves their offering to their customers who are the ones operating and managing systems of devices. ,32,0,0.0
+81,"For customers new to BSQUARE, those who are not running Windows IoT or those who are operating devices themselves, we will sell SquareOne directly, emphasizing our multi-OS capabilities as a key differentiator.
+
+",32,1,0.03125
+82,"Given this set of facts, our plans need to change and so we are shifting our priorities for next year. ",20,0,0.0
+83,Our planning priority for 2023 is to achieve breakeven business operations. ,11,0,0.0
+84,"This shift doesn't mean we'll stop investing in marketing or revenue growth in 2023, but it does mean that the timing and amount of the investment will be subject to both the business opportunity and our financial results. ",40,2,0.05
+85,Establishing a breakeven posture will require changes both in the way we acquire new revenue and how we manage our costs. ,21,1,0.047619
+86,"We are working on those changes now as a leadership team to prepare ourselves for the more challenging economic environment we expect in 2023.
+
+I'm a pilot. ",28,1,0.035714
+87,I fly private airplanes. ,4,0,0.0
+88,"And as a pilot, I like to have a plan for the worst-case scenario, so I am ready for any eventuality. ",21,0,0.0
+89,"Fortunately, we don't have a cash problem. ",8,0,0.0
+90,Our challenge is being ready to operate successfully with potentially lower and slower growing revenue than we had previously planned. ,20,0,0.0
+91,"Emerging as a company that can operate within our means will put us in control of our own destiny and position us to exploit opportunities at the intersection of preparation and discipline.
+
+",32,4,0.125
+92,Turning our attention now to another question that I know is on shareholders minds and that is what we intend to do with our large cash reserves. ,27,2,0.074074
+93,We believe cash and liquidity will be an increasingly scarce commodity as the economic uncertainty continues into 2023. ,18,2,0.111111
+94,Adopting breakeven as a planning requirement will allow us to preserve cash for investing in organic growth as it is merited. ,21,2,0.095238
+95,It will also allow us to consider other opportunities for building value. ,12,0,0.0
+96,"Earlier in 2022, the board formed a Mergers and Acquisitions Committee to consider strategic alternatives on a case-by-case basis. ",19,0,0.0
+97,That effort will continue in Q4 and in 2023 running in parallel with our efforts to grow the business organically. ,20,2,0.1
+98,Several shareholders have asked me have we considered a stock repurchase or special dividend. ,14,0,0.0
+99,I want to assure you that the board has been and will continue to consider carefully all options for capital allocation. ,21,1,0.047619
+100,"Decisions regarding capital allocation will be informed by our 2023 plan that is in development now, and I have no decisions to report today.
+
+",24,2,0.083333
+101,"Before we close the call, there are a couple of governance and administrative matters that I would like to cover. ",20,0,0.0
+102,"Our 2022 annual shareholder meeting will take place later this month on Tuesday, November 29. ",15,0,0.0
+103,"We will return to a June meeting cadence next year with the 2023 annual shareholder meeting scheduled for Thursday, June 15, 2023, as was announced in our press release and 8-K filed today. ",33,1,0.030303
+104,"On October 18, we announced that we had entered into a cooperation agreement with Richard Karp, a large shareholder. ",19,0,0.0
+105,"As a part of that, we agreed to put forth a plan to declassify the board of directors. ",18,0,0.0
+106,"Plan will seek to eliminate board classes in a phased manner over three years, resulting in one-year terms for all directors. ",21,3,0.142857
+107,We will present that plan at the 2023 annual meeting of shareholders. ,12,1,0.083333
+108,It is not being presented at and has no effect on the annual meeting of shareholders scheduled to occur later this month. ,22,0,0.0
+109,"Also, as a part of the agreement, Mr. ",8,0,0.0
+110,Karp has withdrawn his director nominees for the 2022 annual meeting. ,11,0,0.0
+111,"Declassification of the board will bring us in line with governance best practices, and I'm optimistic we will succeed where prior efforts failed to get sufficient shareholder support.
+
+",29,2,0.068966
+112,"Okay, with that operator, please open the line for questions. ",10,1,0.1
+113,"Because we don't often get many questions on our calls, I'll remind you that if you would like to arrange a follow-up conversation, please send an e-mail to investorrelations@bsquare.com. ",33,3,0.090909
+114,"Operator, please open the line.
+
+Hey, guys. ",7,0,0.0
+115,"Tough quarter for you guys and quite frankly, from what I can tell, pretty much everyone else. ",17,0,0.0
+116,"So, on that note, I really have two questions. ",9,1,0.111111
+117,I saw you guys have kind of started to market the SquareOne more so than you have in the past. ,20,0,0.0
+118,"What's intriguing is your partnership plan to me potentially in, I guess what I really want to know is what is the competitive advantage that that product has over something else that they or you would be selling?
+
+Yeah. ",40,0,0.0
+119,"Hey, [ph] Steve (00:14:41). Great question. ",8,0,0.0
+120,"So, what we're finding in our selling is that most of our OS licensing customers, not all but most, build the devices and then they sell them to their customers who in turn then operate the systems of devices. ",40,0,0.0
+121,We thought that they would be wanting to offer SquareOne as an extension of their brand. ,16,0,0.0
+122,"But what, in fact, we're finding is that they're interested in introducing us and selling in partnership to sell that service to their customer. ",26,0,0.0
+123,"So, we see an opportunity to create revenue for them and stickiness for their customers and prove their product offering. ",20,0,0.0
+124,"But instead of selling to our existing OS customers, we're selling to their customers. ",15,0,0.0
+125,The big advantage I think that this gives us is that these are relationships that are pre-existing. ,17,0,0.0
+126,We know our OS licensing customers and they know their customers. ,11,0,0.0
+127,"So, we're building on a relationship of trust with people that have been working together for some period of time.
+
+",21,0,0.0
+128,"I think the other big differentiator is we're finding many of our customers are considering moving from not just Windows IoT, but other operating systems and multi-OS environments. ",29,0,0.0
+129,"And in some cases customers have come to us specifically about being able to run in a multi-OS configuration.
+
+Okay, okay. ",21,0,0.0
+130,"Second question, it really has to do more with market awareness. ",11,1,0.090909
+131,"I mean, you guys have been around for over 25 years. ",11,0,0.0
+132,You've worked with over 600 customers in the last two years alone. ,13,0,0.0
+133,You've managed millions of devices. ,6,0,0.0
+134,"You have, what, 40 something employees, you're still doing [ph] $30 million something and $40 million (00:16:14) in revenue. ",22,0,0.0
+135,I can buy your company and you'd have to write me a check for $15 million based on your current valuation. ,22,0,0.0
+136,"To me, that's absurd, but that's the market's going to go to a nuance, obviously. ",18,0,0.0
+137,"Well, that being said, when you guys if or when you guys do get traction on what you're selling, do you have any plans on some marketing awareness, investor relations, hitting the road, pounding the pavement to tell your story?
+
+Yeah. ",42,0,0.0
+138,"Great question, [ph] Steve (00:16:47). ",7,0,0.0
+139,"And you know how you and I have spoken in the past and how I feel about, how we're valued. ",21,0,0.0
+140,"I mean, obviously, you can do the math. ",8,0,0.0
+141,"Given our cash position and our number of shares, we seem to be trading below our value. ",17,0,0.0
+142,"Most importantly and I think I want to reiterate something, we think we have something that will work. ",18,1,0.055556
+143,We're not going to pound our chest too much until it is working. ,14,0,0.0
+144,"And so, I've been and perhaps too conservative in that, but my tendency is I'd rather get some things done, some wins under my belt, and then talk about those wins as opposed to talking to futures. ",39,1,0.025641
+145,"I mean, BSQUARE in recent history, certainly before I arrived, there was a lot of discussion about futures and I like the present to speak loudly and then I'll amplify that as it starts to grow.
+
+",37,0,0.0
+146,"So, yeah, I would love to hit the road, but I'm going to probably hold fire until I got more customers that I can talk about and more good news to talk about. ",34,0,0.0
+147,"And then, I think that's absolutely appropriate. ",8,0,0.0
+148,"But I'm open to suggestions and I'm always willing to listen to what shareholders think about how quickly I should do that.
+
+",24,1,0.041667
+149,"Well, no, I think playing right as far as that's concerned. ",12,0,0.0
+150,"We have a story, you do need to tell it at some point though. ",14,0,0.0
+151,"Hopefully, at some point you will have a story. That's it. ",12,0,0.0
+152,"Thank you, guys, for the question. ",6,0,0.0
+153,"I appreciate it.
+
+Yeah. ",4,0,0.0
+154,"Thanks, [ph] Steve (00:18:09).
+
+",6,0,0.0
+155,"It appears there are no further questions at this time and I'll turn the conference back for any additional or closing remarks.
+
+",23,1,0.043478
+156,"Thank you and thank you, investors, for taking the time to participate in our call. ",15,0,0.0
+157,"We appreciate your interest in BSQUARE and we look forward to seeing you at the shareholder meeting on November 29. Thank you.
+
+",22,0,0.0
+158,This concludes today's call. ,5,0,0.0
+159,Thank you for your participation and you may now disconnect.,10,2,0.2

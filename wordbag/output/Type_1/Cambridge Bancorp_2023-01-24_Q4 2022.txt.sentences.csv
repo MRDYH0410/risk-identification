@@ -1,0 +1,314 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I would now like to turn the conference over to Mr. ,11,0,0.0
+1,"Denis Sheahan, Chairman, President and Chief Executive Officer. ",8,0,0.0
+2,"Please go ahead, sir.
+
+",4,0,0.0
+3,I'm pleased to report another solid year at Cambridge Bancorp. ,11,0,0.0
+4,"Loan growth was robust, asset quality remains excellent, capital grew very nicely, and the net interest margin expanded during the year; all of this balanced against a challenging period for deposit growth and wealth revenue as a result of market volatility and interest rates. ",44,4,0.090909
+5,Organic loan growth excluding merger balances continued into the fourth quarter in both commercial and residential lending with 3.,19,0,0.0
+6,6% linked-quarter growth and year-over-year growth of 13.3%. ,9,0,0.0
+7,Core deposits excluding merger balances decreased by 5.,8,0,0.0
+8,"2% during the year as a result of increased market competition, attractive yields within the fixed income markets, and clients using funds for other opportunistic investments.
+
+",26,0,0.0
+9,Wealth management assets decreased primarily due to market volatility during the year. ,12,0,0.0
+10,Client assets under management and administration totaled $4 billion as of year-end 2022. ,13,0,0.0
+11,The tangible common equity ratio rose to 8.,8,0,0.0
+12,12% as of year-end and the company delivered a return on average assets of 1.,15,0,0.0
+13,1% and a return on tangible common equity of 14.,10,0,0.0
+14,"18%, both on an operating basis.
+
+",6,0,0.0
+15,"Another highlight was the completion of our merger with Northmark Bank, adding three new markets and approximately $430 million in banking assets, and we are on track for system integration in the second quarter of this year. ",37,0,0.0
+16,We also announced a $0.,5,0,0.0
+17,03 per share increase to the quarterly common stock dividend to $0.,12,0,0.0
+18,"67 per share, a 5% increase for the first quarter of 2023. ",12,0,0.0
+19,"Importantly, asset quality remains superb with non-performing assets are just 12 basis points of total assets.
+
+",16,0,0.0
+20,"I thought I'd take an opportunity to provide insight into a segment of the bank's loan portfolio that gets questions from investors; that's the office lending portfolio, and it's understandable why we get and other institutions get those questions post-pandemic. ",44,1,0.022727
+21,Our office lending portfolio represents 8% of the total loan portfolio or $319 million. ,14,0,0.0
+22,The average loan-to-value at origination was 48%. ,7,0,0.0
+23,"In particular, questions seem to focus on the urban areas, in the cities and our exposure there. ",17,3,0.176471
+24,The City of Boston office lending market for us represents 2% of the total loan portfolio with a weighted average loan-to-value at origination of 40%. ,25,0,0.0
+25,The City of Cambridge represents 1% of the total loan portfolio with a weighted average loan-to-value at origination of 41%. ,20,0,0.0
+26,"There are no delinquencies in the office lending portfolio and all loans are pass-rated.
+
+",14,0,0.0
+27,"Before I bring Michael in to make a few comments, I'll make a general comment regarding our outlook for 2023. ",21,0,0.0
+28,"While we expect this year may bring a recession and a year of slower balance sheet growth in both loans and deposits, we are prepared for the worst. ",28,0,0.0
+29,"Capital and reserve levels are very adequate, and based on our emphasis of conservative loan underwriting we believe we are well prepared for whatever environment we are presented with. ",29,5,0.172414
+30,"In addition to these areas, our focus will be on controlling the cost of funds and evaluating opportunities to reduce operating expenses where feasible. ",24,1,0.041667
+31,"Overall, I continue to be immensely proud of my team's support of clients, of one another and our communities throughout 2022.
+
+",22,0,0.0
+32,"I will now ask Michael to make a few comments regarding the fourth quarter and the outlook for 2023. Michael?
+
+Thanks, Denis. ",22,0,0.0
+33,"Good morning, everyone. ",3,0,0.0
+34,"To highlight a few items within the quarter, diluted operating earnings per share were $1.",15,0,0.0
+35,92 for the fourth quarter and $7.,7,0,0.0
+36,80 for the full year. ,5,0,0.0
+37,The adjusted net interest margin which excludes the impact of merger-related loan accretion increased by 8 basis points to 3.01%. ,21,0,0.0
+38,"Loan accretion during the fourth quarter was approximately $915,000 or 7 basis points on a GAAP basis. ",18,0,0.0
+39,"The cost of deposits, excluding wholesale deposits, increased by 21 basis points to 45 basis points for the quarter as a result of client request for increased rates.
+
+",28,0,0.0
+40,"Provision for credit loss in the fourth quarter consisted of two primary items, the first being the non-recurring Day 2 CECL reserve build associated with the Northmark merger of $2.",30,1,0.033333
+41,2 million pre-tax and the remainder or $1.,8,0,0.0
+42,4 million pre-tax associated with proactive reserve build. ,8,0,0.0
+43,"Within noninterest income for the quarter, wealth management revenue decreased from the third quarter due to approximately $450,000 in revenue associated with seasonal tax preparation fees. ",27,1,0.037037
+44,"On noninterest expenses for the quarter, professional services were increased from the third quarter, primarily as a result of consulting expenses associated with a renegotiation of our core data service provider contract and other various contract reviews. ",37,1,0.027027
+45,"This provided a material benefit to the run rate of technology costs in 2023 and beyond and it is an important factor in managing increases to noninterest expenses.
+
+",28,0,0.0
+46,"To that end, during 2023, we will look to use investment cash flow and net new client growth to reduce the approximate $487 million borrowing and wholesale CD position that existed at the end of 2022, to the extent possible. ",40,1,0.025
+47,"If achieved, this will create a situation where total assets would remain fairly consistent to year-end 2022. ",17,1,0.058824
+48,Investment securities are expected to be reduced between $100 million and $150 million based upon current cash flow expectations. ,19,0,0.0
+49,The adjusted margin is expected to be within 2.,9,0,0.0
+50,"85% to 3% for the full year of 2023.
+
+",9,0,0.0
+51,"Moving to non-interest income, the largest component of this category is wealth management revenue. ",14,0,0.0
+52,Our assumption of a reduction within noninterest income of between 0% and 5% is derived from two key items: lower BOLI income and the lower starting point of assets under management. ,31,0,0.0
+53,"Within noninterest expense, we expect increase in operating expenses of between 0% and 3% for 2023. ",16,0,0.0
+54,This is off a base level of operating expenses of $107.,11,0,0.0
+55,3 million in 2022. ,4,0,0.0
+56,The allowance for credit loss range of 90 to 100 basis points expects the continued strong asset quality that you've seen historically from Cambridge Bancorp. ,26,1,0.038462
+57,"And we assume current unemployment forecast remain consistent throughout 2023, which has an ending unemployment rate in the fourth quarter of 4.23%.
+
+",23,1,0.043478
+58,"Finally and importantly, capital. ",4,0,0.0
+59,"Given the company's earnings profile, we would expect a tangible common equity ratio to continue to build throughout 2023, approaching 9% given the various ranges included within our guidance.
+
+",30,0,0.0
+60,"MJ, now we will open the line for questions.
+
+Hey, guys. Good morning.
+
+",13,1,0.076923
+61,"Good morning, Mark.
+
+",3,0,0.0
+62,"Denis, in the slide – in the earnings release, rather, you said that you see evidence of a slowdown. ",18,0,0.0
+63,"What kind of evidence are you seeing out there with borrowers?
+
+",11,0,0.0
+64,"Well, I think, Mark, obviously, the obvious one is in the residential space given the increase in rates. ",18,0,0.0
+65,"It's really slowed down activity in that area, but that also extends into the commercial side, at least for us. ",21,0,0.0
+66,"We, in talking with our clients, there's sort of this broad uncertainty among business clients. ",16,0,0.0
+67,I think we'd all like some clarity as to when the Fed will end its campaign on raising interest rates. ,21,3,0.142857
+68,There's a slowdown in commercial real estate transaction volume. ,10,0,0.0
+69,"I think the best way I can describe it for you, Mark, is in terms of transactions for investors, there is today – this of course may change – is a large bid-ask spread. ",32,2,0.0625
+70,"Sellers are not adjusting their exit cap rates to reflect today's interest rate environment, and then buyers are challenged to make deals work due to the higher rate environment. ",30,1,0.033333
+71,So that's a segment of our business that we think will be slower. ,14,0,0.0
+72,"It doesn't mean there's not going to be any transactions, but we think it'll be slower.
+
+",19,0,0.0
+73,"I think construction which isn't a huge emphasis for us, construction costs are high. ",15,0,0.0
+74,"Finding skilled labor is tough still in our market, so I think those in particular would be areas. ",18,0,0.0
+75,"And I've commented in the past on the innovation economy in Massachusetts which is such an important, fundamental strength of our economy, I would characterize it as experiencing a modest downturn. ",32,0,0.0
+76,"There are lay-offs evident in some companies to preserve cash and to extend the runway, but there still is an optimistic long view of the innovation economy in the state. ",30,0,0.0
+77,"The larger companies are still expanding, but there certainly is – I characterize it as a modest downturn. ",17,0,0.0
+78,"So I think it's reasonably widespread across the business community and then the consumer section as well as I mentioned in my first comment.
+
+Okay. ",26,0,0.0
+79,That's helpful. ,3,0,0.0
+80,"And then, Mike, a couple of modeling-related questions. ",8,0,0.0
+81,"First, so your margin guidance of 2.",7,0,0.0
+82,85% to 3% excludes loan accretion. ,6,0,0.0
+83,"So if we were to kind of add that back, it'll sort of be an additional 5 to 7 basis points roughly? ",23,0,0.0
+84,"Is that fair?
+
+Yeah. ",4,0,0.0
+85,"It's about right, Mark, yeah.
+
+",6,0,0.0
+86,"On the reported margin, okay. ",5,0,0.0
+87,And do you have a feel for the trajectory of the margin throughout the year? ,15,0,0.0
+88,"How are you modeling it?
+
+Yeah. ",6,0,0.0
+89,"So, I think you're going to see lower in the first half and then it'll recover in the second half just because we'll have greater time for new asset cash flows to come on at higher yields.
+
+Okay, great. ",42,0,0.0
+90,"And then, I heard your guidance about sort of expenses. ",10,0,0.0
+91,Is sort of $27.,4,0,0.0
+92,"5-ish million a reasonable run rate in the first quarter, do you think?
+
+",13,0,0.0
+93,"So if you take the full year, I think you're just dividing it by 4, I think that's reasonable. ",21,0,0.0
+94,"I mean, the first quarter always has a little bit higher expenses just because of payroll taxes and the like, right? ",21,1,0.047619
+95,"But on average, that's about right.
+
+Okay. ",8,0,0.0
+96,"And then, I guess I was curious, sort of a more strategic question. ",13,2,0.153846
+97,You had a fair number of senior executives retire recently. ,10,0,0.0
+98,"I'm curious, does that signal any changes in strategy or incremental focus on any particular lines of business?
+
+No, no. ",21,0,0.0
+99,"I mean, retirements happen and we're prepared for that. ",10,0,0.0
+100,We're very pleased with the succession plan and succession planning we had in place in the Commercial Banking division with two of our team step up into the Chief Commercial Banking Officer role and the Chief Credit Officer role. ,40,0,0.0
+101,"so that's really terrific, the succession planning there. ",9,0,0.0
+102,"We are initiating a search process for a new Head of Wealth Management, so that will be an important position for us to fill here in the first half of this year and we feel optimistic about our ability to do so. ",42,1,0.02381
+103,"But it doesn't signal anything other than people retire every so often.
+
+Thank you.
+
+",15,0,0.0
+104,The next question comes from Steve Moss with Raymond James. ,10,1,0.1
+105,"Please go ahead.
+
+Hey, guys. ",5,0,0.0
+106,"This is [ph] Thomas Reid (16:00), Steve's RA. ",10,0,0.0
+107,"Can you offer us some insight on where new loan yields are today?
+
+Yeah. ",14,0,0.0
+108,I can give you a little bit there. ,8,0,0.0
+109,"So on the residential side of the house, for 30-year we're in the 6s. ",15,0,0.0
+110,7/1 ARMs are around 5/8 today. ,8,0,0.0
+111,"On the commercial side of the house for fixed rate, it's in the high 5s, low 6s.
+
+Okay, great. ",20,0,0.0
+112,"Also wondering, can you give us an update on sort of how you're feeling about deposit pricing and beta going into 2023?
+
+Sure. ",24,0,0.0
+113,"So through the cycle thus far, our cumulative beta on our cost of deposits excluding wholesale was about 7%. ",19,0,0.0
+114,"When you look at the last cycle, our beta was around 26%. ",12,0,0.0
+115,"This cycle, we expect it to be a little bit higher so we're assuming about a 30% through-the-cycle beta.
+
+Okay. ",21,0,0.0
+116,That's helpful. Okay. ,4,0,0.0
+117,"That's it from me. Thanks, guys.
+
+Thank you.
+
+Good morning.
+
+",11,0,0.0
+118,"Good morning, Chris.
+
+Yeah. ",4,0,0.0
+119,Just wanted to follow-up on the prior question as far as the betas. ,13,0,0.0
+120,"Do you see – like, you had pretty good organic deposit growth this past quarter, looking for net growth over 2023 as well. ",22,0,0.0
+121,"Do you think that beta ramps up in the first quarter and then slows or do you think it's going to be fairly consistent throughout 2023?
+
+Yeah. ",28,0,0.0
+122,"I mean, Chris, it's certainly hard to tell and it's difficult to predict consumer and business behavior in this environment. ",22,2,0.090909
+123,"But if you look at what's happened, you've seen an increase in deposit costs since Q4 of last year. ",21,0,0.0
+124,We expect deposit costs to continue to increase consistent with that guidance I talked about in terms of beta. ,19,0,0.0
+125,"But the timing of it, it's difficult to tell.
+
+",10,0,0.0
+126,"And just also being careful there, Mike, on – I think Chris mentioned growth in Q4. ",15,0,0.0
+127,"Can you correct that?
+
+Yeah. ",5,0,0.0
+128,"Chris, so when you look at deposits, just when you exclude the impact of the merger, we actually had a slight decline in core deposits during the fourth quarter.
+
+Okay. Got it. Okay. ",33,0,0.0
+129,"And then, as far as the securities run-off, the $100 million to $150 million I think you mentioned for 2023, is the maturity schedule for that fairly consistent over the course of the year or is there any big chunks coming in at one point or the other?
+
+",48,0,0.0
+130,"No, it's fairly consistent.
+
+Okay. ",6,0,0.0
+131,"And then as far as the wealth management AUM for the fourth quarter, how much was the kind of gross inflows versus the market impact?
+
+",25,0,0.0
+132,"So during the fourth quarter, we had net client flows or net client loss of about $17 million. ",18,0,0.0
+133,"Market impact during the fourth quarter was $230 million.
+
+Okay. Great. ",11,0,0.0
+134,"And are you guys targeting or do you have any specific targets as to net client flows or kind of organic growth ex-market activity on the wealth management segment for 2023?
+
+",31,0,0.0
+135,"We do [ph] but we haven't (19:42) typically put that out there, Chris.
+
+Okay, got it. ",18,0,0.0
+136,"And for the loan derivative income, obviously kind of a low point this quarter. ",14,0,0.0
+137,"Do you see any signs of that kind of improving in the near-term or is it kind of remaining a little bit of a [ph] debt (20:01) environment for the foreseeable future?
+
+",33,0,0.0
+138,"So we're very interested in continuing to do derivatives with our clients, something that we're pushing on. ",19,0,0.0
+139,"To the extent that we're successful, you'll see an increase in derivative income. ",15,0,0.0
+140,But clients are intelligent. ,4,0,0.0
+141,"I mean, they may be looking for fixed rate right now. ",11,0,0.0
+142,That may change as we go throughout the course of the year. ,12,0,0.0
+143,"It's always been something that's moved up and down dependent upon client preference.
+
+Okay. Got it.
+
+",18,1,0.055556
+144,"We're assuming, Chris, that 2023 will not be a robust year of loan growth per sort of my earlier comments in terms of what's happening in the marketplace. ",30,2,0.066667
+145,"Should that change, I think the derivative revenue would also change.
+
+Great. ",12,0,0.0
+146,Appreciate the time. ,3,0,0.0
+147,"Thanks for taking my questions.
+
+Sure. Thank you.
+
+",8,2,0.25
+148,The next question comes from Bernard Horn with Polaris. ,9,1,0.111111
+149,"Please go ahead.
+
+Yeah. Good morning. ",6,0,0.0
+150,Two quick questions. ,3,0,0.0
+151,"The first is on loan, your loan expectations on growth is like 0% to 5%. ",15,0,0.0
+152,"And I'm just curious if you have – and you had pretty good organic loan growth last year, I think, it was about 13%, excluding the Northmark merger. ",28,0,0.0
+153,"I'm just wondering if you can – are there any scheduled repayments on the loan portfolio that would kind of need, therefore, you'd need to have higher growth to offset that or is it just your expectation that the economy is going to be a little bit softer?
+
+",49,0,0.0
+154,"I think, it's the latter. ",6,0,0.0
+155,"Mike, would you agree?
+
+Yes.
+
+",5,0,0.0
+156,"It's the latter, Bernie. Just softness. ",7,0,0.0
+157,"The borrowers are generally on the sidelines, building cash and I think waiting to see what the new environment where we end up. ",23,0,0.0
+158,We're hearing of projects sort of being mothballed. ,9,0,0.0
+159,"Just people – the uncertainty is, we understand why this is happening, but the uncertainty is not welcomed by a lot of commercial borrowers.
+
+Sure. Makes sense. ",26,0,0.0
+160,"And then, on your loan pay-offs, did you have anything material in 2021 that would have been higher had you not had the pay-offs?
+
+",24,0,0.0
+161,"No, I don't think [ph] so (22:35).
+
+",9,0,0.0
+162,And then on the – that's fine. ,7,0,0.0
+163,"On the deposit side, it looks like you've got a tick-up in, like, wholesale deposits. ",16,0,0.0
+164,Is that something you have looked to increase in prior year and the upcoming year? ,15,0,0.0
+165,"Or is it just things that came your way, because people are looking for yield?
+
+",15,0,0.0
+166,"No, Bernie, it's really – it's an alternative to Federal Home Loan Bank basically.
+
+Yeah.
+
+",16,0,0.0
+167,This is accounting for the robust loan growth we had and some deposit outflows for those clients who are searching for yield. ,22,0,0.0
+168,So it's either Federal Home Loan Bank or brokered CDs. ,11,0,0.0
+169,It's nothing other than that. ,6,0,0.0
+170,We put them basically in the same category. ,8,0,0.0
+171,"We've about $480 million of wholesale funds.
+
+Yeah. Okay. ",10,0,0.0
+172,That was my follow-on question. ,5,0,0.0
+173,"So how does it compare to the FHLB borrowing, so great. All right. Well, thanks. ",15,0,0.0
+174,"That's all I had. Good quarter.
+
+Thanks, Bernie. Thank you.
+
+Thanks, Bernie.
+
+",13,0,0.0
+175,This concludes our question-and-answer session. ,5,0,0.0
+176,"I would like to turn the conference back over to Denis Sheahan for any closing remarks.
+
+",16,0,0.0
+177,"Thank you, everybody, for your participation. ",6,0,0.0
+178,We look forward to speaking to you again at our next earnings release conference call.,15,0,0.0

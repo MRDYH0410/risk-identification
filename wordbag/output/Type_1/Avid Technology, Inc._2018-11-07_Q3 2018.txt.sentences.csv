@@ -1,0 +1,439 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Good day, and welcome to the Avid Q3 Earnings Conference Call. ",11,0,0.0
+1,"Today's conference is being recorded.
+
+",6,0,0.0
+2,"At this time, I would like to turn the conference over to Dean Ridlon. ",14,0,0.0
+3,"Please go ahead, sir.
+
+",4,0,0.0
+4,"Thank you, operator, and good evening everyone. ",7,0,0.0
+5,"I am Dean Ridlon, Vice President of Investor Relations at Avid Technology. ",12,0,0.0
+6,Welcome to our Q3 2018 earnings call. ,7,0,0.0
+7,"With me today are Jeff Rosica, Avid's CEO and President; and Ken Gayron, Avid's Executive Vice President and Chief Financial Officer.
+
+",23,0,0.0
+8,"On our call today, we will be using both non-GAAP measures and certain operational metrics, both of which are defined in our Form 8-K and supplemental financial and operational datasheet available on our Investor Relations webpage. ",36,1,0.027778
+9,"These non-GAAP measures are also reconciled with GAAP measures in the tables to our press release and in the supplemental financial and operational datasheet available on the Investor Relations section of our website.
+
+",33,0,0.0
+10,"And now, I'd like to turn the call over to Jeff.
+
+",12,0,0.0
+11,"Thank you, Dean, and thanks to everyone for joining us today for Avid's third quarter results call.
+
+",18,0,0.0
+12,"Along with Ken and me, our leaders for products, marketing and sales will review how their functions are sharpening our overall operational performance, while increasing execution and how our work would translate into improvement in Avid's financial results.
+
+",39,4,0.102564
+13,"We will also host a couple of panel sessions featuring participations from some of our largest customers and strategic partners that hopefully will bring an additional dimension of valuable insights.
+
+",30,2,0.066667
+14,"Our CFO, Ken Gayron, will provide a reminder about our Investor Day later on during this call. ",17,1,0.058824
+15,"So, before Ken gets started, let me give you some of the details behind our Q3 results. ",17,0,0.0
+16,I'd like to offer my own observations on the quarter and looking forward to Q4 and 2019. ,18,0,0.0
+17,"So, let's get started.
+
+",5,0,0.0
+18,Avid's new management team is hard at work. ,9,0,0.0
+19,We're continuing to sharpen our strategy and making the needed operational refinements to enhance our business and deliver better financial results. ,22,0,0.0
+20,"One indicator of success can be seen in how we've been moving our business more towards software and subscriptions, which are contributing to a steady increase in recurring revenue.
+
+",30,0,0.0
+21,"We're also continuing to see strong growth in subscriptions and other key strategic elements of our business that represent a significant contribution to our revenue and more importantly to our bottom line.
+
+",33,0,0.0
+22,"Another indicator is our initial progress in establishing the necessary operational improvements that we've begun to make so that our business functions run more efficiently and at a lower cost, which is part of the $20 million internal operational efficiency initiative discussed on our last earnings call.
+
+",48,0,0.0
+23,"We're encouraged by the improvement in our income statement during Q3, as it shows the implementation of our planning is beginning to yield results. ",25,0,0.0
+24,"That said, it remains clear to us that we have more work to do to return Avid to consistent revenue growth and generate stronger free cash flow.
+
+",27,0,0.0
+25,"Before Ken reviews the financials, let me add a bit of color to highlight the areas where we're making progress, but also reflect on the areas where we need further improvement. ",32,0,0.0
+26,"Our bookings saw a double digit increase versus the same quarter last year and we're also up sequentially, driven by continued success in our signing additional long-term agreements in the quarter, including one with one of our key channel partners.
+
+",41,0,0.0
+27,"Q3 was our seventh consecutive quarter of delivering year-over-year bookings growth, excluding greater China in each of those quarters. ",19,0,0.0
+28,"This has helped us to increase our backlog, to improve long-term revenue visibility, and build a better foundation to support future growth.
+
+",22,0,0.0
+29,Our third quarter revenue was down slightly year-over-year but up sequentially. ,11,0,0.0
+30,"While there were several positive elements of our revenue performance in the quarter and we did continue to show sequential improvement, there was a couple of areas where downward pressure kept us from delivering growth from a year-on-year perspective.
+
+",39,3,0.076923
+31,"We continue to see strong revenue growth from the software subscriptions, which were largely driven by our growing e-commerce business. ",20,0,0.0
+32,"We also benefited from ongoing strength in revenues from our storage business, which is continuing to perform well and we saw nice growth in our graphics business.
+
+",27,0,0.0
+33,We're also pleased that recurring revenue and annual contract value continue to increase. ,14,0,0.0
+34,"These are strategically important metrics for us, as they enhance the visibility and the predictability of our business.
+
+",18,1,0.055556
+35,"While our Tier 1 enterprise business does continue to show an improving trend, we expect its recovery to be a bit lumpy and as such we did experience weaker performance in that segment of our business in the quarter, which was down on a year-over-year basis. ",46,0,0.0
+36,"Nevertheless, we're encouraged by the recent trend and the strength of our pipeline and expect further improvement in this business in Q4.
+
+",23,0,0.0
+37,"Next, although revenue for MediaCentral in Q3 was down year-over-year, it was up sequentially by nearly 90% due to the July release of the next generation platform and the Cloud UX. ",31,2,0.064516
+38,"Over the coming quarters, we expect that MediaCentral enterprise software suite to continue to improve its contribution to revenue as more customers take delivery and we continue to roll out key software updates planned for later this year and through the first half of 2019.
+
+",45,0,0.0
+39,Now moving to our audio products. ,6,0,0.0
+40,"While our Pro Tools software continued to perform well and live sound is improving with the release of the first wave of key new product line extensions, supply headwinds did constrain pro audio hardware revenue in the quarter. ",38,0,0.0
+41,"We have already remedied this component supply issue going into Q4 and do not expect it to be a major constraint to this quarter or going forward.
+
+",27,0,0.0
+42,"With the new leadership team we've brought in to drive our supply chain improvements, and as we move to our new supply chain model with our new vendor, we expect these kind of issues to be minimized in the future.
+
+",41,0,0.0
+43,"Lastly, our maintenance revenues in the quarter were down as customers continue to shift from perpetual licenses to subscriptions. ",19,0,0.0
+44,"However, our perpetual revenue line is now stabilizing due to renewed growth in MediaCentral, and as a result we expect our maintenance revenues to stabilize in 2019.
+
+",27,0,0.0
+45,"Our gross margins increased again this quarter, reflecting the third consecutive quarter of sequential improvement, driven primarily by better hardware margins.
+
+",21,0,0.0
+46,"This is starting to show the benefits of the changes we're making to our pricing and discounting policies, as well as initial contributions from our operational efficiency initiatives. ",29,0,0.0
+47,"This improvement in gross margins was in spite of downward pressure from our professional services business.
+
+",16,2,0.125
+48,"I want to emphasize that we're continuing to make improvements to ensure a better margin profile for professional services in the future, though it will take some time for those changes to become apparent in our reported financials.
+
+",39,2,0.051282
+49,"We saw a nice year-over-year reduction in OpEx during the quarter, largely driven by early benefits from the initiatives we began earlier this year as part of our operational efficiency program. ",31,0,0.0
+50,"The increase in gross margin and the reduced OpEx resulted in the expansion of adjusted EBITDA margin, which was up nicely both year-over-year and sequentially.
+
+",25,0,0.0
+51,"Now, admittedly EBITDA to free cash flow conversion was poor in the third quarter. ",14,0,0.0
+52,Free cash flow was negatively impacted by changes in working capital and the timing of billings and collections. ,18,0,0.0
+53,"While free cash flow underperformed in the quarter, we do expect strong positive cash flow generation in Q4, which is expected to drive overall positive cash flow for the full year.
+
+",31,0,0.0
+54,Let me now take a couple of minutes to highlight some of the management team's priorities for the fourth quarter and going forward into 2019. ,26,0,0.0
+55,"Then I'll turn the call over to Ken, to review our Q3 results in detail.
+
+",16,0,0.0
+56,"First, as mentioned earlier, returning Avid to revenue growth and improving free cash flow are among our management team's highest priorities, and we're focused on a number of areas to help enable this.
+
+",35,3,0.085714
+57,"We're continuing with our strategy to sign long-term agreements with our major customers and key partners, as well as expanding our high margin subscription based offerings during 2019, to help drive growth in both our recurring revenue and ACV.
+
+",40,0,0.0
+58,"We're placing heavy emphasis on prioritizing our product roadmaps to deliver the best risk adjusted returns and further optimize our go-to market efforts to maximize growth opportunities in the nearer term, not just the long-term.
+
+",36,1,0.027778
+59,"An example of this was the recent launch of our new live sound consoles that began shipping at the end of September and that we believe will have strong uptake and favorable margins which should possibly impact Q4.
+
+",38,1,0.026316
+60,"In fact, we have a number of development programs underway that we believe will make significant contributions as they are launched in Q4 and throughout 2019. ",26,3,0.115385
+61,"We will continue to make strategic and smart R&D investments that will further reinforce our unique differentiation and deepen the value of Avid with the buyers and users of our solution.
+
+",32,0,0.0
+62,We're also maintaining our strong focus in quick execution on delivering the $20 million in annual cost savings through our internal operational efficiency initiative. ,25,0,0.0
+63,"And lastly, to strengthen Avid's ability to achieve our business objectives, we'll be working to establish a more prudent long-term capital structure, being aware that our convertible bonds mature in June 2020.
+
+",34,0,0.0
+64,"However, at this time, we won't be making further comments or sharing our plans to address this, as we obviously want to obtain the best outcome for our shareholders. ",30,2,0.066667
+65,"So, based on the progress we've been making in these areas, combined with the strengthening performance we are achieving across our operations, we remain confident in our ability to deliver growth, to improve adjusted EBITDA, and deliver better free cash flow conversion.
+
+",43,0,0.0
+66,"So now, I'll hand the call over to Ken.
+
+",10,0,0.0
+67,"Thank you, Jeff, and good afternoon everyone.
+
+",7,0,0.0
+68,"As Jeff outlined earlier, we are making progress on our initiatives to improve our financial performance. ",16,0,0.0
+69,There were a number of proof points in this quarter's results that are evidence that these efforts are starting to payoff. ,22,0,0.0
+70,We have more work to do but we're headed in the right direction. ,14,0,0.0
+71,"Let's now get into the details.
+
+",7,0,0.0
+72,Q3 saw another quarter of bookings growth. ,7,0,0.0
+73,"Revenue was relatively in line with last year, while gross margin and adjusted EBITDA were ahead. ",16,0,0.0
+74,"However, cash flow was negative in the quarter due to working capital and the timing of billings and collections.
+
+",19,1,0.052632
+75,Bookings were $119.,3,0,0.0
+76,"4 million, an increase of 16% year-over-year and 8% sequentially. ",10,0,0.0
+77,"This growth was primarily driven by the signing of strategic purchase agreements with our large resellers and enterprises.
+
+",18,0,0.0
+78,"Revenue was $104 million for the quarter, down 1% year-over-year, but up 6% sequentially. ",14,0,0.0
+79,We continue to see good growth in our e-commerce and subscription businesses. ,12,0,0.0
+80,"We also saw progress in MediaCentral license revenue, which grew sequentially with a release of the new version in July.
+
+",20,0,0.0
+81,Storage was solid again this quarter and we were pleased by favorable results in graphics. ,15,0,0.0
+82,"As Jeff mentioned earlier, audio revenues primarily from Pro Tools related hardware were constrained due to a component supply issue. ",20,0,0.0
+83,"The situation has been improving and we expect supply to return to needed levels in Q4.
+
+",16,0,0.0
+84,"Excluding non-cash revenue, revenue was $102.",6,0,0.0
+85,"5 million in Q3, roughly flat year-over-year and up 6% sequentially. ",11,0,0.0
+86,"Non-cash revenue includes software products that have been recognized on a ratable basis over many years under old revenue recognition standards, even though we've collected the cash prior to 2016. ",31,0,0.0
+87,The impact of non-cash revenue was approximately $1.,8,0,0.0
+88,"5 million in Q3 2018, down from $2.",8,0,0.0
+89,"2 million in Q3 2017.
+
+",5,0,0.0
+90,"Non-GAAP gross margin was 50% for the quarter, up 100 basis points year-over-year and up 110 basis points sequentially. ",19,0,0.0
+91,"We continue to see good margins for software in our integrated solutions like storage that contain high value, high margin software.
+
+",21,0,0.0
+92,Our hardware margins were up 600 basis points year-over-year this quarter due to continued growth of our storage business and improvement in our high margin graphics business. ,27,0,0.0
+93,"However, margins on professional services this quarter again adversely impacted overall gross margins. ",13,0,0.0
+94,"We remain focused on making improvements in professional services and have taken some actions to help drive better performance.
+
+",19,0,0.0
+95,"Also, in conjunction with moving to our new supply chain vendor, we have identified areas of opportunity including items like freight, logistics and raw material pricing that we expect to result in gross margin improvement as we move into 2019.
+
+",40,0,0.0
+96,Non-GAAP operating expenses for the quarter were $50.,8,0,0.0
+97,"8 million, down $3 million from Q3 2017. ",8,0,0.0
+98,"The improvement in operating expenses resulted from $1 million related to our operational efficiency initiatives, $1 million related to a reduction in litigation expenses, and other G&A improvements.
+
+",29,0,0.0
+99,Adjusted EBITDA was $14.,4,0,0.0
+100,"6 million for the quarter, adjusted EBITDA margin was up 300 basis points year-over-year and sequentially was up 866 basis points. ",21,0,0.0
+101,"However, the improvement in adjusted EBITDA did not result in improved free cash flow, which was negative $6.",18,0,0.0
+102,"4 million in Q3 largely due to working capital and the timing of billings and collections.
+
+",16,0,0.0
+103,"During the quarter, we had more billings in the second half of the quarter which resulted in an increase in accounts receivable at September 30, 2018. ",26,0,0.0
+104,"Also, our deferred revenue decreased during the quarter largely due to the timing of our maintenance billings, which is at our seasonal low point in the third quarter, plus recognition of $3.",32,0,0.0
+105,"5 million in revenue from one large enterprise deal where cash was collected at the end of June.
+
+",18,0,0.0
+106,We expect working capital to reverse in Q4 and be a strong source of cash as we collect receivables on the opening balance sheet in Q4 and build our deferred revenue balance during the quarter. ,35,0,0.0
+107,"As the deferred revenue generally increases in the fourth quarter, as we build a significant portion of our annual maintenance contract early in the fourth quarter and collect cash that exceeds the revenue recognized in the quarter.
+
+",37,1,0.027027
+108,"We remain confident in generating strong free cash flow in Q4 and we expect positive cash flow for the full 2018 year end.
+
+",23,0,0.0
+109,"Now moving to the balance sheet, as of September 30, 2018 we had $50.",14,0,0.0
+110,5 million of cash. ,4,0,0.0
+111,This balance excludes the $8.,5,0,0.0
+112,5 million letter of credit issued in the first quarter in favor of one of our supply chain vendors and is reflected as restricted cash. ,25,0,0.0
+113,"We expect the restricted cash to come back as unrestricted cash in the second quarter of 2019, as we'll be making the transition to a new supply chain vendor at that time.
+
+",33,0,0.0
+114,"We ended Q3 at $51 million of accounts receivable, up $3.",11,0,0.0
+115,3 million from June 30. ,5,0,0.0
+116,Our billings pattern in Q3 caused an increase in accounts receivable and adversely impacted cash flow and working capital. ,19,1,0.052632
+117,"But with the larger opening balance, we expect to see stronger cash flow in Q4.
+
+",15,0,0.0
+118,"Inventory was relatively flat sequentially where we continue to expect to see an increase in Q4 due to some planned new product releases and supply chain vendor transitions.
+
+",28,0,0.0
+119,Deferred revenue was $88.,4,0,0.0
+120,"2 million at September 30, down $9.",7,0,0.0
+121,5 million from the balance at June 30. ,8,0,0.0
+122,"Moving forward, we expect deferred revenue to increase in Q4 2018 similar to the historical patterns as we build a significant portion of our annual maintenance revenue in the fourth quarter and collect cash that exceeds the revenue recognized in the quarter.
+
+",42,0,0.0
+123,Contractually committed backlog was $370.,5,0,0.0
+124,9 million at September 30 and has grown by $78 million or 26% over the past year. ,17,0,0.0
+125,"Our backlog is a significant asset and we remain focused on continuing to harvest it to contribute to revenue, EBITDA and cash.
+
+",22,0,0.0
+126,"At the end of Q3, long-term debt was $229.",9,0,0.0
+127,"4 million, roughly flat with the balance at June 30. ",10,0,0.0
+128,"We were compliant with our leverage covenant ratio at the end of Q3 and have significant cushion with our required covenants.
+
+",21,1,0.047619
+129,"For those of you who were with us on the Q2 call, you saw that we introduced these new revenue categories to provide a more detailed view into Avid's revenue streams that better aligns with our business strategy today.
+
+",40,0,0.0
+130,"Through the first nine months of 2018, revenue from software licenses and maintenance, which includes both subscriptions and professional licenses, was more than half of our revenue. ",27,0,0.0
+131,"We expect this category to continue to grow modestly and produce software margins of 80% plus.
+
+",16,0,0.0
+132,Roughly 40% of revenue comes from our integrated hardware solutions. ,10,1,0.1
+133,"These solutions, which combine hardware with high value, high-margin software, generate attractive margins. ",13,0,0.0
+134,"Again, we are pleased to see a strong improvement in our hardware margins of 600 basis points year-over-year, driven by the growth of our storage graphics and service business.
+
+",29,0,0.0
+135,"Now on to recurring revenue, we introduced this graph last quarter to show the percentage of recurring and nonrecurring revenue for each period. ",23,0,0.0
+136,"As you can see, the percentage of our revenue that is recurring has steadily increased, providing us with more confidence in the predictability of our business.
+
+",26,2,0.076923
+137,"This quarter, 60% of our total revenue is recurring, up from 50% in Q3 2017. ",15,0,0.0
+138,"We expect recurring revenue to continue to increase over time, given the growth we're seeing in our subscriptions and our long-term agreements.
+
+",23,0,0.0
+139,"Turning to annual contract value, this graph shows our ACV has also steadily increased. ",14,2,0.142857
+140,"ACV has grown by 12% year-over-year, driven from our strategy focus on higher margin software subscriptions and long-term agreements. ",19,0,0.0
+141,We expect to see continued growth in ACV over time given our strategy and our improving pipeline. ,17,0,0.0
+142,"The consistent increases in both recurring revenue and ACV are important metrics to us and provide visibility and confidence to the management team as we move forward.
+
+",27,0,0.0
+143,"With that review of Q3, now let's turn to guidance. ",11,0,0.0
+144,"Although we have more work to do, we are pleased with the progress we're making, including seven quarters of consecutive year-over-year bookings growth, three quarters of sequential non-GAAP gross margin improvement and early proof points that are $20 million internal operational initiatives are helping to lower our operating expenses.
+
+",50,0,0.0
+145,"In Q4, we expect to return to year-over-year revenue growth for the first time since the second quarter of 2016, which should be a positive catalyst to our business and financial results.
+
+",32,0,0.0
+146,"At this time, we are providing the following updated guidance for the full-year 2018. ",14,0,0.0
+147,"We are reaffirming our revenue guidance of $410 million to $420 million which is the same range we provided last quarter.
+
+",21,0,0.0
+148,"Our adjusted EBITDA guidance is $40 million to $46 million, which is also the same range we provided last quarter. ",20,0,0.0
+149,"We have narrowed and tightened the range for free cash flow, which is now expected to be between $2 million and $6 million for the year, from $4 million to $12 million, as we expect to make an investment in inventory in the fourth quarter to help facilitate the transition to a new supply chain vendor.
+
+",56,0,0.0
+150,"We expect this transition to result in $6 million of annual savings, beginning in the third quarter of 2019. ",19,0,0.0
+151,"So, we believe this one-time working capital investment will deliver significant cash savings in the next year.
+
+",17,0,0.0
+152,"Lastly, I wanted to invite you to attend our 2018 Investor Day that is happening next Wednesday, November 14 at 10 AM Eastern at the Westin Grand Central on 42nd Street, New York. ",33,0,0.0
+153,"Jeff, myself and other senior leaders from Avid will be doing a deep dive into our business strategy, our products and go to market initiatives.
+
+",25,2,0.08
+154,"We'll also have a customer and partner panel to provide a better sense of issues that face many of our customers, what are the new opportunities for growth, and how partnerships are creating competitive advantages for the media and entertainment industry.
+
+",42,0,0.0
+155,"Finally, I'll be providing our 2019 guidance and an overview of our operating model through 2021.
+
+",17,0,0.0
+156,We believe all of this information will provide you with a better view into our business and show you why Avid is a compelling investment in today's market. ,29,3,0.103448
+157,"If you would like to attend, please RSVP to our VP of Investor Relations, Dean Ridlon, whose contact information is included in our press release. ",25,0,0.0
+158,"We look forward to hopefully seeing many of you next week.
+
+",11,0,0.0
+159,"With that, I would like to turn the call back to Dean.
+
+",12,0,0.0
+160,"We'll take our first question from Steven Frankel with Dougherty and Company.
+
+Good afternoon. ",15,0,0.0
+161,"So, on these long-term agreements, how do we get comfortable that this isn't a trade-off of visibility for gross margin? ",21,0,0.0
+162,"The customer's incentive is to lock in the best price as possible and therefore that's just another headwind on your path to gross margin improvement?
+
+",27,2,0.074074
+163,"Well, I would say, Steve, we believe walking into long-term agreements is the right strategy. ",15,1,0.066667
+164,It's delivering growing recurring revenue and ACV. ,8,0,0.0
+165,"And then, on the gross margin point, you'll see that our gross margins over the last three quarters on a non-GAAP basis have been increasing, which is positive. ",29,0,0.0
+166,"And you'll see that our EBITDA margin this quarter is moving in the right direction.
+
+",16,0,0.0
+167,We feel very positive that our gross margins are going to continue to improve as we move into 2019. ,19,0,0.0
+168,"And based on some of the factors in terms of moving to the supply chain vendor, which we believe will have $6 million of annual savings and will continue to move people to higher margin software products that will drive gross margin.
+
+",42,3,0.071429
+169,"And finally, our integrated hardware solutions were up 600 basis points. ",11,0,0.0
+170,"So, we feel those elements in terms of giving us comfort that gross margins are heading in the right direction and then EBITDA margins are heading in the right direction, provides us confidence that entering into a long-term agreement is the right strategy for the company.
+
+Okay. ",47,0,0.0
+171,And can you give us a little more detail on the component issues that you faced in the audio business? ,20,0,0.0
+172,"Specifically, what components and is this an industry problem or just an Avid supply chain specific problem that you are dealing with?
+
+",22,1,0.045455
+173,"Hi Steve, this is Jeff. ",5,0,0.0
+174,"So, we won't name the names, we won't name the supplier, we prefer not to do that, but it is – it was a [ph] single-chip (25:48) and it was an industry wide issue that got resolved rather quickly within the quarter, but did put some constraint on us.
+
+",51,0,0.0
+175,"We still shipped a lot in the area, but it did constrain us and we did take some backlog into Q4. ",21,0,0.0
+176,"So, it was an industry-wide issue, again I don't really want to name the supplier, but it's now gotten resolved and we feel comfortable that right now all indications are we'll be at the needed level of supply during Q4.
+
+Okay. ",44,0,0.0
+177,"Was Q3 just that much more backend loaded than normal to lead to these working capital issues?
+
+Yes. ",18,0,0.0
+178,"So, on the receivable side, you'll see that we have more billings in the second-half of the quarter, as a result the accounts receivable balance is up. ",28,0,0.0
+179,"So that drove part of the working capital change.
+
+",9,0,0.0
+180,"And then just generally Steve, our maintenance business Q3 is a seasonal low point and we then in Q4 bill -- hardware and maintenance contracts in Q4 [ph] in front of (26:56) cash ahead of revenue. ",37,0,0.0
+181,"So deferred revenue then declined in Q3 and then builds in Q4.
+
+",12,2,0.166667
+182,"So those working capital elements impacted cash flow, but we're positively driving to strong free cash flow in Q4 and end the year with positive free cash flow within our guidance range.
+
+",33,0,0.0
+183,"And what's normal seasonality or linearity in a normal Q3?
+
+",11,0,0.0
+184,"In terms of billings roughly – our billings in the month are roughly 25%, 35% and then 45%. ",17,1,0.058824
+185,We had roughly a 10 point change in terms of the last month of billings. ,15,1,0.066667
+186,"So, it was roughly 55% in September 2018. ",8,1,0.125
+187,"So as a result, we built a higher receivable balance in the quarter due to most of those billings coming in September. ",22,0,0.0
+188,"And that will be collected in Q4.
+
+",7,1,0.142857
+189,"And do you feel like you have the business positioned to generate materially higher amount of free cash flow next year?
+
+",21,0,0.0
+190,"Yes, I would say first we have strong confidence that we'll return to growth. ",15,0,0.0
+191,"The non-cash revenue element that occurred in 2017 and also affected 2016, it impacted 2018 to a degree, are moving away. ",21,0,0.0
+192,So non-cash revenue is not a factor. ,7,0,0.0
+193,"We see improvements in gross margins, improvements in EBITDA margins from the $20 million of operational initiatives that are well underway.
+
+",21,0,0.0
+194,"So, all those impacts will drive higher EBITDA margins and the supply chain transition will also improve working capital once it's completed. ",23,2,0.086957
+195,We think we believe we can operate the business with lower levels of inventory. ,14,1,0.071429
+196,"So, all those elements will lead us to believe that free cash flow will be significantly improved in 2019 and we'll be delighted to share that with you at our Analyst Day next week.
+
+Great. ",36,3,0.083333
+197,"Looking forward to it, thank you.
+
+Thanks Steve.
+
+Thanks Steve.
+
+",10,0,0.0
+198,"Hi, thanks for taking my call. ",6,0,0.0
+199,"First question, on the last call, you had made mention of a new SaaS product coming out this year at the end of the year. ",25,1,0.04
+200,"I want to know if there was a timeline on that right now?
+
+",13,0,0.0
+201,"Yes, this is Jeff, hi. ",5,0,0.0
+202,"So, the SaaS product we talked about was actually a shared library, basically it's a shared media management capability in the cloud, and that is slated for the very end of the year. ",34,0,0.0
+203,"So, I believe it's [ph] a hundred day wait (30:22) for me, but it's late December.
+
+",19,0,0.0
+204,"As we have said before, the SaaS won't really have a meaningful, even though we are doing some pilots this year, really SaaS won't have a meaningful contribution till it starts – really starts revenue contribution in the second half of 2019.
+
+Okay. ",44,0,0.0
+205,"And then going back to the supply issue you have, is that revenue that – you were just talking about backlog, is that revenue you booked for this quarter, or is that revenue that's going to be booked in the fourth quarter?
+
+",42,0,0.0
+206,"No, it was contracts booked in Q3 that we could have delivered more in Q3, if the supply was available. ",20,0,0.0
+207,"So, we carry that as backlog into Q4 and will deliver it in during the course of Q4.
+
+",18,1,0.055556
+208,"And is that a meaningful number on your AR?
+
+",9,0,0.0
+209,"No, it wouldn't be on the AR, but you can...
+
+",11,0,0.0
+210,"Yes, we are confident it's not on account receivable but we have an uptick expected for Q4 on those products.
+
+",21,0,0.0
+211,"And then switching over to your recurring revenue splits that you have at 60% now, how much higher do you think that could go before it impacts gross margin?
+
+",29,0,0.0
+212,"Well, we believe first we're going to be detailing our operating model in 2021 at our Investor Day, but recurring revenue has steadily improved. ",25,0,0.0
+213,"We believe we will continue to improve as we generate more subscription revenue.
+
+",13,0,0.0
+214,"Subscription revenue carries higher gross margin, software margins in the 80% plus range. ",13,0,0.0
+215,"So, we believe as recurring revenue grows, actual gross margin will improve. ",12,0,0.0
+216,"So that's a good sign as the company grows recurring revenue.
+
+",12,0,0.0
+217,"Okay, thank you.
+
+",3,0,0.0
+218,"Okay, well then thank you again everyone for joining us today on our Q3 call. ",15,0,0.0
+219,Hope to see many of you at our Investor Day next week. ,12,0,0.0
+220,"Otherwise, we look forward to our next call when we will be reporting our Q4 and full year 2018 results. ",20,1,0.05
+221,"Have a good evening.
+
+Thank you. ",6,0,0.0
+222,"Ladies and gentlemen, this concludes today's teleconference. ",8,0,0.0
+223,You may now disconnect.,4,1,0.25

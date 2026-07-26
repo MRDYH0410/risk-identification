@@ -1,0 +1,52 @@
+{
+  "analysis": "developmental_rq2_current_only_16_20q",
+  "developmental_status": true,
+  "event_time_band": "16-20",
+  "event_time_interval": "(16, 20]",
+  "target_lead_q": 18.0,
+  "information_scope": "current_only",
+  "fusion": "early concatenation",
+  "models": [
+    "Model_A",
+    "Model_B",
+    "Model_C"
+  ],
+  "learners": [
+    "Logistic",
+    "LightGBM",
+    "XGBoost"
+  ],
+  "feature_counts": {
+    "Model_A": 15,
+    "Model_B": 29,
+    "Model_C": 44
+  },
+  "outer_splits": 30,
+  "companies": 93,
+  "bankruptcy_companies": 43,
+  "comparison_companies": 50,
+  "prediction_rows": 5085,
+  "split_metric_rows": 270,
+  "fold_local_preprocessing": true,
+  "company_level_holdout": true,
+  "validation_labels_used_for_ensemble_weights": false,
+  "input_hashes": {
+    "panel_sha256": "d91e8fe2c0a03815c5fc06478359672d2f6c07deba01d9320b0485e18790fb5f",
+    "feature_metadata_sha256": "ca48f3a8de2aef0dc5c939f2febb8891dadae98941b2e769c4677ddc7570c38f",
+    "rq1_splits_sha256": "641cd4fdd2349b4804357f144fd920d44332a19c44f721a59ccd12bf3c74d930"
+  },
+  "output_hashes": {
+    "predictions_sha256": "3617badc84f8fe3e20a6f3d361d3eefbd91b062d1ea442f0cb55a4336b1567d6",
+    "split_metrics_sha256": "76af202479bdf089ad5ebca9edaaa36dcb0a2542668aadd1d1c36361e58ec4cd"
+  },
+  "software": {
+    "python": "3.12.4",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scikit-learn": "1.5.1",
+    "lightgbm": "4.6.0",
+    "xgboost": "3.0.5"
+  },
+  "elapsed_seconds": 6.678267699986463
+}

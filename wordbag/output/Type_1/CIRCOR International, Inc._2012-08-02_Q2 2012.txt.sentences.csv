@@ -1,0 +1,502 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I will now turn the call over to Mr. ,9,0,0.0
+1,Dennis Walsh from Sharon Merrill for opening remarks and introductions. ,10,0,0.0
+2,"Please go ahead, sir.
+
+",4,0,0.0
+3,"On today's call, management will often refer to adjusted operating income, adjusted operating margins and adjusted EPS. ",18,3,0.166667
+4,"These metrics exclude any pre-tax special charges, as well as asbestos and bankruptcy charges related to the company's Leslie-controlled subsidiary. ",21,0,0.0
+5,"A reconciliation of CIRCOR's non-GAAP adjusted operating income, adjusted net income, adjusted EPS, and free cash flow to the comparable GAAP measures are available in the financial tables of the earnings press release on CIRCOR's website.
+
+",38,0,0.0
+6,"I'll now turn the call over to CIRCOR's Chairman and Chief Executive Officer, Bill Higgins.
+
+",17,0,0.0
+7,"Thank you, Dennis, and good morning everyone. ",7,0,0.0
+8,I'll start with a few opening remarks before turning the call over to Fred for the financial overview. ,19,0,0.0
+9,"We're pleased with our financial results for the quarter.
+
+",10,0,0.0
+10,"Our Energy segment reported double-digit margins, which was better than expected, driven by strong operational performance by both the short-cycle and large international Energy project businesses. ",26,0,0.0
+11,"In addition, the Energy segment had good bookings in large international projects at improved pricing on top of good bookings in Q1. ",22,0,0.0
+12,"This is good progress and bodes well for revenue and profitability growth in 2013.
+
+",14,0,0.0
+13,"Flow Technologies also continued its strong operational performance in the quarter.
+
+",11,0,0.0
+14,"Before I turn the call over to Fred for the financial review, I'd like to share a few things with you. ",22,0,0.0
+15,"First, we're excited to have Norm Johnson on our Board of Directors. ",13,0,0.0
+16,Norm is the Executive Chairman and Former President and CEO of Clarcor. ,12,0,0.0
+17,Norm has a successful track record of global growth and creating shareholder value. ,13,0,0.0
+18,"He brings extensive business and industry knowledge, including in oil and gas and we look forward to working with him.
+
+",20,0,0.0
+19,"Next, I'd like to personally thank Tom Naugle for his nearly 10 years of dedicated service to our Board and wish him well. ",24,1,0.041667
+20,"Finally, we just completed our annual strategic planning process and I'd like to share a few highlights with you. ",20,0,0.0
+21,"Our strategy is to leverage our company-wide resources to take advantage of the great long-term global demand we see for valves and actuation control devices in three target markets, oil and gas both upstream and midstream, power generation and aerospace.
+
+",40,0,0.0
+22,"Oil and gas, power generation and aerospace are large global industries with significant long-term growth prospects supported by strong demand trends. ",21,0,0.0
+23,"These trends include the need for energy, energy efficiency, improved emissions and environmental control, and transportation and infrastructure.
+
+",18,0,0.0
+24,"And before I elaborate a little more, it's key to understand within each of these opportunities, we see not just growth, but earnings and margin expansion, which is our top priority. ",32,0,0.0
+25,"On the first targeted area, the global upstream and midstream, oil and gas valve and component market is more than $7 billion in size and fragmented.
+
+",26,0,0.0
+26,"Our short-cycle North American valve business, after several years of improvement, is now performing at record operational and profitability levels. ",20,0,0.0
+27,"And we've planned to leverage that success in other parts of the world, including Asia, South America and the Middle East. ",22,0,0.0
+28,"In fact, through this successful transformation, we've developed a blueprint to transform other operations and take them to higher levels of performance. ",23,0,0.0
+29,"More specifically in energy, we're using this blueprint to improve execution and profitability in our large international project business. ",20,0,0.0
+30,"We'll then focus on growing our served market to generate profitable growth and increase shareholder value.
+
+",17,0,0.0
+31,"The second targeted area of our strategy is to capitalize on the growing power generation market, where we provide equipment on turbine and thermal systems in the generation of steam and electricity. ",32,0,0.0
+32,"The one example, we're building our facility in India where we now have more than 150 employees and CIRCOR had virtually no presence in India just a few years ago.
+
+",31,0,0.0
+33,"As you may have seen, India has been in the news recently because more than 600 million people lost electricity this week. ",22,0,0.0
+34,This is clearly a growth opportunity for us and we are on the ground there to capture it. ,18,1,0.055556
+35,We're also using this business as a launching pad into the power generation market in the rest of Asia. ,20,0,0.0
+36,"And we're excited also about the opportunity in North America that's just beginning to unfold as the power industry takes advantage of the plentiful and cheap supply of natural gas that fracking has unleashed.
+
+",36,0,0.0
+37,The third targeted area is to capitalize on the up-and-coming strength in aerospace actuation and control. ,16,0,0.0
+38,"We've made great strides during the past few years in building a highly talented team and a strong brand that is now recognized in the industry.
+
+",27,0,0.0
+39,"Our operational performance has been outstanding, 100% on-time delivery with 100% defect-free quality to Airbus for two straight years. ",19,0,0.0
+40,"In recognition, Airbus awarded our Aerospace business their Supplier of the Year Award. ",13,0,0.0
+41,"And let me note that this improvement was a result of the blueprint I mentioned before, whereby we've learned how to use our CIRCOR Business System to transform a business to significantly higher levels of performance. ",37,1,0.027027
+42,This builds confidence with customers and our Aerospace team is winning business on large long-term platforms such as the Airbus A350 and the Sikorsky Black Hawk and we're continuing to pursue new opportunities. ,34,0,0.0
+43,"Our strategy is to become a world-class supplier to Tier 1 aerospace companies and move up the value chain by providing, not just parts, but component sub-system integration.
+
+",28,0,0.0
+44,"To execute our strategy in these three targeted markets, we've identified four enablers that we'll continue to work on. ",21,0,0.0
+45,"One, continue to upgrade and develop talent. ",7,0,0.0
+46,"Two, continue to improve Lean and operational excellence to win customers. ",11,0,0.0
+47,"Three, build out the global supply chain and manufacturing footprint to be competitive and to improve costs and productivity. ",19,0,0.0
+48,"And four, excel at repositioning, acquisition integration, and factory consolidations to drive margin expansion.
+
+",14,0,0.0
+49,"These four areas, talent, operational excellence, global supply chain and repositioning are fundamental elements of our CIRCOR Business System. ",19,0,0.0
+50,"We'll continue to deploy them to grow in the targeted markets in upstream/midstream oil and gas, power generation, and aerospace with a focus on expanding margins and generating shareholder value.
+
+",32,0,0.0
+51,"With that, I'll turn it over to Fred to review the quarter in more detail before I come back and discuss our markets and provide guidance for the third quarter.
+
+",31,0,0.0
+52,"Thank you, Bill, and would everyone please go to slide three for our consolidated results. ",15,0,0.0
+53,Revenues for the second quarter increased 15% to $219.,9,0,0.0
+54,"9 million compared with the second quarter of 2011, and were up 3% sequentially from the first quarter. ",18,0,0.0
+55,"The year-over-year increase was comprised of 20% organic growth, driven primarily by Energy, which was partially offset by 5% negative foreign exchange.
+
+",22,0,0.0
+56,Our backlog was down 4% year-over-year all due to an approximately 7% negative currency impact. ,15,0,0.0
+57,Adjusted operating income was $18.,5,0,0.0
+58,"5 million, up 49% from the second quarter of last year as AOI margins expanded to 8.",17,0,0.0
+59,"4% compared to 6.5% in 2011.
+
+",7,0,0.0
+60,Net income for the quarter was $11.,7,0,0.0
+61,1 million or $0.,4,0,0.0
+62,"64 per diluted share, compared with net income of $7.",10,0,0.0
+63,5 million or $0.,4,0,0.0
+64,43 per diluted share last year. ,6,0,0.0
+65,"This put us above the top end of our guidance due primarily to higher margins in Energy and Flow Technologies.
+
+",20,0,0.0
+66,"Now I'll turn to segment performance, beginning with Energy on slide four. ",13,0,0.0
+67,"Energy bookings were up 24% year-over-year primarily due to strong international project orders for the second quarter in a row, as well as demand across the other segments. ",28,0,0.0
+68,Ending backlog of $197.,4,0,0.0
+69,"4 million was down 13% year-over-year, but up 1% sequentially. ",10,0,0.0
+70,"The year-over-year decline in backlog was caused almost entirely by unfavorable foreign currency.
+
+",13,0,0.0
+71,Energy revenues of $113.,4,0,0.0
+72,5 million increased 38% year-over-year comprised of 46% organic growth with contributions across all areas. ,15,0,0.0
+73,This was partially offset by 8% negative currency. ,8,0,0.0
+74,"The segment's adjusted operating margin was 11.1%, up from 5.",12,0,0.0
+75,"3% in the second quarter of 2011 primarily due to significant volume increase and the associated leverage and improved pricing in our large international projects.
+
+",25,0,0.0
+76,"Now, our Aerospace segment on slide five. ",7,0,0.0
+77,Bookings in Aerospace were down 15% year-over-year primarily due to reduced landing gear aftermarket orders. ,15,0,0.0
+78,This segment typically has lumpy orders due to large programs. ,10,0,0.0
+79,We did end the quarter with a segment backlog of $150.,11,0,0.0
+80,"6 million, an increase of 13% from last year.
+
+",9,0,0.0
+81,Revenues of $35.,3,0,0.0
+82,"9 million were in line with prior year, as revenues grew 4% organically, offset by negative foreign currency of 4%. ",20,0,0.0
+83,Margins were 8.,3,0,0.0
+84,"8%, down year-over-year from 11.",5,0,0.0
+85,"2%, primarily due to increased new program investments, including product development and manufacturing capabilities. ",14,0,0.0
+86,"This was partially offset by higher volumes and favorable product mix.
+
+",11,0,0.0
+87,"Now, let's turn to slide six and the Flow Technologies segment. ",12,0,0.0
+88,"Due to the weakness in the LED equipment market, bookings were down 8% year-over-year. ",14,1,0.071429
+89,"Exclusive of this market area, orders actually were up 3% across the segment. ",13,0,0.0
+90,We ended the second quarter with segment backlog of $74.,10,0,0.0
+91,"3 million, down 11% from prior year, due to the LED equipment business and the shipment of some of our Navy backlog.
+
+",22,0,0.0
+92,Revenue decreased 5% year-over-year to $70.,6,0,0.0
+93,"4 million, again due to lower LED equipment shipments, partially offset by organic growth across the other markets. ",18,0,0.0
+94,"Flow's second quarter adjusted operating margins were 12.8%, up from 12.",13,0,0.0
+95,4% in the second quarter of 2011. ,7,0,0.0
+96,"The year-over-year increase was due to higher productivity and lower spending partially offset by lower volume.
+
+",16,0,0.0
+97,"On slide seven, you'll see highlights of our consolidated P&L, most of which we have already focused on. ",20,0,0.0
+98,Corporate expenses were up 23% year-over-year to $63.3 (sic) [$6.,11,0,0.0
+99,3 million] from $5.,4,0,0.0
+100,1 million due to higher professional fees and prior year compensation adjustments. ,12,0,0.0
+101,The adjusted effective tax rate in the quarter was 35.,10,0,0.0
+102,"5%, higher than our anticipated 30% rate due to certain discrete tax items in the quarter, including a valuation allowance. ",20,0,0.0
+103,"We still anticipate that our full-year rate will be approximately 30%, with approximately 20% in the third quarter.
+
+",18,1,0.055556
+104,Now turning to slide eight. ,5,0,0.0
+105,"During the second quarter, we generated $5.",7,0,0.0
+106,1 million in free cash flow compared to using $77.5 (sic) [$77.,13,0,0.0
+107,2 million] in the second quarter of 2011. ,8,0,0.0
+108,The use of cash a year ago included the payment of $76.,12,0,0.0
+109,"6 million to fund the Leslie Controls Bankruptcy Trust.
+
+",9,0,0.0
+110,"So, now, I'll turn this call back to Bill.
+
+Thanks, Fred. ",12,0,0.0
+111,"Please turn to slide nine where I'll be covering our market assumptions and key growth and profitability drivers.
+
+",19,0,0.0
+112,Let's start with Energy. ,5,0,0.0
+113,"As Fred mentioned, the North American short-cycle business continued to be strong in the quarter. ",15,0,0.0
+114,Rig counts remain high and we're performing well operationally. ,10,0,0.0
+115,"We continued to win new customers on the strength of our Lean improvements and the CIRCOR Business System.
+
+",18,0,0.0
+116,"Turning to large international Energy projects, demand continued to improve, and as we mentioned on prior calls, we're gradually seeing improved pricing that is supported by capacity being utilized in the industry. ",33,0,0.0
+117,"The last of our three Energy end markets, pipelines, seems to be in the early stages of improving as quotation activity has been picking up in North America.
+
+",28,1,0.035714
+118,"Turning to Aerospace, commercial OEMs such as Boeing and Airbus have strong backlogs and their production rates are above last year and this demand is expected to be strong for the foreseeable future. ",33,0,0.0
+119,Business aviation continues to be weak with the exception of production of larger business aircraft. ,15,1,0.066667
+120,"Overall, we expect only slight growth in demand in business aviation in 2012.
+
+",13,0,0.0
+121,"On the defense side, there is uncertainty, as we wait and see how sequestration unfolds and the impact on our military programs. ",22,0,0.0
+122,"As we've discussed previously, the demand for aftermarket repairs and spare part sales for the Chinook CH-47 program, as well as other military aircraft has already been weak. ",29,1,0.034483
+123,"On the positive side for CIRCOR, however, we've won new defense programs, such as the Joint Strike Fighter and the Black Hawk landing gear that will help mitigate weakness in military spending.
+
+",33,4,0.121212
+124,"Looking at the Flow Technologies end market, most of our process and industrial end markets continue to be steady, however, we're watching for any impact from the economic slowdown in Europe and emerging markets. ",35,0,0.0
+125,"As we previously stated, we don't expect the LED equipment market to recover in 2012.
+
+",16,0,0.0
+126,"The power generation market, despite some short-term slowdown in emerging markets, is still a growth opportunity for us, with new construction in emerging markets and aftermarket demand for efficiency upgrades and conversion to natural gas-based power generation in North America. ",40,2,0.05
+127,"The chemical, refining and petrochemical demand environment is improving, particularly in North America due to the low price of natural gas.
+
+",21,0,0.0
+128,"In Navy, we have a strong backlog for aircraft carrier control valves and other international orders, although there is uncertainty in this market due to defense cuts and budget constraints. ",30,4,0.133333
+129,"In the HVAC and steam markets, demand for energy efficiency upgrades continues, while the new commercial construction market, which may be earlier starting to improve, remains soft in North America and Europe.
+
+",32,1,0.03125
+130,So that brings us to our expectations for Q3. ,9,0,0.0
+131,We expect revenue for the third quarter of 2012 to be in the range of $200 million to $210 million. ,20,0,0.0
+132,And we anticipate earnings to be in the range of $0.48 to $0.,14,0,0.0
+133,60 per diluted share. ,4,0,0.0
+134,"We expect that our revenue in Q3 will be slightly lower on a sequential basis due to the timing of Energy projects and the seasonality in Aerospace and other Europe-based businesses due to summer holiday shutdowns.
+
+",36,1,0.027778
+135,"In conclusion, we are in great markets and we're well positioned to grow revenue, expand margins and deliver shareholder value.
+
+",21,0,0.0
+136,"So with that, let's go to your questions.
+
+Thanks. Good morning.
+
+",12,0,0.0
+137,"Good morning, Kevin.
+
+",3,0,0.0
+138,"Bill, your comment on the power gen opportunity in India was interesting. ",12,0,0.0
+139,"Can you just kind of size for us, I think you gave some head count numbers of your presence in India, but can you just kind of size that for us in terms of revenue and what do you think over the next few years the opportunity for CIRCOR there may be?
+
+",52,0,0.0
+140,I think there's a good opportunity for us. ,9,0,0.0
+141,We haven't released any specific size of the marketplace. ,10,0,0.0
+142,"But I can tell you what we've done where – as building the business there the first year or so was focused on building a team and then getting all the required certifications and approvals, which as you can imagine in India takes quite a long time to do. ",49,1,0.020408
+143,"We have those approvals and certifications and in this more recent past we've begun winning some good projects with large power-related companies in India.
+
+",25,0,0.0
+144,So right now we're building a factory that is scheduled to be finished in the fall and bring that online where we've also designed a new control valve line we'll begin manufacturing in that facility. ,38,0,0.0
+145,"And we'll be selling that control valve in India, as well as in other places around the world. ",19,0,0.0
+146,"So it's early, but it's a key part of our power gen strategy long term to use that for the India market, the Asia-Pacific region and then also to bring a competitive product line back into the United States and Europe and other places around the world where we can sell it competitively.
+
+Got it. ",57,0,0.0
+147,"And then shifting over to Energy, strong orders again, short cycle and you're talking about improving pricing in the large international project side. ",24,0,0.0
+148,"Can you just talk about on the short-cycle side, do you have any concern here with what we've seen in terms of rig count growth moderation and can you quantify at all what you're seeing or what you're expecting going forward on the pricing side in big projects?
+
+",51,0,0.0
+149,Let me address the short cycle business first in North America. ,11,0,0.0
+150,"There's a couple of things we've done very well, improving our team and operational performance. ",17,0,0.0
+151,So I think we've been winning business because of our execution and performance has been strong. ,17,0,0.0
+152,"We did see – we were watching closely some slowdown, I think, in the Eagle Ford Shale area. ",17,0,0.0
+153,That seems to have come back up since we saw a slowdown a little bit in the activity there. ,19,1,0.052632
+154,So we're still watching the rig count seem to be holding fairly well right now. ,16,0,0.0
+155,"So we're watching as we go forward and we'll continue to watch it.
+
+",15,0,0.0
+156,"Pricing on large international projects, we've been disciplined. ",9,0,0.0
+157,"I think the market has been getting better and we've been winning some big orders, which is great with good pricing. ",22,0,0.0
+158,So I don't know if we haven't quantified that. ,11,0,0.0
+159,"I think we'll take it one quarter at a time, but so far we've had two good strong quarters here.
+
+",22,0,0.0
+160,"Got it, but as it relates to the short-cycle side though, if we see rig counts move sideways further, that's a rig count-sensitive business. ",25,0,0.0
+161,"You would no longer see the strong order growth at some point unless you maybe continue to take share, correct?
+
+",20,0,0.0
+162,That's correct. ,3,0,0.0
+163,"We would see in North America, there are regions in Canada where we've been expanding. ",16,0,0.0
+164,We still have an opportunity to expand. ,7,0,0.0
+165,We've seen a typical summer slow – I guess it's a early summer slowdown with the mud season in Canada a lot of energy companies go through. ,28,2,0.071429
+166,We've gone through that as we typically would. ,9,0,0.0
+167,"But the other thing we're doing with the short-cycle business I mentioned in the strategy is, taking that product line and taking that performance to other regions around the world. ",31,0,0.0
+168,"So that's early in the strategy of doing that, but we have an opportunity to leverage that success in other places.
+
+Okay. ",23,0,0.0
+169,"And then just finally from me, so all-in, all things energy, it sounds like your outlook for the back half in terms of order expectations is still pretty solid and we saw the nice jump in margins to 11%. ",39,0,0.0
+170,"Is your guidance implying that that's not sustainable into Q3?
+
+",11,0,0.0
+171,The Q3 there was some shipments that we executed well and got out early in Q2. ,16,0,0.0
+172,"We're still, as we said before, working through a little bit of that lower price backlog we had before. ",20,0,0.0
+173,We'll execute that in Q3. ,6,0,0.0
+174,"And if you go back and you look at our bookings a year ago, the middle of last year they were lighter on the project side. ",26,0,0.0
+175,"So there's a little bit less to deliver in Q3 as we then get back into the backlog that we have for Q4 and beyond.
+
+Okay. Thanks, guys.
+
+Thank you. ",31,0,0.0
+176,Our next question comes from Charley Brady from BMO Capital Markets. ,11,1,0.090909
+177,"Please proceed with your question.
+
+",5,0,0.0
+178,Good morning guys. ,3,0,0.0
+179,"This is [ph] Andrew Dunn on (21:49) for Charley Brady.
+
+Good morning.
+
+",13,0,0.0
+180,"I was – we were wondering, do you expect Energy segment margins to maintain double-digits in kind of the second half of the year?
+
+",23,0,0.0
+181,Based on – we obviously had a very good second quarter. ,10,0,0.0
+182,"A lot of the hard work we've been putting in paid off, plus we had very favorable mix in the quarter based on customer demand. ",26,0,0.0
+183,"So some of our – quite frankly, some of our lower projects were pushed a little bit into Q3 and some of the better, the customer pulled it into Q2. ",29,0,0.0
+184,"But that being said, now that we've gotten to where we are, I think we feel very good about the next couple of quarters being able to continue to sustain part of – about where we were in Q2.
+
+Okay. ",40,0,0.0
+185,"And if I understood correctly, then there was some pull-forward from Q3 into 2Q, any from Q4?
+
+",17,0,0.0
+186,"Yeah, when I say pull-forward it really was a trade.
+
+Okay.
+
+",11,0,0.0
+187,"It didn't affect the net revenues, it's just the timing of different projects switched between Q3 and Q4.
+
+",20,0,0.0
+188,"So there's nothing from Q4?
+
+No.
+
+No. ",8,0,0.0
+189,"And how is restructuring going in the Aerospace segment?
+
+",9,0,0.0
+190,"We continue – it's really – we've obviously, we've continued really – it's not so much restructuring as it is getting prepared for these big programs. ",27,0,0.0
+191,"So we definitely have continued to work on our California facility specifically to be sure we'll get ready for the big programs to start to ship next year and we're continuing to work on the product development and the testing that's required to get ready to ship those.
+
+",51,1,0.019608
+192,"Yeah, I think there is a lot of progress has been made. ",12,0,0.0
+193,"We've built a stronger team, we've done a number of program reviews, we've done a lot of lean work across our facilities, including the three locations we have in Aerospace in California, freed up a lot of space and we're looking at that business how we continue to improve it. ",54,0,0.0
+194,"So there's progress that's been made and there's still opportunity in front of us.
+
+Okay. ",18,0,0.0
+195,"And for the rest of the year, it seems like you have strong OEM production for the Aerospace. ",18,0,0.0
+196,"Do you guys still see like landing gear softness to continue for the rest of the year, like it was kind of this quarter?
+
+",24,0,0.0
+197,"The landing gear, particularly on the military side, has been very soft. ",12,0,0.0
+198,"We've been really looking to the government, what they're doing in the aftermarket to replace spares and parts on helicopters, particularly the Chinook, as they're coming out of Afghanistan. ",32,0,0.0
+199,"We've seen a little bit of activity, but it's been really soft. ",14,0,0.0
+200,"I think they're working through backlog that they had, but we expect at some point they're going to need to replenish some of that, but we're not forecasting that at this point.
+
+Yes. ",36,0,0.0
+201,"We're also working hard on foreign military opportunity.
+
+That's true.
+
+",12,0,0.0
+202,"That would be, hopefully will be – help us in that area.
+
+All right. ",13,0,0.0
+203,"And one last question, you guys have any kind of outlook or any acquisition type things in the pipeline?
+
+",19,0,0.0
+204,We're always working on the acquisition side. ,8,0,0.0
+205,"We believe it's a critical part to building out the three targeted areas that I mentioned and yes, we'll keep working it, but no, we haven't announced anything.
+
+Okay. All right. ",34,0,0.0
+206,"Thank you, guys. ",3,0,0.0
+207,"Have a great day.
+
+Thank you.
+
+Thank you. ",8,0,0.0
+208,Our next question comes from John Franzreb of Sidoti and Company. ,11,2,0.181818
+209,"Please proceed with your question.
+
+",5,0,0.0
+210,"Good morning, guys.
+
+Hi, John.
+
+",5,0,0.0
+211,"Fred, if I heard you correctly, I think you said that you had a shift of some of that lower-margin business out of the second quarter and into the third. ",30,0,0.0
+212,"From what I remember, there's about $20 million you expected to deliver in the second. ",16,0,0.0
+213,"How much of that's been pushed into the third?
+
+",10,0,0.0
+214,"Well, actually, John, on those orders we shipped about what we told you we would.
+
+Okay.
+
+",16,0,0.0
+215,It had to do with some other orders we had in our backlog. ,13,0,0.0
+216,"So we did ship approximately $20 million as we talked to you about, so we have about $10 million left.
+
+",20,0,0.0
+217,So it's only $10 million still left. ,8,0,0.0
+218,"That's great, great. ",4,0,0.0
+219,"So that margin profile was strong even though you had the low-margin bookings from a year or so ago, two years ago in the mix?
+
+",25,0,0.0
+220,"Yeah, that was the pre-2011 we talked about. ",8,0,0.0
+221,"Yes, that's true.
+
+Okay, great. ",6,0,0.0
+222,And how much did that product development cost hurt your Aerospace margins in second quarter? ,15,0,0.0
+223,"Can you put a number on that?
+
+",7,0,0.0
+224,I don't have an exact number. ,7,0,0.0
+225,We've talked about it hurting our margin of 200 to 300 basis points in this segment. ,17,0,0.0
+226,"But it was slightly higher in Q2, again we're getting closer to getting these – some of these items shipping and again [indiscernible] (26:51).
+
+",25,0,0.0
+227,"So when – what's the timing we're talking about now is that we'll have some of those costs absorbed by revenue?
+
+",23,0,0.0
+228,"The A330 and Black Hawk, which are – those two programs, we should see revenues for those in 2013. ",18,0,0.0
+229,"The A350 based on, I guess, Airbus's most recent announcement, I can't tell you exactly, but we're talking 2014, 2015.
+
+",23,0,0.0
+230,"2014 and 2015?
+
+Yeah. ",4,0,0.0
+231,And for the A350 this year is a critical year. ,10,0,0.0
+232,They're obviously putting the first one or two aircraft together and we have been shipping critical flight hardware for the safety checks and the initial test. ,27,0,0.0
+233,"[ph] But that's not Chinook (27:31).
+
+Okay. ",9,0,0.0
+234,And you mentioned the uneven nature of the Aerospace bookings. ,10,0,0.0
+235,"Would you expect the bookings somewhat to rebound in the third quarter or are your expectations that we're resetting at lower levels, though?
+
+I don't know. ",28,0,0.0
+236,I wouldn't want to try to predict the lumpiness of the orders themselves. ,14,1,0.071429
+237,"I think what Bill said before, I think we expect the aftermarket for spares, military spares, that's a tough market right now, obviously, with the uncertainty in the budget. ",30,0,0.0
+238,"So we wouldn't expect maybe too much activity for 2012 in that, but it's really hard to predict the actual orders and when they're coming in.
+
+Okay. ",30,0,0.0
+239,"And switching to Flow, you said the power generation in North America is becoming increasingly attractive. ",16,0,0.0
+240,"Can you give us a sense of how much demand has picked up or could you just put some numbers around that growth in that business?
+
+",26,0,0.0
+241,"I don't have the numbers offhand, John. ",8,0,0.0
+242,There has been some numbers published on the North American market. ,11,0,0.0
+243,What we're seeing I guess anecdotally is there are plant conversions and new plants being built today to take advantage of natural gas prices. ,25,0,0.0
+244,"A lot of the power plant has being using their peak power turbine systems that normally only at peak running full time, so they're burning up – using these systems and equipment much harder than they expected to. ",38,0,0.0
+245,"So we'll look for market data, but we're seeing it anecdotally in the activity in the customer markets.
+
+",20,0,0.0
+246,"And our backlog in that part of the, for North American MRO business has been strong.
+
+Yeah.
+
+",17,0,0.0
+247,"Up double-digits, is that what we're taking, that kind of magnitude?
+
+",12,0,0.0
+248,"I don't know exactly, but it's been somewhere in that range it's been definitely.
+
+Okay. Okay, Bill. ",20,1,0.05
+249,"I guess one last question, it's almost similar type, the sense of magnitude. ",14,0,0.0
+250,You called out large project demand in the Energy market has been great and it augurs well for 2013. ,19,0,0.0
+251,"Can you give us a sense of how much – how big of a number that is in the backlog, how much it's improved year-over-year or sequentially, can you give us a sense of size now?
+
+",36,0,0.0
+252,"Well, in the second quarter we had good growth in the Energy segment, but it was dominated by the international projects business. ",22,0,0.0
+253,"All our markets were basically up in the valve space, but the volume share was in the – it was in the international projects business.
+
+Okay. ",25,0,0.0
+254,"Thank you, Fred. ",3,0,0.0
+255,"That's all I got.
+
+Good morning. ",7,0,0.0
+256,A couple of questions. ,4,0,0.0
+257,"Fred, first, can you just help me out with the tax dynamics here, a little more color on what happened in Q2 and what drives – I thought you said the rate was going to be pretty low in Q3?
+
+",39,0,0.0
+258,"Yes, that's true. ",4,0,0.0
+259,In our guidance we've given we're anticipating around a 28% tax rate in Q3. ,16,0,0.0
+260,"And again like Q2 it has to do with certain discrete items that we think may be happening in that quarter and as I said the full year rate we still anticipate to be around 30%.
+
+Okay. ",37,2,0.054054
+261,"And then, Bill, in your opening remarks you talked about some things that you're trying to do restructuring and otherwise with regards to the international project business in Energy. ",30,1,0.033333
+262,"As you put together this plan that now sort of sounds complete, can you talk more about what sort of charges we can anticipate, what kind of savings we're going to be looking at, the timeframe you're looking to execute this?
+
+Yeah. ",44,3,0.068182
+263,So the context for the strategic planning process we just went through is a three to five-year look. ,18,0,0.0
+264,"And as part of that we've looked at our facilities, our businesses where we are and where we're investing in – we have facilities now up-and-coming facilities in China, India, and Brazil and we look at the global footprint.
+
+",40,0,0.0
+265,"So we do believe there will be restructuring, consolidations over time and particularly as we free up space through a lot of the lean activities, but we haven't decided on the exact timing of that yet, but it provides an opportunity for us to leverage what we have and then if we do tuck-in acquisitions and actually fold them into existing space that we already have. ",67,2,0.029851
+266,"So we don't have specific numbers on it and timing of it, but we're certainly working on it.
+
+",20,0,0.0
+267,"And then I just want to make sure and clear the progression of Energy margins in the back half, so if you can revisit that and may be talk about what would be a targeted exit rate on the year, if you will, in Q4 as we think about next year?
+
+Yeah. ",52,1,0.019231
+268,I'm going to give the same answer I gave the last quarter. ,13,0,0.0
+269,Our teams are working really hard and we're going to continue to work on expanding margins and take it one quarter at a time here. ,26,0,0.0
+270,"So as we develop a track record of doing exactly that we'll then make the future forecast, but not just yet.
+
+Makes sense. Thanks, Bill.
+
+Thank you.
+
+",28,0,0.0
+271,So I'd like to thank everybody for their interest in CIRCOR and listening today. ,15,0,0.0
+272,"And we look forward to talking to you next time. Thank you.
+
+Thank you. ",14,0,0.0
+273,And that concludes our conference call. ,6,0,0.0
+274,Thank you for joining us today.,6,0,0.0

@@ -1,0 +1,12 @@
+{
+  "splits": 30,
+  "learner": "Ensemble",
+  "model": "Model_C",
+  "ensemble_weights": [
+    0.5,
+    0.5
+  ],
+  "method": "outer-validation permutation/occlusion",
+  "outer_label_tuning": false,
+  "execution_mode": "verified-equivalent shared Ensemble materialization"
+}

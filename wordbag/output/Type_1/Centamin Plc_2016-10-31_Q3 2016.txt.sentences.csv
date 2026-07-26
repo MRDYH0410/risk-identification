@@ -1,0 +1,312 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Today, I'm pleased to present Andrew Pardey, CEO. ",9,0,0.0
+1,"Please begin your meeting.
+
+Okay. ",5,0,0.0
+2,"Good morning, ladies and gentlemen, and welcome to the Centamin Q3 2016 results call. ",14,0,0.0
+3,"Joining me on the call today are Ross Jerrard, Chief Financial Officer, and Andy Davidson, Head of Investor Relations.
+
+Okay. ",20,0,0.0
+4,"The strong start we made to the year was consolidated in the third quarter with a 6% increase in gold production made in quarter two and a record quarterly gold production of 148,674 ounces.
+
+",35,0,0.0
+5,"During the second quarter, we delivered a strong reduction in unit operating cost, and this was carried through into a Q3 cash cost of $466 per ounce, as higher grades and hence productivity from the open pit offset an increase in the mining rates.
+
+",44,0,0.0
+6,"Our all-in sustaining cost of $644 per ounce were $25 per ounce lower than Q2, again reflecting the highly competitive cash margins at Sukari. ",24,0,0.0
+7,"Therefore, it is no surprise that higher product levels combined with low cost and a further boost from the continued rise in the gold price translated into a 20% quarterly increase in EBITDA to $122 million.
+
+",36,0,0.0
+8,"The strong cash flows fit directly through to a healthy increase in our cash and liquid assets balance, which now stands at almost $417 million, up almost $85 million during the quarter. ",32,0,0.0
+9,"We have made no changes to our formal guidance for the full year, but we highlight that production will be towards the top end and cost towards the lower end of the guidance ranges. ",34,1,0.029412
+10,"This would translate into production close to 540,000 ounces of gold at a cash cost to production in the region of $530 per ounce and all-in sustaining costs of $720 per ounce.
+
+",33,0,0.0
+11,"Aside from the strong operational performance, the key highlight for the quarter is the commencement of profit sharing with the Egyptian government. ",22,0,0.0
+12,"The timing of profit sharing has been brought forward from our estimates at the start of the year due to stronger than expected cash flows brought principally about by higher levels of gold production, lower operating costs and a positive gold price environment. ",43,0,0.0
+13,Centamin can now proudly note that it's recovered in excess of $1 billion of a capital expenditure its shareholders had invested in Sukari. ,24,0,0.0
+14,"This is a landmark achievement of both Centamin and for Egypt and the operation is now set to deliver 20 years or more of strong cash flow return for the continued benefit of all of our stakeholders in the project.
+
+",40,0,0.0
+15,"Furthermore, the potential for significant medium and longer-term growth remains supported by our continued exploration program. ",16,0,0.0
+16,Results from the underground drilling at Sukari continue to impress and we look forward to delivering an updated resource and reserve estimate in the fourth quarter of this year. ,29,0,0.0
+17,"Again, at Sukari, the new Cleopatra exploration decline to the northeast of Sukari Hill is progressing well with the establishment of the portal and development having progressed over 200 meters to-date. ",31,4,0.129032
+18,This is an $11.,4,0,0.0
+19,5 million exploration. ,3,0,0.0
+20,Project is designed to test the potential of this area of Sukari Hill deposit to deliver additional high-grade tonnes to the processing plant. ,23,0,0.0
+21,"Exploration drilling in the Cleopatra decline is expected to commence early in Q1 of 2017.
+
+",15,0,0.0
+22,"For our West African projects, we are currently reviewing data from the various drilling programs, and look forward to updating the market in the coming months on our outlook for these areas.
+
+",32,0,0.0
+23,"Again, before I close off, I would like to highlight Sukari has now recovered in excess of $1 billion of capital expenditure that its shareholders have invested in Egypt. ",29,0,0.0
+24,"This is a landmark achievement for Centamin and for Egypt, and the operation is now positioned to deliver 20 years or more of strong cash flow returns for the continuous benefit of all the stakeholders in the project.
+
+",38,0,0.0
+25,"With that, I'd like to hand back over to the operator for questions. Thank you.
+
+Thank you. ",18,2,0.111111
+26,"Good morning, Andrew. ",3,0,0.0
+27,"Good morning, team. ",3,0,0.0
+28,Congrats on a very good quarter. ,6,0,0.0
+29,"Once again, just a couple of questions. ",7,0,0.0
+30,"Firstly, just on grades. ",4,0,0.0
+31,"I wonder if you're just able to give any guidance on your Q4 grades for the underground and open pit, and whether you see upside potential to your 2017 guidance that you previously published.
+
+",35,0,0.0
+32,The second one is just on the diesel fuel oil case. ,11,0,0.0
+33,"And just on that, if you do lose your case, which I hope you don't, is there any financial impact on yourselves for that one? ",26,2,0.076923
+34,"I suspect not, but just – could you just clarify?
+
+",9,0,0.0
+35,"And then, thirdly, just on the profit share, on that one, should we not just be booking 40% profit share from now on or are there any capital items that you can still claw back on? ",36,0,0.0
+36,"Thanks a lot.
+
+Okay. ",4,0,0.0
+37,"Just as far as Q4 production goes, we're expecting the open pit and the underground grades and obviously then gold production to be slightly lower than in Q3 of this year. ",32,0,0.0
+38,"Underground, we're producing around 250,000 tonnes at a grade of approximately 6.",14,2,0.142857
+39,5 grams per tonne and the ore coming from the open pit will be just around 1 gram per tonne to 1.,22,0,0.0
+40,"05 grams per tonne.
+
+Okay. Thanks.
+
+Hi, Richard. ",8,0,0.0
+41,It's Ross Jerrard here. ,5,0,0.0
+42,"In respect to your DFO question, that's all been fully accounted for, so there won't be any negative impact on the financials that's already been flushed through the P&L. ",33,1,0.030303
+43,"And with regards to your profit share question, although profit share has commenced, cost recovery still continues. ",17,1,0.058824
+44,"So there is a claw down of CapEx as a spend, that will continue to unwind over the following years. ",20,0,0.0
+45,"And as we spend further capital, that will be built into the cost recovery exercise.
+
+Okay. Thanks, Ross. ",18,1,0.055556
+46,"So, just on that basis, is there kind of a more broad brush percentage that we should use rather than the 40%. ",22,0,0.0
+47,"Is there any kind of way to accurately model how much profit share you're going to pay?
+
+",18,0,0.0
+48,There's approximately $30 million that still sits within the cost recovery model that is formally approved. ,17,0,0.0
+49,"And as we close off a particular period, further costs will be allowed. ",13,0,0.0
+50,"But at the moment, you're probably looking at more like a 68% percentage share coming across to ourselves rather than 60% in the earlier years, and that drops down in years two and three quite considerably. ",37,1,0.027027
+51,"Because we're just clawing back the final 2014 CapEx that was quite significant, the 2015 and 2016 are reduced quite significantly.
+
+Okay.
+
+",23,0,0.0
+52,But it's about 30% that will unwind pretty quickly over the next two years. ,15,0,0.0
+53,"And if you work on 68%, 32%, that's probably a fair basis.
+
+Okay. ",14,0,0.0
+54,"Thank you very much.
+
+Thank you. ",6,0,0.0
+55,Our next question comes from the line of Nick Hatch from Canaccord. ,12,1,0.083333
+56,Please go ahead. ,3,0,0.0
+57,"Your line is now open.
+
+",5,0,0.0
+58,"Good morning, guys. ",3,0,0.0
+59,A quick question on the Supreme Administration (sic) [Administrative] Court and the stay on the Concession Agreement appeal. ,18,2,0.111111
+60,"Do you have any sense of timing of what the next developments there may be?
+
+Nick, hi. No. ",18,0,0.0
+61,"In short, I'm afraid, we're not involved in that case, so we don't have a timeline for it. ",21,0,0.0
+62,"We're awaiting – the actual process in that Supreme Constitutional Court is awaiting an opinion from the State Commissioner, which is a normal part of the process. ",27,5,0.185185
+63,"But I'm afraid I can't give any timing on – expectation on timing for that.
+
+Okay. ",17,0,0.0
+64,"Another question, Andy, please. ",4,0,0.0
+65,"In terms of 2017 guidance, I'm presuming you're going to be giving that in a few months' time with the Q4 production numbers. ",25,1,0.04
+66,"But is there any sort of hint that you can give us now over how that may have changed from the guidance you've given earlier in the year?
+
+",29,0,0.0
+67,"Nick, look, we're going to have a Capital Markets Day very early in the New Year. ",17,0,0.0
+68,It's going to be – the timing is first of February. ,11,0,0.0
+69,We'll give detailed guidance then for 2017 and update on it. ,12,0,0.0
+70,"In the interim, yeah, we're going to have a resource and reserve update, and we're clearly working through that now. ",22,2,0.090909
+71,"So, difficult to give you anything really meaningful in between those two events.
+
+",13,2,0.153846
+72,"So, yeah, best case is you work off the current guidance that's out there, the base case, and we've always indicated that the 500,000-ounce longer term production number is a base case, and we give the touch points on where the upside is from there in terms of processing rates getting to 12 million tonnes from 11 million tonnes in the base case. ",66,1,0.015152
+73,"We clearly made a lot of progress towards that ultimate objective so far this year.
+
+",15,0,0.0
+74,And then the other touch point on the upside is the underground getting potentially upwards of 1 million tonnes from the existing infrastructure towards a theoretical maximum of 1.,29,0,0.0
+75,"5 million tonnes and in grades, there's upside on grade and we've delivered some of that over a couple of quarters so far this year. ",27,0,0.0
+76,"So, yeah, as I say, those are the upside regions and we've always pointed to that. ",17,0,0.0
+77,"But as I say, we'll have more detail on 2017 guidance on the first of February.
+
+Okay. Thanks, Andy.
+
+All right. Sure, Nick.
+
+Thank you. ",26,0,0.0
+78,"Our next question comes from the line of [ph] Anthony Didley (10:46), a private investor. ",16,1,0.0625
+79,Please go ahead. ,3,0,0.0
+80,"Your line is now open.
+
+Yes. ",6,0,0.0
+81,Good morning and thank you for working so hard for us all throughout the year and very good results. ,19,0,0.0
+82,"But a thing that does concern a few of us private investors is the length the court case has been going on, or length of time, and the fact that it's been put on hold till there's a ruling on Law 32, but it seems that there now are a number of politicians that actually want to create a new mining law which would mean that Law 32 wasn't applicable.
+
+",73,7,0.09589
+83,"Now, if the Egyptian politicians are going to talk about a new mining law, how long is that going to take? ",21,1,0.047619
+84,"It could be a decade before this is settled and really, Centamin don't have a case to answer. ",19,4,0.210526
+85,You've complied with the original contract fully. ,8,1,0.125
+86,The guy that made the accusations against Centamin has been proven to have based his case on a pack of lies and inaccuracies. ,23,6,0.26087
+87,"And we all feel that the court case is having a serious effect, detrimental effect on this share price? ",19,1,0.052632
+88,"I mean, certainly, I would think that the share price should be £1 more than this in the moment were it not for the court case.
+
+",26,1,0.038462
+89,"Now, we hear that a number of politicians are due to visit the mine to see what's going on and, hopefully, they will report back with some very positive opinion. ",31,1,0.032258
+90,"So, really, what happens is if Law 32 is forgotten and there's going to be a new mining law negotiated, where do we go then?
+
+Okay. ",27,1,0.037037
+91,There's a couple of things. ,6,0,0.0
+92,Thanks for that. ,3,0,0.0
+93,There's a couple of things in there. ,8,0,0.0
+94,First point is that our Concession Agreement is an act of law in itself and it's not subject to any new revisions as the mining law that Egypt brings out. ,31,2,0.064516
+95,"It's its own law and the terms of that agreement under that law will not change, and they're not dependent on the wider mining law or any other codes or law.
+
+",33,9,0.272727
+96,"Second point about Law 32, if that folds away, if that's deemed unconstitutional by the Supreme Constitutional Court then technically, we fall back to the merits of our appeal. ",30,5,0.166667
+97,"In that case, we have always said and it remains the case that we have an extremely strong appeal. ",19,1,0.052632
+98,And we are very confident that the court will rule in our favor in that case. ,16,2,0.125
+99,"But the stay, if that Law 32 was ruled unconstitutional and the law fell away as a result of that, then the stay on our appeal process would fall away, we assume, and the appeal process itself would restart. ",39,7,0.179487
+100,And that is the same for us. ,7,0,0.0
+101,We're in the same situation as a number of other companies and appeal processes in Egypt. ,17,2,0.117647
+102,So it's not just ourselves. ,6,0,0.0
+103,It's a number of other cases that are in this situation. ,12,0,0.0
+104,"Hope that answers your question.
+
+And – no, no. ",8,0,0.0
+105,You didn't mention the politicians' visit. ,7,0,0.0
+106,"Are you aware that there's a number of politicians that are going to visit the Sukari mine?
+
+Yes. Yes. We are. ",22,0,0.0
+107,We are aware. ,3,0,0.0
+108,And we welcome the visit. ,5,0,0.0
+109,We're happy for different politicians to come down and see the site. ,13,0,0.0
+110,"And I'll tell you what with the visits we've had, when they've been to Sukari, they've been pleasantly surprised, they've been amazed at the size and the significant contribution that it's really making to Egypt. ",41,0,0.0
+111,"And when they see in excess of 1,400 Egyptian employees in a large scale operation, they all leave visibly impressed and very happy with what they see.
+
+",28,0,0.0
+112,"I think this is a key point, that – now, again, especially – I mean it's always been the case that we contribute and have contributed significantly to the Egyptian economy. ",30,1,0.033333
+113,"But of course, that's now increasing again with the initiation of profit share, and we've become much more visible – directly visible as a result of that in the wider Egyptian context.
+
+",33,0,0.0
+114,"But nevertheless, we continue to engage very positively with government and the more we're seen to contribute, the more we are able to voice our message and get our message across that we'd like to do more in Egypt and that remains the case.
+
+",46,0,0.0
+115,We would like the government to reform its mining code and into something that you would see in other jurisdictions around the world where you have advanced mining industries. ,29,3,0.103448
+116,We think and we believe very strongly that Egypt is a great place to operate. ,15,2,0.133333
+117,And it's got fantastic potential to develop a number of other Sukari scale mining operations and we'd love to be at the forefront of that. ,27,0,0.0
+118,"So, we're very actively engaged with very positive discussions with the government to try and get towards that ultimate aim. So, yeah. ",23,0,0.0
+119,"I think that's all we can say on that.
+
+Yeah. ",11,0,0.0
+120,"The other point here is that a friend of mine who lives in Egypt at times often e-mails me lots of information and links to TV programs, one of which was where the Chairman Josef spoke on TV for quite a length about Centamin, and this was after the politician had made accusations against Centamin alleging that they were only giving the people of Egypt the crumbs off the table, and your Chairman spoke – well, I couldn't understand what he was saying. ",83,5,0.060241
+121,It appeared to me a very passionate speech and from what my friend told me it was all good reliable information. ,21,1,0.047619
+122,"But obviously, investors such as we can't understand what's being said. ",13,0,0.0
+123,"Now, is there no way that Centamin PR could organize something so that there's an interpretation for people, lots of us people in other parts of the world that unfortunately don't understand none of it.
+
+",37,3,0.081081
+124,"I think we have to recognize that our disclosure into the UK market is the company's disclosure.
+
+Yeah.
+
+",19,0,0.0
+125,Whatever goes on from a PR point of view in Egypt is directed at the Egypt audience. ,17,2,0.117647
+126,"And, I mean, we can't translate everything. ",8,0,0.0
+127,There's a lot of media attention on Centamin. ,9,0,0.0
+128,"You as investors and we as a company in the UK and in the English-speaking part of the world have all the relevant information to make investment decisions and that's our prime focus and requirement.
+
+But we don't...
+
+",40,1,0.025
+129,"I would say, I think we should pass over to the operator for any other questions, please? Thank you. ",19,1,0.052632
+130,"Thanks for your comments though. Much appreciated.
+
+Thank you. ",9,0,0.0
+131,The next question comes from the line of James Bell from Bank of America Merrill Lynch. ,16,2,0.125
+132,Please go ahead. ,3,0,0.0
+133,"Your line is now open.
+
+Yeah. Morning, gents. ",8,0,0.0
+134,I just wondered if we could talk on cash. ,9,0,0.0
+135,"Is there a sort of minimum level of cash balance you want to maintain sort of going forward given that you've obviously got the exploration decline, potentially projects in West Africa. ",32,1,0.03125
+136,"And in terms of that, how will it impact your expectations around dividends?
+
+",13,0,0.0
+137,"As far as cash goes, we've always categorically said we're not a bank. ",15,0,0.0
+138,We're not going to hold on to excess cash. ,10,0,0.0
+139,It's not our right to hold on to that excess cash. ,12,0,0.0
+140,"Though we've always felt, given the fact we don't have debt, we don't have hedging. ",18,0,0.0
+141,"From a company's perspective, we need to have in the vicinity of $100 million to $150 million that's basically there as a backup contingency/war chest. ",28,1,0.035714
+142,"And if we make a development decision to go ahead with another operation or similar, we need in the vicinity initially of approximately $100 million to $150 million. ",28,1,0.035714
+143,"Anything above that is really excess to our needs and we would look at returning that back to our shareholders.
+
+Okay. Thanks. ",22,0,0.0
+144,And then just in terms of initial economics perhaps around the project in Burkina. ,14,1,0.071429
+145,"Is that going to be at the Capital Markets Day early next year or do we expect that to be with full-year results or might we get an update before the year – end of the year?
+
+",36,1,0.027778
+146,"At Capital Markets Day, we'll provide a full exploration update of what we're doing in both Sukari, Cleopatra Sukari underground, Burkina Faso exploration, Côte D'Ivoire exploration.
+
+Okay. Fine. ",32,0,0.0
+147,"And just, do you see these projects in West Africa as having to compete with, say, a second decline or development options at Sukari in terms of return?
+
+",28,1,0.035714
+148,"Now, James, we could do both. ",6,0,0.0
+149,"I mean, the Cleopatra project is not capital-intensive, and we have ample cash flow to be able to handle that and West Africa. ",23,0,0.0
+150,"And obviously, Sukari operation is fully manned up and staffed, and we wouldn't need any capacity there – additional capacity there either.
+
+Okay. Thanks, guys.
+
+",25,0,0.0
+151,"No competition between those two projects.
+
+Okay. Thanks, guys.
+
+Thanks, James.
+
+Thank you. ",13,0,0.0
+152,"Ross, just a quick one. ",5,0,0.0
+153,Your working cap move. ,4,0,0.0
+154,I see you had a bit of a working cap inflow this quarter. ,13,0,0.0
+155,"Should we expect that to reverse Q4 or not?
+
+Sorry. ",10,0,0.0
+156,"Your question again is talking about movement in the working cap?
+
+Yeah. ",12,0,0.0
+157,"Working cap movements, yes. ",4,0,0.0
+158,"Should we expect that to – so obviously, the decrease in pre-payments was the profit share, right? ",16,0,0.0
+159,"So, that's the bulk of that.
+
+Yes.
+
+",8,0,0.0
+160,But the – just the receivables decrease. ,6,0,0.0
+161,"Should we expect to see some sort of commensurate increase?
+
+",10,0,0.0
+162,That's right. ,3,0,0.0
+163,"That'll really just be timing and will flush out over the next quarter.
+
+Right. Sure. Okay. ",17,0,0.0
+164,"So, thank you.
+
+Thank you. ",5,0,0.0
+165,There appear to be no further questions. ,7,0,0.0
+166,"I'll return the conference to you.
+
+",7,0,0.0
+167,That's great. ,3,0,0.0
+168,Thank you very much everybody for joining on the call and for your questions. ,14,0,0.0
+169,"And I look forward to seeing you or speaking with you again soon. Cheers. Bye-bye.
+
+Thank you.
+
+Thank you. ",19,0,0.0
+170,This now concludes our conference call. ,6,0,0.0
+171,Thank you all for your attending. ,6,0,0.0
+172,You may now disconnect your lines.,6,1,0.166667

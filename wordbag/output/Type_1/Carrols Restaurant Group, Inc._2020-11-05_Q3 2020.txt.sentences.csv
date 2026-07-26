@@ -1,0 +1,591 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to Tony Hull, Chief Financial Officer. ",15,0,0.0
+1,"Please go ahead, sir.
+
+",4,0,0.0
+2,"With that, I will now turn the call over to our Chairman and CEO, Dan Accordino. Dan?
+
+",17,0,0.0
+3,"Thanks, Tony, and good morning, everyone. ",6,0,0.0
+4,"I want to begin by expressing my appreciation to the entire Carrols team, whether they are in our restaurants serving our customers while adhering to our strict safety and sanitation protocols, in the field overseeing operations and our support center, or even remotely, helping our restaurants succeed. ",47,3,0.06383
+5,They are persevering and working very hard in the midst of this pandemic and enabling us to put our best foot forward. ,22,3,0.136364
+6,"As I said last quarter but it bears repeating today, we have done an exceptional job pivoting operations, and those adjustments have positively impacted our financial performance.
+
+",27,0,0.0
+7,Now let me provide a brief synopsis of the current state of our business. ,14,0,0.0
+8,"Number one, we were pleased to have increased comparable restaurant sales at both Burger King and Popeyes during the third quarter and improved our profitability as measured by our adjusted restaurant-level EBITDA, adjusted EBITDA, and net income compared to the year-ago period. ",42,0,0.0
+9,"Secondly, we generated $23 million of free cash flow during the third quarter, bringing free cash flow generation to $47 million year-to-date in 2020. ",24,0,0.0
+10,"Our liquidity position was already ample at the end of the second quarter at over $180 million, has improved since then with current available liquidity of nearly $205 million.
+
+",29,0,0.0
+11,"And thirdly, we are in the process of negotiating and revising our area development agreement with our franchisor, Burger King Corporation. ",21,0,0.0
+12,"At a high level, we expect the requirements under the previous agreement relating to new restaurant development and restaurant remodeling provisions will be significantly modified. ",25,2,0.08
+13,"After considering restaurant development and remodeling, as well as other system-wide upgrades and initiatives, we remain committed to what we said last quarter in terms of annual CapEx spending of $40 million to $50 million over the next three years. ",40,0,0.0
+14,"At this level of spend, we believe we should be able to continue generating positive free cash flow for the foreseeable future.
+
+",22,0,0.0
+15,Now let's discuss each of these points in some greater detail. ,12,0,0.0
+16,"Our service model is based upon convenience given our limited and no contact channels, such as drive-thru, at-the-counter take-out, and recently implemented delivery business, where in aggregate, we generated approximately 99% of our sales last quarter. ",36,1,0.027778
+17,"We believe these attributes have positioned us well to navigate COVID, since all of these channels have proven to be resilient sales platforms. ",23,1,0.043478
+18,"We did, however, increased the number of our dining rooms open to 35% in the third quarter, which was up from 28% in the second quarter. ",26,0,0.0
+19,"We have also benefited from having a geographically diverse restaurant portfolio of more than 1,000 restaurants across 23 states. ",20,0,0.0
+20,"This is because the shifting impact of the pandemic has provided us somewhat of a cushion, as short-term staffing or supply issues have been thankfully limited to only a few restaurants at any one time. ",35,1,0.028571
+21,"From a regional perspective, we are performing relatively better in the Northeast but worse in the South Central region, and Tony will discuss how we are faring by region in more specific terms.
+
+",33,3,0.090909
+22,"For the full quarter, comparable restaurant sales for our Burger King restaurants increased eight-tenths of 1% against the tough 4.",20,0,0.0
+23,5% comparison from last year. ,5,0,0.0
+24,This marked an impressive turnaround from the second quarter when comp sales fell 6.4%. ,15,0,0.0
+25,"However, it is clear that our trends softened as we moved through the third quarter and into October. ",18,0,0.0
+26,We attribute this to several factors. ,6,0,0.0
+27,"Number one, first, we believe that the customers exhausting their stimulus checks and constrained in their spending due to a weakening Main Street economy had a negative impact on sales in the latter part of the third quarter and into October. ",41,2,0.04878
+28,"Second, we think increased competitive pressures within the fast food segment during the third quarter affected our market share, including heightened promotional activity and discounting.
+
+",25,0,0.0
+29,"Third, over the past two weeks, the increase in COVID cases, along with related renewed dining restrictions in many states, is likely to have at least temporarily dampened consumer demand. ",30,2,0.066667
+30,"And lastly, we lapped the introduction of the Impossible Whopper last year, which made comparisons more onerous beginning in August. ",20,1,0.05
+31,"Impossible orders were averaging 50 per restaurant per day upon launch and are now less than half of that.
+
+",19,0,0.0
+32,"Delivery comprised approximately 3% of total Burger King restaurant sales during the third quarter, with an average order size of $17. ",21,0,0.0
+33,This was approximately twice the overall average order size during the third quarter of 2020. ,15,0,0.0
+34,"We have partnered with four leading service providers: DoorDash, Uber Eats, Postmates, and Grubhub, who are now providing fully integrated delivery services at approximately 870 of our Burger King restaurants, up from 800 at the end of the second quarter. ",40,1,0.025
+35,"Looking ahead, we believe more of our Burger King restaurants could provide a delivery option as providers begin servicing their markets in a meaningful way. ",25,2,0.08
+36,Comparable restaurant sales at Popeyes increased 5.5% versus a 5.,11,0,0.0
+37,8% increase last year. ,4,0,0.0
+38,"We view this outcome positively as we had not expected to see this level of resiliency given that we lapped the Chicken Sandwich launch from last August.
+
+",27,0,0.0
+39,"Turning now to restaurant level and corporate expense management, we certainly made great progress. ",14,0,0.0
+40,"This is reflected in lower food waste as we have adjusted our production requirements because of the shift away from breakfast and late nights, and even more so in labor, where we have incurred higher wage rates but have been able to modify labor hours based on day-part sales trends. ",50,3,0.06
+41,"Our current team size for Burger King restaurant averaged 20 employees during the third quarter, up from 19 in the second quarter. ",22,0,0.0
+42,This increase was due to the normalization of certain labor elements depending on geography and local conditions related to expansion of hours. ,22,2,0.090909
+43,"In the third quarter last year, we averaged 23 employees.
+
+",10,0,0.0
+44,"Briefly on the Cambridge integration, we continue to see a meaningful sequential improvement in labor costs. ",16,0,0.0
+45,"Comparing the third quarter of 2019 to the third quarter of 2020, restaurant labor expense as a percentage of net sales at the Burger King restaurants improved by about 250 basis points, and at the Popeyes restaurants by 640 basis points. ",41,0,0.0
+46,"Certainly some of this improvement relates to the current environment, but it also reflects the successful implementation of our labor scheduling process. ",22,0,0.0
+47,"As it relates to cost of sales, we have made progress in managing these costs. ",15,0,0.0
+48,"We still have more systems integration work to complete, particularly in our Popeyes restaurants. ",14,0,0.0
+49,"In addition to favorable expense trends at the restaurant level, we've also benefited from reduced regional and corporate overhead by having streamlined our regional management structure earlier this year while improving our training process.
+
+",35,0,0.0
+50,"In total, we increased our adjusted restaurant-level EBITDA margin by 225 basis points, and adjusted EBITDA margin by 200 basis points during the third quarter compared to the prior-year period. ",30,0,0.0
+51,"These are both positive outcomes and in line with what we said during our second quarter call, as we had not expected the more substantial margin gains that we had realized in the second quarter to repeat.
+
+",37,0,0.0
+52,"Year-to-date, we have opened 6 new restaurants, with 2 additional locations to open by year-end. ",15,0,0.0
+53,We have also permanently closed 19 underperforming restaurants. ,8,0,0.0
+54,"While we had earlier planned to close a total of 22 restaurants in 2020, we now expect to close approximately 35 to 37. ",23,0,0.0
+55,So an additional 16 to 18 locations are expected to close by year-end. ,13,0,0.0
+56,"These restaurants were losing money in a post-COVID environment, and the closures will benefit our EBITDA next year.
+
+",18,2,0.111111
+57,"Turning to our balance sheet and related metrics, we were already in a very strong position financially as we exited the second quarter and built upon that further during the third quarter. ",32,0,0.0
+58,We ended the quarter with $67.,6,0,0.0
+59,"8 million in cash and cash equivalents, up from $46 million at the end of the second quarter and $136.",20,0,0.0
+60,2 million under our revolving credit facility available for borrowing. ,10,0,0.0
+61,"We also believe we have a very manageable debt level of $496 million, with no near-term maturities, and we have no outstanding borrowings under our revolving credit facility.
+
+",28,0,0.0
+62,"As you know, we have been committed to keeping our expenditures in check, which we said repeatedly throughout 2020, and continued to expect operational capital expenditures to total about $40 million this year, net of sale leaseback proceeds. ",38,3,0.078947
+63,"As I referenced earlier, we generated $23.",7,0,0.0
+64,3 million in free cash flow during the third quarter and $46.,12,0,0.0
+65,7 million through the first three quarters of the year. ,10,0,0.0
+66,"Recall that before the pandemic, we had targeted up to $25 million in free cash flow in 2020, so we've obviously surpassed that amount considerably.
+
+",26,1,0.038462
+67,"Lastly, we are in the process of negotiating a revision to our area development agreement with Burger King Corporation as it relates to our new restaurants and remodeling requirements. ",29,0,0.0
+68,We anticipate that our proposed revised agreement will reduce the minimum new restaurant development requirements down to a total of 50 units over the next five years and removes annual remodel commitments that were part of the current agreement. ,39,1,0.025641
+69,We expect that we would also give up our right of first refusal that we believe has diminished in value in the current QSR business environment. ,26,3,0.115385
+70,"We believe that this new arrangement, when entered into, will allow Carrols to ramp up its organic growth on a balanced basis. ",22,1,0.045455
+71,"It should be noted that while we expect to enter into this new agreement, at this stage, the parties have agreed to a [ph] term sheet (11:53) and there is no assurance that such new arrangement will be entered into in such terms or at all.
+
+",47,3,0.06383
+72,"As we committed to last quarter, we intend to spend $40 million to $50 million per year for capital expenditures over the next three years. ",25,0,0.0
+73,"Within that total amount, we intend to build 8 to 12 new restaurants per year, beginning in 2021, with fewer being completed next year before accelerating thereafter, given the time needed to identify real estate, secure permits, and commence construction. ",40,1,0.025
+74,"A large portion of our newly constructed restaurants will be built using third-party capital to finance all but the equipment costs related to those new restaurants.
+
+",26,1,0.038462
+75,"We plan on remodeling 20 to 25 restaurants per year, commencing in 2021, over a three-year timeframe. ",17,0,0.0
+76,"We believe that the combination of our share of investment towards new restaurant development, along with remodeling and maintenance CapEx, and other system-wide upgrades and initiatives such as upgrading our outdoor digital menu boards, our CapEx spend should remain within our committed amount per year through 2024.
+
+",47,2,0.042553
+77,"As it relates to acquisitions, we are still holding off on these until our adjusted leverage ratio, as defined in our credit agreement, drops below 4 times, which we expect to occur early next year. ",35,0,0.0
+78,"At that point, we will consider pursuing opportunistic bolt-on restaurant transactions as long as we remain below 4 times leverage ratio target on a pro forma basis. ",27,0,0.0
+79,"Given our size, capital structure and operational track record, we believe to be able to complete transactions – we expect to be able to complete transactions without needing a ROFR.
+
+",29,2,0.068966
+80,"To conclude, we believe our third quarter performance is demonstrative of our business strength through the pandemic, and positions us well when eventually all of this is behind us. ",29,2,0.068966
+81,"We are benefiting from our reliance on drive-through, carryout and delivery channels, with only minimal reliance on our dining rooms, although we're aware that consumer spending has softened in the near-term. ",32,0,0.0
+82,We have improved our margins and increased our adjusted restaurant level EBITDA and adjusted EBITDA. ,15,0,0.0
+83,We have enhanced our liquidity. ,5,0,0.0
+84,"We are generating more free cash flow than we originally anticipated this year even under pre-COVID conditions, and we are reaffirming our intention with respect to our CapEx spend outlook.
+
+",30,1,0.033333
+85,This expected annual expenditure level of $40 million to $50 million will be sufficient to maintain the quality of our current portfolio of restaurants and grow our footprint longer-term. ,29,1,0.034483
+86,"We believe we are positioned to execute on our stated goals, and we'll soon be poised to step up our organic and non-organic growth levers in a balanced way, while keeping our leverage in check. ",36,4,0.111111
+87,"Our game plan is to continue generating a significant and growing level of free cash flow, and we are confident in our ability to execute on that objective.
+
+",28,0,0.0
+88,"With that, let me turn the call over to Tony to review our financials.
+
+Thanks, Dan. ",16,0,0.0
+89,"For the third quarter, restaurant revenue increased 2.",8,0,0.0
+90,2% to $407 million compared to the prior year period at $398.4 million. ,14,0,0.0
+91,Our Burger King comparable restaurant sales increased 0.,8,0,0.0
+92,"8% during the third quarter of 2020, outpacing the US Burger King system by 400 basis points. ",17,0,0.0
+93,"While there are many factors that impacted these results, we are pleased with this performance, especially considering that we were lapping a robust year [ph] with (15:23) comparison of 4.5%.
+
+",32,0,0.0
+94,"Given the size of our Burger King portfolio of 1,000-plus restaurants and dispersion across 23 states, we thought it might be useful to provide additional color on comparable sales by region. ",32,0,0.0
+95,"In the Northeast, representing 21% of our Burger King restaurants, comparable sales were up 5.6%. ",16,0,0.0
+96,"In the Midwest, representing 28% of our Burger King restaurants, comparable sales were flat. ",14,0,0.0
+97,"In the South Central region, representing 25% of our Burger King restaurants and consisting mainly of Tennessee, comparable sales were lower by 4.5%. ",24,0,0.0
+98,"And finally in our Southeast region, representing 26% of our Burger King restaurants, comparable sales were up just over 1%.
+
+",20,0,0.0
+99,"Turning now to Popeyes, which represents less than 5% of our total revenues, comparable restaurant sales increased 5.",18,0,0.0
+100,5% against the 5.,4,0,0.0
+101,8% year ago comparison. ,4,0,0.0
+102,"We underperformed the overall system average in the latest quarter due to the availability of the chicken sandwich in many of our restaurants for most of the month of September of 2019, whereas the rest of the system lacked availability. ",40,1,0.025
+103,"In addition, our Popeyes restaurants are located in the brand's weakest region, the South Central.
+
+",16,1,0.0625
+104,Adjusted EBITDA increased $8.,4,0,0.0
+105,4 million in the quarter to $34.,7,0,0.0
+106,1 million from $25.,4,0,0.0
+107,7 million in the third quarter last year. ,8,0,0.0
+108,Adjusted EBITDA margin increased 200 basis points to 8.,9,0,0.0
+109,4% of restaurant sales. ,4,0,0.0
+110,Adjusted restaurant level EBITDA increased $9.,6,0,0.0
+111,8 million to $52.,4,0,0.0
+112,8 million in the quarter from $43 million in the third quarter last year. ,14,0,0.0
+113,Restaurant level adjusted EBITDA margin was 13% of restaurant sales and increased 225 basis points compared to the prior year period. ,21,0,0.0
+114,"The improvement in margins was mainly due to lower labor costs and reduced operating expense as a percentage of revenue.
+
+",20,0,0.0
+115,Cost of sales was essentially flat as a percentage of net revenue compared to the year ago period. ,18,0,0.0
+116,"This was due primarily to less food waste, offset by higher ground beef prices which averaged $2.",17,0,0.0
+117,"32 per pound during the third quarter, an increase of 5.",11,0,0.0
+118,5% from the year ago period. ,6,0,0.0
+119,"Notably, cost of sales trends have continued into Q4 at approximately the same rate as Q3.
+
+",16,4,0.25
+120,Restaurant labor expense decreased 160 basis points as a percentage of restaurant sales compared to the prior year period despite a 5.,22,0,0.0
+121,2% increase in the hourly wage rate in our legacy restaurants. ,11,0,0.0
+122,"The improvement is a reflection of the adjustments we have made to our labor requirements and hours based upon operating day-part sales trends, along with reduced – along with having reduced our costs across most restaurants that are non-operating dining rooms.
+
+",40,0,0.0
+123,"To be clear, we were already back to normal operating hours for breakfast during the second quarter, and saw some improvement in that day-part. ",24,0,0.0
+124,"However, our late night hours are still less robust than they were prior to COVID. ",15,0,0.0
+125,"Even the restaurants that are operating 24 hours – that we're operating 24 hours pre-COVID are closing at midnight, and we do not expect this to change anytime soon.
+
+",29,0,0.0
+126,"While there are many factors outside of our control in managing labor, within what we can control, we have proven adept at making adjustments due to changes in revenue trajectories. ",30,0,0.0
+127,"Therefore, we do believe that restaurant labor as a percentage of sales should contribute to overall margin improvement in Q4, as it has in the previous two quarters.
+
+",28,2,0.071429
+128,"Restaurant rent increased 20 basis points as a percentage of sales compared to the prior year period, primarily due to the impact of leasing activity over the past nine months. ",30,0,0.0
+129,Other restaurant operating expenses decreased 50 basis points as a percentage of sales compared to the prior year period due to lower utility repair and maintenance and other operating costs that benefit from dining room closures. ,36,0,0.0
+130,"Operating expenses in the third quarter included $900,000 in COVID-related supplies including face masks, thermometers, sneeze guards, sanitizers.
+
+",19,0,0.0
+131,General and administrative expenses were $20.,6,0,0.0
+132,"4 million in the third quarter of 2020, which includes $2 million of higher bonus accrual due to the improved operational performance compared to last year. ",26,0,0.0
+133,We expect this expense to remain at approximately the same amount in the fourth quarter. ,15,1,0.066667
+134,The third quarter 2020 (sic) [third quarter 2020 total] (19:36) includes the impact of many corporate cost efficiency initiatives such as streamlining our regional management structure and re-engineering of the training process that were completed earlier this year. ,39,0,0.0
+135,"We expect these savings will carry over into 2021.
+
+",9,0,0.0
+136,Our net income was $3.,5,0,0.0
+137,"5 million in the third quarter of 2020, or $0.",10,0,0.0
+138,"06 per diluted share, on an adjusted basis excluding certain non-operating items. ",12,0,0.0
+139,Third quarter adjusted net income was $5.,7,0,0.0
+140,"7 million, or $0.",4,0,0.0
+141,09 per diluted share. ,4,0,0.0
+142,"In the year ago period, we had a net loss of $6.",12,0,0.0
+143,"8 million, or $0.",4,0,0.0
+144,15 per diluted share. ,4,0,0.0
+145,"As Dan said, free cash flow generation has been very strong over the past two quarters. ",16,0,0.0
+146,"As a result, our adjusted leverage ratio under our credit agreement stood at 4.",14,0,0.0
+147,"06 times at September 27, compared to 4.",8,0,0.0
+148,"18 times at the end of June of this year.
+
+",10,0,0.0
+149,"Having already paid down our revolver in the second quarter and suspended our share repurchase plan in the first quarter, we intend to continue building cash in the near-term. ",29,1,0.034483
+150,"This is because if we were to use cash to pay down our term loan, we will lose – Term Loan B, we would lose capacity. ",25,4,0.16
+151,"And we do not want to reduce our access to capital in this uncertain environment.
+
+",15,0,0.0
+152,"As a reminder, we had previously withdrawn our 2020 earnings guidance; although in the course of our formal remarks, we have provided some guidance with respect to the balance of this year and beyond. ",34,0,0.0
+153,"Note that the 2020 fiscal year also has one additional operating week compared to 2019.
+
+",15,0,0.0
+154,"And with that, operator, let's go ahead and open lines for questions.
+
+Great. ",14,1,0.071429
+155,Thanks for taking the questions. Yeah. ,6,1,0.166667
+156,"My first is on the same-store sales trend, the October deceleration. ",11,0,0.0
+157,"My question is, what kind of leverage do you have to reaccelerate that? ",13,0,0.0
+158,"I believe compares get easier in November and December versus October of last year, but what kind of other sales drivers do you have such as maybe reopening dining rooms, maybe the impact of both new outdoor menu boards or maybe newer level of confidence in the promotional calendar going forward?
+
+Yeah, Jake. This is Dan. ",56,3,0.053571
+159,"We expect that the next couple of months of the fourth quarter, given the current marketing calendar with Burger King and the comparable sales from last year, will be more favorable than the October trend, that's for sure.
+
+Got it. ",41,0,0.0
+160,"So, would you describe you're – the [indiscernible] (22:51) any details, but your confidence in the promotionals calendar kind of accelerating versus what we've been seeing the last month or two?
+
+",33,0,0.0
+161,"I think you're going to see some enhanced activity over the next couple of months, and that will – that, in conjunction with the numbers that we're rolling against from last year, give us confidence that November and December will have a better trend than October, yes.
+
+Got it. ",50,1,0.02
+162,And then my next question is just about unit growth and your commitment to developing but also just the prospect of starting acquisitions. ,23,1,0.043478
+163,How do you look at unit growth versus acquisitions? ,9,0,0.0
+164,"I think, historically, you've relied much more on acquisitions, but do you think it should be more balanced going forward? ",21,0,0.0
+165,"What's your confidence that the acquisitions can be a significant driver to unit growth in the next couple years?
+
+",20,0,0.0
+166,"As far as the organic growth in – then by the way, that is also – that's considered both Burger King and Popeyes or – in terms of organic growth in 2021 because we really shut down our development in 2020. ",39,4,0.102564
+167,"We've got to ramp that up again so restaurants that we will be building in either brand will be in the latter part of 2021.
+
+Great. ",27,0,0.0
+168,"Thanks for taking the questions. Appreciate it.
+
+Thanks, Jake.
+
+",9,1,0.111111
+169,"The next question is from James Rutherford, Stephens, Incorporated. ",9,2,0.222222
+170,"Go ahead, please.
+
+Yeah. Hey, guys. Good morning. ",8,0,0.0
+171,I wanted to follow up on Jake's question on the decel in October. ,14,0,0.0
+172,"I guess another way to slice this is just asking how much of that deceleration do you think is some of the macro things you called out, be it COVID cases at the Main Street economy compared to the competitive dynamics that you also called out. ",46,0,0.0
+173,"And then I have a follow-up to that question, please.
+
+",10,0,0.0
+174,"Yes, it's difficult to determine how much the Main Street economy affected us. ",14,0,0.0
+175,"Certainly, we got a bit of an uptick when the stimulus checks happened and obviously, as went on, they ran out. ",21,0,0.0
+176,"But as you will know from your reporting, James, McDonald's and Wendy's both had pretty good Octobers.
+
+Yeah, certainly. ",21,1,0.047619
+177,"And on the discounting in particular, you mentioned some – the calendar for BK in the back – in the last couple of months here of the year. ",26,0,0.0
+178,It does look like – it looked like you guys reintroduced the 2 for $5 promotion here in October. ,18,0,0.0
+179,And it seems like promotion [ph] like this has been (26:12) pretty aggressive at BK already. ,17,0,0.0
+180,"So, I'm just curious if you're referring to incremental promotional activity or if it's more just getting the full benefit of that 2 for $5 that came in mid-October.
+
+Both. ",33,0,0.0
+181,"I think that we will see for the – in the fourth quarter continuation of the 2 for $5 and marketing tactics of that ilk, and then I think that there'll be some modification to the value positioning in 2021.
+
+Okay. ",41,0,0.0
+182,That's helpful. ,3,0,0.0
+183,"And my final question is on the right of first refusal, and it does seem that in an immediate environment there's likely little use for that. ",27,2,0.074074
+184,"But with your comment that the right of first refusal has diminished in value, was that given your own position desire to focus on organic development in the near-term or is that comment driven more around your view about growth prospects in the BK system more broadly?
+
+",47,1,0.021277
+185,"The second, James. ",3,0,0.0
+186,"We haven't done the right of first refusal acquisition in some while, 18, 24 months. ",16,0,0.0
+187,Deals that we have done have been deals that either the seller came to us or Burger King came to us and asked us to look into the opportunity that existed. ,31,0,0.0
+188,"So, we haven't really relied on a right of first refusal, I'm going to say, for probably 24 to 36 months.
+
+Got it. Okay. ",26,0,0.0
+189,"I'll hop back in the queue. Thank you.
+
+",9,0,0.0
+190,"The next question is from Jeremy Hamblin, Craig-Hallum. ",8,1,0.125
+191,"Please go ahead, sir.
+
+Thanks. ",5,0,0.0
+192,"I wanted to just come back to the store development here and just ask about the 8 to 12 units that you mentioned in here for 2021s, kind of slated more in the second half of the year. ",38,0,0.0
+193,Would those be situations where you'd look for sale leaseback opportunities? ,12,0,0.0
+194,"What are the type of capital outlays that you would expect at this point in time given where the Burger King concept is and the parent company playing with some redesigns of kind of Burger King in the future?
+
+",39,0,0.0
+195,"The organic growth, Jeremy, will come from a combination of sale leaseback opportunities of which we've already identified several and some build-to-suit opportunities. ",24,2,0.083333
+196,There may be a couple that we do out of pocket. ,11,0,0.0
+197,"But for the most part, that's what they will be, and therefore the only cash outlay is the equipment.
+
+Okay. ",21,0,0.0
+198,And then just thinking about the uses of capital moving forward. ,11,0,0.0
+199,"You suspended your share repurchase plan, but with a kind of $50 million to $60 million free cash flow run rate, kind of improved balance sheet, are you – is that something where you and the board would consider restarting that? ",40,0,0.0
+200,"I mean, from a free cash flow yield perspective, you're looking at like a mid-teens level with the stock at current prices.
+
+Yes. ",24,0,0.0
+201,"As we go through 2021, Jeremy, those are the kinds of things that we are continuing to evaluate. ",18,0,0.0
+202,"Right now, given what we consider to be a high-level of COVID uncertainty and we're really not sure where the business is going to be from a reopening standpoint and that sort of thing, we're maintaining some dry powder, if you will. ",44,2,0.045455
+203,"But from a cash – from a capital allocation standpoint, all things are on the table as we go through 2021. ",20,0,0.0
+204,"And certainly a share repurchase would be one of the things that is on the table.
+
+Great. Thanks. ",18,0,0.0
+205,And then now the parent company has an initiative for the new digital menu boards – outdoors digital menu boards to improve the drive-thru experience in productivity. ,26,0,0.0
+206,"Can you give us a sense of what percentage of your existing units have those in place today and what your timeframe would be, I know the parent company is looking if that's done over the next two years, but what your timeline on expectation is so that the cost of each individual board, the percent that you currently have in place in your outlook on the timeframe to complete that project?
+
+",73,0,0.0
+207,We have about 150 employees by the end of this year. ,11,0,0.0
+208,"And next year, we'll do between 450 and 550 and will be complete by the first part of 2022. ",20,0,0.0
+209,"And they're about $20,000 to $24,000 each depending upon the layout and that sort of thing. ",19,1,0.052632
+210,And that's embedded in... ,5,0,0.0
+211,"[indiscernible]
+
+(31:30)
+
+Jeremy, that's embedded in...
+
+Yeah. Yeah
+
+...",10,0,0.0
+212,"that's embedded in the $60 million.
+
+Got it. ",9,0,0.0
+213,"What type of lift are you seeing from those?
+
+",9,0,0.0
+214,"Difficult to tell because of COVID, Jeremy. ",7,0,0.0
+215,"I mean, drive-thrus are obviously these have – where most of the business – almost all the business is coming from. ",19,3,0.157895
+216,"So, if I look at putting in digital menu boards compared to non-digital menu boards, it's difficult at this point to determine. ",23,0,0.0
+217,"I will tell you, they're a heck of a lot nicer to look at. ",15,1,0.066667
+218,You can see them at night. ,6,0,0.0
+219,They do a much better job in terms of marketing. ,10,0,0.0
+220,"But I don't know what the sales lift would be at this point.
+
+Okay. ",15,0,0.0
+221,"And then last thing, I think Tony you mentioned, I just missed it, but you gave some guidance around store unit closings for this year. ",25,0,0.0
+222,"What was that figure?
+
+",4,0,0.0
+223,"So, the total – it will probably end up at about 35 to 37 closings this year, and which is we were earlier at about 20, 22. ",26,0,0.0
+224,"So, we've obviously increased that amount sort of looking at the impact of COVID, and that will help EBITDA next year because those restaurants are losing money at this point.
+
+Got it. ",33,1,0.030303
+225,"Thanks so much. Good luck.
+
+",5,0,0.0
+226,"We have a question from Brian Vaccaro, Raymond James. ",9,0,0.0
+227,"Please go ahead, sir.
+
+All right. ",6,0,0.0
+228,"Thank you, and good morning. ",5,0,0.0
+229,"I wanted to circle back just on the Burger King October comp trends and curious if the DCL you're seeing is outsized in a specific day-part or region or any other dynamics worth highlighting beyond the ones you already did?
+
+",41,0,0.0
+230,"Well, regionally it was...
+
+",4,0,0.0
+231,"Go ahead, Tony.
+
+Yes. Thanks, Dan. ",6,0,0.0
+232,"Regionally, it was the weakest within the same – sort of the same regions that we had weakness in the third quarter, the Tennessee, the South Central region. ",27,4,0.148148
+233,The Northeast was flat to slightly positive in October. ,9,0,0.0
+234,"So, it's definitely carrying over the same where we see COVID spikes, there's a bit of a dip. ",20,0,0.0
+235,"And then sort of what we saw in miniature back in March and April, you see a bit of a dip and then recovery once guests have adjusted to the environment, whatever [ph] things will (34:15) happen.
+
+",38,0,0.0
+236,"So, I think it's a bit of a – we're seeing sort of a miniature version of what we saw back in March and April. ",26,0,0.0
+237,"But again, as Dan said, we have easier comps, and clearly we're more focused at this point on next year where we think there's some significant number of growth opportunities, both organic and inorganic, that we can pursue given our capital structure. ",44,2,0.045455
+238,"So, we're excited about our prospects for next year.
+
+",10,0,0.0
+239,"Okay, that's helpful. ",4,0,0.0
+240,And you mentioned the South Central region as your softer region. ,11,0,0.0
+241,"Is that a broader industry dynamic of the QSR segment or is there something competitive going on there or maybe something in terms of operations that are impacting those markets, or is it mainly COVID [indiscernible] (35:09)?
+
+",38,0,0.0
+242,"No, it's a broader QSR [ph] in maybe all of restaurant (35:13), but I know certainly in the QSR area, that part of the country is responding at a lower level than what we're seeing elsewhere. ",39,0,0.0
+243,"And yet we've checked market share and comps with other concepts, and it's – that's the most difficult geography right at the moment.
+
+Okay, great. ",27,3,0.111111
+244,"And then on the comp outlook, just thinking about the fourth quarter sales outlook for both brands, at Burger King, can you remind us of the monthly cadence that you saw last year either in terms of comps or average weekly sales just to kind of help frame the year-on-year that you were talking about earlier?
+
+",56,0,0.0
+245,I think we were down sort of low single digits. ,10,0,0.0
+246,"I'd have to check specifically, but my recollection is we're down low single digits in both November and December last year. ",23,0,0.0
+247,"I don't know, Dan, if you have any recollection about that.
+
+",12,0,0.0
+248,"I think we're – that – I don't have the individual months with me, but yeah, that's about right, Tony.
+
+Okay. ",22,0,0.0
+249,"Okay, [indiscernible] (36:36) on that. ",6,0,0.0
+250,"And since you're reopening dining rooms, can you talk about how that impacts sales and EBITDA in those units and how many dining rooms you might plan on reopening in the fourth quarter?
+
+Yeah. ",35,0,0.0
+251,"Okay, that's helpful. ",4,0,0.0
+252,"And then shifting to store margins, I just wanted to ask about the food cost line. ",16,0,0.0
+253,"It seems like spot ground beef prices obviously were very high in Q2, came down in Q3, but you've seen a more stable trend. ",25,2,0.08
+254,Can you just help square that? ,6,0,0.0
+255,"Is that a contract that's in place for the system where you're insulated from the big spike but also maybe [ph] now (38:06) some of the improvement or more favorability that we've seen in recent months?
+
+",40,2,0.05
+256,It's not contractual. ,4,0,0.0
+257,It's just the spot market is heading towards $2 flat. ,11,0,0.0
+258,"And we've just seen a continual decline in beef costs over the last couple quarters, so they obviously spiked in the beginning of the second quarter and then have come down to sort of a $2 level more recently, and we don't see anything – we don't see any movement up or down from that level. ",58,1,0.017241
+259,We think that's pretty much going to be steady for the fourth quarter. ,14,0,0.0
+260,But our crystal ball is no better than anyone else's. ,11,0,0.0
+261,"It's just – that's feedback we get from our food co-op and that sort of thing.
+
+Okay. ",18,0,0.0
+262,"And just to clarify that, Tony, that's helpful. ",9,0,0.0
+263,"So you're in the low 2s [indiscernible] (38:57) or...
+
+",11,0,0.0
+264,"We were at like $2 right now flat, $2.",9,0,0.0
+265,"01 or something.
+
+Okay. ",4,0,0.0
+266,So it's a nice improvement versus Q3. ,8,0,0.0
+267,And what was your comment on fourth quarter COGS? ,9,0,0.0
+268,"[indiscernible] (39:11) guidance you were giving or...
+
+Yeah, yeah. ",10,0,0.0
+269,"As a percentage of sales, we expect it to be consistent with Q3.
+
+",13,0,0.0
+270,"And help me understand why would that be, if ground beef is... ",12,0,0.0
+271,"[indiscernible]
+
+(39:25)
+
+...",3,0,0.0
+272,there's a lot of factors in there. ,8,0,0.0
+273,"So there's promotional costs, there's other commodities, which actually have been up much more than beef at least in the third quarter, they could fluctuate. ",27,1,0.037037
+274,So there's a lot of – there's a bunch of factors that go into that. ,16,0,0.0
+275,"Those rebates, we're using [ph] last pairs (39:45) so the rebates are lower even though we'd benefit from less waste on the beverage side. ",27,0,0.0
+276,"So, there's a bunch of factors, but our look at the fourth quarter says it's going to be sort of the same ratio as it was in the fourth quarter versus third quarter.
+
+Okay, great. ",37,0,0.0
+277,"And then last one for me, just on the unit growth and thinking about the unit economics on build-to-suits and utilizing third-party financing, can you just walk us through the high level how you would think about it? ",38,0,0.0
+278,"You talked about the equipment, how much is the equipment investment and just sort of the high level, what would be the AUV store margin kind of classic cash-on-cash return you'd be thinking about on those build-to-suits?
+
+",38,0,0.0
+279,"Well, the store margins are – obviously we're going to look for the highest store – we're only going to build where we think there's good return on the capital. ",31,1,0.032258
+280,"The equipment costs are probably 10% to 15% of the overall cost to build, and those – that's what we have to invest in versus a third-party capital provider. ",29,2,0.068966
+281,"So, obviously we're looking – we're being very selective and opportunistic on what we build and it's going to – we're going to go forward based on the overall returns being in the low teens or higher for those restaurants on a cash-on-cash basis.
+
+",46,1,0.021739
+282,"And to answer your question, Brian, November was – last year was negative eight-tenths of 1% and December was flat. ",19,1,0.052632
+283,"So, as we said, Tony's comment was right on the money.
+
+Great. ",13,0,0.0
+284,Thank you for that. ,4,0,0.0
+285,"I'll pass it along.
+
+Yeah. All right.
+
+",8,0,0.0
+286,"We have a follow-on from James Rutherford, Stephens Incorporated. ",9,0,0.0
+287,"Please go ahead, sir.
+
+",4,0,0.0
+288,"Hey, thanks for letting me hop back in. ",8,0,0.0
+289,I just wanted to put together some of these comments around restaurant-level margins going into the fourth quarter. ,18,0,0.0
+290,"You're slowly adding back head count to the box, you're opening more dining rooms progressively, and it sounds like promotional activity will remain fairly heightened. ",27,1,0.037037
+291,"So, clearly a part of this depends on where you land in terms of your [ph] cost (41:58). ",19,1,0.052632
+292,"But if we assume things stay maybe steady-ish compared to October or maybe slightly improve, kind of where do you think, Tony, those restaurant-level margins might land relative to the 13% you just did here in the third quarter?
+
+",39,1,0.025641
+293,"I think there'll be – I think labor will be a little bit worse, because we're adding – we're attempting to add head count from that, we went from 19 employees per store per day to 20. ",38,0,0.0
+294,"And that'll probably end up at 21, I'd say. ",11,0,0.0
+295,That's our goal. ,4,0,0.0
+296,We just see it's not sustainable to have 20 folks per restaurant per day. ,15,0,0.0
+297,It's a big stress on the system. ,8,0,0.0
+298,"So, I mean, that should – in terms of sort of sequential costs from Q3 to Q4, I think that's where we're going to see a little bit of headwind. ",31,0,0.0
+299,"But the rest of [ph] it though (42:51), the COGS will be flat as we said we think. ",19,0,0.0
+300,And the other operating costs are – they shouldn't change that much. ,12,0,0.0
+301,"They've been improving all year, and we expect that to be sequentially about the same as they were in the third quarter. ",23,0,0.0
+302,So the only slight headwind I think will be some labor. ,11,0,0.0
+303,"But TBD, that could go either way and so we'll see.
+
+",12,0,0.0
+304,"Okay, Tony, that helped very much. Thank you.
+
+",8,0,0.0
+305,"We have a further follow-on from Jake Bartlett, Truist Securities. ",10,0,0.0
+306,"Please go ahead, sir.
+
+Great. ",5,0,0.0
+307,Thanks for taking one last one. ,6,0,0.0
+308,My question was just on the potential efficiencies that you've found. ,12,0,0.0
+309,"I know you're saving on labor right now with less hours, repair and maintenance, things like that. ",18,0,0.0
+310,"But, Dan, do you think longer term that your margins are going to be stronger than coming out of the COVID crisis than we expect – might have expected before the COVID crisis?
+
+",32,1,0.03125
+311,"Yeah, I think so, Jake. ",5,0,0.0
+312,"I think, as you know, I mean, you know better than anybody that commodity costs are cyclical, so your ability to price is somewhat limited by virtue of whatever the market is and how much money people have in their pockets, which depends on stimulus and so on and so forth. ",51,3,0.058824
+313,"Some of the – we're making more, we've done some things with labor scheduling in both brands that I think is helpful. ",23,0,0.0
+314,So I think that the margins will be more favorable than they were in 2019. ,15,0,0.0
+315,I'm not suggesting that we're going to maintain the same margins we had in Q2 of 2020. ,19,1,0.052632
+316,"But, yeah, I think that assuming that we can generate a continual sales increase that we forecast, I think our margins will be healthy.
+
+Great. ",25,0,0.0
+317,Thanks a lot. ,3,0,0.0
+318,"I appreciate it.
+
+",3,0,0.0
+319,"We have another follow-on from Jeremy Hamblin, Craig-Hallum. ",8,0,0.0
+320,"Please go ahead, sir.
+
+",4,0,0.0
+321,"Sorry, we all got follow-ups today. ",6,0,0.0
+322,I want to just revisit the cost of sales for a second. ,12,0,0.0
+323,"There was about 140 basis point sequential increase in that line from Q2 to Q3, and I wanted to just better understand the components of it. ",26,0,0.0
+324,"And then I think, Tony, I think what you suggested was that cost of sales as a percent of sales is going to be pretty similar in Q4 versus Q3. ",30,0,0.0
+325,"I just wanted to make sure I had that correct and understand...
+
+Yeah.
+
+...",13,0,0.0
+326,kind of what the change at 140 basis points sequential [ph] is potentially (45:37) higher in Q3. ,18,0,0.0
+327,"What drove that?
+
+Okay.
+
+",4,0,0.0
+328,"And the other – [indiscernible] (46:41) happened in the third quarter was these other commodities, at least versus last year, whether it's potatoes or shortening or some of these lesser commodities were up, but again, don't see those getting worse in the fourth quarter.
+
+Okay. ",47,1,0.021277
+329,And I just wanted to clarify on labor as well. ,10,0,0.0
+330,"So, last year, your Q4 labor as a percent of sales was higher than in Q3. ",16,0,0.0
+331,"Are you suggesting that your labor in Q4 is going to be – have a similar improvement on a year-over-year basis versus Q3, or maybe slightly less because you are likely to add maybe one person per store? ",37,4,0.108108
+332,"Can you just help [indiscernible] (47:29)?
+
+Yeah, sure. So – got it. ",12,0,0.0
+333,"So I think it'll be an improvement year-over-year, but it'll probably be a little lower than in Q3, or a little higher across labor.
+
+Yeah.
+
+",27,0,0.0
+334,"But I think it'll be...
+
+",6,0,0.0
+335,"A little higher than Q3, Jeremy.
+
+",6,0,0.0
+336,"Yeah, [indiscernible] (47:50). ",4,0,0.0
+337,"And then – but...
+
+",3,0,0.0
+338,"Labor as a percent of sales will be higher but the improvement...
+
+Yes.
+
+...",13,1,0.076923
+339,would be less than you saw in Q3? Okay. Got it. ,11,0,0.0
+340,"Thanks for clarifying, guys.
+
+Sure.
+
+",5,0,0.0
+341,"Ladies and gentlemen, at this time, we have reached the end of the question-and-answer session. ",15,0,0.0
+342,"And I'd like to turn the call back over to Dan Accordino for closing remarks.
+
+",16,0,0.0
+343,"Well, we thank you all for being on the line today and for your questions, and I know that we'll be speaking with all of you, I guess, or – and all of you who asked questions, we'll be speaking with you in a few moments. ",47,6,0.12766
+344,"So, thank you all, and we'll be in touch again in, I guess, February is the next call. Thank you.
+
+Yeah. Thanks.
+
+",23,0,0.0
+345,This concludes today's conference. ,5,0,0.0
+346,You may disconnect your lines at this time. ,8,1,0.125
+347,We thank you for your participation.,6,0,0.0

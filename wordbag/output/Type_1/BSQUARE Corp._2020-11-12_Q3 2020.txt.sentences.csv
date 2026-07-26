@@ -1,0 +1,260 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Good day, ladies and gentlemen, and welcome to the BSQUARE Corporation Third Quarter 2020 Financial Results Call. ",17,0,0.0
+1,"This conference is being recorded.
+
+",5,0,0.0
+2,"At this time, I would like to turn the conference over to Mr. ",13,0,0.0
+3,"Steven Gottlieb, Vice President, Corporate Affairs. ",6,0,0.0
+4,"Please go ahead, sir.
+
+",4,0,0.0
+5,"Now, I'd like to turn the call over to Ralph Derrickson, BSQUARE President and CEO.
+
+",16,0,0.0
+6,"Thank you, Steven. ",3,0,0.0
+7,"Good afternoon, and welcome to the BSQUARE Q3 2020 earnings call. ",11,0,0.0
+8,Thank you for taking the time to participate in today's review of BSQUARE's Q3 financial results. ,18,0,0.0
+9,"Joining me on today's call is Chris Wheaton, fellow entrepreneur and BSQUARE's Chief Financial Officer. ",17,0,0.0
+10,"The plan as usual is to take you through the Q3 2020 financial results, provide our perspectives on the business, and answer any questions you may have for us today. ",30,3,0.1
+11,"For those who would like to arrange a follow-up conversation, please contact Steven Gottlieb, VP of Corporate Affairs, who is responsible for Investor Relations and lead off our call today. ",30,0,0.0
+12,"You can reach Steven via email at steveng@bsquare.com.
+
+",10,0,0.0
+13,Let's turn our attention to BSQUARE's Q3 results. ,10,0,0.0
+14,"Starting with revenue, we saw healthy increases over Q2 2020 in both the Partner Solutions and Edge-to-Cloud business segments. ",19,0,0.0
+15,Total revenue was up 17% over last quarter. ,8,0,0.0
+16,It is not clear if this is the beginning of a sustained recovery. ,13,0,0.0
+17,"We have over 600 active Partner Solutions customers, who in turn sell their products into a diverse set of markets. ",20,0,0.0
+18,"Clearly, some of our customers and markets have thrived in the current environment while others have faltered.
+
+",17,0,0.0
+19,We continue to work closely with all our customers as they seek to adapt to the changing market conditions. ,19,0,0.0
+20,Edge-to-Cloud revenue improved as well during the quarter. ,8,0,0.0
+21,The heavy investments we made to address issues with prior deliveries to our large customers are easy. ,17,0,0.0
+22,"And as a result, billable activity has increased.
+
+",8,0,0.0
+23,"In addition to improving our customer relationships, this work is helping us improve our product offering. ",16,0,0.0
+24,I'm confident these investments in our large customers will pay dividends as we look to grow the business in 2021. ,21,0,0.0
+25,"In both business segments, we benefited from our renewed commitment to partnership. ",12,1,0.083333
+26,I firmly believe that we win by serving our customers. ,10,2,0.2
+27,Their success is our success. ,5,0,0.0
+28,"And I'm proud of the progress we made restoring our customers' confidence in BSQUARE.
+
+",15,0,0.0
+29,"Turning next to operation, I'm pleased to share that we saw continued improvement this quarter. ",16,0,0.0
+30,"As you know, I have been laser-focused on managing costs and shifting the company to a more appropriate expense structure. ",20,0,0.0
+31,"That effort played a significant role in delivering the smallest net quarterly loss since I joined the company and in keeping our cash utilization to break even.
+
+",27,2,0.074074
+32,While I realize there's more to making BSQUARE successful than managing expense. ,13,0,0.0
+33,"Without careful and deliberate attention to it, we would not have created the breathing room we needed to pursue new opportunities for financial upside. ",24,1,0.041667
+34,"That is why I have placed such a heavy premium or heavy emphasis rather on it especially during this early phases of our business rebuilding.
+
+",25,0,0.0
+35,"Let me turn things over to Chris now to take us through the quarter's financial results in detail.
+
+",19,0,0.0
+36,"Thank you, Ralph and good afternoon, investors. ",7,0,0.0
+37,"As Ralph noted, our third quarter results contain relatively good news and I'm eager to share the highlights with you. ",21,0,0.0
+38,"I believe these financial results represent both great progress and a stable basis from which we could turn our attention to profitable growth.
+
+",23,2,0.086957
+39,"Perhaps most importantly, our cash and cash equivalents including restricted cash totaled $12.",13,1,0.076923
+40,"6 million on September 30, 2020. ",6,0,0.0
+41,"An amount virtually unchanged from June 30, 2020. ",8,0,0.0
+42,Ongoing cash management and now well established discipline throughout the company has allowed us to migrate our operations to a more sustainable balance between cash inflows and outflows. ,28,0,0.0
+43,"Importantly, our more sustainable stance gives us room to maneuver the degree of – the degree freedom to invest that has not been present at BSQUARE for quite some time.
+
+",29,0,0.0
+44,"Turning to revenue performance, we recognized $10.",7,0,0.0
+45,"4 million in revenue in Q3 2020, an amount up $1.",11,0,0.0
+46,5 million or 17% over the second quarter of 2020. ,10,0,0.0
+47,"What's notable is that this overall revenue increase was driven by higher sales in both the Partner Solutions segment and the Edge-to-Cloud segment.
+
+",24,0,0.0
+48,Partners Solutions revenue in Q3 was $9.,7,0,0.0
+49,1 million compared to $8.,5,0,0.0
+50,1 million in Q2. ,4,0,0.0
+51,"While it's not clear that the shock delivered by the initial days of the COVID-19 pandemic has fully dissipated, we are noticing generally more stable ordering patterns.
+
+",28,0,0.0
+52,"Furthermore, Partner Solutions gross margins in Q3 2020 were 19%, up from 14% in second quarter. ",16,0,0.0
+53,"An unusually favorable mix of product SKUs, combined with changes in key rebate programs that have always been present in our Microsoft partnership, reduced our cost of revenue significantly. ",29,0,0.0
+54,We're not counting on the rebates to continue at Q3 levels. ,12,0,0.0
+55,"The ongoing value we deliver to our customers in this segment is reflected in the relatively stable gross margins we have enjoyed in 2020.
+
+",24,0,0.0
+56,"In Edge-to-Cloud, the customer investments we made throughout 2020 are now winding down and providing a return. ",17,0,0.0
+57,Segment revenue in Q3 was $1.,6,0,0.0
+58,"3 million, an increase of more than 57% compared to last quarter. ",12,0,0.0
+59,"Gross margins for Q3 turned positive, a result we have not posted since the fourth quarter of last year. ",19,0,0.0
+60,"We'll continue to seek and drive growth in this segment, using the positive outcomes we have delivered for our customers as a springboard for deeper and even more valuable relationships.
+
+",31,0,0.0
+61,"Net loss for the current quarter was only $100,000, or $0.",12,0,0.0
+62,"01 per diluted share, compared to a net loss of $1.",11,0,0.0
+63,"1 million, or $0.",4,0,0.0
+64,"08 per diluted share, in the second quarter of 2020. ",10,0,0.0
+65,"As Ralph said, the last time BSQUARE delivered such a small net loss was well before his time at the company. ",21,0,0.0
+66,"In fact, it was the first quarter of 2017, nearly four years ago, when the company delivered better net income results than those we've provided today.
+
+",27,0,0.0
+67,"Finally, adjusted EBITDAS, a key measure of performance that we believe represents the core operations of the company was approximately $300,000, a $1.",24,0,0.0
+68,"1 million improvement over the negative $800,000 result in the second quarter of 2020. ",15,0,0.0
+69,We're finding ways to make each segment more profitable even as we reduce and right-size our operational expenses. ,19,0,0.0
+70,"In future quarters, we will actively seek methods to continue the trend by pursuing greater convergence between our two business segments. ",21,1,0.047619
+71,"Ralph will provide more detail on that in a moment.
+
+",10,1,0.1
+72,"In preparing today's remarks, I found myself frequently looking back on the four quarters of hard work that have passed since I first spoke with you. ",27,0,0.0
+73,I hope that the quality of today's results also gives you the same sense of accomplishment that I know I feel. ,22,0,0.0
+74,I'm proud of how far BSQUARE has come both financially and operationally. ,13,0,0.0
+75,"The team we've assembled is built for an exciting futures and we'll be operating from a position stability created by the quality of our business fundamentals.
+
+",28,0,0.0
+76,"A year ago, we reported cash burn of approximately $1 million compared to a cash flow breakeven today. ",18,0,0.0
+77,"A year ago, we had $3.",6,0,0.0
+78,8 million in operating expenses compared to $2 million today. ,10,0,0.0
+79,Simply put BSQUARE is a different company than it was 12 months ago. ,13,0,0.0
+80,We've come a long way over this past year and have done so in a business environment unlike any other. ,21,0,0.0
+81,The confidence I have in our ability to create and manage opportunities for profitable growth has been bolstered rather than diminished by the pandemic induced challenges of these last two quarters. ,31,0,0.0
+82,"Ralph and I are here to use entrepreneurial muscle to find opportunities through innovation and COVID has not slowed that intent or reduced our confidence.
+
+",25,0,0.0
+83,"Nonetheless, our fortunes are of course tied to those of our customers. ",12,0,0.0
+84,The uncertainty surrounding the speed and slope of economic recovery remains present and meaningful. ,14,1,0.071429
+85,"So, the disruptions caused by the pandemic have fully receded. ",10,0,0.0
+86,We cannot accurately predict our customers' buying behaviors. ,8,0,0.0
+87,Predicting revenue and other key performance indicators is difficult at best. ,11,1,0.090909
+88,"As a result, we're not providing guidance at this time.
+
+",11,0,0.0
+89,"With that, let me turn call back to Ralph.
+
+",9,0,0.0
+90,"Thank you for those remarks, Chris. ",6,0,0.0
+91,"Since my arrival at BSQUARE, we have pursued a series of initiatives designed to rebuild the business. ",17,0,0.0
+92,Of those initiatives operating excellence has dominated the last five quarters and much of our reporting to you. ,18,0,0.0
+93,As Chris described that foundation of operational excellence is now in place. ,12,0,0.0
+94,"So, I'd like to focus on some of the other critical business rebuilding activities that are well underway.
+
+",19,0,0.0
+95,"As you recall, the other initiatives I announced back in May of last year included revising our go-to market strategy, strengthening our strategic partnerships, and offering customers an Edge-to-Cloud software and services solutions. ",33,1,0.030303
+96,I am pleased with the progress we've made on all fronts. ,12,0,0.0
+97,"By its nature, some of that progress is faster and more visible, while other progress has been more deliberate and for now behind the scenes.
+
+",25,4,0.16
+98,Let's start with the first initiative: revising our go-to market strategy. ,12,0,0.0
+99,"You have no doubt seen substantial changes to our strategy, messaging, and even our look on our website. ",18,1,0.055556
+100,"On prior calls, you've heard me describe a growing synergy between the needs of our Partner Solution and our Edge-to-Cloud customers. ",22,0,0.0
+101,"Customers in both segments are encountering a common complication at the heart of IoT, specifically the challenge of deploying and operating devices securely in a widely heterogeneous, persistently connected system.
+
+",30,1,0.033333
+102,"As we've seen working with our large IoT customers, this isn't a software-only problem. ",16,0,0.0
+103,It's equally a service and operation problem. ,8,1,0.125
+104,"For these customers, we built large components of their system and we are now playing a key role in operating it. ",21,0,0.0
+105,Our partner solutions customers encountered the same challenge but arrive at it from the individual device. ,16,1,0.0625
+106,"For these customers, we're helping them design and prepare their products to operate as part of the system. ",19,0,0.0
+107,"Once again, this is as much an operation and service challenge as it is a software problem.
+
+",17,2,0.117647
+108,"This commonality in our customer base is what inspired this statement on our website and that is what we use to frame every customer conversation – our technology is powering the next generation of intelligent devices and systems.
+
+",37,0,0.0
+109,"Turning next to the initiative to improve our partnerships, that work has been twofold, our technology partnerships and our customer partnerships. ",21,0,0.0
+110,"First, we have doubled down on our Microsoft Technology partnership. Why? ",11,0,0.0
+111,"Because today the bulk of our revenue comes from licensing Microsoft OS technology to purpose-built device makers, this generates cash for us and provides an on-ramp for our legacy customers to the intelligent device and system business I just described. ",40,0,0.0
+112,That partnership isn't limited to just OS software. ,9,0,0.0
+113,We support Azure and other technologies that are part of Microsoft IoT solutions. ,13,0,0.0
+114,"We also continue to operate some of our largest customers on the AWS platform, and that relationship is critical to us and to our customers.
+
+",25,0,0.0
+115,"Turning to our customer partnerships, a highlight from market research work this quarter with BSQUARE has a reputation for consistently creative technical support and service. ",25,0,0.0
+116,"In the Partner Solutions segment, we have helped customers get their products to market faster and reduce their unit costs. ",20,0,0.0
+117,"In the Edge-to-Cloud segment, we invested aggressively to address issues with prior commitments. ",13,3,0.230769
+118,"In both segments, we are forging strong relationships that are improving our product and now helping our customers meet their goals.
+
+",21,0,0.0
+119,The last initiative I'd like to touch on today is improving our product and service offering. ,17,0,0.0
+120,This work takes more time because it can only happen as a result of collaboration between our customers and our engineering and operations service teams. ,25,0,0.0
+121,"We've made great strides in harvesting software components and operations expertise that we can deploy and operate at scale.
+
+",20,0,0.0
+122,"What you have not yet heard from me – pardon, what you have not yet heard me talk a lot about is new customers or new products. ",26,0,0.0
+123,"In this area, I have intentionally chosen to wait to be certain that what we're doing is something that we can sell, deliver, and operate at scale. ",28,0,0.0
+124,We don't want to be just another company hyping some future technology. ,13,0,0.0
+125,We wanted to be able to speak to what we are already doing successfully and repeatedly. ,16,0,0.0
+126,"And when we do speak, we want our customers to speak alongside us. ",13,0,0.0
+127,"Until then, we will continue to work methodically to refine our offering in collaboration with our customers and our technology partners to prepare BSQUARE for accelerated growth.
+
+",27,1,0.037037
+128,I will close my remarks with this. ,7,1,0.142857
+129,We have the potential to be an important company in the rapidly evolving world of intelligent devices and systems. ,19,0,0.0
+130,And I look forward to sharing more as we transition from rebuilding to growth. ,14,0,0.0
+131,"Thank you very much.
+
+",4,0,0.0
+132,"Moderator, please open the line for questions now.
+
+",8,1,0.125
+133,"Thank you, moderator. ",3,0,0.0
+134,I think we can close the line now. ,8,0,0.0
+135,"Thank you, everyone for joining us today. ",7,0,0.0
+136,"For those individuals who would like a follow up call, please contact Steven Gottlieb, VP of Corporate Affairs, to arrange that.
+
+",21,0,0.0
+137,"We did actually get a question now, would you like to take it?
+
+Yes.
+
+Thank you. ",16,0,0.0
+138,"And we'll hear that question from Richard Karp with Tictran Corp.
+
+Hi, guys. ",14,1,0.071429
+139,"I apologize if you hear any background noise since my landlord picked today to decide to power wash the building, unfortunately.
+
+",21,1,0.047619
+140,"No problem, Richard. ",3,0,0.0
+141,"Good to hear from you.
+
+Yeah. Thanks. ",7,0,0.0
+142,"Comparing Q3 balance sheet to September 30, Q3 sales increased over the last quarter, I would have expected accounts receivable to increase. ",22,0,0.0
+143,"But in fact, they went down by a considerable amount. ",10,0,0.0
+144,And current assets are down by a noticeable amount from the last quarter as well. ,15,0,0.0
+145,"So, would it be a fair assessment to state that the main reason why you didn't burn much cash this quarter was that you were more aggressive in collecting?
+
+",30,0,0.0
+146,"Let me turn that question, Richard, over to Chris to field for you.
+
+Hi, Richard. ",15,1,0.066667
+147,It is – I don't think it is quite right to characterize it as more aggressive. ,16,0,0.0
+148,I think it's just a matter of normal timing. ,10,0,0.0
+149,We were not particularly aggressive this quarter or unaggressive last quarter. ,11,0,0.0
+150,I just think it is a or actually I know it is a combination of when the sales came in in Q1 and were paid in Q2 relative when the sales came in Q3 and were not yet paid in Q3. ,41,0,0.0
+151,We do have customers that have longer than 30-day terms. ,10,0,0.0
+152,"So, sometimes those receivables can linger for a while on the balance sheet.
+
+Okay. Yeah. ",15,0,0.0
+153,"That's all I had. Thank you.
+
+Great. ",8,0,0.0
+154,"Thanks for the question.
+
+Thanks, Richard.
+
+",6,0,0.0
+155,"And no further questions, everyone.
+
+Thank you.
+
+",7,0,0.0
+156,"Thank you, moderator. ",3,0,0.0
+157,"I think we can close the call now.
+
+Thank you.
+
+Thank you. ",12,0,0.0
+158,"And ladies and gentlemen, that does conclude today's conference. ",10,0,0.0
+159,We would like to thank you all for your participation today. ,11,0,0.0
+160,You may now disconnect.,4,1,0.25

@@ -1,0 +1,279 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"And I would now like to turn the conference over to our host, Mr. Jim Culligan. ",16,0,0.0
+1,"Please go ahead, sir.
+
+",4,0,0.0
+2,"Thank you, Brad, and good morning, everyone. ",7,0,0.0
+3,"With me on today's call are Filip Gydé, CTG's President and Chief Executive Officer; and John Laubacker, Executive Vice President and Chief Financial Officer.
+
+",26,0,0.0
+4,"Also, the company's press release and management's statements during the call include discussions of certain adjusted non-GAAP measures and financial information. ",23,0,0.0
+5,"These financial measures and a reconciliation of GAAP and non-GAAP results are provided in both today's press release and the related Form 8-K.
+
+",24,0,0.0
+6,"With that, I will turn it over to Filip for his opening remarks.
+
+",13,1,0.076923
+7,"Thank you, Jim. ",3,0,0.0
+8,Good morning to everyone joining us on the phone and via webcast. ,12,0,0.0
+9,It's my pleasure to be with you on today's call. ,12,0,0.0
+10,"As reported in our press release earlier today, we had a strong second quarter, which clearly indicates that our strategy is working and that we are executing well against our strategic initiatives.
+
+",32,1,0.03125
+11,Revenue grew more than 8% year-over-year and reached $100 million for the first time in five years. ,17,0,0.0
+12,"Further demonstrating our continued momentum, total revenue for the first half of 2019 grew nearly 13% over the same six-month period in 2018. ",23,0,0.0
+13,"Importantly, we also achieved marked improvement in our overall bottom line results, with adjusted EPS in the second quarter representing a multi-year high. ",23,0,0.0
+14,"Underpinning these results was our team's successful and disciplined execution during the quarter, as we benefited from a combination of continued organic growth and the first full quarter of revenue contribution from Tech-IT.
+
+",34,0,0.0
+15,"In addition to our solid financial results, we made meaningful progress on our strategic transformation toward a more solution-centric organization. ",20,0,0.0
+16,This is demonstrated by our Solutions business expanding more than 20% year-over-year in the second quarter to 35.,18,0,0.0
+17,5% of total revenue. ,4,0,0.0
+18,"This, as with quarterly revenue, represents the highest mix of Solutions revenue in nearly five years. ",16,0,0.0
+19,"Our growing mix of Solutions business was a key contributor to the improvement of our operating results in the second quarter.
+
+",21,0,0.0
+20,"Within our Solutions business, we are continuing to leverage and build on the growing momentum for our Application Advantage and EIM Advantage solutions. ",23,0,0.0
+21,"These core global solutions offerings serve as comprehensive platforms, each consisting of a portfolio of complementary services designed to deliver measurable business value and actionable information for CTG's clients. ",30,0,0.0
+22,"Today, our pipeline of opportunities for both Application Advantage and EIM Advantage remains very solid across hospital and healthcare system clients as well as broader market verticals such as energy and financial services. ",33,0,0.0
+23,"Building on the significant commercial validation we've achieved to date, we are continuing to make focused investments to further expand our global solution offerings, including the development of innovative solutions tailored to specific end markets.
+
+",36,0,0.0
+24,"In Q2, our Health Solutions business had another strong quarter, generating double-digit year-over-year growth for the fourth consecutive quarter. ",19,0,0.0
+25,"We are continuing to realize a meaningful return on our investments to expand and fully align CTG's solutions offerings with current trends in the healthcare industry, particularly towards the increasing adoption of value based care.
+
+",36,0,0.0
+26,"During the quarter, our Health Solutions business gained incremental traction in both North America and Europe. ",16,0,0.0
+27,We secured multiple new and expanded contracts with key healthcare system clients in the Northeastern U.S. ,17,1,0.058824
+28,and we also successfully executed the first go-live implementation of the University of Brussels' [ph] Primus (00:05:42) EHR application at the hospital in Belgium. ,26,0,0.0
+29,"The visibility from this initial commercial ramp in Belgium has been notable as it is now helping to drive increased interest and lower the barriers in commercial implementations by other perspective hospital clients in the region.
+
+",36,3,0.083333
+30,"Speaking of Europe, CTG's broader European operations continue to meaningfully outperform our service markets through a combination of solid organic growth and a contribution from our previous strategic acquisition. ",30,0,0.0
+31,"Collectively, revenue from Europe grew 25% year-over-year in local currency to represent 38% of total revenue. ",16,0,0.0
+32,"In addition to further expanding the contracted services we provide to European institutions, the team secured a double-digit number of new clients spanning both Belgium and Luxemburg. ",27,2,0.074074
+33,"Also during the quarter, we began seeing increased traction on engagements for our DMS or Disclosure Management System solutions in the UK as well as adjacent European countries.
+
+",28,0,0.0
+34,"We also continue to be very pleased with the performance of our respective acquisitions in France and Luxemburg, each of which are contributing tangible value to the larger organization. ",29,0,0.0
+35,"Together, they serve to expand CTG's presence and client base in Europe and deepen our penetration of existing market verticals, while providing us with a broader portfolio of offerings and increasing our mix of higher margin Solutions business.
+
+",39,0,0.0
+36,"The integration of our most recent acquisition, Tech-IT, is progressing well and we are on track to substantially complete the remaining integration activities by year-end. ",25,0,0.0
+37,"Although we are already successful leveraging and benefiting from joint selling efforts on new business and potential expanded engagements, we are still in the early stages of unlocking and realizing the full potential of the respective sales synergies and cross selling opportunities from both of our prior acquisitions. ",48,0,0.0
+38,"We currently have dedicated initiatives focused on advancing these synergies and expect to realize growing contribution from these ongoing efforts in the coming quarters.
+
+",24,0,0.0
+39,"In our Staffing business, we continue to be focused on the refined and more disciplined sales approach in support of ongoing improvement to operational performance, particularly in North America. ",29,0,0.0
+40,"As discussed on last quarter's call, we've recently consolidated functions into regional teams led by regional managing directors and also appointed a new Executive Vice President of North American Operations to drive to transformation and improve performance in this area of the business. ",45,0,0.0
+41,"Within this new operating structure, we are being more selective on new engagements and emphasizing higher quality revenue opportunities for IT and professional staffing services.
+
+",25,0,0.0
+42,We've also increased our sales team's focus on middle market companies. ,13,0,0.0
+43,"And during the quarter, we successfully secured several new middle market size clients in North America. ",16,0,0.0
+44,"Additionally, we continue to be considered for expanded opportunities at existing clients. ",12,0,0.0
+45,CTG was recently selected as one of two Tier 1 IT staffing vendors for a new division at an existing Fortune 500 client. ,23,0,0.0
+46,"We've meaningfully grown the business we provide to this client over the last year, and we believe this prominent technology services company would ultimately grow to become a top IT staffing client. ",33,0,0.0
+47,"Consistent with our strategic shift toward a higher mix of solutions business, we are continuously pursuing initiatives to better align resources, optimize cost efficiencies and strengthen our sales and delivery approach across the organization. ",34,0,0.0
+48,"As part of these enterprise-wide efforts, we are also selectively exploring potential opportunities to upsell or convert certain existing staffing services to solutions engagement model. ",25,0,0.0
+49,"While opportunities to transition a portion of existing staff and services will take time to cultivate and implement, today, we are actively laying the foundation to support future strategic staffing engagements as new potential solution [indiscernible] (00:10:48).
+
+",39,4,0.102564
+50,"To close out my opening remarks, I continue to believe the expansion of our Solutions business and offerings remains fundamental to our strategy as we work to replicate the performance and track record achieved within our European business across the larger organization and increasingly positioned CTG as a premier global solutions provider.
+
+",52,1,0.019231
+51,"In addition to delivering value to our clients, solutions offerings provide the opportunity for a more favorable margin profile, deeper client engagement and increased client loyalty. ",26,0,0.0
+52,As we continue to execute on our strategic objectives. ,9,0,0.0
+53,"We remain confident that a higher mix of solutions business will contribute towards sustained revenue growth and increasing improvement to our operating and bottom line financial results.
+
+",27,1,0.037037
+54,"I will now turn the call over to John for a detailed review of our second quarter financial results and outlook for the balance of 2019.
+
+",26,0,0.0
+55,"Thank you, Filip. ",3,0,0.0
+56,Good morning to all of you joining us on today's conference call. ,13,0,0.0
+57,"As reported in this morning's press release, consolidated revenue in the second quarter was $100.",16,0,0.0
+58,4 million compared with $97.,5,0,0.0
+59,2 million in the first quarter of 2019 and $92.,10,0,0.0
+60,"7 million in the second quarter of 2018.
+
+",8,0,0.0
+61,Currency translation had a negative $2.,6,0,0.0
+62,4 million impact on revenue in the second quarter. ,9,0,0.0
+63,"Billable days in the second quarter were 64 compared with 63 days in the first quarter of 2019 and 64 days in the year-ago second quarter.
+
+",26,0,0.0
+64,Solutions revenue in the second quarter of 2019 increased nearly 7% sequentially and 22% year-over-year to $35.,17,0,0.0
+65,6 million or 35.,4,0,0.0
+66,5% of total revenue. ,4,0,0.0
+67,"As Filip mentioned, this represents the highest mix of Solutions business in nearly five years. ",15,0,0.0
+68,"The sequential and year-over-year increase in Solutions business was driven by a combination of organic growth in our European and Health Solutions operations and the first full quarter of revenue contribution from Tech-IT.
+
+",33,0,0.0
+69,Staffing revenue in the second quarter was $64.,8,0,0.0
+70,8 million or 64.,4,0,0.0
+71,5% of total revenue compared with $63.,7,0,0.0
+72,8 million or 65.,4,0,0.0
+73,6% of total revenue in the first quarter of 2019 and $63.,12,0,0.0
+74,4 million or 68.,4,0,0.0
+75,"4% of total revenue in the second quarter of 2018.
+
+",10,0,0.0
+76,Revenue from IBM in the second quarter was $21.,9,0,0.0
+77,1 million or 21.,4,0,0.0
+78,1% of total revenue compared with $20.,7,0,0.0
+79,9 million or 21.,4,0,0.0
+80,6% of total revenue in the first quarter and $21.,10,0,0.0
+81,9 million or 23.,4,0,0.0
+82,6% of total revenue in last year's second quarter. ,10,0,0.0
+83,No other client represented more than 10% of revenue in the second quarter of 2019 or during the comparable periods. ,20,0,0.0
+84,Direct costs as a percentage of revenue were 81.,9,0,0.0
+85,"7% in the second quarter of 2019, compared with 81.",10,0,0.0
+86,"8% in the first quarter 2019 and 81% of revenue in the year-ago quarter.
+
+",14,0,0.0
+87,"GAAP net income in the second quarter of 2019 was $943,000 or $0.",14,0,0.0
+88,"07 per share and included approximately $400,000 in acquisition-related expenses. ",11,1,0.090909
+89,Non-GAAP net income was $0.,5,0,0.0
+90,"09 per diluted share compared with GAAP net income of $632,000 or $0.",14,0,0.0
+91,"05 per diluted share in the first quarter of 2019, which included approximately $300,000 in the acquisition related expenses.
+
+",20,0,0.0
+92,"GAAP net income in the year-ago second quarter was $940,000 or $0.",13,0,0.0
+93,"07 per diluted share, which included approximately $200,000 in acquisition-related expenses. ",12,0,0.0
+94,The effective income tax rate in the second quarter of 2019 was 36.,13,0,0.0
+95,"6%, compared with 33.",4,0,0.0
+96,3% in the first quarter and 27.,7,0,0.0
+97,"9% in second quarter of 2018.
+
+",6,0,0.0
+98,"CTG's total head count at the end of the second quarter was approximately 4,350, which was same at the end of the first quarter of 2019 and compared with 4,150 at the end of the year-ago second quarter. ",41,1,0.02439
+99,"The year-over-year increase in head count primarily reflects a combination of the Tech-IT acquisition in February 2019, as well as organic growth in Europe, approximately 91% of our second quarter 2019 head count was billable, consistent with the percentage in the comparable periods.
+
+",43,2,0.046512
+100,"Turning to our balance sheet, cash and cash equivalents at the end of the second quarter were $11.3 million. ",20,0,0.0
+101,The company had $17 million outstanding long-term debt at quarter end. ,11,0,0.0
+102,Outstanding debt at the end of the first quarter of 2019 was $13.3 million. ,15,0,0.0
+103,The increase in outstanding debt for the first quarter was due to the second quarter ending on a payroll day in the United States. ,24,0,0.0
+104,"Capital expenditures in the second quarter of 2019 were $384,000 compared with $283,000 in the first quarter of 2019 and $488,000 in the second quarter of 2018.
+
+",30,0,0.0
+105,Turning to our guidance for the remainder of 2019. ,9,0,0.0
+106,"Following our solid financial results and continued momentum in the first half of the year, we are providing a narrowed range on the company's previous guidance for the full-year 2019, which includes raising the midpoint of our previous guidance for revenue and reaffirming the midpoint for earnings per share. ",50,0,0.0
+107,"More specifically, we now expect full year revenue to range from $390 million to $405 million, a $2.",18,0,0.0
+108,5 million increase in the midpoint from previous guidance and for GAAP net income to range from $0.22 to $0.,21,0,0.0
+109,"28 per diluted share.
+
+",4,0,0.0
+110,"Excluding certain acquisition-related expenses associated with our previously completed transactions, we expect non-GAAP net income for the full-year to range from $0.32 to $0.",25,0,0.0
+111,38 per diluted share. ,4,0,0.0
+112,"Consistent with historical trends, we expect third quarter results to reflect our traditional seasonality and an associated lower utilization rate due to summer vacations, primarily related to our European operations and our U.S. staffing operations.
+
+",36,0,0.0
+113,"As indicated by our updated outlook for the year, even when considering the seasonal lower utilization in the third quarter, we continue to anticipate significant year-over-year revenue growth and a sustained improvement in our profitability during the second half of the year as a result of a higher mix of Solutions business, more selectivity on staffing engagements and the continued focused execution on operational performance across the organization.
+
+",68,1,0.014706
+114,"With that, we'll now open the call for questions. ",10,2,0.2
+115,"Brad, can you please manage our question-and answer-session?
+
+Yes. ",9,0,0.0
+116,"Filip, on the mid-market staffing projects that you added, was the margin better than your average for staffing? ",18,0,0.0
+117,"I know that you're trying to get to better margins for the middle market?
+
+",15,0,0.0
+118,"Good morning, Vince. ",3,0,0.0
+119,"Yes we see that in the contract we are signing with middle market sized clients, we are realizing what we expected, we have higher margins with those companies.
+
+",28,0,0.0
+120,And what's driving the better traction? ,7,0,0.0
+121,Is it simply a better execution? ,6,0,0.0
+122,"Have we changed up your targets or what's going on there?
+
+",12,0,0.0
+123,"Well, Tom Niehaus, as you know, who we've recruited, he is focused on improving execution within our Staffing business as we are emphasizing this higher margin opportunities in the middle market. ",32,0,0.0
+124,And the fact that we're landing the several new contracts are proving that we're making progress. ,18,2,0.111111
+125,"Tom is really creating a culture of execution and I'm confident we'll achieve continued progress in expanding this business.
+
+",21,0,0.0
+126,You talked about the electronic medical record delivery in Europe driving increased interest. ,13,0,0.0
+127,Is that a meaningful level of potential new business? ,9,0,0.0
+128,"What does that pipeline look like?
+
+",6,0,0.0
+129,"Well, I would characterize the [indiscernible] (00:19:35) in Belgium as good opportunities for CTG, but we have to realize that these hospitals in Belgium are not nearly as large as the systems in the States. ",37,3,0.081081
+130,We do have several implementations lined up and this first one going live successfully kind of accelerates that planning. ,19,0,0.0
+131,"So we're pleased with this first to go-live, but this is just one initiative underway to deliver significant shareholder value of course.
+
+",23,0,0.0
+132,And you mentioned that you're pleased with the performance of acquisitions in Europe. ,14,0,0.0
+133,"Does that mean that the performance has been aligned with your expectation, what does that look like?
+
+Yes. ",18,0,0.0
+134,"If you're looking at both of the acquisitions, we're still in the process of fully integrating Tech-IT and, to a lesser extent, Soft Company, but both of them deepen our penetration of new and existing markets. ",38,0,0.0
+135,"And they are really providing the seats that I was talking about last time, around which we can generate future growth. ",21,0,0.0
+136,"We are seeing the first benefits of our Tech-IT implementation, sharing resources, answering joints RFPs and we have our first contracts that we wouldn't have had if both companies would have continued on their own. ",36,0,0.0
+137,"So I cannot be more pleased with these initial successes.
+
+Okay. ",11,0,0.0
+138,Nice job on the quarter. ,5,0,0.0
+139,"I'll go back in the queue. Thank you.
+
+Thanks, Vince.
+
+Thanks, Vince.
+
+",13,0,0.0
+140,And we do have a question from the line of Zach Cummins with B. Riley FBR. ,16,0,0.0
+141,"Please go ahead.
+
+Hi. ",4,0,0.0
+142,"Good morning, Filip and John. ",5,0,0.0
+143,"Just starting off with an housekeeping item, I don't believe I saw it in the press release, but John, can you provide the quarterly number for depreciation and amortization as well as the equity-based compensation expense number?
+
+Sure. ",39,1,0.025641
+144,"The depreciation and amortization was $690,000 and the equity-based compensation number was $450,000.
+
+Great. Thank you. ",18,0,0.0
+145,"And then, John, in terms of the gross margin, I know it was a slight sequential improvement, but it was still down year-over-year, was gross margin in line with internal expectations or were there any one-time items or events impacting that line up?
+
+No. ",44,0,0.0
+146,It really was in line with where we expected to be. ,11,0,0.0
+147,There weren't really one-time impacts. ,6,0,0.0
+148,"I think, last year, it was a little bit higher. ",10,0,0.0
+149,"We had really a some fantastic things happened in the first half of last year first quarter, second quarter maybe I've said at the – as you kind of working your way down to the income statement by all the investments we were making to grow the business. ",48,0,0.0
+150,But this year's margin was exactly where we thought it would be. ,13,0,0.0
+151,"Very happy with the progress that we're making matching investments and matching improvement to existing results.
+
+Understood. ",18,0,0.0
+152,"And, Filip, in terms of the Staffing segment, it sounds like with the new strategic approach, you're really focused on these higher value opportunities. ",25,0,0.0
+153,"Does this imply that you're turning down business opportunities that you would have potentially taken in the past now that you're focusing on some of these higher margin opportunities?
+
+",31,0,0.0
+154,"Good morning, Zach. ",3,0,0.0
+155,"That is part of the longer term plan, yes. ",9,0,0.0
+156,"We're looking at the middle market sized clients to deliver a higher margin, but we're also looking at our existing clients like the win we announced this morning, but also in discussing with our long-term existing clients about how we can transition part of that staffing into managed services or solutions approach which is going to yield higher margins, if we do it – if we apply our expertise in that area.
+
+Understood. ",74,0,0.0
+157,"Well, that's all the questions I had thus far, so thanks for taking the questions and congrats on a strong quarter.
+
+Thanks, Zach.
+
+",24,1,0.041667
+158,"Gentlemen, it does appear at this time there are no further questions from the phone lines. Please continue.
+
+",18,4,0.222222
+159,"Thank you, operator. ",3,0,0.0
+160,"In closing and as we've conveyed throughout today's call, we made meaningful progress during the second quarter in support of our strategic transformation to a more solution-centric company. ",30,0,0.0
+161,"I believe we are well positioned with the right strategy in place to continue growing and expanding our Solutions business.
+
+",20,1,0.05
+162,"We also remain committed to ongoing efforts to refine our approach and optimize the performance within our Staffing business, while more broadly continuing to strengthen our sales, recruiting and delivery capabilities throughout the organization. ",34,3,0.088235
+163,"Together with disciplined execution, I'm confident in our ability to maintain our recent positive momentum, achieve sustained profitable growth and generate increased value for CTG shareholders. ",27,0,0.0
+164,We appreciate you joining us on today's call and your continued support of CTG. ,15,0,0.0
+165,We look forward to reporting another quarter of progress on our Q3 conference call in late October. ,17,0,0.0
+166,"Operator, you may now disconnect.
+
+",5,1,0.2
+167,"And ladies and gentlemen, that does conclude your conference for today. ",11,0,0.0
+168,Thank you for your participation and for using the AT&T Executive Tele Conference service. ,15,0,0.0
+169,You may now disconnect.,4,1,0.25

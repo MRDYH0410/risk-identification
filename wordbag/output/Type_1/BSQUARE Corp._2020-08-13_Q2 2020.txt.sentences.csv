@@ -1,0 +1,171 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,Good day and welcome to the BSQUARE Corporation Second Quarter 2020 Financial Results Call. ,14,0,0.0
+1,"Today's conference is being recorded.
+
+",6,0,0.0
+2,"At this time, I would like to turn the conference over to Leslie Phillips, Investor Relations. ",16,0,0.0
+3,"Please go ahead.
+
+",3,0,0.0
+4,"Now, I'd like to turn – and now I'd like to turn the call over to Ralph Derrickson, BSQUARE President and CEO.
+
+",23,0,0.0
+5,"Thank you, Leslie. ",3,0,0.0
+6,"Good afternoon, and welcome to the BSQUARE Q2 2020 earnings call. ",11,0,0.0
+7,"Joining me this afternoon is Chris Wheaton, our CFO. ",9,0,0.0
+8,We'll take you through our Q2 results and share our insights from this very unique quarter. ,17,0,0.0
+9,"Thank you for taking the time to participate today.
+
+",9,0,0.0
+10,"As you recall, I started in March of 2019 and while I take responsibility for results I reported in Q1 2019, I can take no credit. ",26,2,0.076923
+11,"What has happened in the fourth quarter since Q2 2019 good, bad or indifferent has been on my watch. ",19,0,0.0
+12,The last year has been an exciting time and a period of significant business rebuilding. ,15,0,0.0
+13,"I am pleased with our progress and I'm more optimistic about our prospects today than I was when I started.
+
+",21,0,0.0
+14,Let me say at the outset that Q2 2020 was unlike any quarter any of us have experienced in our personal or professional lives. ,24,0,0.0
+15,"At BSQUARE, we saw a significant reduction in ordering activity in our Partner Solutions segment that started in April and worsened in May. ",23,1,0.043478
+16,"By June, we started to see some improvement in ordering, but it wasn't strong enough to make up for the weak May. ",23,1,0.043478
+17,"As a result, Q2 Revenue in the Partner Solutions segment was essentially half what it was in the first quarter. ",20,0,0.0
+18,"At the same time, revenue in the Edge-to-Cloud segment remained steady, down only slightly. ",14,0,0.0
+19,Total revenue for Q2 was $8.,6,0,0.0
+20,"9 million, a decline from Q1 2020 that marked the end of our three-quarter run at improving revenue.
+
+",18,0,0.0
+21,"Looking further at the drop in Partner Solutions revenue, there are a number of factors that amplified the decline. ",19,0,0.0
+22,Q1 2020 saw a strong order activity and we benefited from a few unusually large orders with higher than typical margins. ,21,1,0.047619
+23,"Q2, seasonally a weaker quarter, was made worse as the COVID-19 pandemic disrupted normal ordering activity. ",16,1,0.0625
+24,"The combination of these factors drove the steep decline in Partner Solutions revenue.
+
+",13,0,0.0
+25,"Note however that even with the quarter-over-quarter decline, Partner Solutions revenue in the first half of 2020 is only $800,000 lower than the first half of 2019. ",28,0,0.0
+26,The near parity of Partner Solutions revenue in the first half of 2020 and 2019 despite the challenges of the COVID-19 pandemic highlights the success of our efforts to rebuild the business. ,32,1,0.03125
+27,"As I will speak to later, there's a growing opportunity for cross-selling with our Edge-to-Cloud segment.
+
+",17,1,0.058824
+28,Operating expenses in Q2 2020 were lower by just under $1 million. ,12,0,0.0
+29,We made adjustments during the quarter to further reduce costs consistent with our ongoing efforts to manage expense. ,18,0,0.0
+30,"As a result, we were able to avoid the heavy losses we've seen in prior periods when revenue was higher. ",21,0,0.0
+31,"Cash was another bright spot for us in Q2 2020, collections from strong sales in Q1 coupled with proceeds from the PPP loan and aggressive cash management allowed us to end the quarter with nearly $2 million more in cash than we started in the quarter.
+
+",46,0,0.0
+32,The attention to cost control and operating discipline initiated last year and continued to this quarter have served us well. ,20,0,0.0
+33,"We are well positioned for the second half of the year to exploit the opportunity that we are creating from the increasingly evident connections between our business segments.
+
+",28,0,0.0
+34,"Before I speak to that however, let me turn things over to Chris to take us through the Q2 numbers in detail.
+
+",22,0,0.0
+35,"Thank you, Ralph, and good afternoon investors. ",7,0,0.0
+36,"This is my fourth earnings call, rounding out an exciting year for BSQUARE and for me personally. ",17,0,0.0
+37,I've been nothing but pleased about what I found when I arrived at BSQUARE and my belief in the quality of the company's opportunities remains resolute. ,28,0,0.0
+38,"While the quarter just ended was strange, it was not unmanageable. ",11,0,0.0
+39,"In fact, there are many bright spots for us that I look forward to sharing with you today.
+
+",18,0,0.0
+40,We are managing through a time of great uncertainty and little business continuity. ,13,1,0.076923
+41,"Despite revenue declines, a variety of other business fundamentals remain strong and they indicate that we can emerge from this period relatively unscathed and on track. ",26,1,0.038462
+42,"As noted, the first quarter of 2020 was unusually strong while the second quarter was, as Ralph has discussed and as I'll cover in more detail shortly, weaker than the first quarter. ",33,4,0.121212
+43,"Taken together, the results produced a first half of the year that exceeded our expectations and plans.
+
+",17,0,0.0
+44,One of the more important measures of our significant progress is a comparison of this quarter's results to the second quarter of a year ago. ,26,0,0.0
+45,"In fact, net loss in Q2 2020 was $2.",9,0,0.0
+46,8 million better than the net loss in Q2 2019 despite having $5.,13,1,0.076923
+47,3 million less in revenue. ,5,0,0.0
+48,"Without the dramatic and essential steps we took over the past 12 months to reduce our cost structure, the business conditions created by COVID would have been crisis-inducing rather than simply challenging. ",32,0,0.0
+49,"We're navigating this highly – highly unusual time with control and with confidence, which rises directly from the hard decisions we've made to [indiscernible] (00:06:26) expenses and equally aggressively to conserve our cash.
+
+",36,1,0.027778
+50,Here are some more specific highlights of our Q2 financial results. ,11,0,0.0
+51,"Cash, cash equivalents and restricted cash totaled $12.",8,0,0.0
+52,"6 million on June 30, 2020, an increase of $1.",10,0,0.0
+53,"9 million from March 31, 2020. The $1.",8,0,0.0
+54,"6-million PPP loans we secured in early April comprised much of that increase, but careful attention to spending and collections allowed us to further improve an already strong quarter for cash. ",31,0,0.0
+55,"It's worth noting that we no longer carry short term investments, [indiscernible] (00:07:00) to forgo relatively small returns in favor of keeping our cash ready for deployment against both opportunities and unexpected needs.
+
+",36,1,0.027778
+56,Revenue for Partner Solutions down $7.,6,0,0.0
+57,8 million from the first quarter was the most obvious indicator of the effects of the COVID-19 pandemic on our business operations. ,22,0,0.0
+58,Ralph has already described the origins of the decrease and our assessment of its impact on the long-term prospects. ,19,0,0.0
+59,"We're starting to see improvements in Partner Solutions sales with the month of May the apparent low point and that progress was continued in the early weeks of this third quarter.
+
+",32,3,0.09375
+60,"Gross margin for Partner Solutions was 14%, returning to a level consistent with prior periods. ",15,0,0.0
+61,"Margins were lower in Q2 than in the first quarter due largely to a small number of larger high margin orders that did not reoccur.
+
+",25,0,0.0
+62,"Revenue on our Edge-to-Cloud segment remained flat quarter-over-quarter, which is consistent with our expectations for rebuilding growth in the segment. ",20,0,0.0
+63,Edge-to-Cloud gross margin improved sequentially but continues to reflect the cost of addressing customer requirements for previously delivered software. ,19,1,0.052632
+64,We are certain these investments will pay off with enhanced relationships with these large IoT customers. ,16,1,0.0625
+65,"These investments will continue to wind down in the third quarter and margins should begin to improve.
+
+",17,1,0.058824
+66,Operating expenses for the quarter were at their lowest levels since the first quarter of 2019. ,16,0,0.0
+67,"Further, when excluding restructuring costs, our operating expenses declined for the sixth consecutive quarter. ",14,0,0.0
+68,"Keeping our spending under control and in line with revenue has been and will remain a management mantra at BSQUARE.
+
+",20,1,0.05
+69,Net loss for the current quarter was $1.,8,0,0.0
+70,1 million or $0.,4,0,0.0
+71,"08 per diluted share compared to a net loss of $500,000 or $0.",14,0,0.0
+72,04 per diluted share in the first quarter of 2020. A $1.,12,0,0.0
+73,"5-million decline in gross profit in Q2 compared to Q1 translate to just only a $600,000 increase in our quarter-over-quarter net loss. ",23,0,0.0
+74,"The financial benefits of our efforts to bring our expense structure under control are clear.
+
+",15,0,0.0
+75,"Rounding out our key financial measures, EBITDAS was negative $800,000 for the second quarter, down from approximately breakeven EBITDAS results in Q1. ",23,0,0.0
+76,We are of course following [indiscernible] (00:09:10) about COVID-19 and its current and anticipated impacts. ,17,1,0.058824
+77,What's not clear is that – what is clear is that uncertainty will remain for the for the foreseeable future. ,20,2,0.1
+78,We're not in a position to make accurate predictions about the near term business effects of the pandemic. ,19,0,0.0
+79,Our current lack of reasonable visibility causes us to continue to be unable to provide revenue or margin guidance. ,19,2,0.105263
+80,"We do intend to resume guidance when wide fluctuations such as those we've seen between Q1 and Q2 of 2020 are sufficiently behind us.
+
+",25,0,0.0
+81,"With that, let me turn the call back over to Ralph.
+
+",11,0,0.0
+82,"Thank you, Chris. ",3,0,0.0
+83,"Clearly, the business environment created by the COVID-19 pandemic presents challenges and we must be prepared to face then head on. ",21,1,0.047619
+84,"In Q2, those challenges allowed us to forge stronger relationships with our customers and suppliers. ",15,1,0.066667
+85,"Our customers asked us for help with terms and payments and we did the same with our vendors.
+
+",18,0,0.0
+86,"Working together, we were able to manage through the payment issues without having to take any write-off or getting caught in a squeeze with our suppliers. ",26,0,0.0
+87,The strength of our customer relationships was evident. ,8,0,0.0
+88,"They say from fire comes steel, and in Q2 there was a lot of steel as engagement with our customers was strong and we saw no customer losses in the quarter.
+
+",31,0,0.0
+89,Another trend that continued to strengthen in the quarter is the growing synergy between our Edge-to-Cloud and Partner Solutions segment as the purpose built devices are increasingly deployed as part of IoT networks that require continuous operation and updating. ,39,0,0.0
+90,"Increasingly, our traditional OS customers in the Partner Solutions segment are asking us to assist them with the complexity of developing, deploying and managing the devices in the highly interconnected world of IoT.
+
+",33,0,0.0
+91,Their needs and requirements increasingly mirror the requirements of our Edge-to-Cloud customers who are using our B2IQ Edge and cloud components in their purpose built systems. ,26,2,0.076923
+92,Our intelligence device and system offering is resonating and we see increasing evidence that there is a significant role for BSQUARE. ,21,0,0.0
+93,"We remain confident that our technology will be part of the answer.
+
+",12,0,0.0
+94,"Closing this call today, I want to leave you with three takeaways. ",12,0,0.0
+95,"First, we have the right expense structure and sufficient cash to manage through the opportunities and the challenges that will no doubt face us in the coming quarters. ",28,3,0.107143
+96,"Second, we have a leadership team who understands the business we are in and who can and will adapt to the rapidly changing business circumstances. ",25,2,0.08
+97,"And finally, our customers are engaging with us and using our products and services to build intelligent devices and systems that will be operating long after the COVID-19 pandemic crisis fades.
+
+",31,1,0.032258
+98,"As I said at the outset, I am more optimistic about BSQUARE's prospects today than I was when I started in March of last year. ",26,0,0.0
+99,I look forward to speaking with you in November and sharing our results on the Q3 earnings call. ,18,0,0.0
+100,"In the meantime, I hope that you and your family are safe and healthy. ",14,0,0.0
+101,"Thank you for your time and your attention today.
+
+",9,0,0.0
+102,"Moderator, please open the line for questions.
+
+Great. ",8,1,0.125
+103,I'd like to thank everybody for participating today. ,9,0,0.0
+104,I know many of you have follow-up calls scheduled. ,9,0,0.0
+105,"So, I look forward to speaking to you during those calls. ",11,0,0.0
+106,"Thank you for joining us today.
+
+",6,0,0.0
+107,And this does conclude today's call. ,7,0,0.0
+108,Thank you for your participation. ,5,0,0.0
+109,You may now disconnect.,4,1,0.25

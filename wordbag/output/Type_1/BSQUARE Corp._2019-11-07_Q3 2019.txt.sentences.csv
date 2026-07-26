@@ -1,0 +1,217 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,Good day and welcome to the Bsquare Corporation Third Quarter 2019 Financial Results Call. ,14,0,0.0
+1,"Today's conference is being recorded.
+
+",6,0,0.0
+2,"At this time, I'd like to turn the conference over to Leslie Phillips, Investor Relations. ",16,0,0.0
+3,"Please go ahead.
+
+",3,0,0.0
+4,"All per share amounts discussed today are fully diluted numbers where applicable.
+
+",12,0,0.0
+5,"Now, I'd like to turn the call over to Ralph Derrickson, Bsquare President and CEO.
+
+",16,0,0.0
+6,"Thank you, Leslie. ",3,0,0.0
+7,"Good afternoon, investors. ",3,0,0.0
+8,It's a pleasure to speak with you today. ,9,0,0.0
+9,"It was a busy quarter for us at Bsquare and I look forward to sharing the progress we made.
+
+",19,0,0.0
+10,"Before we get started though, I would like to take a moment to introduce Chris Wheaton, Bsquare's new Chief Financial Officer, who started with us in September. ",28,0,0.0
+11,He brings to Bsquare a rich mix of financial and operations management experience. ,13,0,0.0
+12,"What I appreciate most about Chris, however, is that he is a fellow entrepreneur who sees the opportunity at Bsquare and can help us with our business rebuilding efforts.
+
+",29,0,0.0
+13,"Now, let's get started. ",5,0,0.0
+14,"In May of this year, we announced a series of business rebuilding initiatives that I called One Bsquare that among other things included a renewed focus on operating excellence. ",29,0,0.0
+15,Our results for Q3 2019 suggest that focus on operating excellence is starting to have an impact on our financial performance. ,21,0,0.0
+16,Revenue was up sequentially 3% over Q2 2019 to $14.6 million. ,12,0,0.0
+17,"Gross margin increased by 100 basis points, and operating expenses excluding restructuring costs declined by $1.8 million. ",18,0,0.0
+18,Adjusted EBITDAS was negative $0.,5,0,0.0
+19,"5 million, an improvement of $1.8 million. ",8,0,0.0
+20,"Chris will get into the numbers further in a few moments.
+
+",11,1,0.090909
+21,I'd like to turn our attention to the One Bsquare rebuilding initiatives and the progress we've made during the quarter. ,22,0,0.0
+22,"As a reminder, at my first earnings call in May of this year, we discussed five initiatives. ",17,1,0.058824
+23,"I will speak to them today in this order; one, offering customers an edge-to-cloud product and service suite; two, revising our go to market strategy; three, retooling sales and marketing; four, strengthening our strategic partnerships; and five, focusing on operating excellence.
+
+",41,2,0.04878
+24,"Starting with the first three of these initiatives, we are going to market with an edge-to-cloud software and services suite, we call B2IQ. ",23,0,0.0
+25,"The software components of the B2IQ suite were harvested from our prior DataV efforts, but have been substantially retooled to exploit the capabilities of cloud services that weren't available when DataV was first conceived. ",35,4,0.114286
+26,The B2IQ software and services suite work with Microsoft Azure and AWS as well as on-premise systems. ,17,0,0.0
+27,B2IQ accelerates the development of customer specific solutions that operate securely at scale. ,13,0,0.0
+28,The B2IQ software components help our customers avoid the proprietary lock-in that plagued DataV and other IoT platforms. ,18,0,0.0
+29,"We expect these components will be licensed on a per device basis when deployed as part of a customer specific solution.
+
+",21,1,0.047619
+30,"In addition to the system design and software engineering services included in the B2IQ suite, we have expanded our services to include 24/7 support, DevOps and cloud management, the services that are critical when a customer puts an edge-to-cloud solution into production. ",43,0,0.0
+31,"Experience with our early IoT customers suggest that Bsquare's role will last well beyond the design and development of edge-to-cloud solutions, and continue into their ongoing operations. ",28,1,0.035714
+32,"This role as an operating partner for our customer represents an opportunity for future collaboration and ongoing business in the form of monthly support and service fees to Bsquare.
+
+",29,0,0.0
+33,"We have also productized two of the utilities we developed to support our Microsoft OS reseller business, the B2IQ Imaging and Recovery Tool, and the B2IQ Field Upgrade Tool address issues with deployment and upgrading operating system software. ",38,0,0.0
+34,"These utilities and our support service are a source of revenue and differentiation for Bsquare.
+
+",15,0,0.0
+35,I'd like to spend a minute or two on our One Bsquare product strategy. ,15,0,0.0
+36,The objective of the strategy is to reinforce the connection between our Microsoft operating system business and our edge-to-cloud business. ,20,0,0.0
+37,Anyone who is considering using IoT in any form to transform their business is considering the devices and components that make up the system. ,24,0,0.0
+38,At the core of these devices is an operating system and some collection of edge-to-cloud software components. ,17,0,0.0
+39,"That operating system maybe Microsoft Windows, Linux, QNX, FreeRTOS or any of number of other operating systems.
+
+",17,1,0.058824
+40,Bsquare has been putting OS software in devices since our founding. ,11,0,0.0
+41,Our years of expertise and the revenue from this business is very relevant to our edge-to-cloud customers. ,17,0,0.0
+42,"It is also true that our OS customers and the devices they developed are being redesigned and enhanced to operate in a cloud aware world, and this too is an opportunity for Bsquare. ",33,0,0.0
+43,We have one product offering. ,5,0,0.0
+44,"Connecting devices at the edge to the cloud, we meet our customers where they are in their IoT transformation journey.
+
+",20,0,0.0
+45,"Returning to our progress, in September we launched our new website, and with it our new edge-to-cloud suite B2IQ branding and messaging. ",22,0,0.0
+46,"Our branding draws upon themes identified as we considered our 25-year history as a technology leader, our emerging role as an IoT system developer and operator and the importance of the connection. ",32,0,0.0
+47,Bsquare has been at the intersection of hardware and software since our founding. ,13,0,0.0
+48,"Today that intersection is the edge where cloud-enabled devices connect, creating intelligent systems that share data, facilitate distributed control and machine learning, and operate security at scale. ",27,0,0.0
+49,"From the hardware to the operating system, to the edge-to-cloud software layers and cloud services that make intelligent systems possible, Bsquare's expertise, product and services are at the center of digital transformation.
+
+",33,0,0.0
+50,"Turning to our strategic initiatives, we continue to expand on our technology partnerships in Q3, aligning them with our B2IQ suite and licensed software resale business. ",26,0,0.0
+51,"We signed an agreement with Synnex in the US and Arrow in Europe, allowing us to resell Azure cloud services to our customers, acting as what Microsoft calls a Cloud Service Provider or CSP. ",34,0,0.0
+52,"This allows us to offer a complete solution to our customers, including IoT system design, development, implementation and operation. ",19,0,0.0
+53,We expanded our collaboration with Microsoft in support of their secure microcontroller initiative known as Sphere. ,16,0,0.0
+54,"We continue to partner with AWS and operate some of our largest edge-to-cloud customer implementations on the AWS cloud platform.
+
+",20,0,0.0
+55,Our progress on operating excellence can be measured in the numbers that Chris will speak to shortly. ,17,2,0.117647
+56,"It can also be measured organizationally, and I'd like to highlight some of the non-financial progress we made. ",19,0,0.0
+57,"During the quarter, we took steps to consolidate engineering leadership to form a single worldwide organization. ",16,0,0.0
+58,We also standardized on the technical project management approach developed in our ISO compliant UK operation. ,16,0,0.0
+59,"These steps eliminate layers of management, reduce unwarranted variation in process, improve quality and we believe will lead to improved utilization and management of our most costly and important resource, our engineering team.
+
+",33,3,0.090909
+60,We substantially enhanced our executive leadership team in Q3. ,9,0,0.0
+61,"We added two more entrepreneurs, Chris Wheaton, as I mentioned during the introduction, and Steven Gottlieb who joined as our VP of Marketing in September. ",25,0,0.0
+62,"Steven led the rework of our messaging and branding, and you can see his handy work in our newly launched Bsquare website. ",22,0,0.0
+63,"These additions follow Mary Haggard, another entrepreneur who joined us in May and now leads our strategic partnership team and whose contribution is evident in the new partnerships we forged and in the improvement of our existing partnerships with Microsoft and Amazon. ",42,2,0.047619
+64,"We now have a strong leadership foundation to build upon and that can help me accelerate our business rebuilding efforts.
+
+",20,0,0.0
+65,"Before I turn things over to Chris, I'd like to speak about business building in general, beyond the scope of the One Bsquare initiatives and explain what I call my [ph] 3M (00:09:06) model for evaluating business. ",40,0,0.0
+66,"The first M is the market, is there a market for the product or service, and if so, how big is it and how do they buy? ",27,0,0.0
+67,"Said in other way, if we offered a certain product or service, would anyone care? ",15,0,0.0
+68,"The next M is model, is there a model or if you did the it, could you make any money? ",20,0,0.0
+69,"And finally, the last M is for management team, is this the management team that can build and grow the business.
+
+",21,0,0.0
+70,"Looking at the three Ms for Bsquare, we have an enormous market opportunity. ",13,0,0.0
+71,"With DataV, we were too early for the industrial IoT market and we had the wrong model, but we had the right idea. ",23,0,0.0
+72,We have corrected that with our modular B2IQ suite of software and services that builds on the offering of our cloud partners. ,22,1,0.045455
+73,"We've adjusted our model as well in response to the market and believe our mix of revenue from professional services, software licensing and operating services will allow us to build a large and scalable revenue stream. ",37,1,0.027027
+74,"Looking at our third M, we have substantially rebuilt our management team with entrepreneurs that see the opportunity and have the expertise to take advantage of it. ",27,0,0.0
+75,"Well, there is a lot of work yet to be done. ",11,0,0.0
+76,"There is reason to believe that our recovery is no longer a matter of if, but a matter of when.
+
+",20,1,0.05
+77,"With that, let me turn things over to Chris now to discuss our third quarter 2019 financial results and share his observations of the business.
+
+",25,0,0.0
+78,"Thank you, Ralph. ",3,0,0.0
+79,It's a pleasure to join you and the Bsquare team. ,11,0,0.0
+80,"We've got exciting work ahead of us.
+
+",8,0,0.0
+81,"Before I dive into the financial results for the third quarter, I'd first like to talk about the second M of the three Ms that Ralph mentioned, the model. ",30,0,0.0
+82,The Bsquare business model is built on long-term relationships with our customers. ,12,0,0.0
+83,That relationship typically starts with an engineering collaboration to address a difficult device issue or to understand the benefits of a potential technical solution and then generally leads to a software license and deployment. ,34,3,0.088235
+84,"With that, we've established a foundation for an ongoing operating relationship between the customer and Bsquare. ",17,0,0.0
+85,We've discovered that this sequence of engagements with our customers forms a replicable unit of commerce. ,17,0,0.0
+86,"It's this unit of commerce that forms the basis for our plans for growth.
+
+",15,0,0.0
+87,"Bsquare's Partner Solutions and Edge to Cloud products and services lead to long-term relationships, where the solution that Bsquare developed becomes an essential part of our customers' ongoing operation. ",30,0,0.0
+88,"This relationship will allow us to develop software solutions that are based on real life customer requirements rather than on speculative investments.
+
+",22,0,0.0
+89,"Now, let's turn our attention to some changes we made this quarter to our financial reporting. ",17,0,0.0
+90,Our Third-Party Software operating segment has been renamed to Partner Solutions. ,11,0,0.0
+91,"Our Professional Engineering Service operating segment has been renamed to Edge to Cloud, consistent with the suite of software and services we offer. ",23,0,0.0
+92,"And finally, we no longer present separate information on Proprietary Software or DataV revenues. ",14,0,0.0
+93,"We've combined results for this segment with the Edge to Cloud segment with comparable prior periods restated for comparability.
+
+",20,2,0.1
+94,"I'd like to point out that as we continue to retool the business, comparisons to prior year quarters will be less relevant. ",23,0,0.0
+95,"I am and will be focused on sequential quarter-over-quarter changes that reflect the work Ralph and I are discussing today.
+
+",20,0,0.0
+96,"Now, let's take a look at our revenue for the third quarter. ",13,0,0.0
+97,Total revenue was $14.,4,0,0.0
+98,"6 million, up 3% sequentially compared to the prior quarter. ",10,0,0.0
+99,Partner Solutions revenue was $12.,5,0,0.0
+100,"6 million, up 7% over Q2 2019. ",7,0,0.0
+101,Sequential changes to Partner Solutions revenue are attributable to customer ordering behavior related to their product shipments that vary throughout the year. ,22,1,0.045455
+102,Edge to Cloud revenue which totaled $2.,7,0,0.0
+103,1 million was down 16% sequentially due to the completion of projects that went into production in Q2 of 2019. ,20,0,0.0
+104,"We took steps to reduce engineering capacity in anticipation of this decline.
+
+",12,1,0.083333
+105,Gross profit totaled $2.,4,0,0.0
+106,"6 million during the quarter, up 9% sequentially. ",8,0,0.0
+107,"Partner Solutions gross margin was 14%, down sequentially. ",8,0,0.0
+108,"Edge to Cloud gross margin was 40% compared to 27% last quarter due to reductions in engineering capacity.
+
+",18,0,0.0
+109,"Turning to operating expenses in our bottom line results in the third quarter, total operating expenses were $3.",18,0,0.0
+110,"8 million, including a $300,000 charge for restructuring costs. ",10,0,0.0
+111,The restructuring charge reflects severance costs associated with previously announced staff reductions. ,12,0,0.0
+112,"Excluding the charge for restructuring costs, operating expenses were $3.",10,1,0.1
+113,"5 million, an improvement of $1.",6,0,0.0
+114,"5 million over the prior quarter.
+
+",6,0,0.0
+115,We recorded a net loss of approximately $1.,8,0,0.0
+116,1 million or negative $0.,5,1,0.2
+117,09 per share for the third quarter of 2019. ,9,0,0.0
+118,"Excluding the $300,000 charge for restructuring costs, net loss for the third quarter of 2019 was $900,000 or negative $0.",22,1,0.045455
+119,07 per share compared to a net loss excluding restructuring costs of $2.,13,0,0.0
+120,5 million or negative $0.,5,1,0.2
+121,"20 per share for the second quarter of 2019.
+
+",9,0,0.0
+122,"Moving to the balance sheet, during our rebuilding, Ralph and I will be emphasizing cash conservation and I will be taking additional steps to continue to preserve cash. ",28,2,0.071429
+123,"Cash, restricted cash and investments totaled $11.",7,0,0.0
+124,"6 million as of September 30, 2019, down $950,000 from June 30, 2019. ",14,0,0.0
+125,This compares favorably to the cash burn of $2.,9,0,0.0
+126,"7 million in Q2 of 2019.
+
+",6,0,0.0
+127,Our accounts receivable balance totaled approximately $8.,7,0,0.0
+128,"8 million at September 30, 2019, about $1.",8,0,0.0
+129,4 million which is due from Honeywell. ,7,0,0.0
+130,"We extend 270-day terms to Honeywell and pay Microsoft for these products in 45-days, so approximately $1.",17,0,0.0
+131,"1 million of this receivable will convert to cash.
+
+",9,0,0.0
+132,"Moving to guidance for the fourth quarter of 2019, as noted in today's press release, we currently have the following expectations for the fourth quarter. ",26,0,0.0
+133,We expect revenue in the range of $12.,8,0,0.0
+134,5 million to $14.,4,0,0.0
+135,5 million and we anticipate blended gross margin to be in the 14% to 16% range. ,16,0,0.0
+136,Our gross margins will fluctuate quarterly during our rebuilding phase. ,10,0,0.0
+137,"We anticipate they'll improve as we transition our business in future quarters.
+
+",13,0,0.0
+138,"I'll now turn the call back to Ralph for closing remarks.
+
+",12,0,0.0
+139,"Thank you, Chris. ",3,0,0.0
+140,"Again, it's great to have you as part of the team. ",12,0,0.0
+141,"Well, I am pleased with the progress we've made on the One Bsquare initiatives, a lot of work remains. ",20,0,0.0
+142,"With Chris and the other members of the executive leadership team, I hope that we can accelerate our rebuilding efforts. ",20,0,0.0
+143,"With the three Ms model as a template, we will continue our efforts to rebuild our business based on trust, integrity, innovation and collaboration with our customers and our partners in the way that builds value for you, our shareholders. ",40,3,0.075
+144,"Thank you for your time and your attention.
+
+",8,0,0.0
+145,"Moderator, please open the call for questions.
+
+Thank you.",9,2,0.222222

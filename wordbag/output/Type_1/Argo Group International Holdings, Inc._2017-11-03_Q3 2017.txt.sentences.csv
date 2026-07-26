@@ -1,0 +1,446 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to Susan Spivak Bernstein, Senior Vice President of Investor Relations. ",19,0,0.0
+1,"Please go ahead.
+
+",3,0,0.0
+2,"Thank you, and good morning. ",5,0,0.0
+3,Welcome to Argo Group's conference call for the third quarter 2017 results. ,13,0,0.0
+4,"Last night, we issued a press release on our earnings, which is available on the Investors section of our website at www.argolimited.com.
+
+",24,0,0.0
+5,"Presenting on the call today is Mark Watson, Chief Executive Officer, who will share his thoughts about the quarter, after which, Mark Rose, our Chief Investment Officer, will discuss the investment results and strategy, following by Jay Bullock, Chief Financial Officer, who will add some more color and commentary to the financial results. ",53,2,0.037736
+6,"As the operator mentioned, this call is being recorded.
+
+",9,0,0.0
+7,"With that, I'll turn the call over to Mark Watson, Chief Executive Officer of Argo Group. Mark?
+
+",18,0,0.0
+8,"Thank you, Susan. ",3,0,0.0
+9,"Good morning, everyone and welcome to our third quarter conference call. ",11,0,0.0
+10,"Despite this year's historic industry-wide catastrophe losses, Argo's strategy of building a leading specialty insurer remains our focus. Our U.S. ",23,0,0.0
+11,"business continues its strong growth momentum, and we're excited about the future of our International operations, including the Lloyd's business.
+
+",22,0,0.0
+12,"Overall, our risk and capital management framework protected our balance sheet during the quarter, with all of the activity that we'll go through in a minute. ",27,0,0.0
+13,"And with our underwriting expertise, our focused distribution strategy and expanding global platforms, we're in a great position to pursue the attractive market opportunities as long-needed price increases take shape. ",31,0,0.0
+14,"Having said that, even absent the effect of recent events, Argo has never been in a better position to successfully compete in International Specialty markets.
+
+",25,2,0.08
+15,"As you all know, the third quarter of 2017 was significantly impacted by the natural catastrophe losses from hurricanes, Harvey, Irma, and Maria as well as the earthquake in Mexico. ",30,2,0.066667
+16,"Losses from these events are the worst in a quarter since 2005, which included hurricanes, Katrina, Rita, and Wilma. ",19,0,0.0
+17,"Back then where, we were not yet in the reinsurance business, and at the time, I remember thinking that on a risk-adjusted basis that we would be better off as a reinsurer than an insurer. ",35,0,0.0
+18,"And of course, shortly after that we then acquired our Bermuda platform, and as you know, we closed on our Ariel Re acquisition during the first quarter of 2017, which also gave us greater scale in the reinsurance business, but also contributed to the losses in this quarter. ",48,2,0.041667
+19,"I mentioned this to note that on a reported basis, our adjusted net operating loss was $57.",17,0,0.0
+20,4 million or $1.,4,0,0.0
+21,97 per share in the third quarter. ,7,0,0.0
+22,"So, a little bit more volatility, but when I think about the return that we get on reinsurance versus insurance, I think it's a better use of our capital and aggregate exposure to property cap.
+
+",36,1,0.027778
+23,These results as we pre-announced last month were negatively impacted by a $104.,13,0,0.0
+24,5 million of cat losses from various events during the quarter. ,11,0,0.0
+25,"We also reported $15 billion of higher attritional losses, primarily related to the property business at Syndicate 1200. ",18,0,0.0
+26,"For transparency and to give you a clearer perspective of the core profitability of our book, we presented the adjusted underlying results in the tables in our press release, which if you haven't had a chance to look at, I would encourage you to do so.
+
+",47,0,0.0
+27,"Moving on to capital management, during the quarter of 2017, we repurchased $33.",13,0,0.0
+28,"8 million or a little over 560,000 shares of stock at an average price of, I believe, just under $60 a share. ",23,0,0.0
+29,"As we've talked about in the past, we will capitalize on opportunities when our stock price corrects to a level that does not in our view reflect the value of the franchise we're building. ",36,1,0.027778
+30,"That brings our total repatriation through share purchases and dividends to nearly $560 million since we began our share repurchase program.
+
+",21,1,0.047619
+31,We ended the quarter with book value per share of $60.,11,0,0.0
+32,"96, up approximately 3.",4,0,0.0
+33,"4% from year-end 2016, inclusive of dividends paid. ",8,0,0.0
+34,The risk management strategies we employed to protect our balance sheet leave us well positioned now to write more business at better returns in improving pricing environments. ,27,3,0.111111
+35,"And I say that because I do think we'll see pricing going up across the board, mainly in places where we had losses, but I do think we'll see it in many places. ",35,1,0.028571
+36,"Having said that, I think given the changes that we've made to our portfolios over the last few years, as you'll see in the numbers, I think that, that we will still move ahead even if market pricing doesn't change very much.
+
+",45,0,0.0
+37,"Before I talk more about the market, I want to highlight some of the positive underlying trends that continued to emerge in our results. ",24,0,0.0
+38,"First, we continue to generate strong profitable growth in our U.S. operations. ",13,0,0.0
+39,"In the third quarter of 2017, gross written premiums were up 18.",12,0,0.0
+40,"9%, with the strongest growth in the liability and specialty lines. ",11,0,0.0
+41,"Specifically, growth was fueled by casualty and our Excess and Surplus Lines business, our surety business, Argo Pro, our professional liability business, and Rockwood, our mining business, and the specialty program business as well.
+
+",34,1,0.029412
+42,"From a profitability standpoint, the adjusted ex-cat, accident year loss ratio was 57.2% for the U.S. ",18,2,0.111111
+43,compared with 58.,3,0,0.0
+44,5% from the prior year. ,5,0,0.0
+45,This marks the 17th quarter that our loss ratio in the U.S. ,13,2,0.153846
+46,"was below 60%, which is why I was saying a minute ago that I think we're in a really good spot even if pricing doesn't improve at the level that we think it might.
+
+",36,0,0.0
+47,This strong growth and improved profitability in the U.S. ,10,0,0.0
+48,operations reflects the benefits of our growing profitable relationship strengthened by our ongoing investments in technology. ,16,0,0.0
+49,"Through digitization and predictive analytics, we've built better tools for risk selection and pricing, and of course, those investments continue.
+
+",21,1,0.047619
+50,"Moving on to our International operations, despite recent catastrophic losses and pricing challenges, we're confident about the future of our International operations, which include London, Bermuda, Latin America, and other emerging markets.
+
+",33,0,0.0
+51,Third quarter 2017 gross written premium was at 67.,9,0,0.0
+52,"6%, driven primarily by the acquisition of Ariel Re. ",9,0,0.0
+53,"Having said that, even if you exclude Ariel Re, our International business in the third quarter was up approximately 7%, benefiting from our growth in our Bermuda casualty business, global professional lines and Brazil.
+
+",34,0,0.0
+54,"From a profitability standpoint, the adjusted ex-cat accident year loss ratio deteriorated to 58.3% from 49.",17,1,0.058824
+55,"9%, due primarily to higher attritional losses on the property book that I mentioned earlier from Syndicate 1200. ",18,0,0.0
+56,"Fortunately, this is a short-tail business, most of which was written in 2017 and will earn out over the next few quarters. ",22,0,0.0
+57,"We've not renewed the porous performing accounts, have refined our risk appetite and are using new pricing models to better predict the future loss costs of the written business.
+
+",30,0,0.0
+58,"I've been talking for many quarters about the margin pressure at Lloyd's, of which property has experienced the most significant declines over recent years. ",26,4,0.153846
+59,"Given that the Lloyd's market is expected to absorb a disproportionate share of the recent catastrophic losses, I would expect to see significant pressure in the market to raise rates to a level that produces more adequate returns. ",39,2,0.051282
+60,Our position as one of the larger syndicates in the market should make us a primary beneficiary of these emerging favorable pricing trends. ,23,0,0.0
+61,"Having said that, if we don't see that happening, then I suspect we'll reallocate our capital more towards our reinsurance business and away from the D&F property business, if pricing doesn't improve to levels we think are appropriate.
+
+",42,1,0.02381
+62,"Over the last 15 years, we built a franchise strongly positioned to capitalize on opportunities in the U.S. – in the U.S.",23,1,0.043478
+63,", mainly our Excess and Surplus Lines business, commercial lines, our Bermuda insurance and reinsurance markets, Lloyds, and most recently in Latin America. ",22,0,0.0
+64,"While the timing of our Ariel Re acquisition led to additional third quarter losses, and again, I'm referring to having multiple retentions in our reinsurance and retro program, the transaction gives us greater scale to position the company to benefit from the improvement in global property reinsurance rates and our other lines of business at Lloyds.
+
+",57,1,0.017544
+65,"And I think that when you look at all the risks that we've added to the books through the Ariel Re transaction, I know there was some concern at the beginning of the year of how this would play out. ",41,0,0.0
+66,"And while it would have been nice if maybe this happened a year from now, I feel pretty comfortable that our risk management of our balance sheet is sound. ",29,4,0.137931
+67,"And I think we just had a number of incidents where we had a chance to prove that to ourselves and to everyone else.
+
+",24,2,0.083333
+68,"In conclusion, while the wind blew and our results reflected its effects, our strategy of growing as a specialty insurer is consistently proving to be sound. ",26,0,0.0
+69,"We continue to grow through our strategic acquisitions, our focused global distribution strategy, company-wide systems improvements, wise investing, product innovation, and ambitious recruitment of top-tier talent. ",26,0,0.0
+70,"And because results in our investment portfolio reflect our active management and total return strategy, I'm now going to ask Mark Rose, our Chief Investment Officer, to make some comments on our portfolio and current market trends.
+
+Thanks, Mark. ",40,0,0.0
+71,Let's go over the Argo investment performance for the quarter. ,11,0,0.0
+72,The third quarter total return was up 1.,8,0,0.0
+73,"3%, which is flat to the third quarter of 2016. ",10,0,0.0
+74,"Year-to-date, we are up 4.4% versus 4.3% in 2016. ",11,0,0.0
+75,"However, with the acquisition of Ariel Re and the growth of the portfolio, our dollar return was $20 million higher to $194 million. ",23,0,0.0
+76,"From a top-down perspective, our solid portfolio growth year-to-date has been driven by our allocation in U.S. ",18,0,0.0
+77,"in global equities, versus 2016, which was largely driven by a rally in the credit markets.
+
+",16,0,0.0
+78,"As you can see in Argo's Investor Presentations, we invest 10% to 11% of our portfolio in equities with a U.S. ",23,0,0.0
+79,to global split of around 70/30. ,7,0,0.0
+80,We track allocation in our risk portfolio. ,7,0,0.0
+81,"For the quarter, our risk portfolio was up 3.",9,0,0.0
+82,3% and year-to-date 9.8%. ,5,0,0.0
+83,This compares favorably to the risk portfolios' performance last year of 2.8% and 9.,15,0,0.0
+84,"1% for the year – nine months into 2016.
+
+",8,0,0.0
+85,"Year-to-date, Argo's risk portfolio especially benefited from the U.S. ",11,2,0.181818
+86,"equity allocation, which was up 10.3% versus 6.",9,0,0.0
+87,"8% in 2016, and global equities, which were up 15.",10,0,0.0
+88,7% year-to-date versus 8.1% in 2016. ,7,0,0.0
+89,"Given the outsized growth in equities over the last 12 months, we have trimmed the portfolio to maintain our targeted balance in risk assets. ",24,0,0.0
+90,"Argo's allocation also to high-yield emerging market debt and private equity contributed to the risk portfolios' year-to-date returns; high-yield up 6.3%, EM debt 10.",26,0,0.0
+91,"2%; and private equity 9.4% year-to-date.
+
+",7,0,0.0
+92,"Moving to the core bond portfolio, the core bond portfolio was up 0.8% versus 0.",16,0,0.0
+93,6% in 2016 for the third quarter. ,7,0,0.0
+94,"Year-to-date, our core bond portfolio was up 2.7% versus 2.9% in 2016. ",14,0,0.0
+95,"During the quarter and year-to-date, our core bond portfolio benefited from spread compression in the U.S.",17,0,0.0
+96,", although to a lesser degree versus 2016, when the debt markets rallied into the first nine months. ",17,0,0.0
+97,"Our International debt portfolios, which make up approximately one-third of the core bond portfolio, benefited this year from maintaining a short duration bias, with rising sovereign rates, and benefited from a weakening U.S. dollar.
+
+",35,1,0.028571
+98,Our reported net investment income for the quarter was $30.,10,0,0.0
+99,"8 million, down $1.",4,0,0.0
+100,9 million versus a year ago and down $12.,9,0,0.0
+101,8 million versus the second quarter of 2017. ,8,0,0.0
+102,"Our second quarter benefited from the sale of SureTec, which was part of our alternatives portfolio. ",16,0,0.0
+103,"Year-to-date, our net investment income was $105 million versus $90 million in 2016. ",13,0,0.0
+104,"This aided from growing income from bonds and stocks, and alternatives were up mainly due to the SureTec sale this year.
+
+",21,0,0.0
+105,"With that, I will turn the call back to Jay.
+
+",10,0,0.0
+106,"Thanks, Mark and good morning everyone. ",6,0,0.0
+107,Let me add some additional color on the financials and then open it up to questions. ,16,1,0.0625
+108,"We recognize that there are a lot of moving pieces to the numbers and have included additional exhibits in our press release to show our underwriting margins adjusted for extraordinary items, demonstrating the true underlying trends in the business. ",39,0,0.0
+109,"Of course, the majority of the unusual items in the quarter emanate from a significant catastrophe losses experienced by the industry.
+
+",21,2,0.095238
+110,"As noted and consistent with our pre-announcement, we reported a $104.",11,0,0.0
+111,5 million in losses in the current quarter. ,8,0,0.0
+112,Included in this number is a catastrophe-related premium adjustment of $14.,11,0,0.0
+113,"5 million, that was a direct reduction to earned premium. ",10,0,0.0
+114,This adjustment is related to an aggregate contract and represents the reversal of the expected outcome of that contract over the first nine months of the year. ,27,4,0.148148
+115,"The contract had the effect of reducing retained losses by a much larger amount.
+
+",14,0,0.0
+116,We got an additional impact to net earned premium due to other catastrophe and risk management purchases of $8.1 million. ,21,1,0.047619
+117,"During the second half of the year, we made additional purchases to align the combination of Ariel Re and our existing businesses with our risk appetites. ",26,2,0.076923
+118,"These purchases, which totaled approximately $20 million, were made in each case for the balance of the year and as a result will be fully recognized by year-end. ",28,1,0.035714
+119,"We estimate the benefit from recoveries under the contract to-date to be in excess of the premiums paid.
+
+",18,0,0.0
+120,"Finally, as reported, we increased our current accident year loss pick primarily related to property business in Syndicate 1200. ",19,1,0.052632
+121,The net effect of this was to raise the current year non-cat loss ratio for the International segment to 56.,20,2,0.1
+122,4% or higher than we find acceptable. ,7,0,0.0
+123,"We expect that non-cat loss ratio to continue to the fourth quarter of 2017, and then gradually move back to a more acceptable level over the first six months of 2018, as the earned premium related to the 2017 business earns out.
+
+",42,1,0.02381
+124,"The second item is the expense ratio, the reported expense ratio in the quarter of $42.",16,0,0.0
+125,7 million reflects the lower earned premium of $22.,9,0,0.0
+126,"6 million, and a one-time charge of $3.",8,0,0.0
+127,"5 million related to a longstanding premium tax dispute that was resolved during the quarter.
+
+",15,1,0.066667
+128,"Adjusting for these one-time items, the expense ratio would have been 39.",12,0,0.0
+129,"5%, and reflects a modest shift to business with the higher acquisition costs, that's surety and programs, and our ongoing investments in technology and people in support of our strategic plans as evidenced by the strong growth, most notably in the U.S. ",44,3,0.068182
+130,business of 18.,3,0,0.0
+131,"9% in the third quarter.
+
+",5,0,0.0
+132,"For the third quarter of 2017, the effective tax rate for the group was 7% versus our base assumption of 20%. ",21,2,0.095238
+133,"The lower-than-expected rate was mainly due to more than 60% of our results attributable to our Bermuda operations, a zero tax jurisdiction. ",22,1,0.045455
+134,"For the first nine months of 2017, the effective tax rate for the group was 22.",16,0,0.0
+135,"3% or very close to our expectations.
+
+",7,0,0.0
+136,"Moving on to balance sheet and reserves, we had a favorable development in the overall loss reserves of $1.",19,2,0.105263
+137,3 million in the third quarter of 2017 compared to $2.,11,0,0.0
+138,9 million favorable development in the comparable period of 2016. The U.S. ,13,0,0.0
+139,operations reported favorable development of $10.7 million. ,8,0,0.0
+140,"In addition, there was also a favorable development in International operations of $2.6 million.
+
+",15,0,0.0
+141,"Run-off operations had unfavorable development of $12 million in the third quarter of 2017, compared to $11.",17,0,0.0
+142,5 million in the 2016 period. ,6,0,0.0
+143,"This was the net effect of unfavorable development in A&E reserves, as cases continue to stay open longer than anticipated, offset by a favorable move in our risk management run-off reserves.
+
+",32,4,0.125
+144,"We ended the quarter with a pre-tax unrealized embedded gain of $180 million, compared to $159 million at June 30, and a $134 million at March 31, 2017. ",28,0,0.0
+145,Majority of the gains are part of the equity – of our equity holdings. ,13,0,0.0
+146,"Our fixed income holdings remain very short in duration, and the carrying value approximates market value.
+
+",16,3,0.1875
+147,"So, the first question will come from Anthony To with KBW. ",11,1,0.090909
+148,Please go ahead. ,3,0,0.0
+149,"Anthony, your line might be muted.
+
+Hi. ",7,0,0.0
+150,Thank you for taking my questions. ,6,2,0.333333
+151,"Just a broader question, can you give us an update on your cyber initiatives, and possibly any commentary on the hurdles in respect to this line and how that has progressed, I guess, from the beginning of the year and how will you move forward?
+
+",45,2,0.044444
+152,"Are you referring to the cyber that we offer as a product or how we manage cyber for our own risk?
+
+The product?
+
+Okay. Well. ",25,0,0.0
+153,"So, we've been offering cyber as a product for over a decade. ",13,0,0.0
+154,And we continue evolving the product. ,6,0,0.0
+155,"Most of the [ph] inforce policies (22:00) that we have are for small businesses and I suspect that will continue in the near-term, and I say that because I don't think that cyber is adequately priced for larger risks. ",41,4,0.097561
+156,"And I think that as we've seen a number of events happen over the course of the year, I think that the market will continue to get a bit more level set. ",33,0,0.0
+157,"We're looking at both first-party and third-party coverage and I think that we'll continue evolving our product just as we do others over the course of the year, but it is one of many products that we offer. ",40,0,0.0
+158,It is not the leading product that we're focusing on at the moment. ,14,0,0.0
+159,"So, I would say that's probably a better discussion a year from now than right now.
+
+Okay. ",18,1,0.055556
+160,Thank you for that. ,4,0,0.0
+161,"And, I guess lastly what's your current appetite in writing private flood given the recent storm activity?
+
+Well. ",19,0,0.0
+162,It depends on the product. ,5,0,0.0
+163,"I mean, there's some programs that we offer that includes flood and some that don't. ",17,0,0.0
+164,"As long as it's properly priced, we offer it. ",10,0,0.0
+165,"But given that in the United States, you have the National Flood Insurance Program, and other markets for flood, I don't really see us changing our product mix too much, to be honest.
+
+Got it. ",36,0,0.0
+166,"Thank you so much for your answers.
+
+",7,0,0.0
+167,"Okay
+
+The next question comes from Matt Carletti with JMP. ",10,1,0.1
+168,"Please go ahead.
+
+Hey thanks. Good morning.
+
+Good morning.
+
+",9,0,0.0
+169,Just a couple of questions. ,5,0,0.0
+170,"Mark, you touched on, in your opening comments, a bit about consolidating the two reinsurance programs, Ariel and the legacy Argo next year. ",23,0,0.0
+171,Can you expand on that a little bit? ,8,0,0.0
+172,"And what sort of follow-on impacts you see that having on how you're looking to structure it in terms of how it may impact earnings volatility and capital needs?
+
+Sure. ",31,0,0.0
+173,"So, going forward, obviously, we'll have a lot more to say about this on the next call, because then we'll have finished what we're working on placing in the marketplace right now. ",35,0,0.0
+174,"So, I can tell you what we expect to do, but we'll see exactly how it plays out over the next, well, gosh, now we're down to probably eight weeks.
+
+",32,0,0.0
+175,"I mentioned in my remarks at the beginning that because we had acquired Ariel in the first quarter, they had already put their retro program in place and we had already put our reinsurance and retro programs in place as well, and of course, we all keep some risk net, and it varies from one event to the next, meaning in the first event you tend to have your retention at one level and depending upon how you buy reinsurance, if you structure it in a certain way, sometimes your retention will drop down for second and third events, which was certainly the case with Ariel's retro program, given some changes that we made to it over the summer. ",120,7,0.058333
+176,But we still ended up with two different net retentions. ,10,0,0.0
+177,"Going forward, our expectation is that we will combine as much of our cat exposure into one or two re-insurance and retro programs that combine at a certain point, so that has the effect of giving us one retention per event, and presumably at a lower level than the combined retentions that we had in 2017. ",56,3,0.053571
+178,"So, assuming that's the case, then that should lead to lower volatility.
+
+",13,1,0.076923
+179,"So, instead of having – and again, I'm just going to speak generally because it's very different for each event. ",21,0,0.0
+180,"Now, instead of having $50 million to $70 million of net retention in any event, it may be that we have $40 million or $50 million of net retention next year for each event. ",34,1,0.029412
+181,"So, don't hold me to those numbers just yet, because it depends on price and terms, but I'm just speaking figuratively.
+
+",23,2,0.086957
+182,"And then, the other thing that I didn't talk about, which I think, Jay, actually alluded to in his remarks, we also bought a bit of backup cover when we saw all of the activity happening, not because we felt we were running out of cover, in fact we've got plenty of cover left, but when you have a number of things happen, you always want to make sure you're covered, and given that we hadn't seen how the Ariel Re portfolio would perform over the year as compared to the Argo Re portfolio, particularly for earthquakes, which we haven't had one, we felt we buy a little bit more backup cover, and when you add all of that up, that was another 15-plus-million-dollars that we probably won't spend in 2018.
+
+Okay. Really helpful. ",140,2,0.014286
+183,Really appreciate the color. Next question. ,6,1,0.166667
+184,"Just you know, you guys have been busy this year, you're integrating Ariel. ",14,0,0.0
+185,We've obviously seen press releases on hiring some really qualified people to help build some of the products. ,19,0,0.0
+186,How should we think about kind of a go-forward view on expense ratio. ,13,0,0.0
+187,"We know there's some to be taken out of Ariel, how that come in over time? ",17,0,0.0
+188,"Where do you expect that to go and kind of over what timeframe?
+
+Yeah. ",14,0,0.0
+189,"So, Jay mentioned a few things that were impacting the expense ratio this quarter.
+
+Right.
+
+",15,0,0.0
+190,"So, take those as given and let me add.
+
+Right.
+
+",10,0,0.0
+191,"So, the other things that are really impacting it are restructuring of our operations this year, and so we've made changes in our IT. ",25,2,0.08
+192,"We've outsourced a substantial portion of IT, but there's a cost associated with that. ",16,0,0.0
+193,We finished the outsourcing project in the first quarter of 2018. ,11,0,0.0
+194,We restructured part of – Jay has restructured part of his finance and accounting shop. ,14,1,0.071429
+195,"So that led to some expenses this quarter.
+
+",8,0,0.0
+196,I think we're kind of through trying to see what we can do to streamline our business and take expense out that way. ,24,0,0.0
+197,"And of course, so we have to finish integrating Ariel, which I think also finishes in the first quarter of 2018.
+
+",21,0,0.0
+198,"So far, things have gone really well with the integration. ",10,0,0.0
+199,"We're very happy with what we've acquired, and again, that's people, systems, portfolio. ",16,0,0.0
+200,But these things take time and that's always the challenge with an acquisition is being methodical and making sure that you can actually integrate things. ,26,1,0.038462
+201,"And I think that everyone on the team is doing a great job of bringing that together.
+
+",17,0,0.0
+202,"So, there's a lot of moving parts this year, which creates a lot of noise in the numbers. ",19,0,0.0
+203,I would expect that to start going away in the first quarter of next year a bit and then I think that we'll have a lot more visibility to the profitability of the business and the benefits of the changes that we've made this year and the benefits of acquiring Ariel in the second quarter of next year. ,60,0,0.0
+204,"But we've got all the people we need, now it's just a question of continuing to execute and keep pulling expense out of the business and writing more good profitable business.
+
+Okay. Great. ",35,4,0.114286
+205,"And then one last question kind of became a topic du jour yesterday, just the new tax bill, and obviously it's just a proposal and probably will change 20 times before anything final, but as it stands kind of the provision in there that talks a bit about kind of shifting internal quarter shares basically would be the application for P&C, what are your initial views of that in terms of what the potential impact on Argo might be?
+
+",81,3,0.037037
+206,"Well, we've expected this to happen for a decade, but we've also expected interest rates to go up for a decade too. ",24,0,0.0
+207,"So, we've kept our investment portfolio duration short and we've also been pretty conservative in how we've used intercompany reinsurance on average and I'll just say on average.
+
+Sure.
+
+",33,0,0.0
+208,The Bermuda company only reinsures about 50% of what's written in the U.S. ,15,0,0.0
+209,"So, we've always underwritten off of two pools of capital, whereas other companies that have mainly focused on their Bermuda capital have reinsurance quota shares that could be 80%, 90%. ",31,0,0.0
+210,"So, I don't think it really impacts us very much. ",11,0,0.0
+211,"If you look at our average, and again, this is only an average, effective tax rate is around 20%. ",19,0,0.0
+212,"So, I don't see us really changing how we operate our business very much. ",15,0,0.0
+213,"And as you point out, the tax if anything is enacted by Congress, and that's a big if, it will change many times between now and then.
+
+Right. ",29,3,0.103448
+214,"I mean, on the margins, it sounds like there could even be a scenario where there's potential for benefit in the sense that while you might start paying tax on what's offshored, you lose the excise tax and you're already paying 35% on what's cut domestically and that would drop to 20%, we'd have to shake all that math out, but it sounds like it's not far from where it is?
+
+",77,7,0.090909
+215,That's right. ,3,0,0.0
+216,"I would say that in anticipation of this years ago, I think we were pretty well hedged from whatever might happen. ",21,1,0.047619
+217,"And so, there might be a slight net benefit to us on an absolute basis. ",15,0,0.0
+218,And relative to our competitors who heavily reinsure their U.S. ,11,0,0.0
+219,"businesses back to wherever their company is domiciled, I think we're in a much better competitive advantage to them on an after-tax basis.
+
+Great. ",25,0,0.0
+220,"Thanks very much for the answers, Mark.
+
+",7,0,0.0
+221,The next question comes from Elyse Greenspan with Wells Fargo. ,10,1,0.1
+222,"Please go ahead.
+
+",3,0,0.0
+223,"Hi, good afternoon. ",3,0,0.0
+224,"So, I have a couple of questions. ",7,0,0.0
+225,"My first question, I was just hoping to get some additional color just in terms of the market outlook and how you see the pricing environment developing. ",27,1,0.037037
+226,"What kind of – what prior cycle would you compare the one that we're heading into to, and how long do you think rates can stay from – ? ",27,0,0.0
+227,"And how is I guess Argo positioning itself to take advantage of firmer commercial lines pricing environment?
+
+",17,0,0.0
+228,"Yeah, so every cycle is a little different. ",8,0,0.0
+229,"When you look at the aggregate amount of insured losses that the industry has incurred this year, the number that keeps being bantered around is a $100 billion, and that's probably right, which is a pretty big number. ",39,2,0.051282
+230,"We always muse about, well, is it going to be one big event or a series of events, which is of course what's happened – the latter has happened this year. ",31,1,0.032258
+231,"Some programs have been hit pretty hard – sorry, some property programs have been hit pretty hard.
+
+",16,0,0.0
+232,"But I think that, if you – and I've said this on previous calls over the last few years, last year's results at an industry level, looked pretty good and the year before that, pretty good. ",37,0,0.0
+233,"But that's because there was an absence of cat activity and many companies, including ours, had a fair amount or a substantial amount, depending upon the company, of positive prior-year development coming through in their financial results. ",38,2,0.052632
+234,"If you stripped out the prior-year development, then on an accident year basis, things were getting pretty thinly priced. ",19,0,0.0
+235,"And so with the wind blowing multiple times this year, and also the earthquake in Mexico, it's pretty clear that market pricing across the board, not just property pricing, is a bit thin. Okay. ",35,0,0.0
+236,"And that's kind of, on average, if you look at our financial results – sorry, if you look at our loss ratios and that of some of our better competitors, the margins are still pretty good. ",36,0,0.0
+237,"I mean, our loss ratios are still on average in the 50s. ",12,0,0.0
+238,"So, for us, it's just getting to scale and managing expenses, which is why I said in my opening remarks even if pricing doesn't move up, we're still in a position to do well going ahead because of the repositioning that we've had in our portfolio.
+
+",50,0,0.0
+239,"Having said that, if you're primarily exposed to property cat, particularly if it's in insurance as opposed to reinsurance, then your product is probably pretty well underpriced and it's impossible to ignore it anymore. ",37,0,0.0
+240,"So, I can't imagine property pricing not moving up substantially – excuse me, cat exposed properly moving up substantially, but there are other lines of business across the board that, I believe, are also underpriced and I think that there has to be a movement across the board to reset pricing to really take into consideration the risk that we're all assuming.
+
+",63,2,0.031746
+241,"So, when I add all of that up, this feels a little more like 2001 than it does in 2005. ",20,0,0.0
+242,"In 2005, you saw property pricing move and it was mainly U.S. ",13,0,0.0
+243,property pricing that moved. ,4,0,0.0
+244,"I think this time, you see more lines moving up than just property, because I think it's just impossible to hide it when the wind blows. ",27,0,0.0
+245,"I can be more specific, but I hope that gives a sense of what I think will happen.
+
+",18,0,0.0
+246,"No, that's helpful. ",4,0,0.0
+247,"And do you think, [indiscernible] (37:28) how long the kind of firm – like how long [indiscernible] (37:31) depended upon, the re-insurance and how much kind of capital comes back in there or how do you think about how long in terms of number of years and renewals that property prices could stay – could continue to increase?
+
+",58,2,0.034483
+248,"Well, I would say that ,that I have a different answer for property versus the market as a whole. ",19,0,0.0
+249,"I think that because we all have better risk management tools and processes, we have a better sense for where pricing ought to be, and I think that if you look at the last six or seven years, there hasn't been that much volatility at a market level in pricing. ",51,2,0.039216
+250,"So, I don't think you'll see things shoot up like they did in 2001, nor have we really seen the declines that we saw in the late-90s from the last market cycle. ",34,1,0.029412
+251,"I think there's a little less volatility today than there was then.
+
+",13,1,0.076923
+252,"But as for property, I think that there will be capacity, both the insurance or I should say insurance, reinsurance and retro markets. ",23,1,0.043478
+253,"I think that there may be perhaps a bit less capital coming in to support retro, but I think there will still be a fair amount. ",26,1,0.038462
+254,"I don't think that you'll see – I think the new capital coming in will now recognize that actually there really are assuming risk, and I think that changes their view of risk and therefore the price of risk. ",40,2,0.05
+255,"So, I don't see rates shooting up one year and then crashing back down the next. ",17,0,0.0
+256,"I think it'll be a little more disciplined.
+
+",9,0,0.0
+257,"Now, I could be wrong, because at the end of the day, market price is controlled by I would say either the most aggressive or least intelligent underwriter in the market. ",31,2,0.064516
+258,"And fortunately, I don't think that has been us. ",10,0,0.0
+259,But there will always be somebody new coming in and the only way they can differentiate themselves from the rest of us is price. ,24,0,0.0
+260,But I don't see that happening this year. ,9,0,0.0
+261,I don't see a whole list of new companies coming in to underwrite risk. ,15,1,0.066667
+262,"I think if there is new capital coming in, it's on the back end in the ILS market and that's probably to support retro.
+
+",26,1,0.038462
+263,"And you see that – so you see all these capital coming in into the retro market you've seen today, so kind of do you think that the market will fully reload? ",32,0,0.0
+264,"I'm sorry, just to follow-up to that point?
+
+",9,0,0.0
+265,"No, no that's okay. Yeah. ",6,0,0.0
+266,"So, I wouldn't say all of this capital. ",9,0,0.0
+267,I think that when you look at the – let me be more precise. ,13,0,0.0
+268,"When you look at where capital was eroded, a substantial amount of losses that were incurred by the industry this year found their way into the retro market. ",28,3,0.107143
+269,"So, I think that if you had to pick one place where capital needs to be refreshed, it's in the retro market. ",23,0,0.0
+270,"That's why I was focusing on that
+
+So, I think that it's comes back in to replace what's gone away. ",23,0,0.0
+271,And I don't think there's a new wave of capital coming in. ,14,0,0.0
+272,"I just think that there will be a handful of new entrants into the marketplace.
+
+Okay. ",16,0,0.0
+273,"That's very helpful.
+
+Thanks, Mark. ",6,0,0.0
+274,"I appreciate all the color.
+
+",5,0,0.0
+275,This concludes our question-and-answer session. ,5,0,0.0
+276,"I would like to turn the conference back over to Mark Watson, CEO, for any closing remarks.",17,0,0.0

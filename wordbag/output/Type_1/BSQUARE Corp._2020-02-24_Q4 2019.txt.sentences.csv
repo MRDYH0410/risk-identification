@@ -1,0 +1,135 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Good day, ladies and gentlemen, and welcome to the Bsquare Corporation Fourth Quarter and Full-Year 2019 Financial Results Call. ",19,0,0.0
+1,Today's conference is being recorded. ,6,0,0.0
+2,"At this time, I turn the conference over to Leslie Phillips, Investor Relations for Bsquare. ",15,0,0.0
+3,"Please go ahead.
+
+",3,0,0.0
+4,"Now, I'd like to turn the call over to Ralph Derrickson, Bsquare President and CEO.
+
+",16,0,0.0
+5,"Thank you, Leslie. ",3,0,0.0
+6,"Good afternoon, investors. ",3,0,0.0
+7,It is a pleasure to speak with you. ,8,0,0.0
+8,I appreciate your time and attention especially today given the volatility in the broader market. ,15,2,0.133333
+9,I will keep my remarks at the outset brief so that Chris can take you through the financial results in detail. ,21,2,0.095238
+10,"Following Chris, I will share my perspective on 2020 and the opportunity ahead.
+
+",13,1,0.076923
+11,The fourth quarter of 2019 saw our third sequential quarter of continued improvement in the business. ,16,0,0.0
+12,"Revenue was up in the Partner Solutions segment, margins were steady as a result of continued strength in the Edge to Cloud segment, and operating losses, net of restructuring costs were at their lowest levels since Q4 2016.
+
+",38,1,0.026316
+13,"While there is still work to be done, the One Bsquare initiative and our focus on operating excellence are having an impact. ",22,0,0.0
+14,Chris and I are looking forward to sharing the details about the quarter and our outlook for 2020. ,18,0,0.0
+15,"But before we do, I want to remind you of the reporting changes we announced last quarter. ",17,0,0.0
+16,"The Partner Solutions Business segment, formerly Third-Party Software, generates revenue from the resale of partners' software and the consulting services we provide to support them. ",25,0,0.0
+17,"The Edge to Cloud business segment formerly and separately reported as Professional Engineering Services and Proprietary Software, generates revenue from the sale and delivery of professional services as well as licensed proprietary software components.
+
+",34,0,0.0
+18,"Now let me turn things over to Chris to discuss our fourth quarter and our full year 2019 financial results in greater detail.
+
+",23,0,0.0
+19,"Thank you, Ralph. ",3,0,0.0
+20,"It's a pleasure to join you for this, my second earnings call at Bsquare. ",15,0,0.0
+21,"As you said, we built an entrepreneurial team here. ",9,0,0.0
+22,And I'm reminded every day of the value of that perspective. ,12,0,0.0
+23,"Our Q4 performance is a reflection of not only our focus and discipline, but also of an increasingly entrepreneurial mindset.
+
+",20,0,0.0
+24,Let's now turn our attention to the fourth quarter 2019 financial highlights. ,13,0,0.0
+25,Revenue for the quarter was $15.,6,0,0.0
+26,"4 million, up by $800,000 over the third quarter of 2019. ",12,0,0.0
+27,These gains were driven primarily by higher sales of Microsoft operating system software in the Partner Solutions segment. ,18,0,0.0
+28,This growth coupled with essentially flat revenue in the Edge to Cloud segment is what allowed us to exceed our revenue guidance for the fourth quarter. ,26,0,0.0
+29,"Blended gross margins were 17%, which is a bit higher than expected. ",12,0,0.0
+30,"Continued strength in the Edge to Cloud business produced 35% margins for that segment, lifting overall gross margins higher than anticipated.
+
+",21,0,0.0
+31,GAAP net loss for the current quarter was $1.,9,0,0.0
+32,4 million or $0.,4,0,0.0
+33,10 per diluted share compared to a net loss of $1.,11,0,0.0
+34,1 million or $0.,4,0,0.0
+35,09 per diluted share in the third quarter of 2019. ,10,0,0.0
+36,"Excluding restructuring costs, fourth quarter net loss was $200,000 better than the prior quarter. ",15,0,0.0
+37,"Operating loss, net of restructuring cost, was $700,000 compared to $900,000 in the third quarter of 2019.
+
+",19,0,0.0
+38,"We incurred $700,000 in restructuring costs in the fourth quarter associated with closing our Taiwan office and selective head count reductions in the US. ",25,0,0.0
+39,"Bsquare now operates out of two locations, Bellevue, Washington and Trowbridge in the United Kingdom. ",15,0,0.0
+40,"Adjusted EBITDA, a non-GAAP measure also showed quarter-over-quarter improvement. ",9,0,0.0
+41,"The fourth quarter was negative $300,000 compared to negative $500,000 in the third quarter of 2019. ",18,0,0.0
+42,"Cash, cash equivalents, restricted cash and short-term investments on December 31, 2019 totaled $10.",14,1,0.071429
+43,"6 million, a decrease of approximately $1 million from September 30, 2019.
+
+",12,0,0.0
+44,Our performance throughout 2019 demonstrates a renewed and dedicated focus on cost management and expense reduction. ,16,0,0.0
+45,While 2019 revenue of $59.,5,0,0.0
+46,3 million was down compared to 2018 revenue of $73.,10,0,0.0
+47,"4 million, 2019 operating expenses excluding restructuring costs and goodwill impairment were $17.",13,0,0.0
+48,"1 million, a 34% decrease from 2018. ",7,0,0.0
+49,Net loss in 2019 was $9.,6,0,0.0
+50,"2 million, a $4.",4,0,0.0
+51,"6 million improvement over 2018.
+
+",5,0,0.0
+52,These numbers all show that our concerted focus on operational excellence is delivering results. ,14,0,0.0
+53,We've stabilized the business and reversing the trends. ,9,0,0.0
+54,We're actively setting a foundation that will allow Bsquare to more readily take advantage of growth opportunities as they become apparent. ,22,0,0.0
+55,"Our Partner Solutions business is no longer an afterthought, rather it's a core business that is generating cash and strong customer relationships. ",23,0,0.0
+56,"Our Edge to Cloud segment is better positioned to leverage our deep technical expertise in IoT and to produce value for our customers, and our margins are showing it. ",29,0,0.0
+57,"All of this is clear evidence of the progress Ralph spoke of in his opening remarks, but we recognize that there is much more work to be done.
+
+",28,0,0.0
+58,Moving on to guidance. ,4,0,0.0
+59,"Our revenue guidance for the first quarter of 2020 is $13 million to $14 million, a similar but narrower range than recent quarter's guidance. ",25,0,0.0
+60,"While we were pleased with the Q4 numbers, given our visibility, we believe it would be premature to raise revenue guidance at this time. ",24,1,0.041667
+61,We anticipate blended gross margins for the first quarter to be in the 11.5% to 13.5% range. ,19,0,0.0
+62,"Our lower blended margin guidance is driven by planned investments in our Customer Solutions during the first half of the year, particularly in the Edge to Cloud segment.
+
+",28,0,0.0
+63,"Before I turn the call back to Ralph, I want to cover an item we reported in today's earnings release. ",21,0,0.0
+64,Bsquare's shares will now be designated as part of the Nasdaq Capital Market. ,14,1,0.071429
+65,We initiated this change to be consistent with Nasdaq's shareholder equity requirements. ,13,0,0.0
+66,The change in designation will have no impact on trading of our shares. ,13,0,0.0
+67,We'll maintain the same BSQR ticker symbol and our reporting disclosure and compliance requirements will not change. ,18,2,0.111111
+68,It is in our view a largely administrative matter. ,9,0,0.0
+69,"And my mentioning it here as part of our efforts to be proactive and transparent as we continue to rebuild the business.
+
+",22,0,0.0
+70,"Let's turn now to Ralph for his closing remarks.
+
+",10,0,0.0
+71,"Thank you, Chris. ",3,0,0.0
+72,"Looking ahead, I expect our business building efforts will continue to accelerate in 2020 given entrepreneurial leadership team and an operating plan that will allow us to create value and sustain progress with focus in operating discipline and we will build a growing predictable business in 2020.
+
+",47,4,0.085106
+73,I would like to highlight some of the 2020 plan elements that give me confidence. ,15,0,0.0
+74,"As Chris mentioned, the Partner Solutions business will be getting a lot of attention in 2020. ",16,1,0.0625
+75,It is a strong source of both cash and important relationships moving forward. ,13,0,0.0
+76,We are uniquely positioned as a software-only Microsoft distributor. ,9,0,0.0
+77,"Because we sell OS software decoupled from hardware, we can partner with a wide range of customers, especially those who are concerned about procuring their software from a potential hardware competitor. ",31,0,0.0
+78,"Further, every customer that has been buying OS software is now contemplating their IoT strategy. ",15,0,0.0
+79,"And our OS relationships create an opportunity to cross-sell our Edge to Cloud products and services.
+
+",16,0,0.0
+80,The distribution business is also changing dramatically. ,7,0,0.0
+81,"Our customers' products, essentially hardware and associated software can no longer be sold in stalls and simply forgotten. ",18,0,0.0
+82,"Today, our customers are required to maintain and optimize the operating system, firmware and software in their products. ",18,1,0.055556
+83,"Further, these devices are increasingly becoming part of complex data-rich networks or what is often referred to as IoT. ",19,0,0.0
+84,This evolution is creating new opportunities for our business. ,9,0,0.0
+85,"Our software and edge expertise combined with our position as an OS distribution partner makes us uniquely suited to address these evolving requirements.
+
+",23,2,0.086957
+86,"Looking to our Edge to Cloud business segment, we've been working hard to deliver results for our largest customers and gaining valuable experience by operating IoT solutions at scale. ",30,0,0.0
+87,The work we've done on our software components and the improvements we've made to our engineering methodologies are bearing fruit and creating a foundation we can build upon to grow this business segment. ,35,0,0.0
+88,We have been and will continue to invest in creating an agile and quality-oriented customer service function. ,17,2,0.117647
+89,"As we have seen with our early IoT customers who come to rely on Bsquare for operations of their systems, our future customers will also be able to rely on Bsquare to ensure that their products and systems are well-designed and can operate securely at scale. ",46,0,0.0
+90,We will press for revenue growth in both segments and seek to exploit what we believe to be the obvious synergies between our two core businesses. ,26,5,0.192308
+91,"We look forward to sharing more with you as our progress continues.
+
+",12,0,0.0
+92,"After our last earnings call, several investors asked me about taking questions during this call. ",15,0,0.0
+93,Please know that we welcome and encourage your questions now or in scheduled conversations. ,14,2,0.142857
+94,Thank you for your attention. ,5,0,0.0
+95,"Moderator, please open the call for questions.",7,2,0.285714

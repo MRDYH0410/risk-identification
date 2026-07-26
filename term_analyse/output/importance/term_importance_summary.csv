@@ -1,0 +1,122 @@
+company,term,risk_type_z,imp_early,imp_late,imp_delta,term_score_mean,mode_speaker_early,mode_speaker_late,mode_dominant_cause_early,mode_dominant_cause_late,n_rows,bankrupt_date
+"Acorda Therapeutics, Inc.",cash flow,Type_2,0.0,0.0,0.0,1.6007116156869197,Analyst,Analyst,risk_legal,risk_external,1,2024-08-22
+"Acorda Therapeutics, Inc.",cost,Type_2,0.0,0.0,0.0,1.3330554596392985,Analyst,Analyst,risk_external,risk_external,1,2024-08-22
+"Audacy, Inc.",cash,Type_2,0.0,0.0,0.0,1.376949396470203,CEO,CEO,risk_external,risk_external,1,2024-10-01
+"Avid Technology, Inc.",generated,Type_1,0.0,0.0,0.0,2.1110583169926325,Analyst,Analyst,risk_external,risk_uncertainty,1,2023-11-08
+BSQUARE Corp.,revenue,Type_1,-29.899425555572115,-22.48436801779023,7.415057537781884,1.2278094602299694,IR,IR,risk_external,risk_external,1,2023-12-08
+"Basic Energy Services, Inc.",capital,Type_2,0.0,0.0,0.0,1.2666704279671095,Analyst,Analyst,risk_legal,risk_external,1,2022-08-29
+"BowFlex, Inc.",cost,Type_2,0.0,0.0,0.0,1.7663285441029206,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-08-26
+"BowFlex, Inc.",gross margin,Type_2,0.0,0.0,0.0,1.6959369824083352,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-08-26
+"BowFlex, Inc.",profitable,Type_2,0.0,0.0,0.0,2.1283636705048306,Analyst,Analyst,risk_external,risk_external,1,2024-08-26
+"Carrols Restaurant Group, Inc.",capital,Type_1,0.0,0.0,0.0,1.906813192896189,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-05-17
+"Carrols Restaurant Group, Inc.",guidance,Type_1,0.0,0.0,0.0,1.549366776296664,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-05-17
+Cineworld Group Plc,bond,Type_2,-2.6341750487485047,-1.2676102592700456,1.3665647894784592,1.9343150059772316,Analyst,Analyst,risk_external,risk_legal,1,2023-08-01
+"Computer Task Group, Inc.",cash,Type_1,0.0,0.0,0.0,1.1934595546835325,Analyst,Analyst,risk_uncertainty,risk_legal,1,2023-12-14
+"Computer Task Group, Inc.",expense,Type_1,0.0,0.0,0.0,1.2123287581532571,Analyst,Analyst,risk_uncertainty,risk_uncertainty,1,2023-12-14
+"Consolidated Communications Holdings, Inc.",liquidity,Type_1,0.0,0.0,0.0,3.796331557388313,Analyst,Analyst,risk_legal,risk_external,1,2024-12-30
+Crestwood Equity Partners LP,corporate,Type_1,2.2178056832386535,2.57149299836355,0.3536873151248967,1.7066786259266644,Analyst,Analyst,risk_uncertainty,risk_external,1,2023-11-03
+"Eagle Bulk Shipping, Inc.",generate,Type_1,0.0,0.0,0.0,2.087853275446728,Analyst,Analyst,risk_external,risk_external,1,2024-04-09
+"Eagle Bulk Shipping, Inc.",sales,Type_1,0.0,0.0,0.0,1.2643438986006066,Analyst,Analyst,risk_external,risk_external,1,2024-04-09
+Essential Energy Services Ltd.,outlook,Type_1,3.8864616455687915,4.185420233689468,0.2989585881206769,1.3005798324128215,Analyst,Analyst,risk_external,risk_external,1,2023-11-16
+FLYHT Aerospace Solutions Ltd.,hardware sales,Type_1,3.0064078999913675,2.3126214615318212,-0.6937864384595462,3.969085578830025,Analyst,Analyst,risk_external,risk_external,1,2024-12-31
+FLYHT Aerospace Solutions Ltd.,margin,Type_1,1.8564562355358993,4.050449968441963,2.1939937329060633,1.4078623042651552,Analyst,Analyst,risk_uncertainty,risk_uncertainty,1,2024-12-31
+"GSE Systems, Inc.",cash,Type_1,0.0,0.0,0.0,1.2102840965634778,Analyst,Analyst,risk_legal,risk_external,1,2024-11-04
+"GSE Systems, Inc.",release,Type_1,0.0,0.0,0.0,1.7992434036369245,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-11-04
+"Greenhill & Co., Inc.",release,Type_1,0.0,0.0,0.0,1.655841087565125,Analyst,Analyst,risk_external,risk_external,1,2023-12-01
+"Haynes International, Inc.",rate,Type_1,0.0,0.0,0.0,1.5597087370725071,Analyst,Analyst,risk_external,risk_external,1,2024-11-23
+"Heritage-Crystal Clean, Inc.",facility,Type_1,0.0,0.0,0.0,2.801020374051556,Analyst,Analyst,risk_external,risk_external,1,2023-10-18
+"Heritage-Crystal Clean, Inc.",operating costs,Type_1,0.0,0.0,0.0,3.718486136798224,Analyst,Analyst,risk_uncertainty,risk_uncertainty,1,2023-10-18
+Hersha Hospitality Trust,yield,Type_1,2.354706758390173,4.003001489263294,1.648294730873121,2.201407572344134,Analyst,Analyst,risk_external,risk_external,1,2023-11-28
+Holly Energy Partners LP,asset,Type_1,2.2791727060514235,3.8745936002874197,1.5954208942359962,1.576130063832772,Analyst,Analyst,risk_external,risk_external,1,2023-12-01
+Holly Energy Partners LP,distributable cash,Type_1,8.205021741785124,2.6612440092652676,-5.543777732519857,1.2724445472240808,Analyst,Analyst,risk_external,risk_uncertainty,1,2023-12-01
+Holly Energy Partners LP,expenses,Type_1,5.8214712702677724,1.6632775057907923,-4.15819376447698,1.8859054674770488,Analyst,Analyst,risk_uncertainty,risk_uncertainty,1,2023-12-01
+Holly Energy Partners LP,rate,Type_1,3.6466763296822777,6.837518118154271,3.190841788471993,1.5174025024639155,Analyst,Analyst,risk_external,risk_external,1,2023-12-01
+HollySys Automation Technologies Ltd.,rate,Type_1,8.533014657992407,6.1627328085500706,-2.3702818494423363,6.512490603076465,Analyst,Analyst,risk_external,risk_external,1,2024-07-29
+ION Geophysical Corp.,capital,Type_2,-1.7258444429665,-5.35011777319615,-3.6242733302296495,1.4272342146824917,Analyst,Analyst,risk_external,risk_external,1,2022-09-13
+ION Geophysical Corp.,costs,Type_2,-1.7258444429665,-4.4871955517129,-2.7613511087463998,1.5478067767669688,Analyst,Analyst,risk_external,risk_external,1,2022-09-13
+ION Geophysical Corp.,liquidity,Type_2,-2.4161822201531002,-4.1420266631196005,-1.7258444429665003,2.3686536759359758,Analyst,Analyst,risk_external,risk_external,1,2022-09-13
+"ImmunoGen, Inc.",capital,Type_1,0.0,0.0,0.0,4.686358350521446,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-02-13
+"Indigo Books & Music, Inc.",margin,Type_1,0.0,0.0,0.0,1.2275932770847415,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-06-05
+Internap Holding LLC,credit,Type_2,-1.5356756822991138,-6.382464224629446,-4.846788542330333,1.5900355566969204,Analyst,Analyst,risk_legal,risk_external,1,2020-05-11
+Invacare Corp.,earnings,Type_2,-19.25971683522413,-2.8323112992976656,16.427405535926464,2.5622668418778494,Analyst,Analyst,risk_external,risk_external,1,2023-05-05
+Invacare Corp.,earnings release,Type_2,-2.643490546011155,-2.643490546011155,0.0,1.4825666701552649,Analyst,Analyst,risk_external,risk_external,1,2023-05-05
+Invacare Corp.,guidance,Type_2,-2.2658490394381325,-13.783914989915306,-11.518065950477174,1.8791763963432724,Analyst,Analyst,risk_external,risk_external,1,2023-05-05
+Invacare Corp.,net loss,Type_2,-3.5116781461946442,-1.8882075328651104,1.6234706133295338,3.162420759921833,Analyst,Analyst,risk_uncertainty,risk_external,1,2023-05-05
+Invacare Corp.,profitability,Type_2,-4.342877325589754,-12.650990470196241,-8.308113144606487,1.3104691378764652,Analyst,Analyst,risk_external,risk_external,1,2023-05-05
+Invacare Corp.,release,Type_2,-12.839811223482753,-3.3987735591571986,9.441037664325554,1.6024725613501598,Analyst,Analyst,risk_external,risk_external,1,2023-05-05
+"Iteris, Inc.",earnings,Type_1,0.0,0.0,0.0,1.5975956711571375,Analyst,Analyst,risk_legal,risk_external,1,2024-11-04
+KAZ Minerals Ltd.,assets,Type_3,0.607005194090534,0.23413057486349165,-0.37287461922704235,1.4790709863903633,Analyst,Analyst,risk_external,risk_external,1,2021-09-07
+KAZ Minerals Ltd.,cash flow,Type_3,0.17343005545443824,1.620465214186489,1.4470351587320507,2.1218333866450534,Analyst,Analyst,risk_external,risk_legal,1,2021-09-07
+KAZ Minerals Ltd.,margin,Type_3,0.14741554713627253,1.0127907588665555,0.8653752117302829,2.7112453012760693,Analyst,Analyst,risk_external,risk_legal,1,2021-09-07
+KAZ Minerals Ltd.,rate,Type_3,0.16475855268171632,0.09538653049994104,-0.06937202218177528,1.6156146904651116,Analyst,Analyst,risk_external,risk_external,1,2021-09-07
+Kaman Corp.,lower sales,Type_1,2.607306827146864,3.113575781483793,0.5062689543369294,1.33287841793193,Analyst,Analyst,risk_external,risk_uncertainty,1,2024-04-23
+Kaman Corp.,organic sales,Type_1,4.503529974162764,2.0757171876558624,-2.4278127865069017,1.343807589794696,Analyst,Analyst,risk_external,risk_uncertainty,1,2024-04-23
+Kaman Corp.,sales growth,Type_1,3.555418400654814,1.7297643230465518,-1.8256540776082624,1.2586682802716924,Analyst,Analyst,risk_external,risk_uncertainty,1,2024-04-23
+"LL Flooring Holdings, Inc.",cash,Type_2,0.0,0.0,0.0,2.4320993213377498,Analyst,Analyst,risk_external,risk_legal,1,2024-12-23
+"LL Flooring Holdings, Inc.",liquidity,Type_2,0.0,0.0,0.0,3.396167498463271,Analyst,Analyst,risk_external,risk_external,1,2024-12-23
+"LL Flooring Holdings, Inc.",outlook,Type_2,0.0,0.0,0.0,2.1131496978416253,Analyst,Analyst,risk_external,risk_external,1,2024-12-23
+"LL Flooring Holdings, Inc.",profit,Type_2,0.0,0.0,0.0,1.313499100236594,Analyst,Analyst,risk_external,risk_uncertainty,1,2024-12-23
+"Lannett Co., Inc.",sales,Type_2,0.0,0.0,0.0,1.479565722579955,CFO,CFO,risk_external,risk_uncertainty,1,2023-06-20
+"Liminal BioSciences, Inc.",cash,Type_1,0.0,0.0,0.0,1.3757110937447827,Analyst,Analyst,risk_external,risk_external,1,2023-09-27
+"Mace Security International, Inc.",sale,Type_1,0.0,0.0,0.0,1.533105327307714,Analyst,Analyst,risk_legal,risk_external,1,2024-12-09
+Minerva Bunkering,margin,Type_2,-2.5494550944939958,-3.5984187042514457,-1.04896360975745,3.5274332840219813,Analyst,Analyst,risk_uncertainty,risk_external,1,
+Minerva Bunkering,sales volume,Type_2,-2.6388403831177265,-3.611728050533161,-0.9728876674154345,1.3605627517403878,Analyst,Analyst,risk_external,risk_uncertainty,1,
+Minerva Bunkering,sales volumes,Type_2,-6.237259087369173,-4.078207864818306,2.1590512225508673,2.265244502370992,Analyst,Analyst,risk_external,risk_external,1,
+"Navios Maritime Holdings, Inc.",maturities,Type_1,0.0,0.0,0.0,1.887189141677616,Analyst,Analyst,risk_legal,risk_external,1,2023-12-14
+Newcrest Mining Ltd.,facilities,Type_1,2.089997089486073,5.567896790183385,3.4778997006973116,1.6338689150783845,Analyst,Analyst,risk_legal,risk_external,1,2023-11-07
+Newcrest Mining Ltd.,liquidity,Type_1,3.0159440946826663,3.0159440946826663,0.0,2.062019664876768,Analyst,Analyst,risk_external,risk_external,1,2023-11-07
+Newcrest Mining Ltd.,margins,Type_1,1.1703983701122007,3.0159440946826663,1.8455457245704656,5.417812744935072,Analyst,Analyst,risk_legal,risk_external,1,2023-11-07
+Newcrest Mining Ltd.,operating cash,Type_1,3.0159440946826663,0.8359988357944291,-2.179945258888237,2.4683100692254047,Analyst,Analyst,risk_external,risk_legal,1,2023-11-07
+Newcrest Mining Ltd.,outlook,Type_1,3.247939794273641,2.551952695500718,-0.6959870987729233,1.9575400346766605,Analyst,Analyst,risk_external,risk_external,1,2023-11-07
+Newcrest Mining Ltd.,portfolio,Type_1,1.4528476567894486,10.671802181184821,9.218954524395373,1.6159978187624144,Analyst,Analyst,risk_constraint,risk_external,1,2023-11-07
+"OpSens, Inc.",expenses,Type_1,0.0,0.0,0.0,1.312244798049385,Analyst,Analyst,risk_external,risk_uncertainty,1,2023-12-14
+"Orbital Infrastructure Group, Inc.",capital,Type_2,0.0,0.0,0.0,3.12357677041668,Analyst,Analyst,risk_external,risk_external,1,2023-12-08
+"P&F Industries, Inc.",dividend,Type_1,0.0,0.0,0.0,2.2391746006699336,Analyst,Analyst,risk_legal,risk_external,1,2012-12-04
+"PCTEL, Inc.",capital,Type_1,0.0,0.0,0.0,1.7561499923590982,Analyst,Analyst,risk_external,risk_external,1,2023-12-18
+Pareteum Corp.,strategic,Type_2,-2.3499424727661706,-10.040663292728185,-7.6907208199620145,1.8362524705360876,Analyst,Analyst,risk_external,risk_external,1,2022-10-24
+Park Lawn Corp.,cash,Type_1,10.067217015673354,3.2129416007468152,-6.854275414926539,4.870044087924658,Analyst,Analyst,risk_external,risk_external,1,2024-08-13
+Park Lawn Corp.,credit,Type_1,3.5952317256261046,5.997490988060721,2.4022592624346166,3.538143129824679,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-08-13
+Park Lawn Corp.,credit facility,Type_1,2.6573451885062513,5.997490988060721,3.34014579955447,3.576611095050137,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-08-13
+Park Lawn Corp.,earnings attributable,Type_1,1.7194586513863979,2.3561571738809977,0.6366985224945998,2.8269700228817944,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-08-13
+Park Lawn Corp.,facility,Type_1,2.6573451885062513,6.4258832014936305,3.768538012987379,3.4359201616272363,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-08-13
+Park Lawn Corp.,revenue growth,Type_1,3.4389173027727957,2.5010307656529425,-0.9378865371198533,1.371260036579892,Analyst,Analyst,risk_uncertainty,risk_uncertainty,1,2024-08-13
+Pennsylvania Real Estate Investment Trust,rate,Type_2,-12.215914417277817,-3.1138605377374833,9.102053879540334,1.3351251501102197,Analyst,Analyst,risk_external,risk_external,1,2024-04-02
+"Pernix Therapeutics Holdings, Inc.",cash,Type_2,0.0,0.0,0.0,2.172499881574129,Analyst,Analyst,risk_legal,risk_external,1,2019-06-25
+"Pernix Therapeutics Holdings, Inc.",cost,Type_2,0.0,0.0,0.0,2.3401847168267587,Analyst,Analyst,risk_external,risk_external,1,2019-06-25
+"Pernix Therapeutics Holdings, Inc.",expenses,Type_2,0.0,0.0,0.0,2.8622026046140747,Analyst,Analyst,risk_uncertainty,risk_external,1,2019-06-25
+"Pernix Therapeutics Holdings, Inc.",portfolio,Type_2,0.0,0.0,0.0,1.838735680502027,Analyst,Analyst,risk_uncertainty,risk_external,1,2019-06-25
+RPT Realty,cash,Type_1,3.441414603473283,23.578681870990376,20.137267267517093,1.449880708719837,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-01-02
+RPT Realty,outlook,Type_1,2.4581532881952017,8.982354998472525,6.524201710277323,2.119476994823927,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-01-02
+"Sculptor Capital Management, Inc.",corporate,Type_1,0.0,0.0,0.0,1.6316802362139895,Analyst,Analyst,risk_external,risk_external,1,2023-11-17
+"Sculptor Capital Management, Inc.",generate,Type_1,0.0,0.0,0.0,2.451641590830854,Analyst,Analyst,risk_external,risk_external,1,2023-11-17
+"Sculptor Capital Management, Inc.",hedge,Type_1,0.0,0.0,0.0,2.0107611526242053,Analyst,Analyst,risk_external,risk_external,1,2023-11-17
+"Sculptor Capital Management, Inc.",revenue,Type_1,0.0,0.0,0.0,2.656088754574559,Analyst,Analyst,risk_uncertainty,risk_external,1,2023-11-17
+"Sculptor Capital Management, Inc.",strategic,Type_1,0.0,0.0,0.0,1.6184887757183497,Analyst,Analyst,risk_external,risk_external,1,2023-11-17
+"SilverBow Resources, Inc.",hedging,Type_1,0.0,0.0,0.0,1.4678757882672144,Analyst,Analyst,risk_external,risk_external,1,2024-07-30
+"SilverBow Resources, Inc.",liquidity,Type_1,0.0,0.0,0.0,1.628372280962919,Analyst,Analyst,risk_external,risk_legal,1,2024-07-30
+"SilverBow Resources, Inc.",rate,Type_1,0.0,0.0,0.0,1.6574940409294665,Analyst,Analyst,risk_legal,risk_external,1,2024-07-30
+"SilverBow Resources, Inc.",strategic,Type_1,0.0,0.0,0.0,1.9242096777815267,Analyst,Analyst,risk_external,risk_constraint,1,2024-07-30
+"Sovra, Inc.",credit,Type_1,0.0,0.0,0.0,1.6306330027317428,Analyst,Analyst,risk_external,risk_external,1,
+"Sovra, Inc.",profitability,Type_1,0.0,0.0,0.0,1.9562846342962257,Analyst,Analyst,risk_external,risk_external,1,
+"Sovra, Inc.",total revenue,Type_1,0.0,0.0,0.0,1.729843344379993,Analyst,Analyst,risk_external,risk_uncertainty,1,
+SunPower Corp.,corporate,Type_2,-3.4390646965650937,-2.1754945246091832,1.2635701719559105,1.4079896315338452,Analyst,Analyst,risk_external,risk_uncertainty,1,2024-11-15
+"Surgalign Holdings, Inc.",revenue,Type_2,0.0,0.0,0.0,1.529518602048559,Analyst,Analyst,risk_uncertainty,risk_external,1,2023-10-03
+Triangle Petroleum Corp.,costs,Type_2,-2.4473545865831534,-4.486816742069114,-2.0394621554859604,1.5528185887587256,Analyst,Analyst,risk_external,risk_external,1,2019-06-24
+"Tricon Residential, Inc.",capital,Type_1,0.0,0.0,0.0,2.155057510871272,CEO,CEO,risk_external,risk_legal,1,2024-05-03
+"Tricon Residential, Inc.",dividend,Type_1,0.0,0.0,0.0,4.726627938027203,Analyst,Analyst,risk_external,risk_legal,1,2024-05-03
+"Tricon Residential, Inc.",generated,Type_1,0.0,0.0,0.0,2.374945806926876,Analyst,Analyst,risk_external,risk_uncertainty,1,2024-05-03
+"Tricon Residential, Inc.",lease,Type_1,0.0,0.0,0.0,1.7373257046336137,Analyst,Analyst,risk_external,risk_external,1,2024-05-03
+TrueContext Corp.,revenue growth,Type_1,2.3641391089996113,3.239556425058986,0.8754173160593748,2.356371906567809,Analyst,Analyst,risk_uncertainty,risk_external,1,2024-05-17
+"Uni-S (R)lect, Inc.",capex,Type_1,0.0,0.0,0.0,1.2216894859338174,Analyst,Analyst,risk_legal,risk_legal,1,
+"Uni-S (R)lect, Inc.",profitability,Type_1,0.0,0.0,0.0,1.3835765999399956,Analyst,Analyst,risk_external,risk_external,1,
+"VJGJ, Inc.",profitability,Type_3,0.0,0.0,0.0,1.27000841365912,Analyst,Analyst,risk_external,risk_external,1,
+Vector Group Ltd.,dividend,Type_1,1.5122586754047374,9.991968498993753,8.479709823589015,1.487118270915683,Analyst,Analyst,risk_legal,risk_external,1,2024-10-09
+Vector Group Ltd.,margins,Type_1,3.9967873995975007,6.594699209335877,2.597911809738376,4.160436752097748,Analyst,Analyst,risk_external,risk_external,1,2024-10-09
+Vector Group Ltd.,profit,Type_1,5.795341729416376,20.383615737947256,14.588274008530881,2.156479778787379,Analyst,Analyst,risk_external,risk_external,1,2024-10-09
+Vector Group Ltd.,profit growth,Type_1,2.198233069778625,5.795341729416376,3.5971086596377506,10.082291785767929,Analyst,Analyst,risk_external,risk_external,1,2024-10-09
+Vigie SA _Old_,earnings,Type_3,0.0,0.0,0.0,1.554307984860935,Analyst,Analyst,risk_external,risk_external,1,2022-02-28
+Vigie SA _Old_,margins,Type_3,0.0,0.0,0.0,3.849411459098616,Analyst,Analyst,risk_external,risk_uncertainty,1,2022-02-28
+Vigie SA _Old_,outlook,Type_3,0.0,0.0,0.0,1.964539134116173,Analyst,Analyst,risk_external,risk_external,1,2022-02-28
+Vigie SA _Old_,portfolio,Type_3,0.0,0.0,0.0,2.771583645673562,Analyst,Analyst,risk_external,risk_external,1,2022-02-28
+Vigie SA _Old_,profit,Type_3,0.0,0.0,0.0,1.5163367118871576,Analyst,Analyst,risk_external,risk_legal,1,2022-02-28
+"Wireless Telecom Group, Inc.",strategic,Type_1,0.0,0.0,0.0,1.7646051939895129,Analyst,Analyst,risk_external,risk_external,1,2023-08-04

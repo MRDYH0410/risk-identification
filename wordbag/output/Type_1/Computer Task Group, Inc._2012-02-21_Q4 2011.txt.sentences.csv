@@ -1,0 +1,592 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"And I'd like to turn the conference over to our first speaker, Investor Relations for CTG, Mr. Jim Culligan. ",20,0,0.0
+1,"Please go ahead sir.
+
+",4,0,0.0
+2,"Thank you, Colin, and good morning, everyone. ",7,0,0.0
+3,"We certainly appreciate your time and your interest in CTG.
+
+",10,0,0.0
+4,"With that, I'd like to turn it over to Jim to begin the discussion.
+
+",15,0,0.0
+5,"Thanks, Jim, and good morning, everyone. ",6,0,0.0
+6,This is Jim Boldt. ,4,0,0.0
+7,I want to thank you for joining us this morning for our Fourth Quarter Earnings Conference Call. ,17,0,0.0
+8,"As you read in our earnings release, in the fourth quarter 2011, we were above our guidance for revenue and at the high end of our guidance for earnings per share.
+
+",31,0,0.0
+9,Revenue in 2011 increased over 2010 by 20% and our earnings per share increased 37%. ,15,0,0.0
+10,"Our revenue and earnings continue to grow as demand for our services expands both as a result of the continued need in the United States for staffing services and as the healthcare industry invests in electronic medical records and other initiatives required in IT support.
+
+",45,3,0.066667
+11,"I'm going to talk more about our results and what we see for the 2012 first quarter and the full year, but first, I'm going to ask Brendan to start us off with a review of our financial results. Brendan?
+
+Thanks, Jim. ",44,0,0.0
+12,"Good morning, everyone. ",3,0,0.0
+13,"For the fourth quarter of 2011, CTG's revenue was $100.",11,0,0.0
+14,"9 million, an increase of $13.",6,0,0.0
+15,"6 million or 16%, compared with the fourth quarter of 2010. ",11,0,0.0
+16,"Q4 2011 had 63 billing days, which was one more than the fourth quarter of 2010. ",16,0,0.0
+17,"On a per billing day basis, revenue increased by 14%.
+
+",10,0,0.0
+18,Solutions revenue in the fourth quarter of 2011 was $40.,10,0,0.0
+19,"5 million, an increase of $9.",6,0,0.0
+20,4 million or 30% compared with the fourth quarter of 2010. ,11,0,0.0
+21,"As a percentage of total revenue, Solutions revenue was 40% compared with 36% a year ago. ",16,0,0.0
+22,The improvement in our business mix was mainly driven by revenue growth from more profitable healthcare projects. ,17,0,0.0
+23,Demand from our staffing clients increased staffing revenue on a quarter by $4.,13,0,0.0
+24,"2 million or 8% to $60.4 million.
+
+",8,0,0.0
+25,"Fourth quarter revenue from IBM, our largest customer was $27.",10,0,0.0
+26,"4 million, compared with $26.",5,0,0.0
+27,9 million in the fourth quarter of 2010. ,8,0,0.0
+28,Although the total revenue from IBM increased as a percent of total revenue it decreased to 27.,17,0,0.0
+29,"2% in the 2011 fourth quarter, compared with 30.",9,0,0.0
+30,"8% of total revenue in the fourth quarter of 2010.
+
+",10,0,0.0
+31,Revenue from our European operations was $16.,7,0,0.0
+32,"5 million, a 3.",4,0,0.0
+33,8% increase from the $15.,5,0,0.0
+34,"9 million recorded in last year's fourth quarter.
+
+",9,0,0.0
+35,"The effect of foreign currency fluctuations during the fourth quarter of 2011 decreased the consolidated revenue by approximately $133,000. ",20,1,0.05
+36,The recovery in Europe continues to lag that of the United States as indicated by the 4.,17,1,0.058824
+37,"5% increase in European revenue on a local currency basis, as compared with the fourth quarter of 2010.
+
+",18,0,0.0
+38,Direct costs as a percentage of revenue were 77.,9,0,0.0
+39,"4% in the fourth quarter, compared with 78.",8,0,0.0
+40,1% in the fourth quarter of 2010 and 79.,9,0,0.0
+41,3% in the trailing third quarter of 2011. ,8,0,0.0
+42,SG&A expenses as a percent of revenue increased slightly to 17.2% from 17.,15,0,0.0
+43,"1% in the fourth quarter of 2010.
+
+",7,0,0.0
+44,Fourth quarter operating income expanded at a greater rate than revenue and was $5.,14,0,0.0
+45,"5 million, an increase of $1.",6,0,0.0
+46,"2 million, or 29% year-over-year, reflecting the favorable effect of operating leverage and our higher margin Solutions work.
+
+",18,0,0.0
+47,"Compared with the trailing third quarter of 2011, fourth quarter operating income increased by $882,000 or 19.3%. ",19,0,0.0
+48,Operating margin in the fourth quarter increased to 5.,9,0,0.0
+49,"4% of revenue, a 50 basis point improvement from last year's 4.",13,0,0.0
+50,"9%, due primarily to an increase in the Solutions business in our sales mix and the additional operating leverage. ",19,0,0.0
+51,"2011 fourth quarter operating margin increased 90 basis points compared to the third quarter 2011, primarily reflecting the change in the mix of the business.
+
+",25,0,0.0
+52,Net income was $3.,4,0,0.0
+53,"3 million in the quarter, an increase of 24% from $2.",11,0,0.0
+54,7 million in the fourth quarter of 2010 and a 10% increase from the third quarter of 2011. ,18,0,0.0
+55,"On a per diluted share basis, net income was $0.",10,0,0.0
+56,"20 for the quarter, a 25% increase from the $0.",10,0,0.0
+57,16 in the fourth quarter of 2010 and $0.,9,0,0.0
+58,"02 higher, or 11%, as compared with the 2011 third quarter.
+
+",11,0,0.0
+59,The 2011 fourth quarter results include equity compensation expense for approximately $0.,12,0,0.0
+60,02 per diluted share net of tax. ,7,0,0.0
+61,The equity compensation expense in the fourth quarter of 2010 was $0.,12,0,0.0
+62,01 per diluted share net of tax. ,7,0,0.0
+63,"The tax rate for the 2011 fourth quarter was 38%, compared with 37.",13,0,0.0
+64,3% in the 2010 fourth quarter. ,6,0,0.0
+65,The full year 2011 tax rate was 37.6%. ,9,0,0.0
+66,"We expect the tax rate for the full year of 2012 to be between 38% and 40%.
+
+",17,0,0.0
+67,"Our head count at the end of the year was 3,700, the same as at the end of the third quarter of 2011. ",24,0,0.0
+68,"Of the 3,700 employees at the end of the fourth quarter 2011, 90% were billable resources. ",17,0,0.0
+69,"Year-over-year, head count increased by 300 people or 9% from the 2010 year end.
+
+",14,0,0.0
+70,"At the end of 2011, we had no long-term debt and $22.",12,0,0.0
+71,4 million of cash on the balance sheet. ,8,0,0.0
+72,Both the fourth quarter 2011 and 2010 ended between a U.S. ,12,0,0.0
+73,"bi-weekly payroll date.
+
+",3,0,0.0
+74,"Our day sales outstanding was 62 days at the end of 2011, up from 60 days at the end of 2010 and up one day compared to the end of the third quarter of 2011.
+
+",35,0,0.0
+75,Our cash provided from operations in the fourth quarter of 2011 was approximately $10.,14,0,0.0
+76,"2 million, as compared with cash provided from operations of approximately $6.",12,0,0.0
+77,"6 million in the fourth quarter of 2010.
+
+",8,0,0.0
+78,"In the quarter, we had $288,000 in capital expenditures and recorded depreciation expense of $644,000. ",17,0,0.0
+79,"We repurchased approximately 27,000 shares of CTG common stock during the fourth quarter of 2011, bringing the total repurchases to approximately 308,000 shares for 2011. ",27,1,0.037037
+80,"And during this most recent self-imposed blackout period prior to releasing earnings, we repurchased approximately 3,000 shares under our 10b5-1 plan.
+
+",22,0,0.0
+81,"As of today, our repurchase authorization is for approximately 850,000 shares. ",12,0,0.0
+82,"As it remains accretive to our earnings, we intend to continue our repurchase program during 2012. Jim?
+
+Thanks, Brendan. ",19,0,0.0
+83,"In aggregate, our Solutions business, which is more profitable than our Staffing business increased by 30% in the fourth quarter 2011. ",21,0,0.0
+84,The fourth quarter increase brought our Solutions business to 40% of our total revenue. ,14,0,0.0
+85,The growth in Solutions work is primarily coming from EMR projects and is continuing to drive margin expansion. ,18,0,0.0
+86,"Overall, our healthcare business was up 33% over the fourth quarter of last year.
+
+",14,0,0.0
+87,"On our conference call at the end of October, we mentioned that we had bid on two RFPs for electronic medical record projects, which the hospitals had not decided what IT services firms would be awarded those projects. ",38,0,0.0
+88,"One customer has still not selected an IT services firm to do their project and we were notified by the other customer that we had not won their project.
+
+",29,0,0.0
+89,"During the fourth quarter of 2011, we received five RFPs for new EMR projects. ",14,0,0.0
+90,"Of those five projects, we won two projects, lost one project; and two of the hospitals have not selected an IT services firm yet to do their project.
+
+",28,1,0.035714
+91,"When we started the fourth quarter of 2011, we had 17 active EMR projects. ",14,0,0.0
+92,"During the fourth quarter, we started one of the projects I just mentioned and no projects came to an end. ",20,0,0.0
+93,The other projects that we won in the fourth quarter did not start until the first quarter of 2012. ,19,0,0.0
+94,"That means that at the end of fourth quarter of 2011, we had 18 active EMR projects.
+
+",17,0,0.0
+95,"So far in the first quarter of 2012, we received four additional RFPs for EMR projects and the hospital have not selected an IT services firm for any of them. ",30,0,0.0
+96,"That means that today we have the 18 projects who are active at the end of 2011, we're starting up one additional project in the first quarter and we're waiting to hear whether or not we've won seven projects.
+
+",42,0,0.0
+97,"We entered the proposed projects [indiscernible] (10:20) the sizes of the new projects we've been winning are significantly larger than the size of the engagements ending and you can see why we remain very optimistic about our EMR business.
+
+",41,0,0.0
+98,"We're currently marketing our ICD-10 conversion offering, the ICD-10 offering supports conversions in the United States from ICD-9, the current U.S. ",23,0,0.0
+99,"standard for diagnostic codes to ICD-10, the international standard. ",9,0,0.0
+100,"CMS, the Federal agency that regulates the ICD transition process has recently indicated that it may push back the proposed date to implement the new codes to sometime after October 1, 2013. ",32,3,0.09375
+101,"As very few hospitals have started their ICD-10 projects, we think that the delay may be inevitable, as we're unsure that the industry could be ready for the new codes by October of 2013.
+
+",35,4,0.114286
+102,We currently have one ICD-10 remediation project for a payer underway and are working on two ICD-10 assessments for hospitals. ,20,1,0.05
+103,"We anticipate that our EMR business will continue to grow in 2012 and expect to see revenues from ICD-10 conversion projects in 2012 even if the October 1, 2013 conversion date is delayed.
+
+",33,0,0.0
+104,"Longer term, we believe healthcare informatics will be a major opportunity for growth in serving the healthcare industry. ",18,0,0.0
+105,We have a solid head start on this opportunity having already developed three solutions for the healthcare market that employ medical informatics to identify ways to improve the quality and efficiency of healthcare delivery. ,34,0,0.0
+106,"These offerings are now commercial and we're actively marketing them.
+
+",11,0,0.0
+107,"Having covered healthcare, I'd also like to talk about the other three vertical markets on which we focus. ",19,0,0.0
+108,Demand from the technology service provider market was tepid during the fourth quarter of 2011. ,15,0,0.0
+109,"As to our financial services and energy verticals, we depict those businesses as stable and improving, and we're optimistic that they'll continue to do so in the future.
+
+",30,0,0.0
+110,"Turning to our Staffing business, which generates most of its revenue from the technology service provider market, it increased by 8% in the fourth quarter of 2011 when compared with the fourth quarter of 2010. ",35,0,0.0
+111,"As our head count in the third and fourth quarters of 2011 for our Staffing business was stable, the revenue growth in staffing that we saw in the fourth quarter was a result of the high renewal date in the first half of 2011.
+
+",44,0,0.0
+112,"Since the summer of 2011, demand in our Staffing business has moderated consistent with our expectations but has slowed more than we expected due to some clients being concerned about the impact of the European financial crisis and continued U.S. economic growth. ",43,5,0.116279
+113,"We therefore are looking for a small increase in Staffing personnel in 2012.
+
+",13,0,0.0
+114,"As was mentioned in our press release, we signed the NTS agreement with IBM, which will allow us to continue to be a core supplier for IBM for the next three years. ",32,0,0.0
+115,"As previously announced, while there are changes under the new agreement, in aggregate, CTG expects the new agreement will put us in about the same position in terms of the IBM business as we were under the old agreement.
+
+",39,2,0.051282
+116,"Looking to the first quarter of 2012, we're forecasting total revenues to be in the range of $102 million to $103 million, or a 7% increase from the midpoint of our guidance over last year's first quarter. ",39,0,0.0
+117,We're forecasting earnings per share in the first quarter of 2012 in the range of $0.19 to $0.,20,0,0.0
+118,"21 per diluted share, or an 18% increase from the midpoint of our guidance over the first quarter of last year.
+
+",21,0,0.0
+119,"For the 2012 full-year, we expect revenues to be in the range of $425 million to $435 million, or a 9% increase in the midpoint of our guidance over 2011. ",30,0,0.0
+120,"Based upon our revenue forecast and the anticipated mix of business, we expect net income per diluted share in 2012 will be in the range of $0.81 to $0.",30,0,0.0
+121,"91, or a 21% increase from 2011 at the midpoint of our guidance.
+
+",13,0,0.0
+122,We thought it would be helpful to briefly share our thinking and how we set our guidance for this year. ,20,0,0.0
+123,We're currently seeing tremendous opportunities in the healthcare business both from growth and EMR projects and from ICD-10 implementation. ,20,0,0.0
+124,We think that our healthcare business will grow by approximately 25% in 2012. ,13,2,0.153846
+125,"Given the opportunities in the market, we could grow faster than that, however, there are significant labor shortages in the market and our customers are not yet willing to accept recently trained there. ",33,2,0.060606
+126,"We therefore believe resource availability will be the limiting factor in our healthcare business in 2012.
+
+",16,1,0.0625
+127,"For our non-healthcare Solutions business, we're projecting a revenue increase of approximately 8% in 2012. ",16,0,0.0
+128,"For the reasons I had previously mentioned, we believe our Staffing customers' concern about economic growth will limit adding additional personnel to our Staffing business in 2012. ",27,3,0.111111
+129,"For that reason, we're forecasting a 2% increase in our Staffing business in 2012.
+
+",15,0,0.0
+130,The growth rates that I just mentioned assume no foreign exchange fluctuations in 2012. ,14,0,0.0
+131,Another assumption we've made has to do with the foreign exchange rates. ,13,0,0.0
+132,Given the fact that the euro has dropped in relationship to the U.S. ,14,1,0.071429
+133,"dollar, we're assuming a 5% negative impact in our European revenues in U.S. ",15,2,0.133333
+134,"dollars, when compared to 2011 due to the foreign exchange fluctuations.
+
+",11,0,0.0
+135,"To sum it up, CTG had a great year in 2011 and, given our strategy and position in the market, we expect another excellent year in 2012.
+
+",27,0,0.0
+136,"With that, I'd like to open the call for questions if there are any. ",15,3,0.2
+137,"Operator, would you please manage our question-and-answer period?
+
+",8,0,0.0
+138,"Good morning, Bill.
+
+Hey, thanks. ",5,0,0.0
+139,"Good morning, Jim. ",3,0,0.0
+140,"I wonder if you could give us a little more color on the ICD-10 situation, just if the pipeline is kind of building the way you guys expected and then kind of a mix of payers and providers. ",38,1,0.026316
+141,"I'm not sure who the assessments are with.
+
+",9,0,0.0
+142,The assessments are both with the hospitals. ,7,0,0.0
+143,"We're seeing a lot of opportunities for doing assessments with hospitals, what we're unsure of at the moment is – this announcement by CMS, what that will do to hospitals' thinking. ",32,0,0.0
+144,"I was talking to a CEO of a hospital about two weeks ago and asked him what he thought and he said, look, they're going to change to ICD-10, I mean they have to eventually. ",36,0,0.0
+145,"They can't just stop tracking diseases maybe they'll give us a little bit more time.
+
+",17,1,0.058824
+146,"And his point really was to – and he can kind of do this in steps, one was to remediate his major system, and get them ICD-10 compliant. ",27,0,0.0
+147,"So you can do the remediation, because the ICD-9 codes are shorter, they're five versus seven characters, they'll all work in remediated system and then hold off to do is training probably until it gets closer to the implementation date. ",42,4,0.095238
+148,"And the training in total is probably about 15% of the total project.
+
+",13,0,0.0
+149,"So in his mind at least it's inevitable, go ahead and get most of the work done and then do the training part as it gets closer to the date. ",31,1,0.032258
+150,"So it will be interesting to see really what CMS comes out with, a lot of people came after them on this one. ",23,0,0.0
+151,"We don't think that they'll back off on converting to ICD-10, it's just a matter of time.
+
+",20,0,0.0
+152,"And the issue as I understood it was a little more, I mean, the payers have a kind of bigger issue on their hands. ",24,0,0.0
+153,"I mean are you marketing aggressively to the payers?
+
+",9,0,0.0
+154,We are in the process of helping one payer to do their remediation. ,13,1,0.076923
+155,"Our healthcare business is far more skewed to the provider side, about little over 70% actually comes from provider side, about 15% from payers and about 15% from life sciences actually. ",31,0,0.0
+156,"So our sales force is more concentrated on the hospital side and that's why we're doing one payer, but we're not pursuing as many payers.
+
+",28,0,0.0
+157,"Many people think that, or [ph] even had (18:36) suggested that CMS might get the payers to convert still by October of 2013, I'm thinking sort of if they're ready to accept it, as hospitals convert over, they can start to use the new rates for the new billing tools.
+
+",53,1,0.018868
+158,"Just two more from me, one is in the waste, fraud and abuse informatics product, you had a little bit of commercial revenue, just kind of give me some color on how that's developing?
+
+",35,2,0.057143
+159,"Yeah, it is developing nicely. ",5,0,0.0
+160,"Unfortunately, the payers and providers they have a unique relationship and it's not like the typical payer perhaps in a manufacturing environment. ",23,2,0.086957
+161,So the process of them actually taking the adjustments – they have payers [indiscernible] (19:26) at the next payment. ,19,0,0.0
+162,"If they find something wrong, it's longer than we anticipated. ",11,0,0.0
+163,"We expected it to happen in the fourth quarter but they gave and are giving the providers time if they like to try and argue, whether the claim is right or not. ",32,4,0.125
+164,"So far, nobody has been able to come up with the reason that the adjustment isn't warranted.
+
+",18,0,0.0
+165,"While we originally expected that the deposits would be through and actually have deducted the money, we can't record the income until – even though we know what the payer is going to deduct at the moment, we can't record it until they actually deduct it – the payer is at least paid. ",53,0,0.0
+166,"So, we expect that to happen now on the first quarter of the year.
+
+Okay. ",15,0,0.0
+167,"Do you have other projects developing in that product line?
+
+Yes. ",11,0,0.0
+168,"So, that is one product line where we're getting an incredible amount of interest in. ",16,0,0.0
+169,"We have beta projects going and we're actually in the process of looking to add to the team because we're going beyond the resources that we currently have.
+
+",30,0,0.0
+170,"Okay, I'll hop off. Thanks, Jim.
+
+Okay. ",8,0,0.0
+171,"I'd just like, before the next question, to make one correction. ",12,1,0.083333
+172,"Brendan just told me when I gave the revenue range for the first quarter, I said it is $102 million to $103 million; it is actually $102 million to $104 million.
+
+",31,0,0.0
+173,"And our next question is from the line of Matt McCormack with BGB Securities Please go ahead.
+
+",17,1,0.058824
+174,"Good morning, Matt.
+
+",3,0,0.0
+175,"Hi, good morning. ",3,0,0.0
+176,"First question on the EMR pipeline, is there any way you can talk about – you've referenced the sizes are much bigger than the ones that are rolling off. ",29,0,0.0
+177,Is there any way to quantify that first of all? ,10,0,0.0
+178,"And then secondly, why are you seeing that trend?
+
+",9,0,0.0
+179,"I think, and this is a guess – just looking at the numbers, I would guess that we're about double in size. ",22,0,0.0
+180,"And the project – if it's a 1,000 bed hospital the project is $10 million; if it is a 2,000 bed hospital, the project's probably $20 million. ",30,0,0.0
+181,So it's linear in terms of our fees. ,9,0,0.0
+182,"And I would guess the project size in 2010 was probably averaging just below 1,000 beds. ",17,0,0.0
+183,"Now, the new opportunities we're picking up are above that.
+
+",11,0,0.0
+184,"One of the reasons is, some of the largest hospitals in the United States didn't start the project; they're just doing that now. ",25,0,0.0
+185,"I know that that seems unbelievable, but it is absolutely true. ",11,2,0.181818
+186,So the sizes of the projects were just increasing. ,9,0,0.0
+187,"I think that our class ratings and the fact that we've done so well in class over a period of time, I think that we're getting better recognition, too, at the larger market even though we might not have been deliberately marketing to them.
+
+Right, okay. ",48,1,0.020833
+188,"And then you've referenced staffing shortages, I mean, how is that going to impact margins in this year. ",19,0,0.0
+189,"Are you able to increase your prices?
+
+",7,0,0.0
+190,"Clearly, both [ph] billings and margins are up (22:45). ",10,0,0.0
+191,"It's not just [ph] us, there's a shortage for everyone. ",12,1,0.083333
+192,(22:56) We honestly believe that any person who has any experience on an EMR project is already on a project. ,21,2,0.095238
+193,"So when we hire somebody, we're basically stealing someone from one of our competitors and it just makes it a much tougher environment. ",24,0,0.0
+194,"If we actually filled just the [ph] recs (23:02) we hit in house, we could fill all of them today. ",21,1,0.047619
+195,We would probably hit the – I know we'd hit the 25% number for the year. ,16,0,0.0
+196,"We're just being held back by the number of resources.
+
+",11,0,0.0
+197,This is very much like Y2K. ,6,0,0.0
+198,"I mean in the early days of Y2K, CIOs would absolutely not take anyone who was newly trained. ",18,0,0.0
+199,And you can use – certainly 25% to 50% of the people on a project could be newly trained. ,18,0,0.0
+200,"We've run them before, [ph] we've got them from (23:28). ",13,0,0.0
+201,"But, even like during Y2K in 1998, it got to the point that there just weren't any resources available, and then CIOs were willing to take newly trained people. ",30,0,0.0
+202,"We think that's going to happen, but if it's going to happen in 2012 or 2013 or 2014, we can't comment.
+
+Okay. ",25,0,0.0
+203,"And then you mentioned on the staffing side, some of the technology providers have pulled back a little bit – as you said, expected. ",23,0,0.0
+204,"But you also mentioned Europe; is that still deteriorating or has that remained fairly steady over the last few months?
+
+",20,3,0.15
+205,"No, I would depict it as more steady than deteriorating. ",10,0,0.0
+206,The staffing side of our business – I'll do maybe the U.S. ,13,2,0.153846
+207,"first, and then I'll talk about Europe. ",8,0,0.0
+208,The staffing side of our business is very dependent on economic growth. ,12,3,0.25
+209,"I mean, we usually are brought in – a client for some reason needs to increase their productivity, either in the plant or in the Services business, and they're putting in some kind of a new application that will increase productivity, and they don't have enough people to run an entire project, so they use some of our people to help them.
+
+",63,1,0.015873
+210,"During periods of economic growth, they obviously need to do that more and more. ",14,0,0.0
+211,"If the client thinks that there is not going to be that much economic growth next year, they have less of those kind of projects, and I think that's probably what we're seeing.
+
+",35,0,0.0
+212,"And it's not just us from, I looked at or read the Manpower, for instance, conference call script and in there they disclosed that their revenue growth, if you will, in the Americas in the fourth quarter was a minus 1%. ",42,1,0.02381
+213,"So I think across staffing, we're beginning to see it in general. ",13,0,0.0
+214,"Even the people who follow the IT services industry, this would be both services and both for staffing and solutions have been lowering their growth models as they go along.
+
+",30,0,0.0
+215,"So if you looked at Gartner or Forrester, a year, year and a half ago, their projection for the industry for 2012 would have been about 4.5% to 4.",30,0,0.0
+216,"7%, the last estimate that I saw it's 3.",10,0,0.0
+217,"1% and they're putting the same thing in there that that even in the United States, where economic growth has been pretty good for a couple of quarters, people are concerned that the European crisis is going to backup and affect us.
+
+",43,0,0.0
+218,"In terms of Europe, the European economy is soft. ",9,0,0.0
+219,"We're still growing in Europe, even in constant dollars and the reason is that, we're located in Belgium, the EU is being formed in Belgium, it's kind of like building Washington DC 200 years later. ",38,0,0.0
+220,And we're one of the largest IT Services Company in Belgium. ,12,0,0.0
+221,"So, we're getting more work from the government sector, because of the European Union being formed there. ",18,0,0.0
+222,"So we had in the past and that's the reason, we've been able to pull some positive results in 2011 in the European markets while I think most of the IT services firms are seeing negative growth.
+
+Okay. ",40,1,0.025
+223,"And then you reiterated, I guess your 50/50 mix target is 6% to 7% margin, what's the timing of that? ",22,0,0.0
+224,"Is that 2014, 2015 or could it be earlier?
+
+",9,0,0.0
+225,"No, it's actually probably earlier than that. ",8,0,0.0
+226,"And we said, our actual target, the company's goal is to get to 6% to 7%. ",17,0,0.0
+227,"As you know, Wall Street likes to have metrics to kind of look at, so they have – initially how we're going to do there, where we were going to get to more of a 50/50 mix in our revenue. ",41,0,0.0
+228,"If the Staffing side of the business was exactly 3% operating margins and the Solutions exactly 10%, at 50/50 you're at 6.5%. ",25,0,0.0
+229,"And what we've told people that we expect by the fourth quarter of 2013, we should be in the range in the 6% to 7% range, which was our goal.
+
+",31,0,0.0
+230,"Now, we don't actually have to get to 50/50 to be able to do that, actually if the margins are 3% for Staffing and 10% for Solutions, we have to get to 43% solutions and 57% staffing to achieve that. ",42,0,0.0
+231,"And if you look at last quarter, we were up to 40% of the business was Solutions, so we're certainly getting close to that.
+
+Okay, understood. ",27,0,0.0
+232,"All right, thank you.
+
+Yeah, thanks. ",6,0,0.0
+233,"Jim, under EMR business, I think you've said you lost two deals since the last earnings call, is that correct? ",21,0,0.0
+234,"If you can characterize who you have lost to, that would be helpful.
+
+",13,0,0.0
+235,I apologize for this. ,4,0,0.0
+236,"For some reason my line is breaking up, could you repeat that?
+
+",12,1,0.083333
+237,"Yeah Jim, I think you've said, you lost two EMR deals, since the last earnings call. ",17,0,0.0
+238,"Could you characterize who you lost to?
+
+Certainly. ",8,0,0.0
+239,We usually compete against six kind of national firms that they're generally bigger than us. ,16,0,0.0
+240,They're the people in class. ,6,0,0.0
+241,They're rated having full services. ,6,0,0.0
+242,"There are a couple of boutique firms out there and one of the engagements, which are much smaller, they may have an EMR offering, but nothing else. ",27,1,0.037037
+243,"One of the engagements we'd lost to one of the smaller boutique firms and they had gone in and they had done a strategy project for them earlier and because of that relationship and having done the strategy, we think that they won.
+
+",44,1,0.022727
+244,The other one was kind of a unique RFP we don't usually get them like this. ,17,0,0.0
+245,"There was an RFP where they wanted you to do the EMR and they also wanted a Lawson financial package implementation at the same time, which isn't one of our strong points. ",33,0,0.0
+246,"So we actually didn't bid on part of the project and we lost it, we think, because of that.
+
+Okay. ",21,0,0.0
+247,"And then the SG&A expenses went up sequentially, a bit more than I was expecting. ",16,0,0.0
+248,"Could you explain the variance there?
+
+",6,0,0.0
+249,"Yeah, we had an unusual bad debt write-off in the fourth quarter of the year probably the largest one in our history, at least I've been here for 16 years, certainly the largest one in 16 years. ",38,1,0.026316
+250,It was a little over $0.,6,0,0.0
+251,"5 million and that increased SG&A in the fourth quarter.
+
+Okay. ",12,0,0.0
+252,"How are you feeling about bad debts, are there other items out there we should be concerned about?
+
+",18,0,0.0
+253,"No, most of to our business it's either large hospitals so they're $1 billion or $2 billion in revenue. ",21,0,0.0
+254,"I saw a report that the average cash that a 1,000-bed hospital had in their balance sheet last year was like $400 million, so they may pay us a little slower, but they actually have the cash. ",38,0,0.0
+255,"And the rest of business is with Fortune 1000-type companies and in this case it was one of them that filed for bankruptcy.
+
+",23,0,0.0
+256,"And then your IBM revenue contribution declined year-over-year, any thoughts on how that may play out in 2012?
+
+",18,2,0.111111
+257,"It's hard to predict, I mean I believe that IBM uses us and actually any staffing company to supplement the fact that they constantly have a lot of projects starting and ending. ",33,0,0.0
+258,"And particularly in the fourth quarter, I believe that they probably had a lot that were ending, which is why our revenues dropped from them. ",25,2,0.08
+259,"They don't actually even plot out what they all are, and they have so many of them. ",18,0,0.0
+260,"So it's very difficult for us to tell whether they'll need a lot more people or not; it's just a cycle, we go through on a regular basis.
+
+",31,1,0.032258
+261,"And then Brendan, do you know a portion of revenue from the healthcare IT solutions in the quarter?
+
+",18,0,0.0
+262,Well total healthcare in the quarter was 31% of revenue. ,10,0,0.0
+263,"And the vast majority of that is Solutions and probably 2% or so of that is not Solutions, that's Staffing revenue.
+
+Okay. ",23,0,0.0
+264,"Thanks, nice quarter guys.
+
+Thanks.
+
+Thank you.
+
+",7,0,0.0
+265,And our next question is from the line of [ph] Bill Olofman with Olofman Financial Group (32:09). ,18,1,0.055556
+266,"Please go ahead.
+
+",3,0,0.0
+267,"Jim, you said the guidance for this year 2012 on a revenue line is $430 million, up 8.",18,0,0.0
+268,"5%, I was surprised that the number being only 8.",10,0,0.0
+269,"5% or 9%, can you comment on that?
+
+",8,0,0.0
+270,"As I mentioned in my introduction, it's not the healthcare side of the business, it is the Staffing side of the business.
+
+Yeah.
+
+",24,0,0.0
+271,The Staffing side is tied to the economy and I think most staffing companies are seeing a reduction in demand as companies even in the U.S. ,27,0,0.0
+272,"are concerned that the economic growth isn't going to continue and they often cite the financial situation in Europe as the reason.
+
+",23,1,0.043478
+273,I had a question on electronic medical records but it was answered by the analyst from Noble. ,17,4,0.235294
+274,"Earnings projections for this year, up 21%; that's a pretty good number, not as good as last year. ",19,0,0.0
+275,So revenue up 8.,4,0,0.0
+276,"5%, and yet earnings guidance 21%. ",6,0,0.0
+277,I was surprised that the – at the spread there. ,9,0,0.0
+278,I would have thought the earnings guidance would be lower given the lower revenue guidance. ,15,0,0.0
+279,"Can you comment there?
+
+Yes. ",5,0,0.0
+280,It's the mix of business. ,6,0,0.0
+281,"The healthcare side of the business, which is almost all Solutions, which yields about a 10% operating margin, is still growing at 25%. ",23,1,0.043478
+282,"The Staffing side of the business, which added a 3% operating margin, is growing at 2%. ",16,0,0.0
+283,"So we're getting the mix change that we've been getting now for years, but it's happening more rapidly in 2012 because the Staffing side of the business is growing at such a low rate.
+
+Thank you.
+
+",39,0,0.0
+284,And we have a follow-up from the line of Bill Sutherland with Northland Capital Markets. ,15,0,0.0
+285,"Please go ahead.
+
+Thanks. ",4,0,0.0
+286,"Hey, Brendan, what is going to be the billing day total for 2012? Is it 254?
+
+",16,0,0.0
+287,"No, it's 255 because of leap year.
+
+",8,0,0.0
+288,"Yeah, there's 64 days in the fourth quarter, Bill. ",10,0,0.0
+289,"I'll give it to you by quarter: Q1 is 64; Q2 is 64; Q3 is 63; and Q4 is 64.
+
+Oh, okay. ",23,0,0.0
+290,"Okay, and then you go back to probably 254 next year?
+
+Correct.
+
+",12,0,0.0
+291,"Jim, do you think – I realize the hesitancy of some clients, the EMR clients to use newly trained people, but are you anticipating that that's going to be a mind shift that changes eventually and, therefore, you're going to start some training classes?
+
+",45,1,0.022222
+292,"Well, we definitely have not seen that in the market so far. ",12,1,0.083333
+293,And – as particularly some of the largest hospital systems in the U.S. ,13,0,0.0
+294,"start up, they're going to have to do that, but exactly when that's going to happen is the part that we haven't been able to determine. ",29,0,0.0
+295,"When we train people, particularly for the initial engagement, we usually try and train them – we usually hire people from the city where we know we're going to use them to cut down on travel expenses in the first couple of years. ",43,1,0.023256
+296,"So at some point, we think that it's definitely going to happen, but we just can't tell whether it's in 2012 or 2013. ",26,1,0.038462
+297,"As soon as it happens, well, yes, we are going to start training classes back up again.
+
+",17,0,0.0
+298,And one last one on the EMR. ,7,0,0.0
+299,"As you look out at the projects underway this year-end, how many do you expect would likely to be completed, say, by the end of the year?
+
+",27,0,0.0
+300,"Well, that's a good question and it's been something very difficult for us to figure out. ",18,1,0.055556
+301,"What's happened is...
+
+",4,0,0.0
+302,"You get extensions, I know.
+
+",5,0,0.0
+303,"Yeah, we get extensions. ",4,0,0.0
+304,Two things have been happening to us. ,7,0,0.0
+305,"One, we'll be finishing the larger system and they'll buy another hospital. ",14,0,0.0
+306,"So, we've got a couple of situations where that's happened and we've gone back in or switched the people over to do that. ",26,0,0.0
+307,"The other thing that's happened in some hospitals is they've actually routined us to go back and improve the system; they make us basically go back and do enhancements.
+
+",31,0,0.0
+308,"Many of the hospitals told us, because a 1,000-bed hospital it's about a – there's $1 million a month they were losing by not meeting meaningful use, that they absolutely wanted us to go in and just hit meaningful use. ",42,0,0.0
+309,"So you might train 30% of the docs, for instance, on how to use computerized physician order entry for prescriptions. ",20,0,0.0
+310,"The hospital really wants a 100% trained, but you only need to hit the 30% and you move on to something else. ",22,0,0.0
+311,"So when we got to the end of some of the projects, the hospitals said okay, now go back and do these things that we told you to skip, or only to meet the minimum requirement, because we want enhancements.
+
+",40,2,0.05
+312,"And if you looked at it, it should be what happened two years ago, right. ",15,0,0.0
+313,I mean they're two-year projects. ,6,0,0.0
+314,"So in 2010, we started up six EMR projects; you'd expect them to come to an end this year. ",20,0,0.0
+315,"We probably have three other projects that were on these delays, where they've held us on the project, because they're buying hospitals or doing further enhancements to their system. ",31,1,0.032258
+316,"So those three, too, may end this year. ",8,0,0.0
+317,"So it could be half of the projects we have, maybe nine; it's probably something in the six to nine range.
+
+Wait. ",23,0,0.0
+318,I didn't follow how you just ended up with the math there. ,13,0,0.0
+319,"You said, you had six...
+
+",5,0,0.0
+320,"Started in, yeah, 2010, right, and two again this year, yeah. ",11,0,0.0
+321,"But our experience is that most of them that should end usually get delayed for a while.
+
+Right. ",18,0,0.0
+322,"So, you're saying that maybe half complete this year, is that's it?
+
+",14,0,0.0
+323,"It's possible, yes. ",4,0,0.0
+324,But I suspected something probably between six and nine. ,9,1,0.111111
+325,"I think that we'll get some extensions on some of the projects that we're working on.
+
+",18,0,0.0
+326,"Six to nine complete?
+
+",4,0,0.0
+327,"Six to nine, yeah. ",4,0,0.0
+328,Somewhere between six and nine projects will be completed this year. ,11,2,0.181818
+329,"The six, we started in 2010. ",6,0,0.0
+330,"Obviously, we are in the path, plus any additional that, that have been extended – it actually started in 2009.
+
+",19,0,0.0
+331,"Oh, I see, I see, I see, okay. ",8,0,0.0
+332,"Thanks for the color.
+
+",4,0,0.0
+333,"Does that make sense? Okay.
+
+Yeah.
+
+Okay. ",7,0,0.0
+334,"And gentlemen, there are no further questions in queue please continue.
+
+",11,0,0.0
+335,"CTG is fervently established in healthcare, one of the fastest growing major U.S. industries. ",15,0,0.0
+336,"We have offerings for Electronic Medical Records, ICD-10 conversions, Accountable Care Organizations, and Medical Informatics, all of which are expected to be in strong demand for the next several years. ",30,0,0.0
+337,"We, therefore remain very excited about CTG's future. ",9,0,0.0
+338,I would like to thank you for your continued support and for joining us this morning. ,16,0,0.0
+339,"Have a great day.
+
+",4,0,0.0
+340,That does conclude our teleconference call for this morning. ,9,0,0.0
+341,Thank you very much again for your participation and for using the AT&T Executive Teleconference Service. ,17,0,0.0
+342,You may now disconnect.,4,1,0.25

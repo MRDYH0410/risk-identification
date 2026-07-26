@@ -1,0 +1,433 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference call over to CTG's Executive Vice President and Chief Financial Officer, John Laubacker. ",22,0,0.0
+1,"John, please go ahead.
+
+",4,0,0.0
+2,"In addition, the company's press release and management statements during the call include discussions of certain adjusted non-GAAP measures and financial information. ",23,0,0.0
+3,"These financial measures and reconciliation's of GAAP to non-GAAP results are provided in both today's press release and the related Form 8-K.
+
+",24,0,0.0
+4,"With that, it is now my pleasure to turn the call over to Filip for his opening remarks.
+
+",18,0,0.0
+5,"Thank you, John. ",3,0,0.0
+6,Good morning to all of you joining us on the phone and participating via webcast. ,15,0,0.0
+7,"It's a pleasure to be speaking with you today and report on our continued success.
+
+",16,0,0.0
+8,The team's consistent commitment to disciplined execution of our strategic plan resulted in a strong finish to a year of exceptional financial performance. ,24,3,0.125
+9,"Fourth quarter revenue was up more than 14% sequentially, driven by growth from our Solutions business, including increased demand for our portfolio of digital solutions efforts. ",26,0,0.0
+10,"Revenue from Solutions grew 22% sequentially, expanding to 42% of total revenues.
+
+",12,0,0.0
+11,Contributing to our strong sequential growth was a larger-than-anticipated increase in Health Solutions business. ,14,0,0.0
+12,"During the quarter, we benefited from further expansion and the completion of an extensive engagement for a previously announced go-live implementation and training services project with a large existing healthcare system in the US.
+
+",34,0,0.0
+13,"Another notable area of strength was our IT infrastructure and implementation business in Luxembourg, where year-end spending by existing clients contributed to meaningfully higher sales in the fourth quarter. ",29,0,0.0
+14,"Additionally, we maintained robust utilization of our billable resources across the organization, including lower levels of unallocated bench resources within our European operations.
+
+",23,0,0.0
+15,"Combined with our gradual disengagement from lower margin Staffing business, we closed out 2020 with our highest operating margin in five years. ",22,0,0.0
+16,"For the full-year, we significantly improved overall profitability with both operating and net income, as well as adjusted EBITDA increasing year-over-year to represent new multi-year highs.
+
+",26,0,0.0
+17,"When considering the challenging environment and the lower consolidated revenue base, our strong operating and bottom line results for the year serves as an important validation that our existing Solutions strategy is working and yielding the anticipated outcomes. ",38,2,0.052632
+18,"We have continued to demonstrate growing momentum in our solutions business, coupled with a focused expansion of CTG digital solutions offerings.
+
+",21,0,0.0
+19,Our emphasis on Solutions and the ability to deliver them remotely allows us to capitalize on increased demand for digital solutions as clients adapted to the prolonged impact of the global pandemic and the remote working environment. ,37,1,0.027027
+20,"For example, we experienced strong demand for our Microsoft 365 and Teams implementation and consulting services, which are our expanded offerings that we launched in the second half of the year to complement our broader cloud conversion and integration solutions.
+
+",40,0,0.0
+21,"Additionally, we were awarded the first a series of potential engagements to rapidly deploy and manage COVID-related help solutions for healthcare provider clients. ",23,0,0.0
+22,"In conjunction with the sustained shifts toward remote working and online collaboration that were brought about by the COVID 19 pandemic, there are also a number of megatrends emerging as meaningful market disruptors. ",33,0,0.0
+23,"Most applicable to CTG and our clients are new technological breakthroughs which produce fast and constantly moving market trends that has effectively forced all businesses to embrace digital transformation as one of their top priorities.
+
+",35,3,0.085714
+24,"At the core of CTG Solutions strategy, we provide the technologies and methodologies to meet the evolving needs of clients as they increasingly seek to integrate digitalization into their business decisions and day-to-day operations. ",34,0,0.0
+25,"Today, our existing portfolio of digital transformation solutions addresses clients' needs in numerous high demand areas, including artificial intelligence, machine learning, Internet of Things and cloud computing platforms.
+
+",28,0,0.0
+26,"Notably, according to market research, a majority of the technology projects – the digital technology projects initiated by companies ultimately fail to deliver the intended value. ",25,2,0.08
+27,"We believe this translates to an opportunity for CTG, given our proven track record of reliably delivering repeatable digital transformation solutions through our established network of global delivery centers.
+
+",29,1,0.034483
+28,"Our centralized and scalable delivery approach ensures a unique combination of higher reliability and minimized overall delivery costs for our clients.
+
+",21,0,0.0
+29,"Over the past year, we have continued to expand our capabilities and expertise to investments in our sales and business development organizations, development of new innovative digital solutions offerings, and broader global delivery center capabilities. ",35,0,0.0
+30,"Today, we have a well-defined solution strategy and dedicated leadership team in place that together has been the fundamental driver of our substantial progress and strong operating performance over the past year. ",32,0,0.0
+31,"With a solid foundation in place, we are now looking to take the next step to meaningfully advance our digital solutions strategy as a catalyst and accelerator of digital transformations.
+
+",30,0,0.0
+32,"Over the past several months, we have been working diligently on the major new initiative aimed at empowering a growing client base with the digital solutions they need for their businesses to succeed. ",33,0,0.0
+33,"We are extremely excited about this initiative, which accelerates the expansion of our digital capabilities and expertise, while positioning CTG to capitalize on the substantial and growing market opportunity. ",29,0,0.0
+34,"In advance of our planned launch in the coming days, I want to take this opportunity to preview four of the key elements and areas in which we are making focused investments as part of this initiative.
+
+Industry-leading topics. ",39,0,0.0
+35,"CTG is actively assembling a world-class global solutions organization comprised of talented industry leaders and multi-disciplinary professions that are focused on developing expanded digital solutions and service offerings that can readily be scaled to meet clients' needs.
+
+",37,0,0.0
+36,"Following a series of key new hires and appointments over the past year, we have eight solutions leaders, which includes Olivier Saucin, a proven digital strategist and transformation expert who we promoted to Vice President, CTG Global Solutions in January. ",40,0,0.0
+37,"Breakthrough digital transformation offerings, we are working aggressively to expand CTG's portfolio of digital transformation solutions with a focus on specific areas that leverage technologies which enable the accelerated achievement of business outcomes. ",34,0,0.0
+38,"Innovative tools and methodologies, we are also making ongoing investments in tools, training programs and methodologies which help clients increase their speed to market, maximize innovation and support high performance.
+
+",30,0,0.0
+39,"Global delivery network, we've implemented initiatives to further leverage CTG's existing delivery centers in North America, Western Europe, India and South America. ",24,0,0.0
+40,"Expansion of our delivery center platform will enable us to provide the broader spectrum of scalable IT solutions including process automation, application development and maintenance, testing, infrastructure and cloud solutions management and maintenance, and services. ",35,1,0.028571
+41,Each of these four key elements in areas of investments are in direct support of our larger solutions strategy. ,19,0,0.0
+42,"Enhancing our ability to accelerate project momentum and enable client's successful digital transformations.
+
+",14,0,0.0
+43,"More specifically, we are focused on empowering clients to innovate faster, make more informed to data-driven decisions, create better experiences for end customers, and ultimately realize tangible business performance improvements.
+
+",30,0,0.0
+44,"In addition to our focus on leveraging this new initiative to drive transformative growth, we will continue to pursue synergistic acquisitions that are accretive to earnings, complement our existing offerings, and further accelerate the introduction of new digital solutions capabilities across new geographies and an expanded client base.
+
+",48,0,0.0
+45,"Importantly, I also want to emphasize that the primary objectives underlying our Solutions strategy and plan remain unchanged. ",18,0,0.0
+46,"These include our continued commitment to immediately improve margins and earnings, generating longer-term growth above that of our service markets, targeting higher margin digital solutions business and optimally allocate capital in support of continued operating performance and digital acquisitions that accelerate the expansion of our digital solutions portfolio.
+
+",48,1,0.020833
+47,"These objectives, along with our Solutions strategy and our new digital transformation initiatives, all go hand-in-hand. ",16,0,0.0
+48,"Collectively, they are the driving force behind CTG being a premier global solutions provider that is widely recognized for enabling clients successful digital transformations. ",24,0,0.0
+49,"As we make incremental progress toward this goal through the execution of our strategic plan, we are confident that we will continue to achieve sustained improvement in our operating performance and profitability.
+
+",32,2,0.0625
+50,"I will now turn the call over to John for a detailed review of our fourth quarter results as well as commentary related to our outlook for the current quarter and year.
+
+",32,0,0.0
+51,"Thank you, Filip. ",3,0,0.0
+52,"And again, good morning, everyone. ",5,0,0.0
+53,Thank you for joining us today. ,6,0,0.0
+54,"As reported in our press release earlier this morning, consolidated revenue in the fourth quarter was $101.",17,0,0.0
+55,3 million compared with $88.,5,0,0.0
+56,6 million in the third quarter and $99.,8,0,0.0
+57,3 million in the fourth quarter of 2019. ,8,0,0.0
+58,"The sequential increase in total revenue was driven by multiple factors, led primarily by the continued expansion of our Solutions business that included a sizable contribution from the completion of a multi-quarter project with a Health Solutions client in the fourth quarter. ",42,0,0.0
+59,"Additionally, currency translation had a positive impact of $3.",9,0,0.0
+60,1 million on revenue in the fourth quarter compared with a positive impact of $1.,15,0,0.0
+61,8 million in the third quarter and the negative impact of $1.,12,0,0.0
+62,"3 million in the 2019 fourth quarter.
+
+",7,0,0.0
+63,Total billable days in the fourth quarter were 67 compared with 63 days in the third quarter and 65 days in the year-ago fourth quarter. ,25,0,0.0
+64,Solutions revenue in the fourth quarter increased $7.,8,0,0.0
+65,7 million or approximately 22% sequentially to $42.,8,1,0.125
+66,8 million and represented 42.,5,0,0.0
+67,2% of total revenues. ,4,0,0.0
+68,This compared with $35.,4,0,0.0
+69,1 million or 39.,4,0,0.0
+70,6% of total revenue in the previous quarter. ,8,0,0.0
+71,Solutions revenue also increased $4.,5,0,0.0
+72,9 million or 12.,4,0,0.0
+73,8% year-over-year compared with $37.,5,0,0.0
+74,9 million or 38.,4,0,0.0
+75,"2% of total revenue in the fourth quarter of 2019.
+
+",10,0,0.0
+76,Revenue from IBM in the fourth quarter was $20.,9,0,0.0
+77,1 million or 19.,4,0,0.0
+78,"9% of total revenue, compared with $18.",7,0,0.0
+79,6 million or 21% of total revenue in the third quarter and $21.,13,0,0.0
+80,4 million or 21.,4,0,0.0
+81,6% of total revenue in last year's fourth quarter. ,10,0,0.0
+82,"As previously disclosed, during the fourth quarter, CTG renewed its long-term Master Services Agreement with IBM for a three-year period expiring on October of 2023. ",25,0,0.0
+83,No other client represented more than 10% of revenue during the fourth quarter of 2020 or in recent comparable periods. ,20,0,0.0
+84,Cost of services as a percentage of revenue were 78.,10,0,0.0
+85,7% in the fourth quarter compared with 77.,8,0,0.0
+86,9% of revenue in the third quarter and 79.,9,0,0.0
+87,"6% of revenue in the year-ago fourth quarter.
+
+",8,0,0.0
+88,GAAP operating margin in the fourth quarter was 3.,9,0,0.0
+89,3% compared with 2.,4,0,0.0
+90,1% in the third quarter and 2.,7,0,0.0
+91,4% in the year ago quarter. ,6,0,0.0
+92,"Non-GAAP operating margin in the fourth quarter, which excludes approximately $300,000 of acquisition-related expenses, was 3.",17,1,0.058824
+93,5% compared with 2.,4,0,0.0
+94,"7% in the third quarter and 3% in the year-ago quarter.
+
+",11,0,0.0
+95,"The fourth quarter GAAP operating margin increased 120 basis points sequentially and 90 basis points year-over-year, while the non-GAAP operating margin was 80 basis points higher sequentially and improved 50 basis points year-over-year. ",33,0,0.0
+96,"Both measures reflect an increased mix of Solutions revenue to our total revenue in the fourth quarter and our successful efforts to sustain higher utilization of billable resources, especially within our European operations.
+
+",33,0,0.0
+97,The effective income tax rate in the fourth quarter was 45.,11,0,0.0
+98,6% compared with a negative 31.,6,0,0.0
+99,2% in the third quarter and 34% in the fourth quarter of 2019. ,13,0,0.0
+100,The tax rate was higher in the fourth quarter due to non-deductible expenses for tax purposes. ,16,0,0.0
+101,The negative effect of tax rate in the third quarter was primarily a result of implementing newly enacted legislation to allow the exclusion of certain high tax income associated with the Global Intangible Low Taxed Income or GILTI regulations. ,39,4,0.102564
+102,This change in legislation resulted in a one-time tax benefit of $1.,12,1,0.083333
+103,1 million or $0.,4,0,0.0
+104,"08 per diluted share during the third quarter.
+
+",8,0,0.0
+105,GAAP net income in the fourth quarter was $1.,9,0,0.0
+106,9 million or $0.,4,0,0.0
+107,"13 per diluted share and included approximately $200,000 or $0.",11,1,0.090909
+108,01 per diluted share of acquisition-related expenses. ,7,0,0.0
+109,Non-GAAP net income for the fourth quarter was $2.,9,0,0.0
+110,1 million or $0.,4,0,0.0
+111,14 per duded share. ,4,0,0.0
+112,"For comparison, GAAP net income for the third quarter was $2.",11,0,0.0
+113,8 million or $0.,4,0,0.0
+114,"20 per diluted share and included a net $200,000 of non-operating income or $0.",15,0,0.0
+115,02 per diluted share comprised of gains from non-taxable life insurance and partially offset by acquisition-related expenses. ,17,0,0.0
+116,"Excluding these items, non-GAAP net income for the third quarter was $2.",12,0,0.0
+117,6 million or $0.,4,0,0.0
+118,18 per diluted share. ,4,0,0.0
+119,Both GAAP and non-GAAP net income in the 2020 third quarter included the $0.,14,0,0.0
+120,"08 gain from a change in tax legislation.
+
+",8,1,0.125
+121,GAAP net income in the fourth quarter of 2019 was $1.,11,0,0.0
+122,7 million or $0.,4,0,0.0
+123,"12 per diluted share, which included $300,000 or $0.",10,0,0.0
+124,02 per diluted share of acquisition-related expenses. ,7,0,0.0
+125,Non-GAAP net income was $2 million or $0.,8,0,0.0
+126,"14 per diluted share in the year-ago fourth quarter.
+
+",9,0,0.0
+127,"For the full-year ended December 2020, net income on a GAAP basis increased approximately 85% year-over-year to $7.",18,0,0.0
+128,6 million or $0.,4,0,0.0
+129,"53 per diluted share, which included a net $100,000 benefit or $0.",13,0,0.0
+130,"01 per diluted share comprised of severance and acquisition related expenses offset by non-taxable gains from life insurance and the sale of a building.
+
+",24,0,0.0
+131,Non-GAAP net income for the full-year 2020 increased approximately 34% year-over-year to $7.,13,0,0.0
+132,5 million or $0.,4,0,0.0
+133,52 per diluted share. ,4,0,0.0
+134,Adjusted EBITDA for the full-year 2020 increased approximately 25% year-over-year to $15.6 million. ,14,0,0.0
+135,"CTG's total head count at the end of the fourth quarter was approximately 3,900 compared with 3,750 at the end of the third quarter and 3,950 at the end of the year-ago fourth quarter. ",38,1,0.026316
+136,"Approximately 91% of our fourth quarter 2020 head count was billable.
+
+",11,1,0.090909
+137,"Turning to our balance sheet, cash and cash equivalents at the end of the fourth quarter were $32.9 million. ",20,0,0.0
+138,"During the quarter, we paid the remaining outstanding balance on the company's revolving credit facility resulting in no long-term debt outstanding at the end of the year. ",28,0,0.0
+139,"Capital expenditures in the fourth quarter were $169,000 compared with $685,000 in the third quarter and $1.",19,0,0.0
+140,"2 million in the fourth quarter of 2019.
+
+",8,0,0.0
+141,"Looking forward, given the current business landscape remains highly dynamic in large part due to the sustained global impact of the COVID-19 pandemic including reduced visibility on CTG's end market to clients, we are not providing quantitative guidance for the first quarter and full-year 2021. ",46,0,0.0
+142,"However, we are very pleased with the recent performance across the business and the success of our strategic focus on digital solutions which has yielded consistent and significant improvements in the company's margins and profitability. ",36,0,0.0
+143,"We remain committed to the execution of our strategy and investing in our global solutions organization which will yield expanded digital capabilities in support of our highest priority to deliver long-term value to all of CTG's stakeholders.
+
+",38,3,0.078947
+144,We do have a question in the queue. ,8,2,0.25
+145,Let's go to the first caller. ,7,0,0.0
+146,Your line is unmuted. ,4,0,0.0
+147,"Please go ahead.
+
+Hey. Good morning. ",6,0,0.0
+148,This is Kevin Liu with K. Liu & Company. ,8,0,0.0
+149,"How are you guys doing?
+
+Hi, Kevin.
+
+",7,0,0.0
+150,"We're good, Kevin. ",4,0,0.0
+151,"How about you?
+
+Great. ",4,0,0.0
+152,"First question I wanted to touch on, Filip, you mentioned a couple of awards that could be the first in a series with some healthcare providers that sounded like that was related to some COVID items. ",36,2,0.055556
+153,"Can you just talk a little bit more about what those awards were, how meaningful they are and how you see them kind of expanding over time?
+
+Sure, Kevin. ",29,0,0.0
+154,"We're talking about, like, it was said COVID-19-related help desk solutions that need to be deployed very quickly. ",19,0,0.0
+155,"You can think, for instance, of vaccination support for health systems. ",11,0,0.0
+156,And not all of that is on the speed with which they're coming and the size will depend or is depending on the availability and the logistics of the vaccine. ,31,2,0.064516
+157,So it's a bit of a target that's in movement there. ,13,0,0.0
+158,"We have a first contract that's been awarded, significant, but it's a little – at the same time, it's early and it's already in – ongoing to understand how fast and how big this is going to become. ",40,2,0.05
+159,"I hope in the States, logistics with the vaccines are not as difficult as they are in Europe. ",18,3,0.166667
+160,"That's for sure.
+
+Understood. ",5,0,0.0
+161,That's helpful. ,3,0,0.0
+162,"And then, maybe more generally, in the past few quarters, as the COVID pandemic was going on, let's talk about cell cycles slowing with some – with your healthcare provider customers, given that they're still dealing with some issues here, but at the same time maybe there's light at the end of the tunnel, I'm curious if those discussions around other aspects of your healthcare business are moving forward and what you expect in terms of being able to kind of grow bookings over the course of 2021.
+
+",91,4,0.043956
+163,"That's a very difficult, tough question, Kevin. ",8,0,0.0
+164,I'd say you're almost asking me to make a statement on how COVID is going to evolve in the next couple of months. ,25,0,0.0
+165,We all expect we're going to get out of this and vaccination is going to prove part of the big part of the solution. ,25,0,0.0
+166,"We see that in the countries, well, for instance, the States, also Israel, UK starting, coming out. ",17,0,0.0
+167,We also see that a lot of work has been deflected to what is actually extremely urgent. ,17,0,0.0
+168,"In the beginning, it was the collaboration software, the support of work-from-home. ",12,0,0.0
+169,"Now with those COVID-related helpdesk solutions, we believe that when we're at the other end of the tunnel or when that image is very clear, that business is going to take up. ",33,0,0.0
+170,But I don't know when that's going to be because it's also very dependent on the global situation and the different speed and progress in vaccination between the continents is big. ,34,2,0.058824
+171,"So timing is still a question mark and that's also why we didn't give any guidance for the remainder of 2021 at this moment.
+
+Yeah. Understood. ",28,1,0.035714
+172,"And that being said, maybe this question is for John, but just in terms of like that into an outlook statements, I know it's more qualitative at this point, but you talked about expecting solid revenue growth as in this year. ",42,1,0.02381
+173,Just curious how much visibility you guys have in that what's driving that level of confidence. ,17,0,0.0
+174,"And then, beyond that, just in terms of the mention of disengagement from lower mortgage Staffing business, just wanted to check and see if there were other sizable engagements that you have or potentially are expecting to walk away from over the course of this year?
+
+Sure, Kevin. ",48,0,0.0
+175,So a couple points there. ,5,0,0.0
+176,"Relative to the revenue growth and solid revenue growth comment that we put in the release, we're excited. ",19,0,0.0
+177,"And I'm sure you can tell from the release and from the call today about the execution that we've had over the past year, really over the past couple of years on driving these Solutions strategy, and now further with a digital solutions strategy.
+
+",46,0,0.0
+178,We do see opportunities in front of us. ,8,0,0.0
+179,"As Filip just said, it's – they're somewhat hard to predict at times because the throughput from opportunity to closing a deal has become longer. ",26,1,0.038462
+180,"But we see enough opportunities in front of us especially in the Solutions area, especially that area where we are primarily focused, but we do believe that we can continue to generate or we can this year could generate rather some revenue growth. ",43,0,0.0
+181,"So solid is not a double-digit number, but it is a growth number.
+
+",13,0,0.0
+182,"Relative to the Staffing business and stepping away from the lowest margin Staffing business, I think we're going to continue to do that. ",24,1,0.041667
+183,"All of our effort, time and resources and energy are going into driving the Solutions business in a variety of different ways, again, whether it be skills, whether it be methodologies, whether it be processes. ",35,0,0.0
+184,We understand that that's where we're focused. ,9,0,0.0
+185,I think our disciplined execution this year has been great and part of that story is continuing to disengage as appropriate from the Staffing business. ,25,0,0.0
+186,"So I don't visioning us doing that in a very, very significant way, but we are going continue to critically evaluate the Staffing opportunities as they come up for renewal.
+
+Okay. ",32,2,0.0625
+187,That's helpful. ,3,0,0.0
+188,"Well, congrats on a strong year here especially given the circumstances, and good luck in 2021.
+
+Thanks, Kevin.
+
+Thanks, Kevin.
+
+",20,0,0.0
+189,Moving to the next caller in the queue. ,8,0,0.0
+190,Your line is unmuted. ,4,0,0.0
+191,"Please go ahead.
+
+",3,0,0.0
+192,"Hey, good morning, Filip and John. ",6,0,0.0
+193,Josh Vogel of Sidoti. ,4,0,0.0
+194,"Hope you guys are doing well.
+
+Good, Josh.
+
+",8,0,0.0
+195,"Good morning, Josh.
+
+Good morning. ",5,0,0.0
+196,"So in the absence of giving guidance, I just kind of want to get a little bit of a sense of your directional commentary around Q1. ",26,1,0.038462
+197,"With the completions of the multi-quarter projects and just general seasonality, can you just kind of talk to what kind of step-down in revenue we could expect for Q1?
+
+",29,1,0.034483
+198,"John, would you like to take this one?
+
+Yeah. Sure. ",10,0,0.0
+199,"I think we'll definitely see a step-down on revenue in Q1, Josh. ",13,0,0.0
+200,But it won't be significant or unusual. ,8,0,0.0
+201,"We had strong – as we indicated on the call, we had strong business from this multi-quarter go-live that we had done. ",21,0,0.0
+202,We had very good sales in Luxembourg relative to infrastructure IT there. ,12,0,0.0
+203,"However – and there are also a few less billable days in the first quarter.
+
+",14,0,0.0
+204,"So having said that, I don't think it will be materially different than sort of our run rate on billable days. ",22,0,0.0
+205,"So from that perspective, I think you get comfortable that we had some really good events and really good projects that drove the fourth quarter, which is fantastic. ",28,0,0.0
+206,"But it's not a significant from sort of a static run rate on revenue per day to be materially different in Q1.
+
+Understood. ",24,0,0.0
+207,Can you remind me the total number of billable days that you have for Q1? ,15,0,0.0
+208,"Just want to make sure my math is right.
+
+Yeah. ",10,0,0.0
+209,"I'll – I don't have that right in front of me, but I'll get back to you on that.
+
+Okay. Sounds good. ",24,0,0.0
+210,"Shifting gears a little bit, understanding that as Solutions grows so should the margin profile the overall business. ",18,0,0.0
+211,I know that utilization benefited from a little vacation and sick time. ,12,0,0.0
+212,"Should we expect that utilization to maybe swing back a little in the other direction post pandemic or as things normalize, how should we think about that?
+
+John?
+
+Sure. ",29,2,0.068966
+213,Our Solutions margins have pretty consistently been significantly higher than our Staffing margins. ,13,0,0.0
+214,"And how we've looked at it, Josh, internally is, it depends upon the service being provided on both sides of that, the Staffing service and the Solutions. ",28,2,0.071429
+215,But generally the margins at the end of the day are two to three times higher. ,16,0,0.0
+216,"So, it's not a reasonable to think that Staffing engagement would yield margins that are 2.",17,0,0.0
+217,5 times as high. ,4,0,0.0
+218,"So from that perspective, we would – as we continue to drive the Solution side of the business and again disengage from the lowest margin Staffing business we really think that there is a progression – a steady progression higher on a pretty consistent basis on both, two or three things.
+
+",49,0,0.0
+219,"One is the overall margin for the organization; two, as we stress and sell and deliver digital solutions, we think that that's got a even higher opportunity and higher margin within the Solutions portfolio. ",35,1,0.028571
+220,So we think our Solutions margin again should gradually increase. ,10,0,0.0
+221,"Now, we've – and we've had this – we said in the past and we've said in general that it isn't always going to be a linear increase some quarters won't be up or some quarters won't be down but we think long-term very steady climb in the Solutions from mid- to high-20s to a higher number and overall beginning to look more toward the mid-20s overall. ",71,0,0.0
+222,"I'm not sure that that we're going to get there in 2021 but significant improvement on both ends.
+
+",20,0,0.0
+223,I appreciate the insights. ,4,0,0.0
+224,"The – so we [indiscernible] (00:33:04) a driver behind the increase there, [indiscernible] (00:33:11) financial services sequentially. ",20,0,0.0
+225,"And I was just curious was that related to the IT infrastructure implementation business in Luxembourg or was there a new win or an expansion there or a bit of both?
+
+",31,0,0.0
+226,"I didn't hear the first part of the question, John. ",11,0,0.0
+227,"I'm not sure if you.
+
+Yeah. ",7,0,0.0
+228,"No, I'm sorry, Josh. ",5,0,0.0
+229,You broke up a little bit at the beginning of the question. ,12,0,0.0
+230,"So I wasn't exactly sure.
+
+I apologize. ",8,0,0.0
+231,"Just to shorten it up, I just saw a big sequential increase in financial services revenue and I was just curious if that – where that came from was there a new win and an expansion a bit of both what we saw in Luxembourg. ",44,0,0.0
+232,"I was just curious to know what drove that.
+
+",9,0,0.0
+233,"I think it's a little bit of mix of everything, Josh. ",12,0,0.0
+234,It's definitely the infrastructure side in Luxembourg that's helped us. ,12,2,0.166667
+235,But also in Belgium and in France there was higher activity towards the end of the year in the financial services market. ,22,0,0.0
+236,That's not one specific big contract. ,7,0,0.0
+237,"It was more like a – overall increased activity.
+
+Okay, great. ",10,0,0.0
+238,"And just lastly, given the new digital transformation initiative and the investments there, again, outside of giving guidance, I'm just curious how we should think about SG&A this year relative to 2019 and 2020 just kind of a base for how should we think about that?
+
+",48,0,0.0
+239,"That sounds like a question for you too, John.
+
+Okay. ",10,0,0.0
+240,"Overall, we expect margins to go up as we just talk about as you just asked me to talk about with Solutions margins themselves. ",24,0,0.0
+241,"And then within the concept of disengaging from a staffing, I think our overall margin will increase. ",17,0,0.0
+242,"We know we've got to make continued investments in our Solutions, in our business development, on that side of the business and we're going to continue. ",28,0,0.0
+243,"We plan to continue to do that.
+
+",7,0,0.0
+244,"So from that perspective, we still think the operating margin goes up. ",12,0,0.0
+245,So we think that within the direct or gross margin we think that increases. ,14,0,0.0
+246,"We know that we've got to spend more money to I think the SG&A increases, but we think at the operating income level that that increases as well.
+
+",30,0,0.0
+247,"Probably, again, that's substantially, but we definitely believe that we can continue to improve on where we are from operations standpoint. ",22,0,0.0
+248,"I think we give this in the past on calls and Filip and I talk about all the time it's a bit of a journey, right. ",27,0,0.0
+249,"There's – we know we're not at the destination today, but we're definitely headed down a path where we're going to see gradual improvement as time passes. ",30,1,0.033333
+250,"And on the billable days for Q1 is 65 for the first quarter.
+
+All right. Great. ",16,0,0.0
+251,"Well, I appreciate all the details inside and impressive to see how the results ended up being in 2020 given everything going on. ",23,0,0.0
+252,"So good luck in 2021 and thanks again for take my questions.
+
+Thanks, Josh.
+
+Thanks, Josh.
+
+",16,1,0.0625
+253,We have no further questions in the queue. ,8,1,0.125
+254,"At this time, we will turn the call back to management for any closing remarks.
+
+",15,0,0.0
+255,"Thank you, Kira. ",3,0,0.0
+256,"In closing, we are very pleased with our strong results in the fourth quarter. ",14,0,0.0
+257,"Reflecting on the past year, I'm very proud of our highly dedicated team that worked together to overcome challenges and what we, as an organization, ultimately accomplished despite the unprecedented environment. ",32,0,0.0
+258,"We not only rapidly adapted to the changing business landscape without any loss in productivity, but we made significant strides in successfully expanding our Solutions offerings and how we deliver services to meet the evolving needs of our clients. ",39,1,0.025641
+259,We exited the year with growing momentum for our outstanding portfolio of digital transformation solutions. ,15,0,0.0
+260,And we are just getting started in terms of our realized potential. ,12,0,0.0
+261,"Today, we have a solid foundation in place and I'm excited about what we are positioned to achieve in 2021 as we accelerate CTG strategy and empower clients with the digital solutions required to succeed.
+
+",36,1,0.027778
+262,"With continued focus and disciplined execution of our strategic plan, I'm confident we will drive near and long-term success that results in meaningful value creation for all CTG stakeholders.
+
+",30,3,0.1
+263,Thank you for participating on today's conference call and for your ongoing support of CTG. ,16,0,0.0
+264,"Kira, you may now disconnect the call.
+
+",7,1,0.142857
+265,That concludes our conference. ,4,0,0.0
+266,Thank you for using event services. ,6,0,0.0
+267,You may now disconnect.,4,1,0.25

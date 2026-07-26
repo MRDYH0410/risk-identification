@@ -1,0 +1,435 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I will now turn the conference over to Mr. ,9,1,0.111111
+1,"Scott Solomon, Senior Vice President of the company's investor relations firm, Sharon Merrill Associates. ",15,0,0.0
+2,"Thank you, sir. ",3,0,0.0
+3,"You may begin.
+
+",3,1,0.333333
+4,"As referenced on slide 3, on today's call, management will refer to GAAP and non-GAAP financial measures. ",18,2,0.111111
+5,"The reconciliation of the non-GAAP financial measures to the comparable GAAP measures are available in our earnings press release.
+
+",19,0,0.0
+6,Please turn to slide 4. ,5,0,0.0
+7,"Joining me on today's call are Tony Najjar, CIRCOR's President and Chief Executive Officer; and AJ Sharma, Chief Financial Officer and Senior Vice President of Business Development. ",29,0,0.0
+8,Tony will begin with the strategic overview and the highlights of our fourth quarter and full-year performance. ,17,1,0.058824
+9,AJ will review the financials and discuss our guidance for the first quarter and full-year 2023. ,16,0,0.0
+10,"Tony will provide our market outlook, and then management will be happy to take your questions.
+
+",16,0,0.0
+11,"Now, please turn to slide 5 as I hand the call over to Tony.
+
+",14,0,0.0
+12,"Thank you, Scott.
+
+",3,0,0.0
+13,"Good morning, everyone, and thank you for joining us to discuss our fourth quarter and full-year 2022 financial results. ",19,0,0.0
+14,"Before we review our results, I want to thank our teams across the globe for their continued focus on execution and for delivering very strong Q4 and full-year 2022 results despite an overall challenging macroeconomic environment.
+
+",36,0,0.0
+15,"Since our Q3 earnings call, I have spent much of my time with our teams and customers, including having the opportunity to meet with our industrial valve sales team and customers at Valve World in Dusseldorf, Germany in late November. ",40,0,0.0
+16,"More recently, I had the opportunity to engage with some of our key defense customers at the Middle East Defense Expo in Abu Dhabi. ",24,0,0.0
+17,I also had the chance to spend more time with our teams at many of our locations in Europe and North America to kick off 2023. ,26,0,0.0
+18,"And recently, visited our two manufacturing sites and shared services center in India.
+
+",13,0,0.0
+19,"I continue to be delighted by the level of commitment and focus on execution and customer satisfaction our teams display in every interaction and by the strength of the CIRCOR family of brands throughout the industries we serve.
+
+",38,5,0.131579
+20,"After a very strong Q3, our team again performed exceptionally well in Q4. ",13,0,0.0
+21,"We navigated ongoing supply chain disruptions, the inflationary environment and rising energy cost to deliver 19% organic orders growth and a 550 basis point improvement in adjusted operating margin.
+
+",29,1,0.034483
+22,Turning to our fourth quarter and full-year highlights on slide 7. ,11,0,0.0
+23,"Organic orders increased 19% versus prior year, driven by growth in our Industrial segment. ",14,0,0.0
+24,"Industrial orders were up 29% organically in the quarter, supported by strength in our aftermarket pricing and downstream. ",18,0,0.0
+25,"For the full year, Industrial orders were up 7% organically, driven by pricing, strength in our aftermarket and downstream, which more than offset the exit of the Pipeline Engineering business and timing of a large navy order in the prior year.
+
+",41,0,0.0
+26,"Orders in A&D were down slightly on an organic basis in the quarter, as strength in Commercial Aerospace and Navy was offset by timing of a large medical order in the prior year. ",34,0,0.0
+27,"For the full year, A&D orders were up 24% organically, driven by Commercial Aerospace recovery, aftermarket, new products for missiles and hydrogen applications, medical and pricing.
+
+",27,0,0.0
+28,"Pricing in the year was strong in both segments, which is indicative of the power of our brands and our team's focus on maximizing value from the products and services we provide. ",33,0,0.0
+29,"Backlog at the end of Q4 was up 22% from the same period last year to $543 million, positioning us well for 2023.
+
+",23,0,0.0
+30,"On the top line, we reported year-over-year revenue growth of 5% or 11% on an organic basis in Q4, with A&D up in the high-teens and Industrial up mid-single digits. ",31,0,0.0
+31,"We accomplished this despite continued supply chain challenges in some of our businesses.
+
+",13,1,0.076923
+32,Moving to slide 8. ,4,0,0.0
+33,"Each quarter, we like to highlight specific growth areas that our teams are driving. ",14,0,0.0
+34,"Today, I'll discuss industrial pumps and A&D innovations that showcase our product differentiation for severe service, mission critical applications.
+
+",21,0,0.0
+35,On the left side of the slide is a new three-screw industrial pump capable of handling higher pressures and lower viscosity fluids. ,22,0,0.0
+36,This product leverages our industry leading technology for three-screw pumps to penetrate applications that are typically handled by different pump technology. ,21,0,0.0
+37,"In head-to-head testing and severe service applications, CIRCOR's new pump has demonstrated performance far exceeding competitive products. ",18,2,0.111111
+38,"The product is in initial launch phase and we are seeing early success.
+
+",13,0,0.0
+39,"The pump will primarily serve the energy markets, which continues to show solid growth, as well as selected general industrial applications that require the higher pressures and/or low viscosity performance.
+
+",31,1,0.032258
+40,"On the right side of the slide, our A&D team in France was selected to provide mission critical helium valves for the new airship being developed by France aeronautical company, Flying Whales. ",33,0,0.0
+41,The airship will be lifted by helium cells and propelled by a hybrid electric system powered by sustainable aviation fuel. ,20,2,0.1
+42,"Capable of transporting up to 60 tons of cargo, the innovative airship is designed to carry items such as blades for wind turbines, logs collected from steep mountain sites, construction materials being delivered to remote isolated location, or food and aid after natural disasters where railways or roads may be inaccessible.
+
+",51,1,0.019608
+43,Our team worked side by side with Flying Whales for nearly 18 months to develop the requirements for this critical application. ,21,2,0.095238
+44,We leveraged our core technology and valve design and electromechanical actuation to develop an innovative solution. ,16,0,0.0
+45,"We are working with Flying Whales on another major package for the airship and are well positioned to capture additional content on this exciting program.
+
+",25,0,0.0
+46,"Before I turn the call over to AJ, I would like to provide you a quick update on our strategic review process. ",22,0,0.0
+47,"As we announced in late February and reiterated in this morning's earnings release, our board, supported by our external advisors and the management team, continues to progress with the review. ",31,0,0.0
+48,"Our board, to its external advisors, is in dialogue with a number of parties that have expressed interest in acquiring all or parts of the company.
+
+",26,0,0.0
+49,"Now, let me turn the call over to AJ to cover the financial results in more detail.
+
+",17,0,0.0
+50,"Thank you, Tony, and good morning, everyone. ",7,0,0.0
+51,"Let's turn to fourth quarter financial highlights on slide 9.
+
+",11,0,0.0
+52,"Excluding previously divested businesses, we posted the highest backlog and the strongest industrial AOI margin, A&D AOI margin and consolidated AOI margin in at least the past four years. ",30,0,0.0
+53,"With the strong fourth quarter results, we built upon the step change performance delivered in the prior quarter. ",18,0,0.0
+54,We continue to see the financial benefits of the transformation we launched in early 2022. ,15,0,0.0
+55,"We believe we have a long runway for growth and margin expansion.
+
+",12,0,0.0
+56,"Organic orders were up 19%, primarily driven by navy, pumps aftermarket, and downstream. ",13,0,0.0
+57,We saw orders growth across our platforms and most of the regions and end markets. ,15,0,0.0
+58,"The order strength remains robust, but speaks to the power of our brands and the strength of our technologies.
+
+",19,0,0.0
+59,"On the top line, our teams delivered double-digit organic revenue growth, with most of our businesses posting organic sales growth in the quarter. ",23,0,0.0
+60,"We continued to execute value pricing, maintain cost controls and drive growth. ",12,0,0.0
+61,These efforts helped generate 62% increase in adjusted operating income and 550 basis points of adjusted operating margin expansion. ,19,0,0.0
+62,We delivered $0.,3,0,0.0
+63,"77 of adjusted EPS, up 67% and grew adjusted EBITDA 50% to $37 million.
+
+",14,0,0.0
+64,"We posted a strong improvement in adjusted free cash flow for the quarter, both sequentially and over prior year. ",19,0,0.0
+65,"Strong cash flow from operations more than offset special expenses and continued investments in CapEx.
+
+",15,0,0.0
+66,Turning to slide 10 in our Aerospace & Defense segment results. We saw 11.,13,0,0.0
+67,"6% orders growth in Defense, led by very strong growth in US Navy, partly offset by timing of JSF order in prior period. ",23,0,0.0
+68,"Overall, Aerospace & Defense organic orders declined by 1% due to timing of a large medical order of approximately $16 million in prior period.
+
+",23,0,0.0
+69,Organic revenue grew 18% with all of the Aerospace & Defense businesses posting revenue growth in the quarter. ,17,0,0.0
+70,Aerospace & Defense delivered highest ever adjusted operating margin of 27.,10,0,0.0
+71,"3%, fueled by pricing, volume and mix.
+
+",7,0,0.0
+72,Moving to our Industrial segment results on slide 11. ,9,0,0.0
+73,"Organic orders were up 29%, driven by both core industrial and downstream. ",12,0,0.0
+74,"We were especially pleased to see continued momentum in our core industrial aftermarket, which posted organic orders growth of 23%. ",20,0,0.0
+75,"We remain laser focused on growing this high margin part of our business and see tremendous opportunity to leverage value pricing and take share.
+
+",24,0,0.0
+76,Organic revenue grew 7% with broad-based strength across the platform that more than offset the exit of Pipeline Engineering. ,19,0,0.0
+77,"The exit of Pipeline Engineering impacted growth by 2 points.
+
+",10,0,0.0
+78,Industrial posted exceptional AOI growth of under 109% and AOI margin expansion of 710 basis points. ,16,0,0.0
+79,"The margin expansion was largely a result of value pricing, cost optimization and exit of Pipeline Engineering.
+
+At 13.",19,0,0.0
+80,"5% AOI margin, fourth quarter performance further validates the business differentiation and margin expansion potential implicit in the Industrial platform. ",20,0,0.0
+81,"As we continue to find success with value pricing, OpEx optimization and aftermarket growth and further supported by improvements in factory performance, we expect to deliver Industrial AOI margins of 18% to 20% within the next three to five years.
+
+",40,0,0.0
+82,Turning to slide 12. ,4,0,0.0
+83,Net leverage and compliance leverage have continued to improve throughout the year. ,12,0,0.0
+84,We ended 4Q at net leverage of 4.,8,0,0.0
+85,"2 times, which was 0.",5,0,0.0
+86,8 times lower than 3Q and 2.,7,0,0.0
+87,1 times lower than 1Q 2022. ,6,0,0.0
+88,We remain focused on de-levering and remains our top priority. ,10,0,0.0
+89,"With our expectation of continued expansion of EBITDA, we anticipate exiting 2023 with net leverage in the mid-to high 3s exclusive of any divestitures.
+
+",24,2,0.083333
+90,Turning to slide 13 and our expectations for first quarter and full-year 2023. ,13,0,0.0
+91,"With record backlog of $543 million exiting the fourth quarter, we expect full-year organic revenue growth of 3% at the midpoint of our range. ",24,0,0.0
+92,"Our strong backlog and current order trend helps de-risk a demand slowdown scenario.
+
+",13,0,0.0
+93,"We expect pricing to remain a strong driver of AOI growth and margin expansion, particularly in our Industrial segment. ",19,0,0.0
+94,"We continue to see signs of easing of supply chain constraints and moderating inflationary pressures.
+
+",15,1,0.066667
+95,"As in 2022, this year, we expect to make investments to enable growth in attractive segments. ",16,0,0.0
+96,"These investments include engineering resources to help develop new products, channel expansion and product localization to help grow in newer regions, and factory modernizations to lower operating costs and enhance customer experience.
+
+",32,0,0.0
+97,"Supported by pricing, cost optimization and growth initiatives, we expect Q1 2023 adjusted operating income of $17.",17,0,0.0
+98,"5 million to $19 million, an increase of 75% at the midpoint. ",12,0,0.0
+99,"For the full year, we expect AOI of $90 million to $105 million, up 11% at the midpoint.
+
+",18,0,0.0
+100,"Interest expense is expected to be approximately $60 million for the full year, up approximately $16 million compared to prior year. ",21,0,0.0
+101,The increase in interest cost is a result of higher rate. ,11,0,0.0
+102,"We have assumed additional 50 basis point Fed rate increase in March, followed with 25 basis points in May and another 25 basis points in June.
+
+",26,2,0.076923
+103,"As a result of higher interest cost, we expect full-year adjusted EPS to be in the range of $1.19 to $1.74. ",23,0,0.0
+104,"Overall, we are bullish about 2023 and continue to build a strong foundation for delivering and improving performance.
+
+",18,0,0.0
+105,"I'll hand the call back to Tony to discuss our market outlook for orders on slide 14.
+
+",18,0,0.0
+106,"Thank you, AJ.
+
+",3,0,0.0
+107,"Looking ahead, we expect full-year 2023 orders to be up low-single digits following the very strong Q4 and full-year 2022. ",20,0,0.0
+108,"We also expect a book-to-bill ratio over 1, supporting continued future growth.
+
+",12,0,0.0
+109,"In our General Industrial business, we expect orders to be up low-single digits following a strong 2022. ",17,0,0.0
+110,Strength in the aftermarket and pricing will be somewhat offset by lower core market activities. ,15,1,0.066667
+111,"In Commercial Marine, we also expect low-single digit organic growth, driven mostly by the aftermarket, supported by increased utilization and pricing. ",21,0,0.0
+112,"In Downstream Oil and Gas, we expect orders to be down high-double digits following a very strong 2022. ",18,0,0.0
+113,"This is primarily driven by timing of large capital projects booked in Q4.
+
+",13,0,0.0
+114,"Our team is actively pursuing several major opportunities in North America, Latin America and India, which could significantly improve the outlook. ",21,2,0.095238
+115,"Elsewhere in the segment, we expect orders to be up high-double digits, primarily driven by naval programs in the US and Europe.
+
+",22,0,0.0
+116,"Turning to Aerospace & Defense, we expect high-single digit orders growth in the segment. ",13,0,0.0
+117,"In our Defense business, we expect low-double digit orders growth. ",10,0,0.0
+118,"This growth is driven by increased activities in naval programs, new products for missile fusing devices and space applications, and pricing.
+
+",21,0,0.0
+119,"In Commercial Aerospace, we expect mid-double digit orders growth, primarily driven by the continued market recovery for the single aisle platforms at Airbus and Boeing, as well as the increased activity in the aftermarket supported by pricing and the rebound in air travel. ",43,0,0.0
+120,"Elsewhere in the segment, we expect orders to be down high-single digits due to timing of large medical orders.
+
+",19,0,0.0
+121,Turning to slide 15. ,4,0,0.0
+122,"In summary, we are extremely pleased with our strong finish in 2022, and we are well positioned as we move into 2023 with strong momentum. ",25,0,0.0
+123,"We expect to continue to leverage our strong aftermarket position in our Industrial segment and deploy our value-based pricing and 80/20 principles across the organization, generating margin expansion and staying ahead of inflation despite the current macroeconomic climate.
+
+",39,0,0.0
+124,"We continue to benefit from the ongoing rebound of the Commercial Aerospace market and look for further momentum in our Defense business driven by our positions on key platforms, new product development and the strength in the aftermarket.
+
+",38,0,0.0
+125,"We strive to maximize value creation for our shareholders, pursuing organic revenue and margin growth through new product development, value-based pricing, simplification and cost-out actions, while at the same time, pursuing the parallel path of a potential strategic transaction.
+
+",39,0,0.0
+126,We expect our value pricing strategy to continue to drive growth and margin expansion as we look ahead to 2023 and beyond. ,22,0,0.0
+127,"We are also continuing to evaluate further simplification opportunities in the businesses and at corporate.
+
+",15,0,0.0
+128,"While our industry continues to be affected by various macroeconomic factors and disruptions, we remain focused on the areas within our control to minimize the impact from these headwinds and deliver growth and margin expansion.
+
+Hey, guys. ",37,3,0.081081
+129,This is Piyush on behalf of Andy. ,7,0,0.0
+130,"Good morning and congrats on a good quarter.
+
+Good morning.
+
+",10,0,0.0
+131,"Good morning, Piyush.
+
+",3,0,0.0
+132,"So, obviously, a strong quarter here and you touched on simplification and value pricing helping you, but help us understand a little more. ",23,0,0.0
+133,"Are the benefits from these initiatives coming faster than your expectation? Like, 15.",13,0,0.0
+134,5% of margin is new for CIRCOR. ,7,0,0.0
+135,"So, how much of this do you think is sustainable going forward?
+
+Yeah. ",13,0,0.0
+136,"Most of the benefit is coming from pricing, about $10 million net in Q4. ",14,0,0.0
+137,"And obviously, there were simplification actions in total for the year. ",11,0,0.0
+138,"We have taken out about $14 million on a run rate basis, with some of it carrying over into 2023. ",20,0,0.0
+139,We took actions very early in the year to drive the pricing. ,12,0,0.0
+140,"And you can say in some cases it did come faster than we expected, but we did take very specific actions that have driven these price increases in both segments, with Industrial driving a significant portion of the pricing in the year. ",42,0,0.0
+141,"And then obviously, it showed up in Q3 and more in Q4.
+
+Got it. Helpful.
+
+",15,0,0.0
+142,And then as we look ahead – yeah. Sorry. ,8,0,0.0
+143,"As we look ahead to 2023, we expect similar pricing to what we achieved in 2022. ",16,0,0.0
+144,"We also expect more of it to drop to the bottom line because of some of the easing in energy costs and other things that were headwinds in 2022.
+
+Got it. ",31,1,0.032258
+145,"And just following up on that, like for your 2023 guidance, you have obviously given a little bit of a wide range there. ",23,0,0.0
+146,"So, maybe elaborate on what's baked into the lower end of your guidance range. ",15,0,0.0
+147,"And what needs to go right to get you to that higher end of that range?
+
+Yeah. ",17,0,0.0
+148,"Piyush, I can take that. ",5,0,0.0
+149,"So, if you look at our internal plan, our bottoms-up plan, we are targeting the high end of the range. ",20,0,0.0
+150,The low end of the range takes into account for unforeseen external shocks that may impact our businesses in 2023. ,20,1,0.05
+151,"So, if you ask us, we feel, based on what we know today, fairly comfortable hitting the high end of the range. ",22,0,0.0
+152,"The low end is a risk assessment on external factors unknown to us that may impact us in the remainder of the year.
+
+Got it. So...
+
+",26,2,0.076923
+153,And I'll add to that. ,6,0,0.0
+154,"Based on what we know today, we haven't seen any significant slowdown. ",13,0,0.0
+155,"So, at least the way Q1 has started, we haven't seen any slowdown yet in the markets. ",18,0,0.0
+156,"But as AJ mentioned, we did factor some slowdown in our guidance, which is at the very conservative, based on what we see today.
+
+Got it. Very helpful. ",28,0,0.0
+157,"And, AJ, on free cash flow, it's kind of recovered in 4Q. ",13,0,0.0
+158,Maybe elaborate a little bit here. ,6,0,0.0
+159,"Is it the operating environment easing, or are there any actions that you have been taking that kind of helps you get to a positive conversion in 2023 and eventually to that 90% to 95% long-term target that the company has?
+
+Yeah. ",42,0,0.0
+160,"So, I would say, 2023 would still be a transitional year for us when it comes to free cash flow. ",20,0,0.0
+161,We would have certain special payments tied to the strategic review that's undergoing. ,14,0,0.0
+162,The CapEx will be in excess of depreciation like it was in 2022. ,13,0,0.0
+163,"But beyond 2023, I think things will normalize for CIRCOR from a free cash flow standpoint.
+
+",16,1,0.0625
+164,"So, as we look into 2023 compared to 2022, the other big element impacting free cash flow in 2022 was consumption of cash in working capital. ",26,0,0.0
+165,"And if you remember, working capital was built in two places, supporting our US Navy programs and building up inventory, particularly in our pumps businesses to safeguard customers against supply disruptions. ",31,0,0.0
+166,"So, we don't expect working capital to build up in 2023 in any meaningful way.
+
+",16,0,0.0
+167,"The unlocking of working capital from our US Navy programs, which is probably close to $20 million of cash opportunity for us, that comes in between the second half of 2023 and into 2024. ",34,1,0.029412
+168,"And the way we have forecasted leverage, we've taken a more conservative view on the free cash flow, and we are saying that unlocking of working capital from US Navy happens in 2024.
+
+Got it. ",36,0,0.0
+169,Appreciate all the color. ,4,0,0.0
+170,"Thank you, guys.
+
+",3,0,0.0
+171,Our next question comes from the line of Nathan Jones with Stifel. ,12,1,0.083333
+172,"Please proceed with your question.
+
+",5,0,0.0
+173,"Good morning, everyone.
+
+",3,0,0.0
+174,"Good morning, Nathan.
+
+",3,0,0.0
+175,"Good morning, Nathan.
+
+",3,0,0.0
+176,I'm going to start with a couple of questions on the strategic review. ,14,2,0.142857
+177,I think it was a year and a day ago that it was announced. ,14,0,0.0
+178,Can you just give us a few comments on why this is taking so long? ,15,0,0.0
+179,"I mean, it wouldn't typically take this long. ",9,0,0.0
+180,"I mean, I imagine that it probably causes some internal disruptions with talent retention and acquisition given the uncertainty. ",19,0,0.0
+181,"And any comments you can make on whether or not you think it's impacting your ability to win business with this uncertainty around the company?
+
+",26,2,0.076923
+182,"So, Andy, last year – Nathan, last year was basically spent focusing on completing the restatement, as you know, which we finished in September. ",23,1,0.043478
+183,"And then after that, we started to more actively work the process. ",12,0,0.0
+184,The process is underway as we have communicated couple of times now recently. ,13,0,0.0
+185,"So, that's really what we can say about that at this point. ",13,0,0.0
+186,"But again, last year was a big focus year to complete the restatement which came up early in the year.
+
+",20,0,0.0
+187,"From a talent perspective, we have basically maintained our key talent in the businesses. ",14,0,0.0
+188,The businesses are focused on execution as it shows up in our results. ,13,0,0.0
+189,"So, we haven't had any issues attracting talent.
+
+",9,0,0.0
+190,"From a customer's perspective, the question doesn't really come up very much. ",14,0,0.0
+191,"And when it does, we explain where we are, but it really hasn't had any impact from the customers and order perspective. ",23,0,0.0
+192,"And again, the results, I think, speak to that.
+
+",9,0,0.0
+193,"So, that's where we are. ",6,0,0.0
+194,We'll continue to communicate as we make progress with the review. ,12,0,0.0
+195,"But at this point, all we can say is the process is underway.
+
+Okay. ",14,0,0.0
+196,I'll go into Aerospace & Defense with very high margins in the quarter and I think all-time record for the company. ,21,0,0.0
+197,"Can you talk about the drivers of that margin performance in the fourth quarter and whether there was anything more discrete that might have driven it up, or it's more of a sustainable level you think you can hold?
+
+",40,3,0.075
+198,"In Q4, typically, we do see higher margins in A&D, and it's basically a lot of the spot orders that we received during the year which kind of start to ship in Q3 and Q4. ",37,0,0.0
+199,And that's where most of our pricing is coming in. ,11,0,0.0
+200,"So, it's pricing and then it's volume. ",9,0,0.0
+201,It's usually our highest volume quarter in the year as well. ,12,0,0.0
+202,"So, these are the two key elements basically.
+
+",8,0,0.0
+203,"So, this is not really a new kind of baseline level for A&D margins? ",15,0,0.0
+204,"It's more typical seasonality and a good performance during the quarter?
+
+Yeah. ",13,0,0.0
+205,"I think that's the appropriate way of characterizing it, Nathan. ",11,0,0.0
+206,"And as we look into 2023, we do expect, on a full-year basis, A&D margins to expand slightly, but we're not – at least at this time, we're not baking in a equally strong margin quarter for Aerospace & Defense in 2023.
+
+Okay. ",44,0,0.0
+207,A couple on cash and investments. ,6,0,0.0
+208,"You guys talked about growth investments, CapEx for various reasons. ",10,0,0.0
+209,"Can you provide a little more color on kind of the magnitude of the incremental investments that you're making in 2023, both that run through the P&L and that are going to run through CapEx?
+
+Yeah. ",38,0,0.0
+210,I'll have Tony give you some color on the types of investments we're making and why are we making these investments. ,23,0,0.0
+211,"But quantifying it for you, I would say, the amount of CapEx that's exceeding depreciation, that's the amount of CapEx that's truly tied to the factory modernization that is well underway in our two largest factories in Radolfzell and Monroe.
+
+",43,0,0.0
+212,"So, as we're looking at 2023, we expect to spend about $10 million of CapEx in excess of depreciation. ",20,0,0.0
+213,We have the option to throttle it down if we feel that would be appropriate. ,15,0,0.0
+214,But that's to give you a sense of the magnitude. ,11,0,0.0
+215,"And once we get past 2023, the pace of CapEx investments will moderate in a very meaningful way. ",18,2,0.111111
+216,"As I expect 2024 onwards, CapEx equating depreciation again for the company.
+
+Yeah. ",13,0,0.0
+217,"The additional investments, Nathan, beyond CapEx is really in new product development. ",12,0,0.0
+218,"We see opportunities in very specific areas, in Industrial and A&D, and then we are making investments. ",18,0,0.0
+219,"Some of it is customer funded, but not all of it. ",11,0,0.0
+220,"So, there is investments that we are continuing to make where we see good business cases for new product.
+
+",19,0,0.0
+221,"Is there a number you can give us on what that investment is incremental that's being paid for by CIRCOR?
+
+",21,0,0.0
+222,"It's about $4 million or so. Yeah.
+
+Great. ",9,0,0.0
+223,"Thank you very much for that, and I'll pass it on.
+
+",12,0,0.0
+224,Our next question comes from line of Brett Kearney with Gabelli. ,11,1,0.090909
+225,"Please proceed with your question.
+
+Hi, guys. Good morning. ",9,0,0.0
+226,"Thanks for taking my question.
+
+",5,1,0.2
+227,"Good morning, Brett.
+
+",3,0,0.0
+228,"Had the nice order from the downstream valves business in the quarter, and it sounds like although you're not baking much into the expectation this year, there is a number opportunities out there across a few different geographic regions.
+
+",40,0,0.0
+229,"I guess, on the downstream valves portion of the Industrial business, can you just talk about overall kind of the project funnel and the tone of activity you're hearing from customers?
+
+",32,0,0.0
+230,"And then what – obviously, we've seen the very strong margin performance at Industrial as a whole. ",17,0,0.0
+231,"What margin expectations you have both on the order you booked in the quarter and kind of maybe on what some of those projects out on the horizon are shaping up as?
+
+",32,0,0.0
+232,"So, in downstream, in total, we are tracking about $100 million of various opportunities, both capital and then turnarounds, which is basically refits that we could book in the next 12 months or so. ",34,0,0.0
+233,"So, we haven't factored all of that in our forecast, obviously, because there's always timing risk that we could see, but that's kind of the funnel. ",29,0,0.0
+234,"It's heavy North America, and then there's good activities in Latin America and India where we have seen some good recent successes.
+
+",24,0,0.0
+235,"As far as the Industrial margins, the big lift, as we mentioned, came from pricing being a significant factor. ",19,0,0.0
+236,"There was also some leverage of the volume and then overall cost simplifications or cost-out actions.
+
+Okay. ",17,0,0.0
+237,"Thanks so much, Tony.
+
+Yeah.
+
+Thank you. ",7,0,0.0
+238,There are no further questions at this time. ,8,0,0.0
+239,This concludes today's conference. ,5,0,0.0
+240,You may disconnect your lines at this time. ,8,1,0.125
+241,Thank you for your participation and have a wonderful day.,10,0,0.0

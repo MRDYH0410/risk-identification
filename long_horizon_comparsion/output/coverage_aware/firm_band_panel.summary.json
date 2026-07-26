@@ -1,0 +1,19 @@
+{
+  "design": "one nearest call per firm per four-quarter event-time band",
+  "rq1_frozen": true,
+  "sentence_source": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\identification\\output\\sentences_scored_llm_ctx_finbert.csv",
+  "calls": 2978,
+  "companies": 149,
+  "firm_band_rows": 487,
+  "event_time_bands": [
+    "0-4",
+    "4-8",
+    "8-12",
+    "12-16",
+    "16-20",
+    "20-24"
+  ],
+  "history_rule": "current and prior calls only; rolling window <= 4 calls",
+  "feature_metadata": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject - Copy\\long_horizon_comparsion\\output\\coverage_aware\\feature_sets.json",
+  "endpoint_caveat": "event_date is the locked RQ1 endpoint and is not asserted to be the legal bankruptcy filing date"
+}

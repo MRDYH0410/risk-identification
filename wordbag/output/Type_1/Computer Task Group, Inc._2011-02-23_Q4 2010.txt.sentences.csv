@@ -1,0 +1,299 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"corrected transcript
+
+Computer Task Group, Inc.
+
+",6,0,0.0
+1,"Q4 2010 Earnings Call
+
+Feb. ",5,0,0.0
+2,"23, 2011
+
+Company
+▲
+
+Ticker
+▲
+
+Event Type
+▲
+
+Date
+▲
+
+www .",8,0,0.0
+3,Ca ll St r eet . ,5,0,0.0
+4,"com
+
+•
+
+Co p yr i gh t © 2 0 0 1-2 0 1 1 Ca l l Str e et
+
+1
+
+Operator: Ladies and gentlemen, thank you for standing by. ",30,0,0.0
+5,"Welcome to the CTG Fourth Quarter
+
+a reminder, this conference is being recorded. ",13,0,0.0
+6,"I’d now like to turn the conference over to Jim
+
+Culligan, Investor Relations for CTG. ",16,0,0.0
+7,"Please go ahead.
+
+James M. ",5,0,0.0
+8,"Culligan, Director of Investor Relations
+
+Thank you, Andrea, and good morning, everyone. ",12,0,0.0
+9,"We certainly appreciate your time and your
+
+interest in CTG. ",10,0,0.0
+10,"On the call today we have CTG’s Chief Executive Officer, Jim Boldt and Brendan
+
+Harrington Senior Vice President and Chief Financial Officer.
+
+",23,0,0.0
+11,"Jim and Brendan are going to review the results for the fourth quarter of 2010 and then update you
+
+have the news release discussing our financial results, you can access it at the company’s website
+
+at ctg.com.
+
+",39,0,0.0
+12,"Before we begin, I wanted to mention that statements in the course of this conference call that state
+
+the company’s or management’s intentions, hopes, beliefs, expectations and predictions for the
+
+It’s important to note that the company’s actual results could differ materially from those projected.
+
+",49,1,0.020408
+13,"Additional information concerning factors that could cause actual results to differ from those in the
+
+filings. ",16,1,0.0625
+14,You can find these at our website or at the SEC’s website at www.sec.gov. ,17,0,0.0
+15,"Please review
+
+And with that, I’d like to turn it over to Jim to begin the discussion.
+
+James R. ",20,0,0.0
+16,"Boldt, Chairman and Chief Executive Officer
+
+Thanks, Jim and good morning everyone. ",12,0,0.0
+17,This is Jim Boldt. ,4,0,0.0
+18,"I want to thank you for joining us this
+
+morning for our fourth quarter earnings conference call. ",17,0,0.0
+19,"As you saw in our earnings release in the
+
+fourth quarter of 2010, we exceeded the upper-end of our guidance for both revenue and earnings
+
+per share. ",27,0,0.0
+20,"For the full year, we returned a double-digit growth with revenue increasing 20% and
+
+EPS up 37% over 2009.
+
+",19,0,0.0
+21,"Our revenue and earnings continue to grow as demand for our services expands both as the result
+
+of the continued need in the United States for staffing services and as the healthcare industry
+
+invests in electronic medical records. ",38,0,0.0
+22,"We expect that as the result of this, demand will continue to
+
+grow at a double-digit pace in 2011.
+
+",19,0,0.0
+23,"I’m going to talk more about our results and what we see for the 2011 first quarter and the full year,
+
+but first I’m going to ask Brendan to start us off with a review of our financial statements. Brendan.
+
+Brendan M. ",44,0,0.0
+24,"Harrington, Senior Vice President and Chief Financial Officer
+
+Thanks, Jim. ",10,0,0.0
+25,Good morning everyone. ,3,0,0.0
+26,"For the fourth quarter of 2010, CTG’s revenue grew to $87.",12,0,0.0
+27,"3
+
+million, an increase of $19.",6,0,0.0
+28,"7 million or 29% from the fourth quarter of 2009.
+",10,0,0.0
+29,"corrected transcript
+
+Computer Task Group, Inc.
+
+",6,0,0.0
+30,"Q4 2010 Earnings Call
+
+Feb. ",5,0,0.0
+31,"23, 2011
+
+Company
+▲
+
+Ticker
+▲
+
+Event Type
+▲
+
+Date
+▲
+
+www .",8,0,0.0
+32,Ca ll St r eet . ,5,0,0.0
+33,"com
+
+•
+
+Co p yr i gh t © 2 0 0 1-2 0 1 1 Ca l l Str e et
+
+2
+
+On a sequential basis, revenue increased 3.",28,0,0.0
+34,4% compared with 2010 third quarter. ,6,0,0.0
+35,"Solutions
+
+revenues revenue in the fourth quarter of 2010 was $31.2 million, $9.",14,0,0.0
+36,"1 million or 41% higher than
+
+last year’s fourth quarter, driven mainly from an increasing level of electronic medical record work in
+
+2010.
+
+",24,0,0.0
+37,"As a percentage of total revenue, solutions revenue was 36%, an increase from 33% a year ago
+
+and also up from 34% in the 2010 third quarter. ",27,0,0.0
+38,"Driven by a continue demand in the quarter,
+
+staffing revenue increased $10.",12,0,0.0
+39,6 million or 23% to $56.1 million. ,8,0,0.0
+40,"Fourth quarter revenue from IBM,
+
+our largest customer, was $26.",10,0,0.0
+41,"9 million, an increase of 51% or $9.",8,0,0.0
+42,"1 million compared with last
+
+year’s fourth quarter. ",9,0,0.0
+43,"As a percent of total revenue, IBM increased to 30.",10,0,0.0
+44,"8% in the 2010 fourth
+
+quarter. ",6,0,0.0
+45,"In the fourth quarter of 2009, revenue from IBM was 26.",11,0,0.0
+46,"3% of total revenue.
+
+",4,0,0.0
+47,Revenue from our European operations was $15.,7,0,0.0
+48,"9 million, up 4.",4,0,0.0
+49,7% from the $15.,4,0,0.0
+50,"2 million recorded
+
+in last year’s fourth quarter. ",9,0,0.0
+51,"Although the recovery in the European economy continues to lag that
+
+of the US, excluding the foreign exchange fluctuations, the European revenue in the quarter would
+
+have increased 13.",29,3,0.103448
+52,3% from last year. ,4,0,0.0
+53,"The effect of the fluctuations in the US dollar during the fourth
+
+quarter of 2010 decreased our consolidated revenue by approximately $1.",22,1,0.045455
+54,"3 million or 1.5%.
+
+",5,0,0.0
+55,Direct costs as a percentage of revenue were 78.,9,0,0.0
+56,1% in the fourth quarter compared with 77.,8,0,0.0
+57,"8% in
+
+the fourth quarter of 2009 and 79.",9,0,0.0
+58,5% in the trailing third quarter of 2010. ,8,0,0.0
+59,"Our overall SG&A cost as
+
+a percentage of revenue decreased to 17.1% from 18.",16,0,0.0
+60,"4% in the fourth quarter of 2009 and
+
+increased from 16.",11,0,0.0
+61,"8% in the third quarter of 2010.
+
+",7,0,0.0
+62,"The year-over-year decrease was primarily due to the additional operating leverage from the higher
+
+revenues. ",15,0,0.0
+63,Fourth quarter operating income was $4.,6,0,0.0
+64,"2 million, up $1.",4,0,0.0
+65,"7 million or 65% year-over-year.
+
+",5,0,0.0
+66,"Compared with the trailing third quarter, our fourth quarter operating income increased by $1.",14,0,0.0
+67,"1
+
+million or 36%.
+
+",4,0,0.0
+68,Operating margin in the fourth quarter was 4.,8,0,0.0
+69,"9%, up 110 basis points from the 3.",8,0,0.0
+70,"8% in the fourth
+
+quarter of 2009 and up from 3.",11,0,0.0
+71,"7% in the trailing third quarter 2010, due to leverage associated with
+
+the higher revenue level and a continued shift toward more profitable solutions business.
+
+",25,0,0.0
+72,Net income increased $1 million to $2.,7,0,0.0
+73,"7 million in the quarter, an increase of 63%. ",9,0,0.0
+74,"On a per diluted
+
+share basis, net income was $0.",10,0,0.0
+75,"16 for the quarter, a 60% increase from the 2009 fourth quarter
+
+and a 23% increase from the 2010 third quarter. ",21,0,0.0
+76,"The 2010 fourth quarter results include equity
+
+compensation expense of approximately $0.",12,0,0.0
+77,"01 per diluted share net of tax, while the 2009 fourth
+
+quarter results included approximately $0.",16,1,0.0625
+78,"02 per diluted share net of tax.
+
+",7,0,0.0
+79,The tax rate for the 2010 fourth quarter was 37.,10,0,0.0
+80,3% compared with 36.,4,0,0.0
+81,"5% in the 2009 fourth
+
+quarter. ",6,0,0.0
+82,"During the fourth quarter of 2010, the company realized a tax benefit as a result of the US
+
+Federal Government’s extension of the research and development credit, which resulted in lower-
+
+than-expected income tax of approximately $140,000 or $0.",41,0,0.0
+83,"01 per diluted share.
+
+",4,0,0.0
+84,The income tax rate for the full year 2010 was 39.2%. ,12,0,0.0
+85,"We expect the tax rate for the full year 2011
+
+to be between 38% and 40%. ",16,0,0.0
+86,"We had approximately 3,400 employees at the end of the fourth
+
+quarter 2010, of which, 90% were billable resources. ",20,0,0.0
+87,"We did add approximately 70 new employees
+
+to our head count during the fourth quarter 2010, but the ending head count numbers for both the
+
+third and the fourth quarters of 2010 rounded to 3,400.
+
+",36,1,0.027778
+88,"On the balance sheet, our days sales outstanding was 60 days at the end of 2010, compared with
+
+the same 60 days at the end of 2009. ",27,0,0.0
+89,"Our cash generated from operations in the fourth quarter of
+
+2010 was $6.",13,0,0.0
+90,"6 million, as compared with cash generated from operations of approximately $0.",12,0,0.0
+91,"3
+
+million in the fourth quarter of 2009. ",8,0,0.0
+92,"Both the fourth quarters of 2010 and 2009 ended in the middle
+
+of a biweekly payroll period for our US operations.",21,0,0.0

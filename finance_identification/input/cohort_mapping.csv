@@ -1,0 +1,151 @@
+﻿finance_company_id,text_company_id,source_type,outcome_z,outcome_name,legacy_reference_date
+00507V109,Activision Blizzard,Type_1,1,acquisition_merger,2023-09-29
+05367P100,Avid Technology,Type_1,1,acquisition_merger,2023-10-31
+11776U300,BSQUARE Corp.,Type_1,1,acquisition_merger,2023-11-30
+13123X508,Callon Petroleum Co.,Type_1,1,acquisition_merger,2024-03-28
+14574X104,Carrols Restaurant Group,Type_1,1,acquisition_merger,2024-04-30
+17273K109,CIRCOR International,Type_1,1,acquisition_merger,2023-09-29
+205477102,Computer Task Group,Type_1,1,acquisition_merger,2023-11-30
+209034107,Consolidated Communications Holdings,Type_1,1,acquisition_merger,2024-11-29
+226344208,Crestwood Equity Partners LP,Type_1,1,acquisition_merger,2023-10-31
+29076N206,eMagin Corp.,Type_1,1,acquisition_merger,2023-09-29
+36227K205,GSE Systems,Type_1,1,acquisition_merger,2024-10-31
+419879101,Hawaiian Holdings,Type_1,1,acquisition_merger,2024-08-30
+420877201,Haynes International,Type_1,1,acquisition_merger,2024-10-31
+42726M106,Heritage-Crystal Clean,Type_1,1,acquisition_merger,2023-09-29
+428567101,Hibbett,Type_1,1,acquisition_merger,2024-06-28
+435763107,Holly Energy Partners LP,Type_1,1,acquisition_merger,2023-11-30
+45253H101,ImmunoGen,Type_1,1,acquisition_merger,2024-01-31
+46564T107,Iteris,Type_1,1,acquisition_merger,2024-10-31
+483548103,Kaman Corp.,Type_1,1,acquisition_merger,2024-03-28
+559080106,Magellan Midstream Partners LP,Type_1,1,acquisition_merger,2023-08-31
+565849106,Marathon Oil Corp.,Type_1,1,acquisition_merger,2024-10-31
+575385109,Masonite International Corp.,Type_1,1,acquisition_merger,2024-04-30
+60468T105,Mirati Therapeutics,Type_1,1,acquisition_merger,2023-12-29
+636518102,National Instruments Corp.,Type_1,1,acquisition_merger,2023-09-29
+65343C102,NextGen Healthcare,Type_1,1,acquisition_merger,2023-10-31
+67058H102,NuStar Energy LP,Type_1,1,acquisition_merger,2024-04-30
+670704105,NuVasive,Type_1,1,acquisition_merger,2023-08-31
+692830508,P&F Industries,Type_1,1,acquisition_merger,2023-11-30
+69325Q105,PCTEL,Type_1,1,acquisition_merger,2023-11-30
+69327R101,PDC Energy,Type_1,1,acquisition_merger,2023-07-31
+69336V101,PGT Innovations,Type_1,1,acquisition_merger,2024-02-29
+71375U101,Perficient,Type_1,1,acquisition_merger,2024-09-30
+717098206,PFSweb,Type_1,1,acquisition_merger,2023-09-29
+77634L105,R1 RCM,Type_1,1,acquisition_merger,2024-10-31
+78469C103,SP Plus Corp.,Type_1,1,acquisition_merger,2024-04-30
+83001P109,Six Flags,Type_1,1,acquisition_merger,2010-04-30
+845467109,Southwestern Energy Co.,Type_1,1,acquisition_merger,2024-09-30
+84763A108,Spectrum Pharmaceuticals,Type_1,1,acquisition_merger,2023-07-31
+858912108,Stericycle,Type_1,1,acquisition_merger,2024-10-31
+92240M108,Vector Group Ltd.,Type_1,1,acquisition_merger,2024-09-30
+96145D105,WestRock Co.,Type_1,1,acquisition_merger,2024-06-28
+976524108,Wireless Telecom Group,Type_1,1,acquisition_merger,2023-07-31
+CAWLF-USA,CWC Energy Services Corp.,Type_1,1,acquisition_merger,2023-10-31
+CELTF-USA,Centamin Plc,Type_1,1,acquisition_merger,2024-10-31
+DOFSQ-USA,Diamond Offshore Drilling,Type_1,1,acquisition_merger,2021-03-31
+EEYUF-USA,Essential Energy Services Ltd.,Type_1,1,acquisition_merger,2023-10-31
+FLYLF-USA,FLYHT Aerospace Solutions Ltd.,Type_1,1,acquisition_merger,2024-11-29
+G45667105,HollySys Automation Technologies Ltd.,Type_1,1,acquisition_merger,2024-06-28
+HTLZF-USA,Hamilton Thorne Ltd.,Type_1,1,acquisition_merger,2024-11-29
+IDGBF-USA,Indigo Books & Music,Type_1,1,acquisition_merger,2024-05-31
+MACE-USA,Mace Security International,Type_1,1,acquisition_merger,2024-11-29
+NCMGF-USA,Newcrest Mining Ltd.,Type_1,1,acquisition_merger,2023-10-31
+OPSSF-USA,OpSens,Type_1,1,acquisition_merger,2023-11-30
+OROCF-USA,Allkem Ltd.,Type_1,1,acquisition_merger,2023-12-29
+OSGIQ-USA,Overseas Shipholding Group,Type_1,1,acquisition_merger,2014-05-30
+PGSVY-USA,PGS ASA,Type_1,1,acquisition_merger,2021-10-29
+PPRRF-USA,TrueContext Corp.,Type_1,1,acquisition_merger,2024-04-30
+PRRWF-USA,Park Lawn Corp.,Type_1,1,acquisition_merger,2024-07-31
+VRXWF-USA,MediaValet,Type_1,1,acquisition_merger,2024-03-28
+Y2187A119,Eagle Bulk Shipping,Type_1,1,acquisition_merger,2024-03-28
+Y62197119,Navios Maritime Holdings,Type_1,1,acquisition_merger,2023-11-30
+00108M102,AG&E Holdings,Type_2,2,bankruptcy,2019-01-31
+00484M700,Acorda Therapeutics,Type_2,2,bankruptcy,2024-07-31
+02076X102,Old ANR LLC,Type_2,2,bankruptcy,2016-06-30
+05070N202,Audacy,Type_2,2,bankruptcy,2024-09-30
+05462D101,Axion International Holdings,Type_2,2,bankruptcy,2016-05-31
+128126208,CalAmp Corp.,Type_2,2,bankruptcy,2024-07-31
+137801106,Cano Petroleum,Type_2,2,bankruptcy,2012-07-31
+153435102,Roust Corp.,Type_2,2,bankruptcy,2013-05-31
+18911Q102,Cloud Peak Energy,Type_2,2,bankruptcy,2019-11-29
+193068202,Coldwater Creek,Type_2,2,bankruptcy,2014-09-30
+21036U206,Constar International,Type_2,2,bankruptcy,2011-05-31
+218868107,Corinthian Colleges,Type_2,2,bankruptcy,2015-08-31
+252366109,Dex Liquidating Co.,Type_2,2,bankruptcy,2018-10-31
+265338707,Dune Energy,Type_2,2,bankruptcy,2015-09-30
+278715206,Ebix,Type_2,2,bankruptcy,2024-08-30
+28141C104,Education Holdings 1,Type_2,2,bankruptcy,2013-02-28
+285324109,Electroglas,Type_2,2,bankruptcy,2011-04-29
+292659109,Energy Conversion Devices,Type_2,2,bankruptcy,2012-08-31
+302051206,Exide Technologies LLC,Type_2,2,bankruptcy,2015-04-30
+339099103,Fleetwood Enterprises,Type_2,2,bankruptcy,2010-07-30
+350405205,Foundation HealthCare,Type_2,2,bankruptcy,2017-09-29
+359360104,Frozen Food Express Industries,Type_2,2,bankruptcy,2013-07-31
+37250A106,GeoPharma,Type_2,2,bankruptcy,2013-11-29
+372910307,Geokinetics,Type_2,2,bankruptcy,2013-04-30
+433507100,Hipcricket,Type_2,2,bankruptcy,2015-04-30
+45885A409,Internap Holding LLC,Type_2,2,bankruptcy,2020-04-30
+460321201,Waterman Logistics,Type_2,2,bankruptcy,2017-06-30
+461203101,Invacare Corp.,Type_2,2,bankruptcy,2023-04-28
+462044207,ION Geophysical Corp.,Type_2,2,bankruptcy,2022-08-31
+468202106,Jackson Hewitt Tax Service,Type_2,2,bankruptcy,2011-07-29
+470355207,James River Coal Co.,Type_2,2,bankruptcy,2016-02-29
+516012200,Lannett Co.,Type_2,2,bankruptcy,2023-05-31
+524706108,Revenir Energy,Type_2,2,bankruptcy,2019-11-29
+540211109,SONIFI Solutions,Type_2,2,bankruptcy,2013-03-28
+58463F104,HNI HoldCo,Type_2,2,bankruptcy,2011-06-30
+598148104,Midway Games,Type_2,2,bankruptcy,2010-05-28
+624581203,Movie Gallery,Type_2,2,bankruptcy,2011-06-30
+637277104,National RV Holdings,Type_2,2,bankruptcy,2010-02-26
+67069V108,NXXI,Type_2,2,bankruptcy,2011-12-30
+68559A208,Orbital Infrastructure Group,Type_2,2,bankruptcy,2023-11-30
+68572N104,OPP Liquidating Co.,Type_2,2,bankruptcy,2020-02-28
+696639103,PHH Liquidation Trust,Type_2,2,bankruptcy,2011-11-30
+69945P107,The Parent Co.,Type_2,2,bankruptcy,2013-09-30
+69946T207,Pareteum Corp.,Type_2,2,bankruptcy,2022-09-30
+70212G101,Particle Drilling Technologies,Type_2,2,bankruptcy,2011-02-28
+707832309,The Penn Traffic Co.,Type_2,2,bankruptcy,2010-04-30
+71426V306,Pernix Therapeutics Holdings,Type_2,2,bankruptcy,2019-05-31
+716748306,PetroQuest Energy,Type_2,2,bankruptcy,2019-01-31
+723443107,Pinnacle Airlines Corp.,Type_2,2,bankruptcy,2013-04-30
+74735A104,Quadrant 4 Systems Corp.,Type_2,2,bankruptcy,2018-08-31
+74837R104,Quicksilver Resources,Type_2,2,bankruptcy,2016-08-31
+74838C106,Boardriders,Type_2,2,bankruptcy,2016-01-29
+74955W307,R.H. Donnelley Corp.,Type_2,2,bankruptcy,2009-12-31
+752182105,Rand Logistics,Type_2,2,bankruptcy,2018-02-28
+760112201,Rentech,Type_2,2,bankruptcy,2018-03-29
+761525609,Revlon Group Holdings LLC,Type_2,2,bankruptcy,2023-04-28
+767754872,Rite Aid Corp.,Type_2,2,bankruptcy,2024-08-30
+812350106,Sears Holdings Corp.,Type_2,2,bankruptcy,2022-10-31
+853887206,SRC Liquidation LLC,Type_2,2,bankruptcy,2015-11-30
+867652406,SunPower Corp.,Type_2,2,bankruptcy,2024-10-31
+86882C204,Surgalign Holdings,Type_2,2,bankruptcy,2023-09-29
+872962105,TOUSA,Type_2,2,bankruptcy,2013-07-31
+875378101,Tandy Brands Accessories,Type_2,2,bankruptcy,2021-02-26
+892782103,Trailer Bridge,Type_2,2,bankruptcy,2012-03-30
+89600B201,Triangle Petroleum Corp.,Type_2,2,bankruptcy,2019-05-31
+896106200,Trico Marine Services,Type_2,2,bankruptcy,2011-12-30
+91324T302,UniTek Global Services,Type_2,2,bankruptcy,2014-12-31
+925317208,Verso Technologies,Type_2,2,bankruptcy,2012-12-31
+928551308,VIVUS,Type_2,2,bankruptcy,2020-11-30
+BAS.XX2-USA,Basic Energy Services,Type_2,2,bankruptcy,2016-11-30
+CNWGQ-USA,Cineworld Group Plc,Type_2,2,bankruptcy,2023-07-31
+FRPPF-USA,Fraser Papers,Type_2,2,bankruptcy,2017-05-31
+G2022L114,CDC Corp.,Type_2,2,bankruptcy,2012-11-30
+G8657Q104,TBS International Plc,Type_2,2,bankruptcy,2012-03-30
+MIMOQ-USA,Airspan Networks Holdings,Type_2,2,bankruptcy,2024-09-30
+PTSXQ-USA,Point.360,Type_2,2,bankruptcy,2019-06-28
+XRGYQ-USA,Xinergy Ltd.,Type_2,2,bankruptcy,2016-01-29
+26817F104,DynaVox,Type_3,3,liquidation,2016-03-31
+362393100,GTT Communications,Type_3,3,liquidation,2022-11-30
+431466101,Hill International,Type_3,3,liquidation,2022-11-30
+460593106,Interphase Corp.,Type_3,3,liquidation,2018-06-29
+549282101,Luby's,Type_3,3,liquidation,2022-04-29
+81734P206,Sequential Brands Group,Type_3,3,liquidation,2022-02-28
+87960W203,VJGJ,Type_3,3,liquidation,2022-06-30
+89214A102,Town Sports International Holdings,Type_3,3,liquidation,2022-12-30
+ICAYY-USA,Empresas ICA SAB de CV,Type_3,3,liquidation,2022-01-31
+IHLDY-USA,Imperial Logistics Ltd.,Type_3,3,liquidation,2024-03-28
+KZMYY-USA,KAZ Minerals Ltd.,Type_3,3,liquidation,2021-05-28
+MRWSY-USA,Wm Morrison Supermarkets Ltd.,Type_3,3,liquidation,2024-03-28

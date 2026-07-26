@@ -1,0 +1,439 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to our host, Mr. ",13,0,0.0
+1,"Jim Culligan, Director of Investor Relations. ",6,0,0.0
+2,"Please go ahead.
+
+",3,0,0.0
+3,"Thank you, Martin, and good morning, everyone. ",7,0,0.0
+4,"We have CTG's Chief Executive Officer, Cliff Bleustein, and Brendan Harrington, Chief Financial Officer on the call today. ",19,0,0.0
+5,Cliff will open the call with an overview of our business during the quarter and year and Brendan will follow with a detailed review of our financial results. ,28,0,0.0
+6,We will then open the call for questions. ,8,2,0.25
+7,"If you don't have a copy of the earnings results press release distributed early this morning, you can access it on the IR section of the company's website at ctg.com.
+
+",33,0,0.0
+8,"I will now turn the call over to Cliff to begin the discussion.
+
+",13,0,0.0
+9,"Thank you, Jim, and good morning, everyone. ",7,0,0.0
+10,"Today, I will begin with a brief overview of our results in the quarter and year followed by an update on the initiatives in both our staffing and solutions businesses to position CTG for long-term growth.
+
+",36,0,0.0
+11,Fourth quarter revenue was $84.,5,0,0.0
+12,"2 million, below our original guidance range of $87 million to $89 million due to sharper than expected head count reduction at two key customers in our staffing business. ",29,0,0.0
+13,"Despite lower revenue, we were able to record earnings per share of $0.",13,0,0.0
+14,"16 per share, exceeding our earnings guidance of $0.11 to $0.",12,0,0.0
+15,"13 per share.
+
+",3,0,0.0
+16,"For the full year, revenue was $369.",7,0,0.0
+17,"5 million, compared to $393.",5,0,0.0
+18,3 million in the prior year. ,6,0,0.0
+19,The year-over-year decline reflects $13 million in negative currency impact and the anticipated run-off of legacy EMR contracts within our solutions IT business. ,23,1,0.043478
+20,Full year earnings were $0.,5,0,0.0
+21,"41 per share, ultimately reflecting many of the headwinds that the global macro environment had on our industry and customers.
+
+",20,0,0.0
+22,"Looking back on 2015, it was a year characterized by change and the beginning of a transition for CTG. ",19,0,0.0
+23,"Following my appointment as CEO in April 2015, the executive team and board initiated a comprehensive review of CTG and our underlying business lines. ",24,0,0.0
+24,"We also closely examined the ways in which our industry has evolved over time, in particular, the early stages of integration between staffing and solutions services, the growing reliance on contingent workforces and the increasing role of managed service providers across multiple end markets.
+
+",44,2,0.045455
+25,"As a result of this process, we determined that changes in our markets and business mix would not allow us to sustain the level of profitability we had recorded previously. ",30,0,0.0
+26,"However, there was an opportunity to regain those levels if we undertook investment in our future success. ",17,0,0.0
+27,"As such, the board and executive team launched a calculated repositioning of our business units to begin to refocus CTG on the most attractive market opportunities.
+
+",26,0,0.0
+28,"More specifically, we recognized the need to better align the company with emerging trends in the market while still leveraging CTG's existing position as the most reliable provider of IT services. ",32,0,0.0
+29,"Although we are less than a year into the investment process and fully expect the transition to continue into 2016, we've already made great strides towards adapting our solutions and service offerings, expanding our sales teams, enhancing our marketing and adding capabilities such as partnerships for offshore services.
+
+",49,0,0.0
+30,"We are also starting to win new business and regrow our pipeline, which are the first steps towards achieving our long-term goals. ",22,0,0.0
+31,"In addition to looking at market trends and our business units, we also examined our operating and capital structures and began implementing a more efficient and cost-effective way to run our business.
+
+",32,0,0.0
+32,"Our finance team worked diligently to restructure our balance sheet, pay off higher interest borrowings against company-owned life insurance policies, secure a committed $40 million credit facility at a lower cost and end an early payment discount program on our receivables from a significant customer. ",45,3,0.066667
+33,These efforts delivered multiple immediate benefits. ,6,0,0.0
+34,They yielded $0.,3,0,0.0
+35,"04 per share in annualized savings that we will be able to reinvest in our growth efforts, including our sales team expansion and we now have a more efficient corporate cost structure creating future leverage at the operating profit line once combined with sustainable revenue growth.
+
+",46,1,0.021739
+36,I do want to reiterate that improvements in repositioning are ongoing and it will take time to generate measurable results. ,20,3,0.15
+37,"Business-to-business sales, especially new accounts, require a well-known ramp up time. ",11,0,0.0
+38,"Most of the new sales force has been added over the last three months and we do not expect results to be linear due to quarterly fluctuations in revenue often seen in solution sales.
+
+",34,0,0.0
+39,The reality is that CTG is entering 2016 significantly better positioned and more streamlined. ,14,0,0.0
+40,"Even if we are starting from a smaller revenue base due to the run off of multiple large healthcare implementation contracts that have benefited our results in prior years, I strongly believe we have identified a realistic and effective path for greater success and value creation as we work to win new contracts and accounts. ",55,4,0.072727
+41,"These efforts will enable us to grow and diversify our revenue base with more sustainable and higher margin contracts.
+
+",19,1,0.052632
+42,Let me now provide an update on four key areas that will make up our larger strategic growth initiatives to illustrate these efforts in more detail. ,26,3,0.115385
+43,"I will begin with staffing, which currently accounts for approximately two-thirds of our revenue. ",14,0,0.0
+44,Market research indicates that contingent employment is expected to grow by at least 17% in the U.S. ,18,2,0.111111
+45,over the next two years with IT employment outpacing other non-farm employment categories. ,13,0,0.0
+46,"More specifically, our typical customers expect contingency based workers to become 20% of their workforces within the next decade, which compares to only about 15% of the workforce today.
+
+",29,2,0.068966
+47,These market dynamics are ideal for CTG. ,7,0,0.0
+48,"However, we need to further diversify and expand our staffing client base to capture a larger share of these opportunities and also realize the benefits of greater scale. ",28,0,0.0
+49,"We are focused on adding both new customers as well as additional divisions at existing customers.
+
+",16,0,0.0
+50,"We've established a staffing Vice President role and supported these efforts, have increased the number of people dedicated to sales and also increased our recruiter head count by more than 35% during 2015. ",34,0,0.0
+51,"We expect to further enhance our fulfillment and recruiting capabilities in 2016
+
+Our staffing sales pipeline have since been steadily increasing and we've begun winning new accounts, including seven new clients in the last quarter. ",36,0,0.0
+52,"While new accounts often begin as smaller engagements, they represent meaningful growth opportunities over time as we demonstrate value to our customers.
+
+",22,0,0.0
+53,Account management has always been a strength of CTG. ,9,1,0.111111
+54,"This is demonstrated a number of ways, such as greater than 90% of our revenue coming from repeat and existing clients, most of our key clients having tenure of more than 10 years, and top performance ratings and client driven annual reviews of vendors. ",44,0,0.0
+55,"Additionally, new accounts are also an opportunity to command higher margins with some of our legacy staffing engagements, improving overall profitability as we diversify our customer base.
+
+",27,0,0.0
+56,"Simultaneously, we are working to equip our staffing business and personnel to pursue managed services and statement of work oriented contracts, which represent a fundamental change in our approach to securing new business and delivering added value to clients. ",39,3,0.076923
+57,"This shift is not only better aligned with the way staffing engagements are going to be evaluated in the market, but also allows CTG to leverage existing managed service provider relationships and co-selling across our staffing and solutions teams to gain access to new clients through our best-in-class service and reliability.
+
+",51,0,0.0
+58,The approach also enables us to place increased emphasis on [ph] our marking (09:45) new and higher value RFP opportunities. ,21,0,0.0
+59,We recently won a managed engagement with a public utility where we are performing software testing that was referred to the U.S. ,23,0,0.0
+60,"by Europe, sold by staffing and being delivered with the assistance from healthcare.
+
+",13,0,0.0
+61,"Lastly, our staffing business. ",4,0,0.0
+62,"In our staffing business, we are exploring offshore relationships to increase capacity, lower client cost and improve margin, while also considering complementary strategic opportunities that add unique services, geographies or capabilities to CTG's offerings.
+
+",35,0,0.0
+63,Turning now to healthcare. ,4,0,0.0
+64,"The market for healthcare IT services is expected to outpace overall IT sector expansion, averaging growth of approximately 5% per year for the next several years. ",26,1,0.038462
+65,"Our recent HIMSS survey of healthcare organizations also indicated that 67% of respondents expected employers to increase IT staffing and operating budgets.
+
+",22,0,0.0
+66,"However, we believe this growth will occur against the backdrop of continuing consolidation across hospitals, provider groups and payers, which increases the prevalence of back office integration, vendor management systems, and managed service providers. ",34,3,0.088235
+67,"The trend of convergence of solution work within the context of a staffing environment with managed service providers and vendor management systems is where CTG's unique heritage of delivering both staffing and solutions serves us well.
+
+",37,0,0.0
+68,We appointed Al Hamilton as our Vice President of Health Solutions and Life Sciences in late July to lead the revamping of our healthcare solutions practice and he has been a critical part of our refocused strategic approach in this end market. ,42,0,0.0
+69,"This includes an expanded focus on EMR support and optimization, an increased emphasis on population health, partial IT outsourcing, including application management and service desk, technical consulting and staff augmentation. ",30,0,0.0
+70,"Our capabilities are better aligned to advisory, implementations, partial IT outsourcing, staff augmentation and technical consulting.
+
+",16,0,0.0
+71,"Furthermore, our ability to offer a more complete solution adds tangible value and differentiates us significantly from traditional staffing and IT firms, and I believe we can benefit substantially as standard solution programs shift towards contracting within a staffing environment. ",40,1,0.025
+72,"Additionally, we more than doubled our sales team in 2015 and are now seeing the pipeline begin to grow as our team sources a broader array of market opportunities. ",29,0,0.0
+73,"We believe that these opportunities will begin to reach decision stages at an increasing pace as we progress through 2016.
+
+",20,0,0.0
+74,"Turning to our diversified industrials group, which consists of offerings in energy, logistics, mining, telecommunications and government IT services, we continue to see a growing pipeline of opportunities in spite of the decline in the energy sector. ",37,0,0.0
+75,"This growth, in large part, due to our reputation of reliability and delivering consistent results across a number of leading customers and the team's focus on delivering hard-to-find high-value resources.
+
+",31,0,0.0
+76,"We are committed to increasing our scale and scope in this market by replicating our successes across a larger customer base, in particular with new clients in the Pacific Northwest, Texas and Southeast. ",33,2,0.060606
+77,We added a new sales role late in the year and are already seeing positive traction from this addition. ,19,0,0.0
+78,"While this area has historically been a smaller revenue contributor for CTG, our excellent performance has created a strong platform that can be leveraged to build our presence in adjacent markets.
+
+",31,0,0.0
+79,"Moving to the fourth focus area in our strategic growth plan, I'd like to highlight our progress in Europe. ",20,0,0.0
+80,"First, we're seeing the benefit of our decision to reallocate certain resources and invest in additional sales, recruiting and technical roles. ",22,0,0.0
+81,"Although currency was a headwind through 2015, we successfully generated a solid organic growth year-over-year on a local currency basis. ",20,0,0.0
+82,"Our European solution spans staffing, financial services, healthcare and life sciences, industrials, telecommunications and government customers and we are now targeting a number of new opportunities in utilities, chemical, logistics, transportation and retail application.
+
+",34,0,0.0
+83,"Regional expansion with our diverse offerings of IT solutions, staffing and our multilingual delivery centers will remain a key strategic focus for us in 2016. ",25,1,0.04
+84,We are also actively seeking tuck-in acquisitions in the U.S. ,11,0,0.0
+85,"and Europe to complement our strategy and at the same time introduce us to new geographies and customers.
+
+",18,0,0.0
+86,"In conclusion, 2015 was a year in which we began a transition in the [ph] phase (14:48) of multiple headwinds. ",21,0,0.0
+87,"We formalized a strategy that establishes a clear path to growth, restructured our balance sheet and began to reposition our business units and execute on our market initiatives in line with the new strategy. ",34,3,0.088235
+88,"We are embracing the opportunity to start implementing a more effective operating structure, strengthen our sales team and optimize the balance sheets for both organic and strategic growth.
+
+",28,0,0.0
+89,"This growth will take additional time to cultivate, but we are better positioning CTG to extract the full potential from long-standing client relationships and ability to deliver a unique blend of integrated staffing and solutions services capabilities. ",37,2,0.054054
+90,"As we look to 2016 and celebrate 50 years as the most reliable IT services provide, we will continue to strive to create even greater value for both our customers and shareholders.
+
+",32,3,0.09375
+91,"With that, I'll turn the call over to Brendan to discuss our financial results in more detail. Brendan?
+
+Thanks, Cliff. ",21,0,0.0
+92,"Good morning, everyone. ",3,0,0.0
+93,"As we indicated in this morning's news release, revenue in the fourth quarter was $84.",16,0,0.0
+94,"2 million, compared with $93.",5,0,0.0
+95,1 million in the third quarter and $98.,8,0,0.0
+96,3 million in the fourth quarter of 2014. ,8,0,0.0
+97,The decline in revenue primarily reflects reduction in staffing and head count on both the sequential and a year-over-year basis. ,20,0,0.0
+98,Negative currency translation reduced revenue in the fourth quarter by $2.3 million. ,13,0,0.0
+99,"We had 62 billing days in the 2015 fourth quarter versus 66 billing days in the year-ago quarter.
+
+",18,0,0.0
+100,Staffing revenue declined by $6.,5,0,0.0
+101,2 million or 9.,4,0,0.0
+102,"8% year-over-year, primarily reflecting macroeconomic factors. ",6,0,0.0
+103,Revenue from our solutions business declined by $7.,8,0,0.0
+104,8 million or 22.,4,0,0.0
+105,"7%, primarily in our healthcare business due to the expected run off of large EMR contracts and ongoing transition to population health focused services.
+
+",24,3,0.125
+106,Revenue from IBM increased $3.,5,0,0.0
+107,7 million in the year-over-year quarter and was $24.,9,0,0.0
+108,8 million or 29.,4,0,0.0
+109,"4% of revenue, compared with $21.",6,0,0.0
+110,1 million or 21.,4,0,0.0
+111,5% of revenue in last year's fourth quarter. ,9,0,0.0
+112,"However, we did see lower demand from IBM in the fourth quarter 2015 compared with the trailing third quarter as revenue from IBM decreased by $1.",26,0,0.0
+113,"5 million on a sequential quarter basis.
+
+",7,0,0.0
+114,Revenue from Lenovo was $8.,5,0,0.0
+115,"5 million or 10% of revenue, compared with $13.",9,0,0.0
+116,2 million or 13.,4,0,0.0
+117,5% of revenue in the year-ago quarter and $10.,9,0,0.0
+118,5 million in the trailing third quarter. ,7,0,0.0
+119,"The decrease in revenue from Lenovo was primarily due to lower demand in the manufacturing vertical.
+
+",16,0,0.0
+120,Direct costs as a percentage of revenue were 80.,9,0,0.0
+121,"1% in the fourth quarter, compared with 81.",8,0,0.0
+122,2% in the 2015 third quarter and 81.,8,0,0.0
+123,5% of revenue in the 2014 fourth quarter. ,8,0,0.0
+124,The year-ago fourth quarter included a non-cash impairment charge totaling approximately $1.,12,0,0.0
+125,"5 million to write off the net book value of the company's medical fraud, waste, and abuse software solution.
+
+",20,1,0.05
+126,The lower direct costs in the fourth quarter of 2015 were primarily related to reductions in claims from our self-insured medical plan. ,22,0,0.0
+127,Overall medical claims decreased by $1.,6,0,0.0
+128,"4 million in the 2015 fourth quarter compared with last year's fourth quarter, and by $600,000 compared with the third quarter of 2015.
+
+",25,0,0.0
+129,SG&A expenses were 15.,5,0,0.0
+130,"5% of revenue in the fourth quarter, compared with 15% of revenue in the third quarter and 16.",18,0,0.0
+131,8% of revenue in the year-ago quarter. ,7,0,0.0
+132,"SG&A expenses in the fourth quarter 2014 included costs of $2 million associated with the death of the company's previous CEO.
+
+",23,0,0.0
+133,"The effective tax rate for the fourth quarter of 2015 was 33%, which benefited from the legislative extension of federal research and development and work opportunity tax credits of approximately $0.",31,4,0.129032
+134,"02 per share, compared with 41.",6,0,0.0
+135,5% in the quarter and 23.,6,0,0.0
+136,"8% in last year's fourth quarter.
+
+",7,0,0.0
+137,Net income in the 2015 fourth quarter was $2.,9,0,0.0
+138,6 million or $0.,4,0,0.0
+139,"16 per diluted share, compared with $2.",7,0,0.0
+140,1 million or $0.,4,0,0.0
+141,13 per diluted share last quarter and compared with $1.,10,0,0.0
+142,2 million or $0.,4,0,0.0
+143,"08 per diluted share in the year-ago quarter, which included charges of $0.",13,0,0.0
+144,"13 per share as previously described.
+
+",6,0,0.0
+145,The 2015 fourth quarter results include equity-based compensation expense of approximately $0.,12,0,0.0
+146,02 per diluted share net of tax. ,7,0,0.0
+147,The 2015 fourth quarter results also include a gain of $0.,11,0,0.0
+148,"02 per diluted share related to a death benefit from a former executive for which the company had an insurance policy.
+
+",21,0,0.0
+149,"On a full-year basis, 2015 revenue was $369.",8,0,0.0
+150,5 million compared with $393.,5,0,0.0
+151,3 million in 2014. ,4,0,0.0
+152,Revenue in 2015 was impacted by $13 million related to the negative currency translation. ,14,0,0.0
+153,Direct costs for 2015 were $302.,6,0,0.0
+154,3 million or 81.,4,0,0.0
+155,"8% of revenue, compared with $313.",6,0,0.0
+156,9 million or 79.,4,0,0.0
+157,"8% of revenue in 2014.
+
+",5,0,0.0
+158,SG&A expense was $56.,5,0,0.0
+159,5 million or 15.,4,0,0.0
+160,"3% of revenue, down from $62.",6,0,0.0
+161,2 million or 15.,4,0,0.0
+162,"8% of revenue in the prior year, which included costs of $2 million associated with the death of the company's former CEO.
+
+",23,0,0.0
+163,Net income for 2015 was $6.,6,0,0.0
+164,5 million or $0.,4,0,0.0
+165,"41 per diluted share, compared with net income of $10.",10,0,0.0
+166,4 million or $0.,4,0,0.0
+167,"64 per diluted share in 2014.
+
+",6,0,0.0
+168,"Our head count at the end of 2015 fourth quarter was 3,600 compared with 3,700 at the end of the prior quarter and 3,800 at the end of the fourth quarter 2014. ",35,0,0.0
+169,The decrease in head count from the prior quarter again relates to macroeconomic pressures primarily affecting two large staffing customers. ,20,0,0.0
+170,"Approximately 91% of our fourth quarter employees were billable resources.
+
+",10,0,0.0
+171,Cash at year-end was $10.,5,0,0.0
+172,8 million and long-term debt was $1.2 million. ,9,0,0.0
+173,"We paid off $23 million in higher cost loans against company-owned life insurance policies during 2015 and we now have a $40 million lending facility in place offering lower-cost financing options for both operating and strategic purposes.
+
+",37,2,0.054054
+174,The cash surrender value of life insurance policies at year-end 2015 was $29.8 million. ,15,0,0.0
+175,"We also terminated an early payment program with a large customer, causing our accounts receivable working capital to increase compared to prior periods.
+
+",23,1,0.043478
+176,The net savings on an annualized basis from our balance sheet restructuring equates to approximately $0.,16,0,0.0
+177,04 per diluted share. ,4,0,0.0
+178,"As Cliff previously mentioned, we are using the savings generated from these changes to fund additional business development and recruiting investment to support growth in both our staffing and solutions businesses.
+
+",31,0,0.0
+179,"Tangible net book value per share at December 31, 2015 was $4.",12,0,0.0
+180,24 based on our total outstanding share count of 19 million shares. ,12,0,0.0
+181,The share count includes 3.,5,0,0.0
+182,3 million shares owned by CTG's Stock Employee Compensation Trust. ,11,0,0.0
+183,"Also, in July 2015, we put our corporate headquarters building in Buffalo, New York up for sale at an asking price of $3.95 million. ",25,0,0.0
+184,"The building has a net book value of $1.3 million.
+
+",11,0,0.0
+185,"Turning to our guidance, we anticipate total revenue for 2016 first quarter to range between $86 million and $88 million. ",20,1,0.05
+186,Net income is expected to be between $0.,8,0,0.0
+187,03 per diluted share and $0.,6,0,0.0
+188,05 per diluted share. ,4,0,0.0
+189,There are 65 billing days in the first quarter 2016 compared to 66 billing days in the prior year first quarter. ,21,0,0.0
+190,"For the full year 2016, CTG expects revenue to range between $340 million and $360 million. ",16,0,0.0
+191,Net income is expected to be between $0.,8,0,0.0
+192,15 per diluted share and $0.,6,0,0.0
+193,"25 per diluted share.
+
+",4,0,0.0
+194,The lower year-over-year EPS outlook is primarily due to a mix shift to lower margin staffing revenue along with the investments we are making in business development and recruiting resources. ,30,0,0.0
+195,"In line with these investments, we expect the year to be back-end loaded and generate incrementally higher earnings as we begin to see the benefit of our revised strategy.
+
+",29,0,0.0
+196,"With that, we'd like to open the call for questions. ",11,2,0.181818
+197,"Martin, can you please manage our question-and-answer session?
+
+",8,0,0.0
+198,"Hi, good morning. ",3,0,0.0
+199,"I guess just starting on the staffing side of things, maybe with your two large customers, do you feel like the business is starting to stabilize off of Q4 levels or have there been discussions around further potential for head count reductions as you make your way through the early part of this year?
+
+",54,2,0.037037
+200,We've seen some recent changes in the head count as we went through the fourth quarter and we've seen a little bit more of a reduction in the early part of 2016. ,34,0,0.0
+201,"But at this point we feel like the two customers have somewhat stabilized, and believe that at this point we see some stabilization in the revenue base there.
+
+Got it. ",30,0,0.0
+202,And you guys have talked about seeing some of the pipeline metrics start to improve. ,15,0,0.0
+203,"Is there anything you can share in terms of percentage growth, how that shapes up between staffing versus solutions or anything else you can point to that would give confidence in kind of renewed growth perhaps towards the end of the year?
+
+Yeah. ",43,0,0.0
+204,This is Cliff. ,3,0,0.0
+205,"When you look at the execution on our sales, the vast majority of our sales people have joined us within the last three months. ",24,0,0.0
+206,"We are seeing tremendous activity in terms of new client meetings, new client conversations and early stages of opportunities materialize. ",20,0,0.0
+207,"We typically don't track our pipeline until that reaches a stage where we have a known customer with a known opportunity that has been positively confirmed by the business unit owner, that's the purchaser. ",36,0,0.0
+208,"So those numbers, we actually don't report, but we are clearly seeing the total pipeline, which includes its early stage opportunities increasing.
+
+Got it. ",25,2,0.08
+209,And just one last one from me. ,7,0,0.0
+210,"As you guys look to reinvest back in the business and drive some growth here, obviously earnings are going to be negatively impacted this year. ",25,0,0.0
+211,"Are there any plans to revisit the dividend or is that something you'd like to ensure remains in place, just give shareholders a degree of comfort that you believe that the growth initiatives will pay off and that you can get back to those historically higher levels of earnings?
+
+",50,3,0.06
+212,"So in our most recent earnings call today, we did announce that we are paying a dividend in Q1. ",19,0,0.0
+213,"We obviously reevaluate the dividend payments with the board at every quarterly meeting, which hasn't changed. ",17,0,0.0
+214,"But we're confident that we can cover the cost of the dividend during this quarter and are going to continue evaluate it on a go-forward basis.
+
+All right. ",29,0,0.0
+215,"Thanks for taking the questions.
+
+",5,1,0.2
+216,We do have a question from line of Gregory Macosko. ,10,0,0.0
+217,"Please go ahead.
+
+Yes. Thank you. ",6,0,0.0
+218,Could we go in a little bit more into the area of the new customers? ,15,0,0.0
+219,"How many new customers have you signed up in the last quarter and has there been any turn over there?
+
+",20,0,0.0
+220,"So within our staffing business, we added seven new customers. ",10,0,0.0
+221,We have very little turnover and the vast majority of our customers is evidenced by the fact that over 90% of our revenue within the staffing business is essentially repeat and recurring business at current clients. ,36,0,0.0
+222,"So the stability there due to very, very good account management has been with our company for a very long time.
+
+",21,0,0.0
+223,"On the solution side, by the very nature of solution selling business there are always a programmed amount of turnover that you're going to have as certain major projects expire. ",31,1,0.032258
+224,"So we do see turnover on the solution side, but it's more expected by the nature of that type of business.
+
+",22,0,0.0
+225,"Our sales team, which we've overdoubled on the healthcare side alone and added incremental sales people within Europe and diversified industrials and converted some salespeople into the staffing business. ",30,0,0.0
+226,All of those individuals are focusing principally on gaining new clients and new logos. ,14,0,0.0
+227,"And their compensation plans this year were changed to incentivize them to go do that.
+
+Good color. Yes. ",18,0,0.0
+228,"With regard to the sales team, is it at the level you expect it to be at at this point and how much turnover have you had there? ",28,0,0.0
+229,"I mean, you've hired a lot. ",7,0,0.0
+230,"Has there been much turnover?
+
+",5,0,0.0
+231,"So within the healthcare, we've overdoubled the healthcare sales team. ",11,0,0.0
+232,"We have what we believe to be the right number of salespeople to cover the opportunities that we're seeing within the marketplace and cover the geographies as appropriate.
+
+",29,2,0.068966
+233,We've also initiated a Director of [ph] Alliances (29:24) position to help us manage the partnerships and get flow-through revenue associated with that. ,25,0,0.0
+234,"I think as we've discussed before with any new salespeople or salespeople in general, you typically expect at least half of them to be successful at hitting their targets.
+
+",30,0,0.0
+235,The other half will have a little bit slower ramp up or ultimately may need to be turned over. ,19,1,0.052632
+236,But I think that that's the normal sales process of sales people in general. ,15,0,0.0
+237,I think the salespeople we've hired have all been very experienced and successful individuals from other companies and we expect them to ramp up appropriately. ,26,0,0.0
+238,"Obviously, for all of our salespeople we monitor their pipeline on a weekly basis and help them, work with them through the sales cycle to be successful.
+
+Good. ",28,0,0.0
+239,And then one last question regarding acquisitions. ,7,0,0.0
+240,Have you spoken with people out there? ,7,0,0.0
+241,Are you actively looking into the possibility of combining with another company? ,12,0,0.0
+242,And is the objective – you mentioned customers and geographies. ,9,0,0.0
+243,Is that the primary area or is it diversification within industries? ,11,0,0.0
+244,"Give us some color on what you're looking for and how active you are there?
+
+",16,0,0.0
+245,"Yeah, we are actively looking. ",5,0,0.0
+246,"We are looking for smaller tuck-in acquisitions that either bring to us a diversified customer base, a skill set that helps complement what we are currently offering or a newer region or a geography. ",34,0,0.0
+247,"We always have needs to complement the overall strategic focus and that's really what we're looking for.
+
+Thank you.
+
+",21,0,0.0
+248,We have a question from the line of Bill Sutherland. ,10,0,0.0
+249,"Please go ahead.
+
+Thanks. ",4,0,0.0
+250,"Good morning, guys. ",3,0,0.0
+251,I wanted to understand a little bit more about where we are with the revenue run off in healthcare. ,19,0,0.0
+252,"And then also, a little more detail perhaps on how you're seeing the uptick, likely the timing of new business, population health and otherwise. Thanks.
+
+",26,0,0.0
+253,"Yeah, as we said before, the ramp up of the new sales team typically takes about six months for sales people to start improving their pipeline. ",26,0,0.0
+254,You start seeing smaller sales at around nine months and then closing deals by 12 months. ,16,0,0.0
+255,So we expect the increase in the sales within the healthcare to start occurring in the second half of this year. ,21,0,0.0
+256,"As those sales start kicking in, we'll see growth on a quarter-by-quarter basis occurring within that business unit.
+
+",19,0,0.0
+257,"And where you are with the run off and EMR, and I guess, mostly in that part of the business?
+
+",20,0,0.0
+258,"Yeah, the EMR continues to decline on a year-over-year basis, Bill. ",11,0,0.0
+259,The revenue was down about $1.,6,0,0.0
+260,7 million or 25%. ,4,0,0.0
+261,"We still have a number of projects that are ongoing, roughly seven projects that are ongoing, but those have a natural tendency to run off.
+
+",25,0,0.0
+262,"When we look at total Health Solutions business in the fourth quarter, was down about 25%, and in our projection for 2016, it's projected to be down roughly another 21%. ",31,0,0.0
+263,"And, again, that has to do with the run off, primarily of the EMR business and those projects are larger than the projects that are tending to start up, especially in the population health area.
+
+Okay. Thanks, Brendan. ",38,4,0.105263
+264,That's helpful. ,3,0,0.0
+265,"That's it for me. Thank you.
+
+Thanks.
+
+",8,0,0.0
+266,"There are no further questions in queue at this time.
+
+",10,0,0.0
+267,So thank you everyone for joining us. ,7,0,0.0
+268,We remain focused on executing our plans to enhance our existing growth opportunities and to create new opportunities aligned to the strengths cultivated over CTG's 50-year history. ,28,0,0.0
+269,We appreciate your time today and look forward to continuing to report our progress in the upcoming quarters. ,18,0,0.0
+270,"Operator, you may now disconnect the call.
+
+Thank you. ",9,1,0.111111
+271,That does conclude our conference for today. ,7,0,0.0
+272,Thank you for your participation and for using AT&T teleconference service. ,12,0,0.0
+273,You may now disconnect [ph] as stated (34:20). Thank you.,11,1,0.090909

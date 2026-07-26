@@ -1,0 +1,210 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,Good day and welcome to the Bsquare Corporation Second Quarter 2018 Financial Results Call. ,14,0,0.0
+1,"Today's conference is being recorded.
+
+",6,0,0.0
+2,"At this time, I would like to turn the conference over to Leslie Phillips, Investor Relations. ",16,0,0.0
+3,"Please go ahead.
+
+",3,0,0.0
+4,"Now I'd like to turn over the call to Andrew Harries, Bsquare Executive Chairman.
+
+",15,0,0.0
+5,"Thank you, Leslie.
+
+",3,0,0.0
+6,"In May, we took urgent steps to address disappointing results in our DataV enterprise IoT software business. ",17,1,0.058824
+7,"These steps included changes in leadership, strategy and a reduction in operating costs. ",13,0,0.0
+8,"Since May, significant progress has been made. ",7,1,0.142857
+9,"But we know more needs to be done, and the board of directors continues to work closely with management in doing what is required to build lasting shareholder value.
+
+",29,0,0.0
+10,"To that end, in June, we announced the appointment of Ryan Vardeman, Principal and Co-Founder of Palogic Value Management, one of the company's largest shareholders, to our board of directors. ",31,0,0.0
+11,"Rob Peters, also a Principal of Palogic, is joining the board in place of Bob DeSantis who joined the board a year ago but who has stepped down due to increased demands on his time in his current role. ",39,0,0.0
+12,"We thank Bob for all his contributions.
+
+",7,0,0.0
+13,"I continue to be engaged with management in improving the outlook for the business, and the board has formed a Strategic Review Committee comprised of three independent directors which Mr. ",30,0,0.0
+14,Vardeman will chair. ,3,1,0.333333
+15,"Kevin Walsh continues as Acting CEO, and I will now hand the call to Kevin to discuss actions and results so far.
+
+",22,3,0.136364
+16,"Thank you, Andrew, and good afternoon. ",6,0,0.0
+17,"Three months ago, we embarked on a new strategy for DataV and outlined three priorities for the remainder of 2018. ",20,0,0.0
+18,"Those priorities were to delight our customers, accelerate the pace of DataV customer acquisition and conversion, and improve our overall financial performance. ",22,0,0.0
+19,"Today, I will discuss the recent progress we've made against those priorities.
+
+",13,0,0.0
+20,"First, we've significantly narrowed our product and sales focus. ",10,0,0.0
+21,"Rather than attempting to simultaneously address the six use cases we originally targeted, we elected to initially focus on IoT device management which builds on the success we announced with a major Fortune 100 global brand in May and our partnership with Amazon Web Services. ",45,1,0.022222
+22,"It also builds on continued success with our flagship customer for IoT device management, Itron.
+
+",15,0,0.0
+23,We believe that enterprise IoT device management represents a significant market opportunity with manufacturers and operators of mission critical assets who are undertaking digital transformation initiatives. ,26,0,0.0
+24,It is also a segment that we believe has been largely ignored by IoT software vendors. ,16,3,0.1875
+25,"A May 2010 report from Gartner stated that the IoT market has a device management problem and that device management appears to be the technology where vendors spend the least amount of effort and investment.
+
+",35,1,0.028571
+26,"According to ABI Research, the market for IoT device management services within the industrial sector is expected to hit $9.",20,0,0.0
+27,7 billion by the year 2021. ,6,0,0.0
+28,"We continue to feel that we have a well-differentiated solution for this underserved but rapidly growing market.
+
+",17,0,0.0
+29,The strategy does not mean that we are backing away from our long-term vision of data visibility to address an array of complex predictive use cases. ,26,3,0.115385
+30,"Instead, it means that we are going to be more deliberate and measured in our R&D and go-to-market strategies so that we can establish a foundation upon which we can build a scalable business.
+
+",35,3,0.085714
+31,"In the last three months, we have aligned our DataV go-to-market efforts more closely with AWS. ",16,0,0.0
+32,We did this in order to leverage the close partnership already established with the world's leading cloud provider and benefit from their efforts to pursue the IoT market. ,29,0,0.0
+33,"Towards that end, we have implemented a number of joint demand generation programs that have already yielded new opportunities that we are pursuing together.
+
+",24,0,0.0
+34,"For example, our July 24 webinar on IoT device management attracted over 600 attendees. ",14,0,0.0
+35,"We expect that aligning our sales and marketing efforts with AWS will yield greater economic efficiency, faster sales cycles, and a greater success than we would be able to achieve on our own. ",33,2,0.060606
+36,"At the same time, our long-standing partnership with Microsoft remains in place and is critical to future revenue.
+
+",18,0,0.0
+37,"In addition to these changes, we have taken steps to reduce overall spending. ",13,0,0.0
+38,"As reported earlier, we implemented cost reductions in the second quarter to remove approximately $5 million from our annualized operating expenses. ",21,0,0.0
+39,"Earlier in the current quarter, as we continue to refine our strategy, we removed an additional $1 million in annualized expenses.
+
+",21,0,0.0
+40,Included in these reductions was the decision by senior management to forego eligibility for 2018 bonus payments. ,17,3,0.176471
+41,We expect that these and other changes including strong receivable collection will result in a substantial reduction in our cash burn during the second half of the year. ,28,0,0.0
+42,"We currently estimate that second half net cash usage will be in the range of $1 million to $2 million.
+
+",20,0,0.0
+43,"Across the company, we have been aggressively changing the manner in which we operate with the intention of delivering the results we know shareholders expect: building the DataV pipeline, converting pilots, and increasing sales under a more efficient structure. ",39,0,0.0
+44,"While these changes will take time to bear fruit, we remain vigilant in our efforts to deliver value to our customers and partners and believe that these steps have put the company on a path that will deliver improved results.
+
+",40,5,0.125
+45,"Importantly, we secured $1.",4,0,0.0
+46,4 million in new orders for DataV products and services from existing customers in the second quarter. ,17,0,0.0
+47,"Included in this is the $500,000 SaaS agreement with a Fortune 100 customer that was announced in May. ",19,0,0.0
+48,"As a reminder, that agreement, along with the $1 million Engineering Services Agreement executed in Q1 2018, brings a total value for this customer to a minimum of $1.5 million.
+
+",31,0,0.0
+49,"We believe these orders serve as a clear indication that our customers view BSQUARE as a strategic partner and that DataV is addressing their business challenges and helping them with broader digital transformation initiatives.
+
+",34,4,0.117647
+50,"This is the key element of our strategy; that we are not simply providing IoT software to enterprise customers, but rather that we are part of a larger, more strategic digital transformation wave that is reshaping the way businesses operate.
+
+",40,0,0.0
+51,"While we did not close any new pilots during the quarter, several earlier pilots either concluded successfully and remain in the sales pipeline for production deployments or are still ongoing.
+
+",30,0,0.0
+52,"Turning to our Third-Party Software business, we enjoyed a strong quarter that enabled us to beat our top line revenue guidance. ",21,0,0.0
+53,Our Third-Party Software team continues to execute extremely well and with a high degree of efficiency. ,16,0,0.0
+54,"We believe that our customers in this segment, as well as our primary partner, Microsoft, obtain significant value from the professionalism this team delivers. ",24,0,0.0
+55,"We are making targeted investments to help ensure that this business continues to be a major contributor to shareholder value.
+
+",20,0,0.0
+56,"Now, I would like to turn the call over to our CFO, Peter Biere, to address our financial performance for the second quarter.
+
+",23,0,0.0
+57,"Thank you, Kevin. ",3,0,0.0
+58,"First, we'll review our revenue for the second quarter. ",10,0,0.0
+59,Total revenue was $19.,4,0,0.0
+60,"2 million, above the upper end of the $16 million to $18 million range announced in our Q1 2018 earnings call. ",21,0,0.0
+61,"Compared to the prior-year quarter, total revenue was up 2% from $18.",12,0,0.0
+62,"8 million and down 7% sequentially from $20.7 million.
+
+",10,0,0.0
+63,"Reviewing results by revenue grouping, Third-Party Software revenue was $17 million, higher both year-over-year and sequentially, reflecting stronger-than-expected demand in Microsoft Windows Embedded operating systems from our large customers.
+
+",29,0,0.0
+64,"Over the past few quarters, we've had some success in winning new opportunities, and these new customers also contributed to the increase in revenue during the second quarter. ",29,0,0.0
+65,"While these new accounts were significant in making up the previously announced loss of Honeywell's EMEA business, given our limited history with these accounts, we continue to expect Third-Party Software revenue to fluctuate on a quarterly basis.
+
+",38,4,0.105263
+66,"Proprietary Software revenue was $281,000, down $200,000 year-over-year and down $1.",13,0,0.0
+67,5 million sequentially. ,3,0,0.0
+68,"Explaining the change from the year-ago quarter, we had a large periodic order of other Proprietary Software. ",17,0,0.0
+69,The sequential revenue decline was due to the Q1 2018 recognition of $1.,13,0,0.0
+70,4 million of revenue on our Itron contract. ,8,0,0.0
+71,"Going forward, we expect revenue from both DataV and our other Proprietary Software will continue to fluctuate in both timing and amount.
+
+",22,1,0.045455
+72,"Professional Engineering Services revenue, which includes our DataV and traditional services contracts, was $1.",14,0,0.0
+73,"9 million, down about $900,000 from both prior-year and sequential quarters. ",12,0,0.0
+74,The year-over-year decline is explained by a number of traditional services contracts which reached their final delivery point. ,18,1,0.055556
+75,The sequential decline is explained by onetime Itron services revenue recognized in quarter one of 2018. ,16,0,0.0
+76,"Revenues for both Proprietary Software and Professional Engineering Services for DataV totaled $300,000 for the current quarter.
+
+",18,0,0.0
+77,"Next, I'll discuss gross profit and margins in the quarter. ",11,0,0.0
+78,Gross profit totaled $3.,4,0,0.0
+79,"3 million or 17% of revenue, at the low end of the 17% to 19% range we announced in our last earnings call. ",23,0,0.0
+80,"Both gross profit and gross margin decreased year-over-year, primarily due to lower Professional Engineering Services revenue and associated utilization rates. ",20,0,0.0
+81,"The sequential decrease in gross profit and margin was primarily driven by lower Proprietary Software revenue due to the timing of DataV revenue recognition.
+
+",24,0,0.0
+82,Our Third-Party Software margins also declined for both quarterly and sequential periods due to the relatively lower margins from new customers that we've added over the prior few quarters. ,30,0,0.0
+83,"Despite the lower margins, these new customer orders helped us increase cash flow and we will continue to seek this profitable growth.
+
+",22,1,0.045455
+84,"Turning to operating expenses and our bottom line results in the second quarter, total operating expenses for the second quarter were $7 million, up $487,000 from the prior-year quarter and down $699,000 sequentially. ",35,0,0.0
+85,The increase over the prior-year period reflects DataV product development investments made during 2017. ,14,0,0.0
+86,"The sequential decrease in operating expense reflects about a month's worth of impact from cost reductions implemented during the current quarter partially offset by severance costs.
+
+",27,1,0.037037
+87,"As Kevin mentioned earlier, we took further action to reduce costs by a million dollars early in the third quarter of 2018 bringing total annualized cost reductions to $6 million. ",30,0,0.0
+88,"We expect the full impact of these cost reductions to be realized during the third and fourth quarters of 2018.
+
+",20,0,0.0
+89,We recorded a net loss of approximately $3.,8,0,0.0
+90,7 million dollars or $0.,5,0,0.0
+91,29 per share for the second quarter of 2018 compared to a net loss of $2.,16,0,0.0
+92,6 million or $0.,4,0,0.0
+93,20 per share in the year-ago quarter and a net loss of $2.,13,0,0.0
+94,4 million or $0.,4,0,0.0
+95,"19 per share for the first quarter of 2018.
+
+",9,0,0.0
+96,"Adjusted EBITDA, a non-GAAP financial measure defined as operating income before depreciation and amortization in stock-based compensation, was negative $3.",20,0,0.0
+97,"6 million during the second quarter of 2018 compared to negative $2 million in the year-ago quarter primarily due to lower gross profit on Professional Engineering Services and Proprietary Software revenue, combined with higher DataV expenses compared to the prior year. ",41,0,0.0
+98,Please refer to the reconciliation to the comparable GAAP financial measures in our earnings release issued today and posted on our website at bsquare.,24,0,0.0
+99,"com under Investors.
+
+",3,0,0.0
+100,"Moving to the balance sheet, cash and investments totaled $17.",10,0,0.0
+101,"9 million as of June 30, 2018, down $3.",9,0,0.0
+102,"6 million from March 31, 2018. ",6,0,0.0
+103,"Net cash usage for the quarter was $300,000 higher than quarter one, mostly due to increased vendor payments related to higher Third-Party Software sales. ",25,0,0.0
+104,The June 30 balance also included $1.,7,0,0.0
+105,"2 million of cash converted from the loss of Honeywell's EMEA business.
+
+",13,0,0.0
+106,"Directionally speaking, we anticipate cash usage to be at its highest in the second quarter of 2018. ",17,2,0.117647
+107,"And as Kevin mentioned, we anticipate cash usage will significantly moderate in the second half of this year. ",18,0,0.0
+108,"We believe our cash and profits from legacy business, together with cost adjustments taken, should be enough to execute on our current plan.
+
+",23,1,0.043478
+109,Our accounts receivable balance totaled approximately $16.,7,0,0.0
+110,"2 million at the end of June 2018, about $7.",10,0,0.0
+111,6 million of which is due from Honeywell. ,8,0,0.0
+112,"We extend 270-day terms to Honeywell, and we pay Microsoft for these products in 45 days, so approximately $6.",19,0,0.0
+113,8 million of this receivable will convert to cash. ,9,0,0.0
+114,"Related to the loss of Honeywell's EMEA business, we expect approximately $3 million of cash conversion for the remainder of 2018.
+
+",22,0,0.0
+115,"I will now turn the call back to Kevin who will provide an outlook for the third quarter and some closing remarks.
+
+",22,0,0.0
+116,"Thank you, Peter. ",3,0,0.0
+117,"As noted in today's press release, we currently have the following expectations for Q3 2018. ",16,0,0.0
+118,"Revenue in the range of $17 million to $19 million; blended growth margin will be in the 16% to 18% range; and the sequential reduction in net loss due to lower overall compensation, marketing, sales, and administrative costs resulting from the recent expense reductions. ",44,0,0.0
+119,"For the entire second half of 2018, we expect net cash usage of $1 million to $2 million for the balance of the year.
+
+",24,0,0.0
+120,"Moderator, please open the call for questions.
+
+",7,2,0.285714
+121,"Before concluding the call, on behalf of the entire Bsquare team, I would like to thank our investors and our customers for your interest and for your business. ",28,0,0.0
+122,We look forward to reporting back to you next quarter. ,10,0,0.0
+123,"Thank you for joining us.
+
+",5,0,0.0
+124,That does conclude today's conference call. ,7,0,0.0
+125,Thank you for your participation. ,5,0,0.0
+126,You may now disconnect.,4,1,0.25

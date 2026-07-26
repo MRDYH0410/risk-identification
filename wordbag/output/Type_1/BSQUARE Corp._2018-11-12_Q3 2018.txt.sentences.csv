@@ -1,0 +1,184 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Good day, everyone, and welcome to the Bsquare Corporation Third Quarter 2018 Financial Results Call. ",15,0,0.0
+1,"Today's call is being recorded.
+
+",6,0,0.0
+2,"At this time, I would like to turn the conference over to Leslie Phillips, Investor Relations. ",16,0,0.0
+3,"Please go ahead.
+
+",3,0,0.0
+4,"Now, I'd like to turn the call over to Andrew Harries, Bsquare Executive Chairman.
+
+",15,0,0.0
+5,"Thank you, Leslie. ",3,0,0.0
+6,"Before Kevin reviews our strategy and results, I'd like to announce several actions the board is undertaking in order to help Bsquare deliver improved results as quickly as possible. ",30,0,0.0
+7,"First, as announced last week, we continue to renew our board of directors with the retirement of Kendra VanderMeulen and the appointment of Davin Cushman. ",25,0,0.0
+8,We're grateful to Kendra for her many years of service and wish her the best in her future endeavors. ,20,2,0.1
+9,We look forward to the addition of Davin who was engaged in a consulting capacity by the Strategic Review Committee this summer and has already made an impact on our overall strategy. ,32,0,0.0
+10,"Since the May earnings release, we have now replaced three of our seven board members.
+
+",15,0,0.0
+11,"Next, I'd like to announce the disbandment of the Strategic Review Committee, which was formed by the board at the August board meeting. ",24,0,0.0
+12,"The Strategic Review Committee helped management develop a revised overall strategy for the company, which Kevin will discuss shortly and has fulfilled its objectives.
+
+",24,2,0.083333
+13,"Finally, in light of the fact that we now feel we have a viable go-forward strategy for the company, the board has commenced the search for a permanent CEO. ",29,0,0.0
+14,"I'd like to personally thank Kevin for his ongoing help in guiding the company through this challenging period.
+
+",19,3,0.157895
+15,"And with that, I'll turn the call over to Kevin.
+
+",11,0,0.0
+16,"Thank you, Andrew, and good afternoon, everyone. ",7,0,0.0
+17,"Over the past six months, we have been conducting a strategic review of our business and believe that we have now identified a path forward that we renewed growth and help us return to profitability. ",35,4,0.114286
+18,"One aspect of that path forward, which we have already undertaken, is to adjust our operating expense levels in order to drive efficiencies throughout the organization.
+
+",26,0,0.0
+19,"Toward that end, over the past few quarters, we have moved approximately $6 million in annualized operating expenses from the business, which has contributed to significantly improved cash flow for the third quarter.
+
+",33,2,0.060606
+20,A second and more important aspect is a reassessment of our overall product and services strategy. ,16,3,0.1875
+21,"For roughly the past four years, Bsquare has been pursuing a strategic pivot toward a proprietary software offering for the industrial IoT market. ",23,1,0.043478
+22,"While we were able to secure a number of large wins with DataV, the product line has not met its growth objectives. ",22,0,0.0
+23,Part of the reason for this applies to the market in general. ,12,0,0.0
+24,Large-scale digital transformation initiatives in the industrial sector are complex and adoption has been slow. ,15,2,0.133333
+25,"A direct consequence of this complexity is that services play a crucial role in all large IoT implementations.
+
+",18,4,0.222222
+26,"Indeed, we have seen this with DataV. ",7,0,0.0
+27,"While market traction for DataV software has been slower than anticipated, professional services associated with DataV and IoT initiatives has been and continues to be a strong component of our business. ",31,0,0.0
+28,"These services include data science consulting, IoT cloud integration, systems integration and custom application development. ",15,0,0.0
+29,"The importance of professional services as well as what we see as a general industry shift toward cloud-anchored IoT infrastructure are key elements of our go-forward strategy.
+
+",27,0,0.0
+30,"As we approach 2019, we see the following changes in our business. ",12,0,0.0
+31,We are ramping up our catalog of professional service offerings in response to demand from our customers. ,17,0,0.0
+32,"Importantly, these services are different than our traditional engineering services business. ",11,0,0.0
+33,They are focused entirely on more advanced practice areas relevant to industrial IoT and artificial intelligence. ,16,0,0.0
+34,"We have a skilled professional services team and an established delivery process that can be leveraged as we expand this business.
+
+",21,0,0.0
+35,We plan to continue carefully calibrated investments in DataV in order to drive this business to profitability as quickly as possible. ,21,1,0.047619
+36,"These investments will be focused on customer deployments, for which we have clearer line of sight. ",16,0,0.0
+37,"We are implementing new programs in our third-party software distribution unit that will, we believe, allow us to grow this business while complementing our professional services business. ",27,1,0.037037
+38,"Specifically, this means working closely with Microsoft both in Windows 10 IoT and Azure; and given a cloud-centric nature of virtually all IoT initiatives, we are expanding our collaboration with both AWS and Microsoft.
+
+",34,0,0.0
+39,"Taken together, these changes will result in positioning Bsquare as a trusted IoT solutions provider. ",15,0,0.0
+40,"We believe these changes will yield growth and will help drive profitability in the second half of 2019.
+
+",18,0,0.0
+41,"Turning to results for the third quarter, revenue came in slightly lower than our guidance range. ",16,0,0.0
+42,The shortfall was attributable to unanticipated variability in our third-party software distribution business. ,13,1,0.076923
+43,Recall that the second quarter was significantly higher than expected. ,10,1,0.1
+44,We do not believe that the third-party software business is weakening. ,11,0,0.0
+45,"In fact, we are taking steps to maintain and even grow that business.
+
+",13,0,0.0
+46,"As mentioned earlier, net cash usage for the quarter was reduced to $590,000 due to a reduction in operating expenses and improved cash collections. ",25,0,0.0
+47,We maintain the second half guidance for cash utilizations that we provided during our second quarter earnings call. ,18,0,0.0
+48,"Specifically, second half net cash usage would fall between $1 million and $2 million.
+
+",14,0,0.0
+49,"Now, I would like to turn the call over to our CFO, Peter Biere, to address our financial performance for the third quarter.
+
+",23,0,0.0
+50,"Thank you, Kevin. ",3,0,0.0
+51,"First, we'll review our revenue for the third quarter. ",10,0,0.0
+52,Total revenue was $16.,4,0,0.0
+53,"7 million, slightly below the lower end of the $17 million to $19 million guidance announced in our Q2 2018 earnings call. ",22,0,0.0
+54,"Compared to the prior year quarter, total revenue was down 15% from $19.",13,0,0.0
+55,7 million and down 13% sequentially from $19.2 million. ,10,0,0.0
+56,"Reviewing results by revenue grouping, third-party software revenue was $14.",10,0,0.0
+57,"2 million, lower year-over-year and sequentially. ",6,0,0.0
+58,"The year-over-year decline was largely due to the previously announced loss of Honeywell's EMEA business.
+
+",16,2,0.125
+59,The sequential decline was in large part due to the timing of purchases. ,13,1,0.076923
+60,Q2 included stronger-than-expected demand for Microsoft Windows embedded products. ,9,0,0.0
+61,"And in Q3, we saw softer buying across the entire portfolio, which we attribute to the normal quarterly variability we've experienced over the past two years. ",27,2,0.074074
+62,"Proprietary software revenue was $796,000, down $404,000 year-over-year and up $515,000 sequentially. ",15,0,0.0
+63,"Sales of non-DataV proprietary software tend to be seasonal purchases, which reflects in both comparative periods. ",16,0,0.0
+64,"Going forward, we expect revenue from both DataV and other proprietary software will continue to fluctuate in both timing and amount.
+
+",21,1,0.047619
+65,Professional engineering services revenue which include our DataV and traditional services contracts totaled $1.,14,0,0.0
+66,"7 million, down $556,000 year-over-year and $273,000 sequentially. ",10,0,0.0
+67,"Both year-over-year and sequential declines are explained by a number of traditional services contracts reaching their final delivery point.
+
+",19,2,0.105263
+68,"Going forward, as Kevin mentioned, we expect to grow our services revenue in 2019 as we seek to deliver more IoT-related services and solutions. ",24,0,0.0
+69,"Revenues for DataV, which include both proprietary software and professional engineering services, totaled $330,000 for Q3.
+
+",17,0,0.0
+70,"Next, I'd like to discuss gross profit and margins in the quarter. ",13,0,0.0
+71,Gross profit totaled $3.,4,0,0.0
+72,4 million or 20.,4,0,0.0
+73,"1% of revenue, exceeding the upper end of the 16% to 18% guidance announced in our last earnings call. ",19,0,0.0
+74,The year-over-year and sequential changes in gross profit are due to mix shifts between our three business units. ,18,0,0.0
+75,"Going forward, we expect gross margins on the new IoT services, which Kevin mentioned, to fall in line with or slightly exceed our current professional engineering services gross margin.
+
+",29,0,0.0
+76,"Turning to operating expense and our bottom line results in the third quarter, total operating expenses for the third quarter were $5.",22,0,0.0
+77,"5 million, an improvement of $1.",6,0,0.0
+78,4 million from the prior year quarter and $1.,9,0,0.0
+79,5 million sequentially. ,3,0,0.0
+80,"The majority of the cost reductions we've made over the past two quarters are reflected in quarter three results, and year-over-year and sequential improvements in operating expenses reflect those efforts.
+
+",31,0,0.0
+81,We recorded a net loss of approximately $2.,8,0,0.0
+82,1 million or $0.,4,0,0.0
+83,16 per share for the third quarter of 2018 compared to a net loss of $2.,16,0,0.0
+84,5 million or $0.,4,0,0.0
+85,20 per share in the year-ago quarter and a net loss of $3.,13,0,0.0
+86,7 million or $0.,4,0,0.0
+87,"29 per share in the second quarter of 2018.
+
+",9,0,0.0
+88,"Adjusted EBITDAS, a non-GAAP financial measure defined as operating income before depreciation, amortization, and stock-based compensation, was negative $1.",19,0,0.0
+89,7 million in the third quarter of 2018 compared to negative $1.,12,0,0.0
+90,"8 million in the year ago quarter, primarily due to lower third-party software and proprietary software revenue and partially offset by lower operating expenses from the cost reductions we took in 2018. ",32,0,0.0
+91,Please refer to the reconciliation of comparable GAAP financial measures in our earnings release issued today and posted on our website at bsquare.,23,0,0.0
+92,"com under Investors.
+
+",3,0,0.0
+93,"Moving to the balance sheet, cash and investments totaled $17.",10,0,0.0
+94,"3 million as of September 30, 2018, that's down $590,000 from June 30 of 2018. ",17,0,0.0
+95,The net cash change in quarter three included approximately $1.,10,0,0.0
+96,4 million in collections stemming from the loss of Honeywell's EMEA business. ,13,0,0.0
+97,We expect cash usage will continue to moderate in Q4 as well as in 2019. ,15,1,0.066667
+98,"We believe we have sufficient cash and profits from legacy businesses to execute our plans.
+
+",15,1,0.066667
+99,Our accounts receivable balance totaled approximately $13.,7,0,0.0
+100,"1 million as of September 30, 2018, and about $5.",10,0,0.0
+101,1 million of that is due from Honeywell. ,8,0,0.0
+102,"We extend 270-day terms to Honeywell, and we pay Microsoft for these products in 45 days. ",16,0,0.0
+103,"So, approximately $4.",3,0,0.0
+104,6 million of this receivable will convert to cash. ,9,0,0.0
+105,"Related to the loss of Honeywell's EMEA business, we expect approximately $2 million of cash conversion for the remainder of 2018.
+
+",22,0,0.0
+106,"I'll now turn the call back to Kevin to provide an outlook for the fourth quarter and his closing remarks.
+
+",21,0,0.0
+107,"Thank you, Peter. ",3,0,0.0
+108,"As noted in today's press release, we currently have the following expectations for Q4 2018. ",16,0,0.0
+109,Revenue in the range of $15.,6,0,0.0
+110,8 million to $17.5 million. ,6,0,0.0
+111,Blended gross margin will be in the 18% to 22% range. ,11,0,0.0
+112,"And we expect net cash usage of $500,000 to $1.5 million.
+
+",13,0,0.0
+113,We have no questions in the queue. ,7,2,0.285714
+114,"At this time, I'll turn it back to Kevin Walsh for any closing remarks.
+
+Thank you. ",17,0,0.0
+115,"Before concluding the call, on behalf of the entire Bsquare team, I would like to thank our investors and our customers for your interest and for your business. ",28,0,0.0
+116,We look forward to reporting back to you next quarter. ,10,0,0.0
+117,"Thank you for joining us.
+
+",5,0,0.0
+118,And that concludes our call for today. ,7,0,0.0
+119,Thank you for your participation. ,5,0,0.0
+120,You may now disconnect.,4,1,0.25

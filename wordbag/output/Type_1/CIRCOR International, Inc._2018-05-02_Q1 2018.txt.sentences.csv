@@ -1,0 +1,787 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I'll now like to turn the conference over to Mr. ,11,0,0.0
+1,David Calusdian from Sharon Merrill for opening remarks and introductions. ,10,0,0.0
+2,"Please go ahead.
+
+",3,0,0.0
+3,"On today's call, management will refer to adjusted operating income, adjusted operating margins, adjusted net income, adjusted EPS, free cash flow, organic measures and pro forma amounts. ",28,2,0.071429
+4,These non-GAAP metrics exclude any special charges and recoveries. ,9,0,0.0
+5,"The reconciliation of CIRCOR's non-GAAP metrics to the comparable GAAP measures are available in the financial tables of the earnings press release on CIRCOR's website.
+
+",27,0,0.0
+6,I'll now turn the call over to Mr. Buckhout. ,10,0,0.0
+7,"Please turn to slide 3.
+
+",5,0,0.0
+8,"Thank you, David. ",3,0,0.0
+9,Good morning everyone and thank you for joining us. ,9,0,0.0
+10,The CIRCOR team got off to a strong start in the first quarter as the momentum we saw across many of our end markets at the end of 2017 continued in the first quarter. ,34,0,0.0
+11,We reported adjusted EPS of $0.,6,0,0.0
+12,"40 on revenue of approximately $276 million, both slightly better than we expected as we entered the quarter. ",18,1,0.055556
+13,"We booked over $325 million of orders representing a book-to-bill ratio of almost 1.2.
+
+",15,2,0.133333
+14,"This is the first quarter under our new segment reporting structure and the first full quarter including the acquisition of Colfax's Fluid Handling business which we completed in December of last year.
+
+",33,0,0.0
+15,"Our three reporting segments are aligned with our primary end markets, Industrial, Energy, and Aerospace & Defense. ",16,0,0.0
+16,Industrial orders of $137 million were up 19% on a pro forma organic basis. ,14,0,0.0
+17,Order strength in Industrial was largely driven by general industry globally and commercial marine markets in Europe. ,17,0,0.0
+18,"We saw strong year-over-year orders in both new equipment and aftermarket parts.
+
+",12,0,0.0
+19,Energy orders were up 2% on a pro forma organic basis reflecting growth in refinery valves and engineered valves. ,19,0,0.0
+20,"Orders were up 30% overall due to the contribution from Reliability Services, a business we acquired as part of the Fluid Handling acquisition.
+
+",23,0,0.0
+21,"In Aerospace & Defense, orders were down 11% on a pro forma organic basis due to a difficult compare to last year when we recorded large orders for the Joint Strike Fighter and the Multi-Mission Maritime Aircraft programs. ",37,1,0.027027
+22,"Overall Aerospace & Defense orders increased 6% year-on-year with the addition of the defense pumps business that was part of Fluid Handling.
+
+",21,0,0.0
+23,Rajeev will discuss our segment financial performance in a moment. ,10,0,0.0
+24,"But, first let me touch on the key operating and strategic highlights since our last call. ",16,0,0.0
+25,"Although we've owned the Fluid Handling business for less than five months, we're excited about the potential of this business and the progress on integration. ",27,0,0.0
+26,The acquisition positions us as one of the world's leading suppliers of diversified flow control products in a $6 billion market. ,22,0,0.0
+27,It significantly enhances our overall scale and ability to deliver severe service flow control solutions across a complementary set of end markets. ,22,0,0.0
+28,"It provides us with a more balanced mix of valves, pumps and other motion controlled products and services, significant sourcing, manufacturing and engineering synergies, access to highly differentiated severe service technology products, and robust new equipment and aftermarket growth opportunities supported by a large and growing installed base.
+
+",48,0,0.0
+29,"With respect to synergies, we're confident in our ability to realize our committed cost synergies of $23 million by year four. ",22,0,0.0
+30,We also expect this transaction to be cash EPS accretive for the year. ,13,0,0.0
+31,"The integration of Fluid Handling is on track, the end market aligned organization structure is already surfacing growth synergies across the portfolio. ",22,0,0.0
+32,We've operationally integrated the Fluid Handling businesses into CIRCOR; the organization structure now reflects our philosophy of clear accountability with consistent metrics and processes largely in place. ,28,0,0.0
+33,"We're making good progress on the sourcing in G&A synergy actions.
+
+",13,0,0.0
+34,We've largely exited the transition services agreement with Colfax. ,10,0,0.0
+35,And we haven't had any meaningful business disruptions as a result of the integration; order intake has been strong. ,20,2,0.1
+36,"For CIRCOR overall we continue to make progress on our margin expansion and simplification program having largely completed the three restructuring programs we announced on our last call.
+
+",28,0,0.0
+37,"The restructuring of our engineered valves business in Italy is complete, the reduction in force in our German industrial business is on track, and the rationalization of our Reliability Services network will be completed this quarter. ",36,0,0.0
+38,"As you may recall, these actions will cost approximately $11 million in aggregate and are expected to generate annual run rate savings of approximately $8 million. ",26,0,0.0
+39,"We expect to realize $5 million of these savings in 2018, primarily in the second half of the year.
+
+",19,0,0.0
+40,I'm pleased to announce that we received a top performer award from Airbus as part of their Supply Chain and Quality Improvement Program. ,24,0,0.0
+41,Airbus grants this prestigious award to only four suppliers each year. ,11,0,0.0
+42,"We're proud of our Aerospace team in Corona, California for their dedication and commitment to high quality products and top notch customer service.
+
+",24,3,0.125
+43,"I'm also pleased to report that the American Petroleum Institute has granted API certification to our new Monterrey, Mexico facility. ",21,0,0.0
+44,"This significantly expands the breadth of product we can manufacture in Mexico and will support the continued growth of our distributed valves business.
+
+",23,3,0.130435
+45,We recently inaugurated the expansion of our manufacturing facility in India. ,11,0,0.0
+46,We're ramping up production for our DeltaValve and TapcoEnpro product lines for customers globally. ,15,0,0.0
+47,"We expect to realize significant cost savings from sourcing and manufacturing these products in India.
+
+",15,0,0.0
+48,"Before I review our end market outlook, let me turn it over to Rajeev to discuss the first quarter results in more detail.
+
+Thanks, Scott. ",25,0,0.0
+49,"As a reminder, given the organizational realignment, we've provided the revised quarterly income statement segment data on both historical and pro forma basis which includes combined information reflecting the Fluid Handling acquisition as though it occurred on January 1, 2016. ",41,3,0.073171
+50,"This information is available in our SEC filings and in the tables attached to our press release.
+
+",17,0,0.0
+51,"In addition, we adopted the new pension accounting standard at the beginning of the quarter. ",15,0,0.0
+52,This standard requires the reclassification of certain components of pension cost between operating expense and other income or expense. ,19,1,0.052632
+53,"As a result, service costs remain in the operating results, while the remaining components are reflected in other income. ",19,0,0.0
+54,This change had an adverse impact on our Q1 adjusted operating margins of 60 basis points on a consolidated basis. ,20,2,0.1
+55,"From a segment perspective, the impact is primarily in the Industrial Grou; there is no impact to earnings per share.
+
+",20,0,0.0
+56,"With that backdrop, let's review the segment results starting with Industrial on slide 5. ",15,0,0.0
+57,The Industrial segment had sales of $117 million reflecting the addition of the European and North American pump businesses acquired last year. ,22,0,0.0
+58,The European pump business saw a significant increase in demand especially for the commercial marine market offset in part by lower deliveries to North American pump customers. ,27,0,0.0
+59,"On a pro forma organic basis, sales in the segment were down 5% versus prior year, reflecting lower demand from the power generation market combined with fewer shipments to the U.S. ",32,0,0.0
+60,"Navy out of the North American valves business.
+
+",8,0,0.0
+61,Industrial segment operating margin of 11.,6,0,0.0
+62,1% was strong in North America and EMEA pumps benefiting from carry-over restructuring savings from last year. ,17,2,0.117647
+63,This was partly offset by the impact of lower volume in the European valves business. ,15,0,0.0
+64,"For the second quarter, we expect moderate margin expansion sequentially as the benefit from our restructuring and synergy actions are realized.
+
+",21,1,0.047619
+65,"Turn to slide 6, Energy sales of $100 million, increased 7% on a pro forma organic basis reflecting growth in short cycle distributed valves up 30% as well as in refinery valves up about 15%. ",35,0,0.0
+66,Engineered valves as well as instrumentation and sampling were down slightly. ,11,0,0.0
+67,"With the inclusion of reliability services, sales were up 31% overall.
+
+",11,0,0.0
+68,Energy segment operating margin was 5.,6,0,0.0
+69,"7%, a decrease of 270 basis points year-over-year. ",8,0,0.0
+70,The Reliability Services business was dilutive to the Energy segment results due to its breakeven performance in the quarter. ,19,0,0.0
+71,"In addition, we experienced a lower drop through on the distributed valve sales as we ramped up production in Oklahoma City and Monterrey. ",23,0,0.0
+72,"Our Oklahoma City facility struggled with increasing head count and productivity in a difficult labor market.
+
+",16,1,0.0625
+73,Engineered valves delivered a smaller loss in the quarter sequentially. ,10,0,0.0
+74,Refinery valves delivered stronger margins in the quarter. ,8,0,0.0
+75,Instrumentation and sampling margins were in line with prior year. ,10,0,0.0
+76,"For the second quarter, we expect margin expansion sequentially from restructuring savings as well as a benefit of higher volume in our distributed valves and refinery valves product lines.
+
+",29,0,0.0
+77,Turning to slide 7. ,4,0,0.0
+78,"Aerospace & Defense had sales of $59 million, up approximately 8% on a pro forma organic basis. ",16,0,0.0
+79,Revenue from our U.S. ,5,0,0.0
+80,"government defense business increased significantly in the quarter, primarily for Missile and UAV launcher programs. ",15,0,0.0
+81,"Including the pump defense business, sales were up 41% year-over-year. ",10,0,0.0
+82,Aerospace & Defense operating margins of 15.,6,0,0.0
+83,3% were up 620 basis points from prior year. ,9,0,0.0
+84,"Higher volumes, operational improvement and price increases contributed to the margin expansion. ",12,0,0.0
+85,The pump defense business was accretive to the Aerospace & Defense margins. ,11,0,0.0
+86,"We expect margins to moderate in the second quarter based on the expected sales mix.
+
+",15,0,0.0
+87,Turn to slide 8 for selected P&L items. ,9,0,0.0
+88,"Regarding income taxes, the adjusted rate for the quarter was 18%, lower than our forecast due to a discrete item relating to a resolution in the quarter of a previously uncertain tax position. ",33,2,0.060606
+89,"We continue to expect the full year effective rate to be 23%.
+
+",12,0,0.0
+90,"Looking at special items and restructuring charges, we recorded a total pre-tax charge of $33 million, or $1.",18,1,0.055556
+91,28 per share. ,3,0,0.0
+92,The largest component of this charge relates to non-cash acquisition related amortization expense totaling $20 million including inventory step up of $7 million. ,23,0,0.0
+93,"Going forward, we will not have any further charges of the step up of inventory.
+
+",15,0,0.0
+94,"For the three restructuring programs, we recorded $9 million of charges primarily for severance. ",14,0,0.0
+95,The remainder of the charges relate to separation costs for the Fluid Handling transaction as well as other simplification actions. ,20,0,0.0
+96,Interest expense for the quarter was $11.,7,0,0.0
+97,"8 million, or $0.",4,0,0.0
+98,"48 per share, up over $10 million compared to the prior year due to higher debt balances as a result of the Fluid Handling acquisition.
+
+",25,0,0.0
+99,Turn to our debt position on slide 9. ,8,0,0.0
+100,"During the quarter, we spent approximately $8 million on capital expenditures. ",11,0,0.0
+101,This unusually high spend in the quarter was driven by a number of upgrade projects in the Fluid Handling businesses that were in process when we acquired them. ,28,2,0.071429
+102,It does not reflect the run rate on CapEx for the year. ,12,0,0.0
+103,"For the full year, we expect CapEx to be approximately $25 million.
+
+",12,0,0.0
+104,"In addition to the seasonally high level of disbursements in the first quarter, we incurred a number of large disbursements for advisor fees, severance costs and health care funding. ",29,1,0.034483
+105,"We expect to improve cash flow through the remainder of the year including better working capital performance.
+
+",17,0,0.0
+106,"On our last call, I noted that we were evaluating options to fix the interest rate for a portion of our debt. ",22,0,0.0
+107,"In April, we completed a four-year interest rate swap agreement that fixes the interest rate of $400 million of our term debt at 6.15%. ",25,0,0.0
+108,"As a result, we now expect the full year interest expense to be in the range of $51 million to $53 million up about $2 million from our prior guidance. ",30,0,0.0
+109,"For the second quarter, we expect interest expense in the range of $13 million to $14 million.
+
+",17,0,0.0
+110,"Moving to guidance on slide 10, overall, we expect second quarter 2018 revenue in the range of $275 million to $285 million and adjusted EPS in the range of $0.44 to $0.",33,0,0.0
+111,54 per share. ,3,0,0.0
+112,We continue to expect to see revenue and earnings increase sequentially with integration costs decreasing in the back half of this year. ,22,0,0.0
+113,"Regarding special and restructuring charges for the second quarter of 2018, we anticipate charges for the following items. ",18,0,0.0
+114,Acquisition related amortization expense of $0.51 to $0.,9,0,0.0
+115,53 per share and special and restructuring charges totaling $0.12 to $0.,13,1,0.076923
+116,18 per share. ,3,0,0.0
+117,"Regarding our second quarter tax rate, we expect the adjusted tax rate to be approximately 23%.
+
+",16,0,0.0
+118,"Now let me turn it back over to Scott.
+
+",9,0,0.0
+119,"Thank you, Rajeev. ",3,0,0.0
+120,Let me give you an overview of our end markets and the drivers that we believe will give us momentum as we move through Q2 and the balance of 2018. ,30,0,0.0
+121,"Please turn to slide 11.
+
+",5,0,0.0
+122,In the Industrial segment order momentum is healthy across most regions and lines of business. ,15,0,0.0
+123,Book-to-bill in the quarter was almost 1.,7,0,0.0
+124,2 and pro forma organic orders grew 19%. ,8,0,0.0
+125,"In the first quarter, we saw a significant increase in orders for pumps in the general industrial and commercial marine sectors. ",21,0,0.0
+126,"The increase in orders from the general industrial sector in Europe and North America was largely driven by heavy machinery OEMs selling into the construction, oil & gas and mining industries. ",30,0,0.0
+127,"As a result of higher new ship building activity in the back half of last year, we saw an increase in orders for the commercial marine market as well.
+
+",29,0,0.0
+128,"For the second quarter, we expect orders overall to be in line with the first quarter driven by continued order growth for the general industrial market. ",26,0,0.0
+129,Durable goods orders in the PMI indices remain positive. ,9,0,0.0
+130,Pumps going into the oil & gas sector are expected to be up sequentially as well. ,15,0,0.0
+131,"However, we expect orders from the commercial marine sector to moderate sequentially. ",12,0,0.0
+132,"In addition, we raised prices in our pump businesses globally affecting about one half of the revenue. ",17,0,0.0
+133,"The effective date was May 1st.
+
+",6,2,0.333333
+134,I'm also excited to announce that we recently launched two new all-weather products in our Industrial group. ,18,0,0.0
+135,"The OptiFix progressing cavity pump is designed for faster and easier maintenance that enables customers to avoid costly downtime, reducing maintenance times by up to 85%. ",26,1,0.038462
+136,"Our biggest market for the OptiFix is in wastewater pumping applications.
+
+",11,0,0.0
+137,Our all-marine specialty centrifugal pumps are used in marine applications from water cooling to firefighting. ,15,0,0.0
+138,"In the first quarter, we introduced two new all marine products that have a 23% smaller footprint than comparable pumps. ",20,0,0.0
+139,The compact size is ideal for offshore vessels where space is critical. ,12,0,0.0
+140,"Our product is also 40% lighter which is significant in terms of fuel savings and ease of installation.
+
+",18,0,0.0
+141,Now let me shift to our Energy segment. ,8,0,0.0
+142,The refinery valves product line consisting of DeltaValve and TapcoEnpro brands provides both capital projects and aftermarket parts and services. ,20,0,0.0
+143,"In the first quarter, we more than doubled our orders over the prior year. ",14,0,0.0
+144,This follows a strong Q4 as well. ,7,0,0.0
+145,Capital projects and MRO orders were up significantly both year-over-year and sequentially. ,12,0,0.0
+146,"After a sustained period of maintenance deferrals by the refineries, we're now seeing an increase in capital spending and MRO investment. ",22,0,0.0
+147,"Refineries are placing orders and firming up quotes we've have previously provided.
+
+",13,0,0.0
+148,"Over the last two quarters, we've maintained our historically strong win rate. ",13,0,0.0
+149,As you know this business can be lumpy and project timing can be difficult to predict. ,16,1,0.0625
+150,"Having said that, crack spreads are favorable for refiners, and the level of activity in the market is high, process licensors and EPCs are busy with pre-engineering work as well as project management. ",33,0,0.0
+151,"We expect solid order intake as the remainder of the year unfolds.
+
+",12,0,0.0
+152,"Looking at distributed valves, the North American market continues to be strong. ",12,0,0.0
+153,"Rig count, well completions and production remain high. ",8,0,0.0
+154,"As expected, orders in Q1 were lower than Q4 in large part due to the pull-in effect of our January 1st price increase. ",23,0,0.0
+155,We expect Q2 bookings to be in line with the past couple of quarters after adjusting for the Q4 pull-in. ,20,0,0.0
+156,"From an operational standpoint, we're increasing the output and efficiency of our distributed valves facilities in Oklahoma City and Monterey. ",21,0,0.0
+157,"In addition with the API certification in place, we expect to double production in Monterey in Q2 versus Q1.
+
+",19,0,0.0
+158,"In instrumentation and sampling, orders in the first quarter were in line with Q4 sequentially, but lower than prior year due to a difficult comparison. ",25,1,0.04
+159,We booked a number of larger projects in Q1 last year. ,11,0,0.0
+160,"As we look forward to Q2, we're seeing moderate improvements in quoting activities for smaller projects especially in MRO.
+
+",20,0,0.0
+161,"Most of the upstream activities fittings and valves concentrated in Europe and North America, while the downstream market for our sampling products has strengthened globally. ",25,0,0.0
+162,"Overall we expect slow, but steady orders improvement as we move through Q2 and the rest of the year.
+
+",19,0,0.0
+163,"As mentioned on the last call, we successfully launched the GYROLOK XP product line effectively increasing the pressure capability of our severe service fittings. ",24,1,0.041667
+164,"On the heels of that launch, we recently introduced the HOKE close coupled monoflange valve. ",15,0,0.0
+165,This product offers enhanced valve technology that significantly improves the long-term reliability of high pressure measuring instruments. ,17,0,0.0
+166,"In addition, it provides for a simpler and safer installation that meets our customers' most demanding specifications.
+
+",17,0,0.0
+167,"Turning to engineered valves, orders were up sequentially and year-over-year largely due to bookings related to the Johan Castberg FPSO project in the North Sea. ",25,0,0.0
+168,"Overall, the market remains challenging and pricing pressure is intense but we continue to see a gradual increase in the number of quote requests. ",24,0,0.0
+169,"These requests follow the increase in project commitments we saw in 2017, especially for offshore FPSOs and Middle East projects. ",20,1,0.05
+170,"For the second quarter, we expect order levels to be generally consistent sequentially and we expect our order intake to further improve in the second half of the year.
+
+",29,0,0.0
+171,Our Aerospace & Defense segment executed well in the first quarter and we expect order strength to continue as we move into Q2. ,22,0,0.0
+172,"Given the lumpy nature of orders in this segment we saw an 11% decrease in orders on a pro forma combined basis, driven in large part by the Q1 2017 order for the Joint Strike Fighter program. ",37,0,0.0
+173,"That order for 2018 is now expected in Q4.
+
+",9,0,0.0
+174,"In our defense business, increased production on international and domestic fighter jet and submarine programs along with a number of missile programs continue to drive higher bookings. ",27,0,0.0
+175,"On the commercial front, order growth is being driven by increasing build rates for single-aisle aircraft, the growth of the A350 platform and an active MRO pipeline. ",27,0,0.0
+176,"In addition, we're raising prices across the business as appropriate.
+
+",11,0,0.0
+177,"To summarize, we continue to see solid order momentum across most of our businesses and we're optimistic as we look ahead to Q2 and the second half of the year. ",31,0,0.0
+178,"Overall, we remain committed to driving long-term growth, generating strong free cash flow and de-levering the company by reducing debt and expanding margins.
+
+",23,1,0.043478
+179,"Now Rajeev and I will be happy to take your questions.
+
+Hey. ",12,0,0.0
+180,This is Trish Gorman on for Jeff Hammond. ,8,0,0.0
+181,"Can you guys talk a little bit more about the key issues impacting Energy margins and help us understand the gating factors for improvement as well as timing around when we can expect to see that come through in the results?
+
+Sure. ",42,0,0.0
+182,This is Scott. ,3,0,0.0
+183,"Good morning, Trish. How are you? ",6,0,0.0
+184,"Let's start – we'll start with the Energy margins in Q1, and then I'll talk a little bit about the outlook and how we see this playing out in Q2.
+
+",32,0,0.0
+185,There were really three primary situations that pushed Energy margins down in the quarter. ,14,0,0.0
+186,"The first was in our distributed valve's business, as we've been ramping up that business to meet higher and higher levels of demand. ",25,0,0.0
+187,We've run into some situations that have cost us on the margin side. ,14,0,0.0
+188,"The first in Q1 is we had three days of shutdown where we had no production in Oklahoma due to weather in the first quarter which of course affects our volume and margins.
+
+",33,0,0.0
+189,"We also have been struggling with ramping up labor, bringing in labor and efficiently ramping up in a productive way in this business. ",23,0,0.0
+190,"It's a tight labor market in Oklahoma City as you can imagine with the whole industry booming right now, we've been having trouble getting qualified labor and getting them trained and getting them up and running.
+
+",38,1,0.026316
+191,"We've – the second, I guess looking forward in this business, we've changed the shift structure, we've changed the way we hire and the type of people we're bringing into the business in Oklahoma City and we're seeing a lot more stability in April versus what we saw in Q1.
+
+",54,0,0.0
+192,The second part of this is Mexico. ,7,0,0.0
+193,We are ramping up Mexico and that's working very well. ,11,0,0.0
+194,You should expect to see Mexico's output double between Q1 and Q2. ,13,0,0.0
+195,"So, we expect that the margin hit that we took in distributed valves and Energy in the first quarter will largely – well the majority of that will be resolved as we go into the second quarter. ",36,1,0.027778
+196,"To quantify it, we took about a 200 basis point hit at the Energy level for the inefficiencies I just talked about in distributed valves.
+
+",25,1,0.04
+197,The second issue we had in Energy was in engineered valves. ,11,0,0.0
+198,We had a loss in the engineered valve business in the quarter. ,12,0,0.0
+199,"As you might know from previous calls, we restructured that business in the first quarter. ",15,0,0.0
+200,We completed the restructuring in the first quarter. ,8,0,0.0
+201,That hit us for about 100 basis points in Q1. ,10,0,0.0
+202,We expect that to – we expect that to improve going into Q2. ,12,0,0.0
+203,"We still anticipate a much smaller loss, but – we still anticipate a loss, but a much smaller loss in Q2.
+
+",20,2,0.1
+204,"And then the third piece would be Reliability Services, the new business that we acquired as part of the Fluid Handling acquisition. ",22,0,0.0
+205,This business is a service business. ,6,0,0.0
+206,It tends to be lumpy in the first quarter it was breakeven. ,12,0,0.0
+207,We're forecasting a profitable second quarter on higher revenue. ,10,0,0.0
+208,So the total hit for these three issues was about 400 basis points in Q1. ,15,0,0.0
+209,"We think the majority of that goes away in Q2, but not necessarily all of it.
+
+",16,0,0.0
+210,"Just a follow-up there...
+
+",4,0,0.0
+211,"Anything to add, Rajeev?
+
+Sorry. ",5,0,0.0
+212,"What's a reasonable margin run rate that we should be thinking about going into second half in 2019?
+
+",19,0,0.0
+213,"Yeah, we should be getting into the high-single digits, Trish, this is Rajeev. ",13,0,0.0
+214,"As we look into the back of this year and then well above double digits as we look beyond that.
+
+Okay, great. ",22,0,0.0
+215,"And then just one final question, any early thoughts on Fluid Handling and how that integration is going? ",18,2,0.111111
+216,"Any upside or downsides surprises?
+
+",5,0,0.0
+217,"Sure, I'll take that, and then, Rajeev, you can jump in. ",12,0,0.0
+218,"The – so, yeah, I'll start with the upside or the positives. ",12,0,0.0
+219,We're delighted with a number of things that we've found. ,12,0,0.0
+220,I'd say the first is we are seeing more cost opportunities than we expected. ,15,0,0.0
+221,"I would not necessarily categorize them as synergies in that they're there because of CIRCOR, but cost opportunities that we see that was unnecessary costs that we think we can get at over the coming months here.
+
+",38,0,0.0
+222,The second opportunity that we're finding is pricing. ,9,0,0.0
+223,We are – we just raised prices in this business globally. ,10,0,0.0
+224,We've learned that really not much – almost nothing has been done with price since 2014 across this business. ,19,0,0.0
+225,"Effective May 1st, we've raised prices globally. ",8,1,0.125
+226,"And so we're looking forward to seeing how that plays out.
+
+",12,0,0.0
+227,"And then the third is orders are coming out a bit stronger than we expected, when we closed the deal particularly in the commercial marine side. ",26,0,0.0
+228,We did not expect to see some of the strength that we saw in Q1. ,15,0,0.0
+229,"On the opposite end of the spectrum, we did inherit some operational issues that we're working on. ",18,0,0.0
+230,"We have a higher than expected past-due backlog in a number of the facilities in Fluid Handling that we're in the process of working on and burning down.
+
+",29,0,0.0
+231,"And then I guess last I'd say we've probably forced more turnover than we initially expected faster in the integration, then I would have said we would expect it. ",31,0,0.0
+232,"So we've got some open positions that are, some critical open positions that we're in the process of working through. ",22,0,0.0
+233,"We've filled a lot of the critical roles working with CIRCOR employees, but we still have some open positions that we're working on.
+
+Thanks, guys.
+
+Thank you.
+
+Thanks, Trish.
+
+Thank you. ",33,0,0.0
+234,Our next question today is coming from Charlie Brady from SunTrust Robinson Humphrey. ,13,1,0.076923
+235,"Please proceed with your question.
+
+",5,0,0.0
+236,"Good morning, guys. ",3,0,0.0
+237,This is actually Patrick Wu standing in for Charlie. ,9,0,0.0
+238,"Thanks for taking my question.
+
+",5,1,0.2
+239,"Hey good morning Patrick.
+
+Hi, Patrick.
+
+",6,0,0.0
+240,"Scott, pushing on the break down in the earlier question about energy inefficiencies in the quarter, it sounds like came in about 400 bps from all those inefficiencies, and then when you look – when you pair that with energy margins being down 270 bps for the quarter, and as I recall, there were some pricing that was put into place I think particularly in engineered valves at the end of last year. ",72,3,0.041667
+241,"Can you talk a little bit about the pricing for the quarter in Energy and are you guys seeing good traction there?
+
+Yes. ",23,0,0.0
+242,I can talk about pricing. ,5,0,0.0
+243,"So let me talk about pricing, and Rajeev, if you want to add something jump in. ",16,0,0.0
+244,"So within Energy, if you think about the five product lines including Reliability Services, we've recently raised prices in two of them. ",23,0,0.0
+245,"So in engineered valves, we haven't raised prices as you know that's still a struggling market and we're competing for every project we can get.
+
+",28,0,0.0
+246,"In distributed valves, we raised prices 5% effective January 1. ",10,0,0.0
+247,We expect that that is going to stick. ,8,0,0.0
+248,"Now you're not seeing the impact of that yet because we're still shipping through Q1, we're shipping backlog. ",21,0,0.0
+249,So we had an acceleration of orders in Q4 that you might remember all of that's at the old pricing and we're shipping that backlog. ,27,1,0.037037
+250,"So you don't see the impact of that 5% yet, but that 5% was across the board in distributed valves.
+
+",21,0,0.0
+251,The other product line where we've been raising prices is instrumentation and sampling. ,14,0,0.0
+252,We had a price increase that went into effect in October of last year. ,14,0,0.0
+253,"We're getting good traction on that increase, that's an annual increase that we do every year. ",18,0,0.0
+254,And then we do more targeted surgical increases through the year in instrumentation and sampling as well. ,17,0,0.0
+255,"In refinery valves and Reliability Services, we haven't raised prices in the last 12 months.
+
+",16,0,0.0
+256,"A lot of those are project based jobs and like engineered valves, Patrick, so it's a little difficult to just do a blanket price increase.
+
+",26,0,0.0
+257,"Okay, that's helpful. ",4,0,0.0
+258,And just want to switch gears to A&D. ,9,0,0.0
+259,I understand the orders were you know facing a pretty tough comp from the defense side. ,16,0,0.0
+260,I want to give you guys a chance it sounds like the commercial side is pretty strong. ,17,0,0.0
+261,"I wanted to give you guys a chance to talk a little more about sort of order growth and the order intake on the commercial side specifically you know maybe any additional color there would be helpful?
+
+Yes, Patrick. ",39,0,0.0
+262,Let me give you some color there. ,7,0,0.0
+263,"So, on the defense side as you mentioned it's a tough compare. ",13,0,0.0
+264,"If you recall last year, we got the Joint Strike Fighter and two lots of the Multi-Mission Maritime Aircraft in the first quarter of 2017. ",25,0,0.0
+265,So this year we don't get any MMA orders and the Joint Strike Fighter order has been pushed out of Q4. ,22,0,0.0
+266,"Those are two large orders that are creating a bit of a difficult compare, but with that said, good order intake for a lot of the missile programs, a lot of the UAV launches side as well.
+
+",37,2,0.054054
+267,"On the Commercial side, the build rates are up from the single-aisle where there's the A320 program, with the Boeing 737, the build rates are going up as you recall A320s were up to about 56 aircraft a month by Airbus. ",42,0,0.0
+268,The Boeing 737's a little over 52 aircraft a month. ,11,0,0.0
+269,So we're seeing good growth there. ,7,0,0.0
+270,"And the other piece to keep in mind is that with respect to the defense just to mention, one of the programs that we don't generally talk a lot about is the tanker program the 767, where we have good content on that, and you've got about 25 aircraft a year that are coming out of that program as well.
+
+",62,0,0.0
+271,"And then last I would just add that we have a good sized Navy business now particularly with the addition of the Fluid Handling defense business and increased budgets have been approved, increased build rates on carriers and submarines are leading to expected growth here in 2018 and 2019 on order intake. ",52,0,0.0
+272,"So we feel pretty good about that piece of the business as well.
+
+",13,0,0.0
+273,"And let me just add one last thing that just came to mind here with respect to the commercial business, a lot of that fluid controls and actuation that we ship out of our Corona business in California those orders were actually up close to 20% in the quarter. ",49,0,0.0
+274,"So, it's being overwhelmed a little bit by the tough compare, but the commercial piece is up nicely.
+
+Okay. ",20,0,0.0
+275,That's helpful. ,3,0,0.0
+276,"And I guess I just want to be clear then, it looks like the projects that sort of – that you guys are not seeing, come through in the first quarter are being pushed to the fourth. ",36,0,0.0
+277,"But netting those out for the entire year, defense orders should be fairly positive year-over-year then?
+
+Agreed.
+
+Correct.
+
+Okay. ",19,0,0.0
+278,"That's all I have. Thank you.
+
+Great. Thanks.
+
+Thank you .",11,0,0.0
+279,Our next question is coming from John Franzreb from Sidoti & Company. ,11,2,0.181818
+280,"Your line is now live.
+
+",5,0,0.0
+281,"Good morning, guys.
+
+",3,0,0.0
+282,"Good morning, John.
+
+",3,0,0.0
+283,"Good morning, John.
+
+",3,0,0.0
+284,"On the Industrial side of the business, can you just talk a little bit about the disconnect in pump sales in North America versus Europe? ",25,0,0.0
+285,"You mentioned something about the marine market, is that the case, can you just provide a little bit more color that would be helpful?
+
+",24,0,0.0
+286,"John, are you asking on orders or sales?
+
+On shipments.
+
+Okay. ",11,0,0.0
+287,"Is there any particular market that you – that the shipments aren't going out the door in North America Rajeev?
+
+",20,0,0.0
+288,"The power market is a little softer.
+
+Okay. ",8,0,0.0
+289,"And you're going to get that back in the second quarter?
+
+",12,0,0.0
+290,"You'll see sequentially, you'll see the shipments in the Americas for pumps will grow meaningfully.
+
+Correct.
+
+Perfect. Okay. ",20,0,0.0
+291,"And I just want to get your sense on the Energy side of the business, I guess two things. ",19,0,0.0
+292,"Scott, it sounds like you're more positive on the engineered valve side, even though you've taken about a slight loss in the quarter. ",25,1,0.04
+293,"Are you willing to say we've reached the bottom here given some of the audit trends that you're seeing and the quotation activity?
+
+",25,0,0.0
+294,"And secondly on the distributed valve side, you said that you're ramping up production what are your thoughts about your customers' inventory levels, how close you think you are to equilibrium or you think the audit trends are going to be pretty strong for the balance of the year?
+
+So, okay. ",52,0,0.0
+295,I'll start with EV. ,5,0,0.0
+296,So I was actually in the Middle East a few weeks ago meeting with a lot of our customers. ,19,0,0.0
+297,And so I got a decent amount of color from them on how they're feeling as well. ,18,0,0.0
+298,"I think when you say we reached the bottom, I put it in my personal opinion is that we have. ",20,0,0.0
+299,We are seeing more activity now than we were seeing a quarter ago or even the quarter before that. ,19,0,0.0
+300,"Our customers are telling us that they intend to – they're finalizing projects, they're sending us RFQ's, things are – the wheels are starting to turn again in the Middle East in a more meaningful way than what we've seen in the past.
+
+",45,0,0.0
+301,So the orders that we saw in Q1 are off of a very low base but we're a lot better than what we saw in Q4 and Q3 of last year. ,32,0,0.0
+302,We're expecting similar order intake here in Q2 and then we expect it to get meaningfully better in the back half. ,22,0,0.0
+303,Now what does that mean for revenue? ,7,0,0.0
+304,We're probably not going to see significant revenue in this business until late in the year and in 2019. ,20,0,0.0
+305,I think 2019 is a much better year in engineered valves than 2018 will be. ,15,0,0.0
+306,But to directly answer your question I do think we're bottom tier. ,13,0,0.0
+307,"We bottomed in Q4 last year, Q1 this year and I think it starts getting better from here.
+
+",18,0,0.0
+308,"The – with respect to distributed valves, we believe that we're at a point where the customers are not – are no longer building up inventory in a meaningful way. ",29,0,0.0
+309,"So, we believe that the order intake that we saw in Q4 and Q1 if you kind of correct for the price increase in the Poland, that's about the run rate that we expect in Q2 and with maybe some modest growth in the back half.
+
+",47,1,0.021277
+310,But we don't see any inflection point up or down in this market. ,14,0,0.0
+311,Our customers are telling us that they are focused on disciplined profitable cash flow positive growth and managing that. ,19,0,0.0
+312,"So as you know there's some bottlenecks in the industry in North America that are being managed that are going to probably keep somewhat of a lid on it, so we won't see a big inflection. ",38,1,0.026316
+313,"But the order run rate that we're seeing today we expect it to grow modestly through the year.
+
+Perfect.
+
+",20,0,0.0
+314,And John let me just add a little bit of color to Scott's comments. ,15,0,0.0
+315,"With respect to engineered valves, one of the key metrics that we look at in the business tracks are those projects that complete the final investment decision, the FID milestone that then are really in shape to kind of go forward. ",41,0,0.0
+316,"In 2017, there was a significant number of projects that completed that milestone including for some offshore FPSO type of project, so that's positive.
+
+",25,0,0.0
+317,"And I think 2017 was double of 2016 actually.
+
+Right. ",10,0,0.0
+318,"And then the second piece on distributed valves with respect to the customer inventory, we are – it's a good balance. ",21,0,0.0
+319,"And so as the stocking orders get filled and sold, we are seeing that kind of that cycle continue as well.
+
+",21,0,0.0
+320,Excellent color both of you. ,5,0,0.0
+321,Two other quick questions. ,4,0,0.0
+322,"In regards to the P&L, I was just wondering if there are any absorbed integration cost that you didn't call out in the quarter, anything related to consulting costs anything that might have impact the margins. ",38,0,0.0
+323,"And also, could you elaborate more on the other income item, what's FX, what's the pension part, can you break that out a little bit for us? Thank you.
+
+Sure. ",32,1,0.03125
+324,"Sure absolutely, John. ",3,0,0.0
+325,"With respect to integration costs, just to clarify, we look at the costs associated with the Fluid Handling acquisition in two categories. ",22,0,0.0
+326,"Those costs that are separation related, where I'm paying for example the transition services agreement to Colfax. ",18,0,0.0
+327,"And those are segregated and adjusted out of operating income.
+
+",10,0,0.0
+328,"The other bucket of costs, are integration related that as you suggest, we might hire a consultant to help us with a particular project. ",24,2,0.083333
+329,And those remain as an operating expense in our numbers here. ,11,0,0.0
+330,That was to the tune of close to $1 million in Q1. ,12,0,0.0
+331,"We would expect a similar run rate in Q2 and then it will diminish in Q3 and Q4.
+
+Great.
+
+",19,0,0.0
+332,And the reason it is income this year versus what you might have seen in the prior years is twofold. ,20,2,0.1
+333,One is most of the pension numbers now relate to the Fluid Handling businesses we acquired. ,16,0,0.0
+334,And when you do the acquisition you do kind of a clean sheet fresh accounting start. ,16,0,0.0
+335,"So all of the old actuarial losses get wiped out and the return on planned assets ends up being income for us, as we look ahead.
+
+Perfect. ",27,1,0.037037
+336,"Thank you very much, Rajeev.
+
+",5,0,0.0
+337,"You're welcome, John.
+
+Thank you. ",6,0,0.0
+338,Our next question today is coming from Nathan Jones from Stifel. ,11,1,0.090909
+339,"Your line is now live.
+
+",5,0,0.0
+340,"Good morning, everyone.
+
+",3,0,0.0
+341,"Good morning, Nathan.
+
+",3,0,0.0
+342,"Good morning, Nathan.
+
+",3,0,0.0
+343,Not much to talk about today. ,6,0,0.0
+344,"There's not very much going on.
+
+",7,0,0.0
+345,"A lot of moving pieces.
+
+",5,0,0.0
+346,I would like to talk a little bit about the Critical Flow business here to start with. ,17,0,0.0
+347,It under performed by quite a wide margin in 2017 your expectations. ,12,0,0.0
+348,When you purchased that business you talked about doubling orders in the first quarter. ,14,0,0.0
+349,Refineries placing orders. ,3,0,0.0
+350,Certainly the demand picture looks a bit better here. ,9,0,0.0
+351,"Does this bounce back in at the start of 2018 start to get this business towards where you expected it to be in the first place, are we still operating below that level, or just any thoughts you have around that business?
+
+So – yeah. ",44,0,0.0
+352,"I'll take that, and you can jump in, Rajeev. ",10,0,0.0
+353,So you're right underperformed in 2017 in the sense that the order intake is something that wasn't there last year. ,22,0,0.0
+354,"The orders that we're seeing now are in Q1 are slightly better than where we expected it to be when we put together the investment thesis, if you will. ",30,1,0.033333
+355,The – so is it going to hold? ,7,0,0.0
+356,We hope it holds where it is. ,7,0,0.0
+357,We know it's going to be strong through the remainder of the year. ,14,0,0.0
+358,"But if I look at what's happening right now, I'd say we're seeing order intake that's better than what we originally expected when we bought the company.
+
+So...
+
+Okay.
+
+",33,0,0.0
+359,"And just to add a little bit color to that, Nathan, we're seeing good bookings on the DeltaValve capital fees, which is I think if you recall the place where we had the largest amount of kind of stress with respect to orders being pushed out and these orders are in the U.S. as well. ",57,2,0.035088
+360,"Marathon, the Garyville refinery we have a big project out of Turkey in Tüpraş. ",15,0,0.0
+361,So there are some good projects there as well as the aftermarket on the TapcoEnpro. ,15,0,0.0
+362,"Our estimate today with respect to 2017 versus 2018 will be much stronger, high double-digit digits maybe even mid-teens. ",19,0,0.0
+363,But do we get back to 2014 top levels? ,9,0,0.0
+364,"We don't think so at this point, but we could be surprised on the upside.
+
+",16,0,0.0
+365,And you guys also noted that that was one of the business where you've yet to raise prices. ,19,0,0.0
+366,Those are some pretty large pieces of steel that you're putting in there. ,14,0,0.0
+367,"So, I'm sure you're dealing with some steel and raw material cost inflation here? ",16,0,0.0
+368,Are there plans to raise businesses to raise prices here? ,10,0,0.0
+369,Have you reduced the cost of these products? ,8,0,0.0
+370,"How are you protecting margins in that business?
+
+Okay. ",9,0,0.0
+371,So there's a couple of ways – a couple components to the answer here. ,14,0,0.0
+372,"So the – this is – there's a project and an aftermarket piece of this business, and in the project business we price every project, we have to get the maximum price that we can get. ",35,0,0.0
+373,"And if you break the business into a couple of pieces, the DeltaValve project piece we don't have a lot of competition. ",23,2,0.086957
+374,"It's not fiercely competitive, is what I should say, some of our products are unique, very unique in some cases. ",21,0,0.0
+375,"So we have a decent amount of pricing power, and we're very happy with the margins that we get in that piece of the business.
+
+",26,0,0.0
+376,"When you look at the aftermarket, we feel similarly. ",9,0,0.0
+377,"We are uniquely qualified to do the aftermarket work and we're able to get very good pricing on aftermarket, and that's for both the DeltaValve and the TapcoEnpro piece of the business.
+
+",34,0,0.0
+378,"For TapcoEnpro capital projects, there's more competition. ",8,0,0.0
+379,"It's more – there's more pricing pressure in that market, and that's the spirit if you will of the business that's being moved to India right now. ",30,0,0.0
+380,So we are focused very much on addressing the cost piece of that business in responding to the competition in the market overall. ,23,0,0.0
+381,"So yeah, we push price when we can, but that's a more competitive piece of the business.
+
+",18,0,0.0
+382,"So, is it fair to say on that capital project side there in the TapcoEnpro business that your – despite having increased raw material costs and not raising prices overall that you've been – that you're able to take costs out of that business to protect margins?
+
+Correct. ",48,0,0.0
+383,"That's exactly right.
+
+Okay. ",5,0,0.0
+384,"So in the Fluid Handling business, you talked about seeing more cost opportunities than you thought unnecessary cost that you can get out. ",23,1,0.043478
+385,"Can you give us a little more color on that, maybe the scale of that and the timing?
+
+Sure. Sure, Nathan. ",21,1,0.047619
+386,We've looked at really the G&A piece quite hard. ,11,0,0.0
+387,Think of it as kind of the divisional group structure and the set up around that. ,16,0,0.0
+388,And we think there's some good opportunities there. ,9,0,0.0
+389,"We're obviously being very careful with respect to the other parts of SG&A specific with selling and engineering, that's – we think that that's – it's important to keep the new product development and the growth part of it invested in. ",44,0,0.0
+390,But it's really kind of the G&A structure that we're looking at hard. ,16,0,0.0
+391,"And some of it is synergy related in the sense that we can combine IT functions is a good example where we can get some incremental synergies than what we anticipated walking into the deal and then there are some areas where we're actually adding a little bit of cost to kind of beef up the team.
+
+",58,2,0.034483
+392,So let me add to that a little bit. ,9,0,0.0
+393,"So there's the piece that Rajeev referred too, it's maybe you can call the group headquarters cost that we're trying to understand that, that seem quite large. ",30,1,0.033333
+394,"And then there's other pieces of the SG&A, OpEx in Europe specifically in our European piece of the business as a percentage of sales is significantly higher than what you see in the America or what you see in other parts of CIRCOR. ",45,0,0.0
+395,"So we're digging into that to try to understand what's driving that in Europe, is there a good reason for and are there opportunities to reduce that.
+
+Okay. ",30,0,0.0
+396,Then I'm going to sneak one more in on the higher than expected past-due backlog in the Fluid Handling business there. ,22,0,0.0
+397,"Seeing a lot of Fluid Handling business over the years and seeing past-due backlog a fair bit over the years, it tends to take a lot longer than people think to clear that out of the system. ",37,0,0.0
+398,"Can you talk about what you guys and how much it is, how big of a problem it is and what actions you guys are taking to ensure getting that out as quickly as possible?
+
+Yeah. ",36,1,0.027778
+399,"In terms of sizing, Nathan, its – I think it was probably – it's not – there's two pieces to this. ",20,1,0.05
+400,There's a piece of it that's part of what stays in the Industrial and there is a piece of it that's part of the Aerospace & Defense business now. ,31,0,0.0
+401,And I would say that let's put it this way. ,11,0,0.0
+402,Revenues in the quarter should have been up probably 10-ish percent more if we were being able to execute on that backlog. ,22,1,0.045455
+403,With respect to clearing it we absolutely understand and – what's involved and what it takes and that's why we have J. ,23,0,0.0
+404,Lapointe and Mike Archer specifically involved from an operational standpoint to do that. ,13,0,0.0
+405,"And Mike Archer is actually the Head of Operations that's in charge of the integration and dealing with items like past-due backlog.
+
+",23,0,0.0
+406,I think a couple of extra comments here is we – we've dealt with these kinds of issues at CIRCOR in the past and the specific team has. ,28,0,0.0
+407,So this is something that we do know how to do. ,11,0,0.0
+408,"The majority, more than half of the past-due backlog is in the defense piece of the business that moved to Aerospace & Defense. ",22,0,0.0
+409,This is something that we're managing closely with the Navy. ,11,0,0.0
+410,There's not a customer risk here with this past-due backlog that you might be concerned about. ,17,0,0.0
+411,We're managing it well with the Navy. ,8,0,0.0
+412,They understand what we're doing. ,6,0,0.0
+413,"They understand the plan to burn it down.
+
+",8,0,0.0
+414,The remainder of the backlog is spread between the Americas and Europe on the Industrial side and it's smaller and the age of the past-due is lower than what we're dealing with on the defense side. ,38,0,0.0
+415,So we feel better about that too. ,7,0,0.0
+416,"So yes it is going to take time particularly the Navy backlogs, but we're working with the Navy and they're working with us, so I think it's going to be okay.
+
+",34,0,0.0
+417,"Okay, thanks very much. ",4,0,0.0
+418,"I'll pass it on.
+
+Thanks, Nathan.
+
+Thank you. ",9,0,0.0
+419,Our next question is coming from Brett Carney from Gabelli & Company. ,11,1,0.090909
+420,"Your line is now live.
+
+",5,0,0.0
+421,"Hey guys, good morning.
+
+",4,0,0.0
+422,"Good morning, Brett.
+
+",3,0,0.0
+423,"Good morning, Brett.
+
+",3,0,0.0
+424,"I just want to ask on the pickup a bit in commercial marine activity that you're seeing whether that's primarily related to the aftermarket or whether the OE piece of that and I know you guys said you expect the activity to moderate a bit going to Q2, maybe your outlook for the back half of this year and heading into 2019 for that piece of the business?
+
+",70,1,0.014286
+425,"So the majority of the increased – improved activity we're seeing is actually not aftermarket, it's more on the OEM side and it's based on increasing ship building activity in the back half of last year, it's on the Merchant Marine side of our commercial marine business as opposed to the offshore vessel, the OSV. ",58,2,0.034483
+426,"So the Merchant Marine side we're seeing good growth OEM not aftermarket and we're not seeing that on the OSV side yet.
+
+",24,0,0.0
+427,"Brett, one of the metrics you can take a look at is the freight rates that's up nicely, there is some indices on that front as well and that's helping do some of that shipbuilding activity that allows us to sell our pumps. ",45,0,0.0
+428,So there is probably about a three- to four-month lag between when the shipbuilding is occurring versus when we get an order. ,22,1,0.045455
+429,"So that's another key metric to look at.
+
+Great. ",10,0,0.0
+430,"Thank you guys.
+
+",3,0,0.0
+431,"You're welcome.
+
+Thank you. ",5,0,0.0
+432,Our next question is a follow-up from John Franzreb from Sidoti & Company. ,12,2,0.166667
+433,"Your line is now live.
+
+",5,0,0.0
+434,"Yeah, just quickly on the Joint Strike Fighter orders that you referenced earlier, that you expected in the fourth quarter, will that ship in 2018, or will that ship in 2019?
+
+",31,3,0.096774
+435,"That would ship in 2019, John. ",6,0,0.0
+436,"So we get the orders every year so the pipeline fills up, so the 2018 shipment pipeline is full and but there is long lead time, there is material deliveries et cetera but that would ship primarily in 2019.
+
+Okay. ",40,0,0.0
+437,"And none of that would fall into 2018, got it.
+
+",10,0,0.0
+438,Only on the occasion that for some reason it came in earlier than what we're thinking today that could happen. ,21,0,0.0
+439,"But I don't think that's likely at this point.
+
+Great. ",12,0,0.0
+440,"Thank you, Rajeev.
+
+",3,0,0.0
+441,"You're welcome.
+
+Thank you. ",5,0,0.0
+442,Your next question is a follow-up from Charlie Brady from SunTrust Robinson Humphrey. ,13,1,0.076923
+443,"Please proceed with your question.
+
+Hi, guys. ",7,0,0.0
+444,"This is actually Patrick Wu again, thanks for taking the follow-up. ",11,0,0.0
+445,"Just on the Industrial side, I just want to make sure I heard correctly you guys raised prices for pumps across the board and the effect of a half of the segment. ",32,0,0.0
+446,And I think that was implemented in May 1st. ,9,1,0.111111
+447,So I just wanted to understand the cadence of margins sort of in the second quarter and also for the second half of the year. ,25,0,0.0
+448,"Can you talk a little bit more about that?
+
+",9,0,0.0
+449,"So, let me clarify the pricing and then I'll let Rajeev talk about the cadence of margins. ",18,0,0.0
+450,"So the pricing is it is across the board, but as we have in many of our other businesses, we have long-term agreements with some customers. ",26,0,0.0
+451,"So, we're raising prices in the 4% to 5% range that's going to be applicable to roughly half of the business, so I think that's the way to think about kind of the net effect. ",38,0,0.0
+452,"And there's usually a little breakage as well that you would have on that, so you take half of the business getting 4% to 5% with some breakage. ",29,0,0.0
+453,"I'll let Rajeev comment on.
+
+",6,0,0.0
+454,"Yeah, from a margin standpoint Patrick we will start to see an improved cadence here a little bit in Q3, but a lot more in Q4. ",26,1,0.038462
+455,"So just based on shipping the backlog, getting new orders, have those new orders priced and shipped, we would expect to see some really nice margins as we close out the year in Q4.
+
+Okay. ",35,0,0.0
+456,"Thanks for all the color.
+
+Thank you. ",7,0,0.0
+457,"Ladies and gentlemen, that does conclude today's teleconference. ",9,0,0.0
+458,You may disconnect your line at this time and have a wonderful day. ,13,1,0.076923
+459,We do thank you for your participation today.,8,0,0.0

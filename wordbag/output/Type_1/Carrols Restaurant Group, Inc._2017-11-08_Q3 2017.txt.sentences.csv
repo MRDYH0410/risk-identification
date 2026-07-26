@@ -1,0 +1,539 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would like now to turn the conference over to Paul Flanders, Chief Financial Officer. ",15,0,0.0
+1,"Please go ahead, sir.
+
+Good morning. ",6,0,0.0
+2,"By now you should have the access to our earnings announcement released earlier this morning, which is available on our website at www.carrols.",24,0,0.0
+3,"com under the Investor Relations section.
+
+",6,0,0.0
+4,"When we refer to acquired restaurants today, we'll be discussing those restaurants acquired from 2015 through 2017. ",18,0,0.0
+5,"While our legacy restaurants include all of the company's other restaurants including the restaurants acquired before 2015.
+
+",18,0,0.0
+6,"With that said, I will now turn the call over to the president and CEO, Carrols Restaurant Group, Dan Accordino.
+
+",20,0,0.0
+7,"Thanks, Paul, and good morning, everyone. ",6,0,0.0
+8,Overall we had a mixed performance during the third quarter. ,10,0,0.0
+9,"Although we achieved strong growth on the top line, our growth in adjusted EBITDA was more modest as we continue to experience margin pressures from the ongoing level of promotional activity as well as higher commodity and labor costs. ",39,0,0.0
+10,Restaurant sales increased 19.,4,0,0.0
+11,"4% in the third quarter, compared to the prior year period, reflecting sales contributions from our most recently acquired restaurants, along with a very strong 7.",26,0,0.0
+12,"5% increase in comparable restaurant sales.
+
+",6,0,0.0
+13,The gain in comparable restaurant sales consisted of a robust 4.,11,0,0.0
+14,8% increase in average check and a healthy 2.,9,0,0.0
+15,7% increase in customer traffic. ,5,0,0.0
+16,Sales were strong across all day parts with notable contributions from both premium and value-oriented promotional offerings. ,17,0,0.0
+17,"Key drivers included the new 2 for $6 WHOPPER Mix and Match promotion, the premium Rodeo King and Mushroom and Swiss Kings sandwiches along with the Chicken Parmesan Sandwich and our Crispy Buffalo Chicken Melt. ",35,0,0.0
+18,"These also had a favorable impact on increasing our average check.
+
+",11,0,0.0
+19,"Our guests also enjoy BURGER KING's expanded milkshake line with offerings such as the OREO Shake, FRUIT LOOPS Shake and Lucky Charm Shake. ",24,0,0.0
+20,Our breakfast day-part continued to perform well. ,7,0,0.0
+21,"Promotions included the 2 for $4 Mix and Match breakfast sandwiches, featuring our newly – new freshly baked biscuits along with CROISSAN'WICH, various breakfast BURRITO offerings and our three pancake deals for $0.89.
+
+",34,0,0.0
+22,"Lastly, our October sales trends remained strong, giving us a good start for the fourth quarter. ",16,0,0.0
+23,"In the third quarter, restaurant level EBITDA and adjusted EBITDA both increased on an absolute basis over the prior year period, enabling us to leverage a number of expenses given our strong sales performance.
+
+",34,0,0.0
+24,"As I said earlier, however, the growth in EBITDA was modest due to continued margin pressures, primarily from cost of sales and restaurant labor expense. ",25,0,0.0
+25,"As a result, adjusted EBITDA margin contracted 102 basis points compared to the third quarter of 2016. ",17,0,0.0
+26,We expect sales trends to remain firm for the balance of the year and have raised our top-line guidance. ,19,0,0.0
+27,"However, as cost headwinds continue to pressure margins in the fourth quarter, we are lowering our adjusted EBITDA guidance to reflect these cost pressures and our operating results for the first nine months of the year. ",36,0,0.0
+28,"Paul will discuss our guidance in greater detail.
+
+",8,0,0.0
+29,"In terms of acquisitions, we have acquired 60 restaurants in 2017 and the integration of these locations is progressing well. ",20,0,0.0
+30,We also anticipate completing the acquisition of four restaurants in Maine over the next couple of weeks and we have a number of other possible transactions that we are evaluating. ,30,1,0.033333
+31,"As detailed in our press release this morning, we have provided some initial guidance for 2018. ",16,0,0.0
+32,"We expect BURGER KING's marketing and promotional strategy will continue to drive sales and that cost pressures and key inputs namely food costs and labor will begin to ease somewhat in the coming year.
+
+",35,1,0.028571
+33,"We also expect that reductions in our non-discretionary capital expenditure should generate increased free cash flow available to fund growth initiatives, specifically restaurant acquisitions and new unit construction. ",28,0,0.0
+34,"We will further evaluate the allocation of these incremental funds and our available capital as we move forward and provide additional guidance in the future.
+
+",25,0,0.0
+35,"In closing, we are pleased to be experiencing positive momentum from BURGER KING's promotional offerings, which are enabling the brand to increase market share within QSR. ",27,0,0.0
+36,"At the same time, we believe that our acquisition growth strategy is integral to building shareholder value over the longer term and can able us to expand margins as we improve performance of acquired restaurants and further leverage our infrastructure.
+
+",40,1,0.025
+37,"With that, I will now turn the call over to Paul for our financial review.
+
+Thanks, Dan. ",17,0,0.0
+38,Restaurant sales during the third quarter increased 19.4% to $285.,11,0,0.0
+39,2 million with restaurants acquired since the beginning of 2015 contributing $59.,12,0,0.0
+40,6 million of sales compared to $26 million in the third quarter of last year. ,15,0,0.0
+41,Comparable restaurant sales increased 7.,5,0,0.0
+42,5% reflecting a 4.,4,0,0.0
+43,"8% increase in average check, including 2.",7,0,0.0
+44,"5% of menu pricing, along with a 2.",8,0,0.0
+45,7% increase in customer traffic. ,5,0,0.0
+46,Comparable restaurant sales increased 7.,5,0,0.0
+47,5% in our legacy restaurants and 7.,7,0,0.0
+48,"7% in our acquired restaurants.
+
+",5,0,0.0
+49,"In the year ago period, comparable restaurant sales were flat. ",10,0,0.0
+50,Adjusted EBITDA was $24.,4,0,0.0
+51,"2 million in the third quarter, compared to $22.",9,0,0.0
+52,7 million in the prior year period while adjusted EBITDA margin decreased to 102 basis points to 8.,18,0,0.0
+53,"5% of restaurant sales due to the factors Dan mentioned earlier.
+
+",11,0,0.0
+54,Restaurant level EBITDA was $37.,5,0,0.0
+55,7 million in the quarter compared to $34.,8,0,0.0
+56,8 million in the third quarter of 2016. ,8,0,0.0
+57,Restaurant level EBITDA margin was 13.,6,0,0.0
+58,2% of restaurant sales and 136 basis points lower than the prior year period. ,14,0,0.0
+59,"Cost of sales as a percentage of restaurant sales was 197 basis points higher in the third quarter compared to the prior year.
+
+",23,0,0.0
+60,"This included the impact of commodity inflation, particularly higher ground beef prices, which lingered through much of the quarter. ",19,0,0.0
+61,Beef cost in the third quarter was $2.,8,0,0.0
+62,21 per pound or more than 11% above the third quarter of 2016. ,13,0,0.0
+63,Beef prices did however recede to $2.,7,0,0.0
+64,09 per pound in September and have remained at or below that level so far in the fourth quarter. ,19,0,0.0
+65,"Cost of sales were further impacted by higher promotional discounting compared to the prior year period, and by negative sales mix changes due to higher cost on certain new or limited time premium sandwiches. ",34,0,0.0
+66,Effective menu pricing of 2.,5,0,0.0
+67,5% in the quarter offset some of this impact. ,9,0,0.0
+68,Restaurant labor expense increased 41 basis points to 32.,9,0,0.0
+69,"1% of restaurant sales compared to the prior year quarter due primarily to a 7% increase in our average hourly rate, and some reduced labor efficiency due to the higher promotional levels. ",32,0,0.0
+70,"Due to strong sales gains we were however able to leverage our restaurant management costs.
+
+",15,0,0.0
+71,General and administrative expenses were $14.,6,0,0.0
+72,"7 million in the third quarter compared to $13 million in the prior year period, and decreased 30 basis points to 5.2%. ",23,0,0.0
+73,Note that G&A expenses in the third quarter of 2017 included $0.,13,0,0.0
+74,5 million of acquisition cost and $0.,7,0,0.0
+75,"7 million of stock compensation costs, which together were $0.",10,0,0.0
+76,3 million higher than in the previous year. ,8,0,0.0
+77,Net income was $2.,4,0,0.0
+78,8 million in the third quarter of 2017 or $0.,10,0,0.0
+79,06 per diluted share compared to net income of $4.,10,0,0.0
+80,5 million or $0.,4,0,0.0
+81,"10 per share in the prior year period.
+
+",8,0,0.0
+82,"Net income in the third quarter of 2017 included $1 million of impairment and other lease charges, $0.",18,0,0.0
+83,5 million of acquisition expenses and a $0.,8,0,0.0
+84,4 million insurance gain from a restaurant fire. ,8,0,0.0
+85,For the same period last year net income included $0.,10,0,0.0
+86,7 million of impairment and other lease charges and $0.,10,0,0.0
+87,"5 million of acquisition expenses.
+
+",5,0,0.0
+88,Adjusted net income was $3.,5,0,0.0
+89,5 million or $0.,4,0,0.0
+90,08 per diluted share compared to $5.,7,0,0.0
+91,7 million or $0.,4,0,0.0
+92,13 per diluted share in the prior year period. ,9,0,0.0
+93,"Because we have full valuation allowance on net deferred income tax assets until the fourth quarter of 2016, we did not record any income tax expense in the third quarter of 2016. ",32,0,0.0
+94,"For comparability to our 2017 results, adjusted net income for the third quarter is presented with a normalized tax provision as if the valuation allowance had been reversed prior to 2016.
+
+",31,0,0.0
+95,Total capital expenditures were $17.,5,0,0.0
+96,9 million in the third quarter of 2017 and $44.,10,0,0.0
+97,7 million for the first nine months. ,7,0,0.0
+98,"At the end of the third quarter, our cash balances were $43.",12,0,0.0
+99,"8 million, and total outstanding debt was $282.4 million.
+
+",10,0,0.0
+100,I will now review our updated guidance for 2017. ,9,0,0.0
+101,"As a remainder, other than the restaurant acquisitions already completed through the first nine months of the year, our guidance does not include any impact from potential acquisitions that we might complete during the fourth quarter.
+
+",36,1,0.027778
+102,We expect total restaurant sales to be $1.,8,0,0.0
+103,07 billion to $1.,4,0,0.0
+104,"08 billion, including an estimated 3.8% to 4.",9,0,0.0
+105,2% growth in comparable restaurant sales. ,6,0,0.0
+106,Our previous estimates were for total sales of $1.,9,0,0.0
+107,05 billion to $1.,4,0,0.0
+108,"07 billion with comparable restaurant sales up 2% to 3%.
+
+",10,0,0.0
+109,"Commodity costs are expected to increase 3% to 4% including a 9% to 10% increase in beef cost, previously 2% to 4% for commodity cost inflation including an 8% to 10% increase in beef costs.
+
+",35,0,0.0
+110,"General and administrative expenses are still expected to be $53 million to $55 million, excluding stock compensation expense and acquisition related costs. ",22,0,0.0
+111,"Adjusted EBITDA is now expected to be $85 million to $90 million, previously estimated at $90 million to $95 million.
+
+",20,0,0.0
+112,Our effective income tax rate is estimated to be negative 6% to negative 8%. ,14,0,0.0
+113,"Previously, this was 18% to 20%. ",6,0,0.0
+114,"Capital expenditures are expected to be $75 million to $85 million, which includes remodeling a total of 30 to 35 restaurants, rebuilding 5 to 7 restaurants and the construction is 12 to 14 new units, including 2 to 3 relocations of existing restaurants. ",43,0,0.0
+115,"Capital expenditures should also include $10 million to $12 million for non-recurring investments in new kitchen production and product holding systems, new training systems and certain POS system upgrades. ",29,0,0.0
+116,"Previously, our total capital expenditure guidance was estimated to be $65 million to $85 million. ",15,0,0.0
+117,"Lastly, we plan to close 20 to 22 restaurants, of which 17 had been closed at the end of the third quarter. ",22,0,0.0
+118,"Our previous estimate was for the closing of 15 to 20 restaurants.
+
+",12,0,0.0
+119,"As Dan indicated, the press release includes some initial guidance for 2018, which I will quickly review. ",17,2,0.117647
+120,These estimates do not include any impact from the potential acquisitions. ,11,0,0.0
+121,This outlook may be further refined and expanded when we release our fourth quarter financial results in late February. ,19,1,0.052632
+122,We expect total restaurant sales to be $1.,8,0,0.0
+123,12 billion to $1.,4,0,0.0
+124,15 billion including a comparable restaurant sales increase of 3% to 5%. ,12,0,0.0
+125,"Commodity cost increases are expected to be somewhat more benign in 2018 and although restaurant wage pressures are expected to continue, wage inflation is expected to be somewhat lower than in 2017. ",32,2,0.0625
+126,Adjusted EBITDA is expected to be $90 million to $100 million. ,11,0,0.0
+127,"And lastly capital expenditures before discretionary growth-related expenditures, namely new restaurant development and acquisitions are expected to be $45 million to $50 million.
+
+",23,0,0.0
+128,Thank you for your time. ,5,0,0.0
+129,"First of all, I'd like to maybe touch on the same-store sales in October. ",15,0,0.0
+130,"Based on your guidance, at least for fourth quarter, I would put same-store sales at least at 4%. ",18,0,0.0
+131,Is that a reasonable point? ,5,0,0.0
+132,"Is my math working correctly?
+
+Yeah. I think so. ",9,0,0.0
+133,"I mean I think the implied guidance is consistent with your math, Bryan.
+
+Okay. ",14,0,0.0
+134,"And can you just tell us how October is from a same-store sales perspective?
+
+",14,0,0.0
+135,We're not going to disclose the actual number. ,9,1,0.111111
+136,"We are in the high single-digits.
+
+Great.
+
+",7,0,0.0
+137,"And in fact, the two-year trends have actually accelerated really since August. ",12,0,0.0
+138,As you know our comps were relatively flat in the third quarter 2016 and we're up by I think about little over 3% in the fourth quarter. ,28,0,0.0
+139,"So the fact that we're comping at that level against more challenging comparisons I think makes us feel pretty good.
+
+Great. ",22,0,0.0
+140,My next question is you know beef has been a headwind and it sounds like at least that headwind is slowing. ,21,1,0.047619
+141,"Is there anything you know mix-wise that's happening on the menu, either protein or promotional that'll cause wither one commodity cost inflation to decrease and/or mix to improve as we look forward?
+
+Yeah. ",36,0,0.0
+142,"I'd say, we're really seeing a shift into two things. ",12,0,0.0
+143,We're selling a lot more WHOPPERs obviously because of the 2 for $6 promotion. ,15,0,0.0
+144,And then the volume of chicken has gone up because of the launch of new Crispy Chicken Sandwich and a whole product line really based around that. ,27,0,0.0
+145,"And that selling has been very successful, and I think our view is that the focus in next year will be concentrated increasingly on the chicken side of the menu.
+
+Fantastic. ",31,0,0.0
+146,"And then labor costs up 7% on an hourly basis, very stiff headwind. ",13,0,0.0
+147,"Would you say you've achieved the peak here and you'd expect kind of labor costs to normalize maybe closer to the 3% range going forward?
+
+",27,1,0.037037
+148,"No, I think we expect there to be some continued pressures. ",11,0,0.0
+149,"I think our view is not at the level that we've seen this year, but certainly still maybe in the 4% or 5% range next year is our outlook at this point.
+
+",33,0,0.0
+150,"And then, you gave us color on next year. ",9,0,0.0
+151,Is there any closures worked into that guidance? ,8,0,0.0
+152,"And if so, can you give us an idea what the range is?
+
+",13,0,0.0
+153,The answer is yes. ,4,0,0.0
+154,There are some closures planned for next year. ,8,0,0.0
+155,"The number I would say is relatively comparable to what we're closing this year, 15 to 20 restaurants approximately. ",20,0,0.0
+156,"The impact of those are pretty nominal however, because they're obviously – they're not negative cash flow but they're very low EBITDA stores. ",25,0,0.0
+157,I think that it's less than $0.,8,0,0.0
+158,"5 million of EBITDA that's tied to the closures.
+
+Yes.
+
+Okay. ",12,1,0.083333
+159,That's it from me. ,5,0,0.0
+160,I'll hand it off. ,5,0,0.0
+161,"Best of luck.
+
+Thanks, Bryan.
+
+Thank you. ",7,1,0.142857
+162,And we can go next to Greg Badishkanian with Citi. ,10,0,0.0
+163,Please go ahead. ,3,0,0.0
+164,"Your line is open.
+
+Hi, guys. ",6,0,0.0
+165,This is actually Fred Wightman on for Greg. ,8,0,0.0
+166,"I think, you said that pricing was 2.",8,0,0.0
+167,5% in the quarter. ,4,0,0.0
+168,"First of all, is that correct? ",6,0,0.0
+169,"And then could you just talk about how much more room you think there is to increase that given some of the margin pressure you're seeing?
+
+",27,0,0.0
+170,"Yes, that's correct. ",4,0,0.0
+171,The effective pricing was 2.,5,0,0.0
+172,5% in the third quarter. ,5,0,0.0
+173,We've maintained that level or maybe slightly above that in the fourth quarter. ,14,1,0.071429
+174,"Right now, given the price increases we've taken, we think would be about 2% for next year and like we'd try to drive that little bit over that.
+
+Okay. Great. ",32,0,0.0
+175,And then I think this is sort of the second quarter or third quarter you've mentioned higher promotional costs just pressuring margins. ,23,0,0.0
+176,"How are you sort of thinking about the headwinds there moving forward?
+
+",12,0,0.0
+177,Well I think certainly one of the reasons I think our lower guidance this year is that the promotional levels have stayed at somewhat higher levels than we anticipated. ,29,2,0.068966
+178,We actually increased the level of promotions sequentially between the second and third quarter. ,14,0,0.0
+179,"I think our view at this point is that the promotions will continue at comparable levels to where we are.
+
+Okay. ",21,1,0.047619
+180,That makes sense. ,3,0,0.0
+181,"And just from an industry perspective, a lot of attention to delivery, have you seen anything from a competitive standpoint as far as that impacting markets, where you compete with some of the bigger QSR burger guys?
+
+This is Dan. ",40,0,0.0
+182,"The answer is no.
+
+Great. Thank you.
+
+All right. ",9,0,0.0
+183,"We can go next to Will Slabaugh with Stephens, Inc. ",10,0,0.0
+184,Please go ahead. ,3,0,0.0
+185,"Your line is open.
+
+Yeah. Thanks guys. ",7,0,0.0
+186,I had a follow-up on the tax rate comment that you made that being negative this year and I think because of tax credits. ,24,0,0.0
+187,"So, I'm curious if you could give me a little bit more color there. ",15,0,0.0
+188,"And then what the cash flow impact is going to be from that for the year?
+
+",16,0,0.0
+189,There's no impact on cash flows. ,7,0,0.0
+190,"As you know, we've got NOLs. ",7,0,0.0
+191,"And what's happening is, because we've lowered the guidance a little bit, the pre-tax number, the credits in relation to the pre-tax numbers are disproportionately high, which is creating an anomaly in the rate.
+
+Got it. Got it. ",40,3,0.075
+192,"And then on the cost of goods impact from the promotions that you mentioned, I wanted to sort of parse out if I could the promotional cadence I guess or the degree of their promotion that you're seeing now versus what you've seen historically, pressuring your cost of goods versus simply we're focusing on some things that are a little bit more beef sensitive, i.e. ",69,2,0.028986
+193,you're selling more WHOPPERs et cetera. ,7,0,0.0
+194,"So, how would you characterize your COGS being impacted by these promotions being more because of beef or more because we're just simply promoting one?
+
+",26,0,0.0
+195,It's a little bit of both to be honest. ,10,0,0.0
+196,"Now the good news is beef prices have receded, and so that's becoming less of a factor and actually sequentially for the third and fourth quarter, it should help cost of sales. ",33,0,0.0
+197,"But obviously the main driver is the promotions themselves and sequentially, we're a little bit higher in the third quarter than we were earlier in the year and certainly compared to last year. ",34,0,0.0
+198,"And I think we'll start lapping that once we get probably past the fourth quarter, but that's primarily what's driving it.
+
+Got you. ",26,0,0.0
+199,And then as far as the store closures that you've mentioned raising those just slightly. ,16,0,0.0
+200,"Are any of those cash flow positive in any significant way?
+
+",11,0,0.0
+201,Not in a significant way. ,5,0,0.0
+202,"I mean, I would characterize similar to how I just described the 2018 closures. ",14,2,0.142857
+203,"I mean, we're not closing restaurants, obviously. ",8,0,0.0
+204,"They're making a lot of cash, it's just they're just marginal units at this point, and that's severely negative, they're breakeven kind of range. ",29,0,0.0
+205,"And it's just they're in [indiscernible] (22:58) where it doesn't make sense to reinvest and do remodels and then invest additional capital.
+
+Makes sense. ",28,0,0.0
+206,And then last thing I had was on labor inflation. ,10,0,0.0
+207,So you mentioned hopefully that's a little bit lower in 2018. ,12,0,0.0
+208,Can you walk us through the thinking there in terms of why we're kind of peaking this year? ,19,0,0.0
+209,"Why that acceleration has occurred and it seems like even end of 3Q probably a little bit maybe worse than what we thought and then why that may come down a little bit for next year?
+
+Yeah. This is Dan. ",40,2,0.05
+210,There are two parts to the wage inflation. ,8,0,0.0
+211,One is minimum wage increases and the other is the competitive environment. ,12,0,0.0
+212,"In New York State, where we have 130-some stores, the minimum wage went up 9.",15,0,0.0
+213,3% 2017 compared to 2016 and will go up another 9.,11,0,0.0
+214,3% 2018 compared to 2017. ,5,0,0.0
+215,"So that obviously has an embedded effect not only in terms of the hourly rates, but also in terms of putting a little pressure on management salaries, because we have some compression.
+
+",32,0,0.0
+216,The reason that we think it will be a tick lower in 2018 compared to 2017 is we're not seeing as much competitive pressure in terms of wages in certain other markets. ,33,1,0.030303
+217,"So that's going to somewhat offset the minimum wage increase in New York, and we don't have significant minimum wage adjustments in any other state in which we do business.
+
+Great. Thank you.
+
+Thank you. ",37,1,0.027027
+218,And we can go next to Brian Vaccaro with Raymond James. ,11,0,0.0
+219,Please go ahead. ,3,0,0.0
+220,"Your line is open.
+
+",4,0,0.0
+221,Thank you and good morning. ,5,0,0.0
+222,On the fourth quarter comps I appreciate the disclosure on October. ,11,0,0.0
+223,"Can you remind me, did your year-over-year comparisons get more difficult as you moved through November and December, and/or were mostly comp trends basically stable in the fourth quarter last year?
+
+",32,0,0.0
+224,They were stronger in October and November. ,7,0,0.0
+225,"The month that perhaps is lower would be December, so were actually lapped by – in October we'd lapped by one of the more significant months already. ",27,1,0.037037
+226,"And we have already talked about how we performed against that number.
+
+Okay. All right. Great. ",16,2,0.125
+227,"And back to the third quarter, you significantly outperformed the U.S. ",12,0,0.0
+228,BURGER KING system with that gap widening out quite a bit here. ,12,0,0.0
+229,"What would you attribute the widening out performance to?
+
+",9,0,0.0
+230,"This is Dan, again. ",4,0,0.0
+231,"I think it's probably a function of a certain amount – it could be geographic, because our Northeast restaurants did very well. ",22,1,0.045455
+232,A certain amount is attributable to the fact that roughly 76% of our entire portfolio now is completely remodeled and re-imaged. ,21,0,0.0
+233,"And in the New York markets, primarily Upstate New York markets where we did very well, we own all of those markets, and consequently I think from a competitive standpoint we do very well there.
+
+All right. ",37,0,0.0
+234,That's great. ,3,0,0.0
+235,"And on the third quarter labor cost, sorry, if I missed it, Paul, what was the year-over-year wage inflation in the third quarter?
+
+",23,0,0.0
+236,"The increase in our hourly rate was 7%.
+
+Okay. ",9,0,0.0
+237,"And it looks like your reported labor costs, if you look at it sort of on a per operating week basis, it was up closer to 10% year-on-year. ",28,0,0.0
+238,"Can you help us bridge the gap between the wage inflation that you're seeing and sort of your reported labor costs?
+
+",22,0,0.0
+239,You tricked me into this question last quarter. ,8,0,0.0
+240,"As I said in my prepared comments, the other one factor that's driving wages. ",15,0,0.0
+241,"We've also have somewhat lower productivity because of the – I'm not saying it's material, but it's had some impact because of the promotional levels. ",28,0,0.0
+242,"Because we're obviously producing when you look at in terms of dollars, we're selling more product at the same sales dollars.
+
+Yes, yes. ",25,0,0.0
+243,"No, that's understandable. ",4,0,0.0
+244,"And is there also a component to it where you're adding hours on some of the more recently acquired units, is that having an impact on that labor line as well?
+
+Yes. Yes. ",34,0,0.0
+245,"These 60 restaurants that we have acquired in 2017, still have not met our labor formula and we expect that they will be on the formula by the end of fourth quarter.
+
+Okay. Sorry. ",34,1,0.029412
+246,"That's helpful.
+
+",3,0,0.0
+247,The primary issue is it takes the same amount of labor to manufacture a WHOPPER that you sell at $4.,20,0,0.0
+248,"69, as it does to sell two of them for $6.
+
+Yeah. Yeah. All right. Understood. ",16,0,0.0
+249,"And then the last one for me, as I think about the 2018, EBITDA guidance, it would seem to imply a return to store margin expansion in 2018. ",28,0,0.0
+250,"Is that correct or is there perhaps maybe some incremental leverage that you expect to see perhaps on the G&A line as well?
+
+",24,1,0.041667
+251,"I think we would expect both.
+
+Okay. All right. Thank you.
+
+Thank you. ",13,0,0.0
+252,And we can go next to Jeremy Hamblin with Dougherty & Company. ,11,0,0.0
+253,Please go ahead. ,3,0,0.0
+254,"Your line is open.
+
+",4,0,0.0
+255,"Good morning, guys. ",3,0,0.0
+256,Thanks for taking the questions. ,5,1,0.2
+257,"I wanted to just explore how you'd get out of this cycle of the discounts, and how you historically have seen it play out. ",25,0,0.0
+258,Why you have a little bit more confidence? ,8,0,0.0
+259,"Because it really appears as though that the industry discounts, which is resulting in all three of the big burger chains, doing quite well on a same-store sales basis, but it doesn't really translate for the franchisees making a lot more money even when you have huge comps like up 7.5%. ",53,1,0.018868
+260,How do you kind of frame up next year in understanding how that cycle gets broken a little bit so that the combination of menu pricing and strong same-store sales actually translates to better margins? ,35,0,0.0
+261,"Do you sense that there is- is there discussion at corporate level for appreciating that, what they're doing is great for the franchisor, but it's hurting the franchisees?
+
+This is Dan. ",33,0,0.0
+262,I think I can only speak to BURGER KING as a franchisor. ,12,0,0.0
+263,I can't certainly speak for the other two. ,9,0,0.0
+264,"I think the mindset with the franchisor certainly is that they're mindful of profitability at the franchisee level, at the restaurant level. ",23,0,0.0
+265,"They're not going to see expanded new store development or growth if franchisees aren't profitable.
+
+",17,0,0.0
+266,"In terms of – and I also think that the sense is that by the three major players continuing to have a balanced approach, which is certainly some level of discounting, but also new product development that their increase in market share relative to many of the more – the smaller and more regional competitors, and that's the mindset.
+
+",58,0,0.0
+267,"In terms of franchisee profitability, if we continued and certainly that comes from growth. ",14,0,0.0
+268,"If we continue to show good sales increases, and we have a more benign commodity cost pressure and we manage labor, and have less increase in wage rates, slower increase in wage rates then we would expect to see increased profitability.
+
+Okay. ",42,0,0.0
+269,That's helpful. ,3,0,0.0
+270,"Paul, if you could maybe clarify a bit, it looks like you're on track for cost of sales to be de-leveraging about 150 basis points this year. ",28,1,0.035714
+271,"Could you quantify the split of that between commodity cost pressures that are unable to be offset by menu pricing versus the discounting, just to give us proportion of impact?
+
+",30,0,0.0
+272,"The answer is, yes, I can talk about. ",8,0,0.0
+273,I don't have the year-to-date numbers right in front of me. ,12,0,0.0
+274,I'll talk to it I think in the context of the quarter which may probably be helpful. ,18,0,0.0
+275,"The discounting is probably – the cost of sales have gone up about 200 basis points year-over-year, about 50 basis points of that's being driven by higher discounting relative to last year, which was also high, you'll recall. ",39,0,0.0
+276,"The commodity impact has been about 140 basis points, half of that due to the higher beef cost. ",18,0,0.0
+277,"The balance being maybe pork and pork chop this year, bacon and sausage. ",13,0,0.0
+278,We've obviously improved the chicken sandwich this year which has had some impact. ,14,0,0.0
+279,And then there has been some effect from the mix because of that as well. ,15,0,0.0
+280,And those are the big components. ,6,0,0.0
+281,"I hope that was helpful.
+
+",5,0,0.0
+282,"Yeah, that's helpful. ",4,0,0.0
+283,"And then I wanted to just come to kind of the acquisition pipeline, first start out with your G&A guidance, which you kept flat. ",25,0,0.0
+284,You mentioned you've got a small deal closing here in Q4. ,12,0,0.0
+285,I think you've got $1.,6,0,0.0
+286,"7 million of acquisition costs year-to-date, what G&A number for the full year is at? ",16,0,0.0
+287,"Is it kind of around to about $2 million even?
+
+",10,0,0.0
+288,"For acquisition costs?
+
+Correct.
+
+",4,0,0.0
+289,I don't have the number handy. ,7,0,0.0
+290,I don't think acquisition costs are going to be significant in the fourth quarter at all. ,17,0,0.0
+291,"It is a small transaction, a lot of the work was done before we've got to the fourth quarter. ",20,0,0.0
+292,"I mean we're obviously handling most everything in house.
+
+Okay. ",11,0,0.0
+293,And then as a follow-up question on that. ,8,0,0.0
+294,"In terms of the acquisition pipeline you've done a bunch of deals this year, not closed as many in the second half of the year. ",26,0,0.0
+295,"What Dan, when you look at the franchisee landscape in the BK system out there and seeing a lot of people who are not making more money this year even when sales are good. ",34,0,0.0
+296,Are you getting more phone calls? ,6,0,0.0
+297,Is there a more active pipeline because there is some frustration on the margin front with franchisees? ,17,1,0.058824
+298,"How should we be thinking about that as we inch closer to 2018 in terms of the opportunity?
+
+",18,0,0.0
+299,"First of all, we didn't do a bunch of deals this year, we only did two. ",17,0,0.0
+300,We did a 43-store acquisition in Cincinnati and a 17-store acquisition in Maryland. ,13,0,0.0
+301,"So, in terms of, we did the number of restaurants that we had hoped to be able to acquire but we really did it in two reasonably good sized deals.
+
+",30,0,0.0
+302,"In terms of the pipeline, I would not characterize the pipeline as a function of franchisee frustration. ",17,0,0.0
+303,"I would characterize the pipeline as being similar to what we've experienced in the past, where you have second or third generation operators which perhaps think it's a good opportunity for them to move on and do something else. ",41,0,0.0
+304,"But yes, we are getting a number of calls and we have opportunities, both that we have reached out to and we have opportunities under our right of first refusal.
+
+",30,1,0.033333
+305,"We've looked at more opportunities in 2017 than we closed on, simply because we didn't agree with the seller's valuation. ",23,0,0.0
+306,"The things that we're looking at for 2018 so far, the valuations are becoming a little more reasonable. ",19,0,0.0
+307,"What we saw in 2017 was sellers attempting to value their restaurants off 2015 and 2016 cash flows, which obviously we didn't agree to.
+
+Right. ",26,0,0.0
+308,We like that discipline. ,4,0,0.0
+309,"And in terms of historically when you've seen margin compression like this at the restaurant level, do you tend to benefit more when these deals happen, because I guess as you look forward to next year in theory you're maybe buying at depressed margin levels, versus a normalized basis considering that the heavy impact of both higher than normal labor inflation as well as commodity costs which are up pretty decently this year. ",75,0,0.0
+310,"Does it typically work out better for you guys in those following years when you acquire?
+
+Yes.
+
+Okay, great. ",19,0,0.0
+311,"Last one, Paul, since you've given us some helpful guidance here on 2018 on the CapEx front. ",18,0,0.0
+312,"How does the kind of initial view look next year to kind of in a similar range $75 million, $85 million in CapEx or what is in the plan as it stands today.
+
+",33,0,0.0
+313,"Well, the guidance that I've provided was focused on non-discretionary CapEx primarily. ",13,0,0.0
+314,"So, I mean the range was $45 million to $50 million and this excludes any growth capital i.e. ",19,0,0.0
+315,"new stores or acquisitions.
+
+Okay.
+
+",5,0,0.0
+316,"I think the point of that is, if you breakout the same for 2017, you'll see that our CapEx, the non-discretionary CapEx is probably $15 million to $20 million lower next year, mainly because of the non-recurring CapEx we had this year, a little bit lower level on the remodeling and so forth. ",54,0,0.0
+317,"We haven't really provided – we won't provide any further guidance on new stores until we get into the February call, but I think you can get a sense for what the free cash flow.
+
+",36,0,0.0
+318,"But is it fair for me to assume, I mean I guess the way that I interpreted that was, based on the prior comments that you will have some new development, it sounds like for next year, and some additional remodels. ",41,3,0.073171
+319,"So we should be assuming a higher number than the $45 million to $50 million overall.
+
+Absolutely.
+
+Okay. All right. Fair enough. ",22,2,0.090909
+320,"Good luck, guys. ",3,0,0.0
+321,"Glad to see those trends remain strong.
+
+Thanks.
+
+Thank you. ",10,0,0.0
+322,And it appears we have no further questions at this time. ,11,0,0.0
+323,"We can go ahead and turn it back over to our management team for any additional or closing remarks.
+
+Okay. Great. ",21,0,0.0
+324,I think we've said enough for the morning. ,9,0,0.0
+325,We thank you for your time and we look forward to reporting back later in February again in the fourth quarter. ,21,0,0.0
+326,"Have a good day.
+
+",4,0,0.0
+327,And this does conclude today's program. ,7,0,0.0
+328,Thank you everyone for your participation. ,6,0,0.0
+329,You may disconnect at any time and have a great day.,11,0,0.0

@@ -1,0 +1,205 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,Good day and welcome to the Bsquare First Quarter 2017 Financial Results Conference Call. ,14,0,0.0
+1,"Today's conference is being recorded.
+
+",6,0,0.0
+2,"At this time, I'd like to turn the conference over to Bsquare's Chief Executive Officer, Jerry Chase. ",19,0,0.0
+3,"Please go ahead, sir.
+
+",4,0,0.0
+4,"During the first quarter of 2017, we continued to make progress towards building a sustainable high-margin proprietary software business around DataV, our Internet of Things offering. ",26,0,0.0
+5,"DataV continues to perform well and in line with customer expectations, which has led to additional opportunities with existing and new customers.
+
+",22,0,0.0
+6,"Though the IoT market is accelerating in terms of development, it is still very much an early adopter market. ",19,0,0.0
+7,"Commensurate with this stage of development, we are focused on building a solid pipeline of pilots across the number of vertical markets.
+
+",22,0,0.0
+8,"Since Q1 ended, we have signed a number of pilot deals with large, high-quality customers and expect to sign more during Q2. ",22,0,0.0
+9,"We anticipate continued traction throughout 2017 and plan on targeted investments in R&D, sales, marketing and customer solutions in order to capitalize on that traction.
+
+",26,1,0.038462
+10,"Early in the quarter, we announced six initial DataV applications. ",10,0,0.0
+11,These applications are targeted at delivering positive business outcomes irrespective of underlying equipment and business processes. ,16,0,0.0
+12,Our focus on applications and positive business outcomes has made it much easier for our sales team to communicate the value of DataV to our customers. ,26,0,0.0
+13,"Consequently, we are seeing increasing opportunities for DataV across multiple vertical sectors, including transportation, oil and gas, manufacturing and energy distribution. ",21,0,0.0
+14,"Though it is early, we are also seeing a shortening of the pilot pipeline with recent pilot wins taking only two to six months from initial discussions to signing.
+
+",29,0,0.0
+15,"As I mentioned, we are pleased that DataV is performing well in initial production deployments, resulting not only in timely cash collections, but also in expansion opportunities. ",27,0,0.0
+16,"Given the size and global nature of many of our DataV customers, we believe there is substantial opportunity for incremental revenue after securing an initial win.
+
+",26,2,0.076923
+17,"Now, let me turn to our traditional revenue drivers. ",9,0,0.0
+18,"With regard to our embedded software resale business, in the first quarter, we experienced a decrease in third-party sales volume. ",20,0,0.0
+19,This is partially due to a number of customers who bought additional Microsoft licenses in the fourth quarter of 2016 in anticipation of Microsoft pricing changes. ,26,1,0.038462
+20,We are also experiencing increased competitive pressure resulting from changes to Microsoft's distribution agreements. ,15,0,0.0
+21,"As you know, we have anticipated these changes for quite some time and have taken steps to address them. ",19,3,0.157895
+22,"We will continue to operate this business leanly in order to maximize cash flow.
+
+",14,0,0.0
+23,"Our professional engineering services business, thanks to structural changes implemented last year, is operating at very high utilization rates, resulting in a return to strong gross margin levels; 27% in Q1. ",31,0,0.0
+24,"We continue to have strong relationships with key customers, including Google, Coca-Cola, Mitsubishi Electric and Toyota. ",16,0,0.0
+25,We are committed to running this business at high utilization rates going forward. ,13,1,0.076923
+26,"As you would expect, we are also exploring DataV opportunities with our traditional business customers.
+
+",15,0,0.0
+27,"Now, I would like to turn the call over to our CFO, Peter Biere, to address our financial performance in the first quarter.
+
+",23,0,0.0
+28,"Thank you, Jerry, and good afternoon everyone. ",7,0,0.0
+29,"First, let's review our revenues for the first quarter. ",10,0,0.0
+30,We reported that revenue during the quarter totaled $22.,9,0,0.0
+31,"8 million, which notably included $3 million in DataV software and support revenues. ",13,0,0.0
+32,"In our last earnings call, we expected Q1 revenues to be in the $19 million to $21 million range, that's without DataV, given the unknowns of adopting ASC 606. ",30,1,0.033333
+33,"So, our traditional business revenues of $19.",7,0,0.0
+34,"8 million fell right in the middle of our expected range.
+
+",11,0,0.0
+35,"Overall, revenues were down 10% from $25.",7,0,0.0
+36,4 million in the first quarter of 2016 and down 15% sequentially from $26.8 million. ,16,0,0.0
+37,I'll break down the changes in revenue by grouping. ,10,3,0.3
+38,Third-party software revenues totaled $16.,5,0,0.0
+39,"8 million for the first quarter, in line with our expectations. ",11,0,0.0
+40,"This is 16% lower than the year-ago quarter and 29% lower from the sequential quarter.
+
+",15,0,0.0
+41,"We experienced a decrease in third-party sales volume in the first quarter, partly explained by a number of customers who bought additional Microsoft licenses in the fourth quarter of 2016 in anticipation of changes following the end of Microsoft's volume purchase programs on December 31, 2016. ",47,2,0.042553
+42,"We also saw an increase in competition for larger third-party software accounts during the quarter as these accounts were previously protected under our Microsoft agreements, though we have yet to see much change in overall gross margins.
+
+",37,0,0.0
+43,We expect the impacts from the changes in the volume purchase programs to continue to affect our third-party software revenues and margins in future quarters. ,25,0,0.0
+44,"However, we continue to fight for market share, but in ways to protect the profitability of this business.
+
+",18,0,0.0
+45,Professional engineering services revenue totaled $3.,6,0,0.0
+46,"4 million this quarter, up 23% sequentially from Q4 and down 36% from the prior-year quarter. ",16,0,0.0
+47,"We completed a couple of DataV service deliveries in the quarter, explaining the sequential increase. ",15,0,0.0
+48,"And as we previously announced, the decline from the year-ago quarter relates to our strategic decision to realign our service capabilities towards DataV.
+
+",23,1,0.043478
+49,"Before we move on, I want to discuss the high points of changing revenue recognition rules. ",16,0,0.0
+50,"As you know, we adopted new contract accounting rules or ASC 606 effective January 1, 2017. ",16,0,0.0
+51,"The new rules, which I'll comment on shortly, essentially clarify how we measure our various contract performance obligations and then provide – or properly determine the periods in which to recognize the revenue.
+
+",33,3,0.090909
+52,We chose to early adopt these rules while DataV is in its infancy and changing now was more advantageous for us. ,21,0,0.0
+53,"The switch to the new rules had little impact on our legacy software and services businesses, but did materially affect our DataV contracts, which contain differing license types and multiple performance obligations.
+
+",32,0,0.0
+54,"As a result of adopting ASC 606, we were able to recognize an incremental $2.",15,0,0.0
+55,"8 million of DataV revenue during the quarter, most of which came following PACCAR's acceptance of contract deliverables. ",19,0,0.0
+56,"Under the old rules, we would have had to spread the PACCAR revenues over the life of the contract.
+
+",19,1,0.052632
+57,"Next, I'll turn to our gross profit and margins. ",10,0,0.0
+58,Gross profit totaled $6.,4,0,0.0
+59,"3 million in the quarter or 27% of revenue, up from 17% of revenue in the prior year first quarter and up from 15% of revenue in the sequential quarter. ",30,0,0.0
+60,We expected margins to be in the 13.,8,0,0.0
+61,5% to 15% range without the impact of DataV. ,9,0,0.0
+62,Blended software and legacy services margins averaged about 18.5% or about 3.,13,0,0.0
+63,5% above our expectations. ,4,0,0.0
+64,There are a lot of moving parts here. ,8,0,0.0
+65,"So, I'd like to address each category separately.
+
+",9,0,0.0
+66,Third-party software gross margins averaged 16.,6,0,0.0
+67,2% in the quarter compared to 14.4% and 14.,10,0,0.0
+68,"8% in the prior-year and sequential quarters, respectively. ",8,0,0.0
+69,"Following the end of our Microsoft volume license purchase programs, we recorded adjustments to close out program accruals that effectively increased third-party margins by about 2% in the quarter. ",29,0,0.0
+70,"Without these adjustments, third-party margins would have been more in line with prior periods.
+
+",14,0,0.0
+71,Engineering services gross margins averaged 27% in the quarter. ,9,0,0.0
+72,That's up from 24.,5,0,0.0
+73,5% in the year-ago quarter and up from 6.,9,0,0.0
+74,7% in the fourth quarter of 2016. ,7,0,0.0
+75,"The improvement over both comparative periods reflects better utilization once we completed our restructuring of this business.
+
+",17,0,0.0
+76,"As discussed last quarter, services margins averaged 18% during Q4 before the impact of final restructuring costs. ",17,1,0.058824
+77,"We believe that our services team is now right-sized to the level of ongoing legacy contractual commitments, allowing us to focus investment to support DataV services.
+
+",26,0,0.0
+78,"Next, I'll speak to operating expenses and our bottom-line results. ",11,0,0.0
+79,Total operating expenses were $6.,5,0,0.0
+80,"2 million this quarter, up from $3.",7,0,0.0
+81,6 million in Q1 of 2016 and from $5.,9,0,0.0
+82,3 million in Q4 of 2016. ,6,0,0.0
+83,"The $900,000 sequential increase included about $400,000 previously dedicated to professional engineering services cost of revenue. ",18,0,0.0
+84,These costs are not new to the business and in quarter were included in operating expenses. ,16,0,0.0
+85,"The balance of the change are incremental costs to support the growth of DataV.
+
+",14,0,0.0
+86,"Comparing to the year-ago quarter, operating costs increased $2.5 million. ",11,0,0.0
+87,"In addition to the professional engineering services cost reassignment I just mentioned, the remaining increases are also attributable to incremental costs to support the growth of DataV.
+
+",27,2,0.074074
+88,"We recorded net income of $202,000 or $0.",9,0,0.0
+89,"02 per share for the first quarter of 2017 compared to net income of $500,000 or $0.",18,0,0.0
+90,04 per share in the year-ago quarter. ,7,0,0.0
+91,The sequential quarter showed a net loss of $1.,9,0,0.0
+92,3 million or $0.,4,0,0.0
+93,10 per share. ,3,0,0.0
+94,"In our last earnings call, we expected that Q1 results would reflect a net loss without DataV. ",17,2,0.117647
+95,"The current results show or reflect how sensitive profitability is to even modest levels of DataV revenues.
+
+",17,0,0.0
+96,"Cash and investments totaled $31 million as of March 31, 2017, a decrease of $2.",15,0,0.0
+97,2 million from $33.,4,0,0.0
+98,2 million as of the end of December of 2016. ,10,0,0.0
+99,Accounts receivable totaled $15.,4,0,0.0
+100,"7 million at March 31, approximately half of which is from Honeywell and continues to be in great shape.
+
+",19,1,0.052632
+101,"I'll next discuss several non-GAAP metrics we will be providing on a regular basis designed to help investors better understand our cash flows and DataV business.
+
+",27,0,0.0
+102,"We use adjusted EBITDAS, defined as operating income before depreciation, amortization and stock-based compensation, to monitor our ability to generate cash from the operations of our business. ",27,0,0.0
+103,"We use bookings, backlog and unbilled deferred revenue as measures that we believe provide meaningful information related to our new DataV product sales, since revenue will often be recognized in different periods than those in which orders have been received or cash has been collected.
+
+",45,3,0.066667
+104,"Our adjusted EBITDAS was $593,000 this quarter, down $620,000 compared to $1.",14,0,0.0
+105,"2 million in the year-ago quarter, this due to lower engineering services revenue and higher DataV expenses compared to last year and up $1.",24,0,0.0
+106,4 million compared to a negative $0.,7,0,0.0
+107,"8 million in quarter four of 2016.
+
+",7,0,0.0
+108,"Several measures we'll use to describe DataV include bookings, it's a non-GAAP measure defined as the value of new agreements that we signed with customers. ",27,0,0.0
+109,We did not record any new DataV bookings during the quarter. ,11,0,0.0
+110,We collected approximately $1.,4,0,0.0
+111,"3 million in cash receipts from DataV contracts in the first quarter of 2017.
+
+",14,0,0.0
+112,Backlog is a non-GAAP measure defined as total bookings less revenue recognized to date and was approximately $3.,18,0,0.0
+113,2 million at March 31 of 2017 compared to $5.,10,0,0.0
+114,"7 million at December 31, 2016. ",6,0,0.0
+115,"Of the March 31 balance, $1.",6,0,0.0
+116,5 million is unbilled deferred revenue and $1.,8,0,0.0
+117,"6 million is reflected on the balance sheet as deferred revenue, all of which is classified as current.
+
+",18,0,0.0
+118,"With that, I'll now turn the call back to Jerry to provide an outlook for the second quarter and closing remarks.
+
+",22,0,0.0
+119,"Thank you, Peter. ",3,0,0.0
+120,"As noted in today's press release, we currently have the following expectations for Q2 2017. ",16,0,0.0
+121,Revenue in the range of $18.,6,0,0.0
+122,"5 million to $20 million, DataV revenue recognized in the quarter will not be significant. ",15,0,0.0
+123,We have successfully closed a number of paid pilots with new and existing customers in the second quarter. ,18,0,0.0
+124,Additional pilots are expected to close. ,6,0,0.0
+125,Blended gross margin in the 16.,6,0,0.0
+126,"5% to 18% range due to reduced third-party software margins, reflecting lower levels of rebates from Microsoft barring reseller programs and lower DataV revenue recognition and a net loss due to lower revenue and continued investments to grow DataV.
+
+",39,0,0.0
+127,"Shannon, please open the call for questions.
+
+Thank you. ",9,2,0.222222
+128,"Before concluding the call, on behalf of the entire Bsquare team, I'd like to thank our investors and customers for your interest and for your business. ",27,0,0.0
+129,We look forward to reporting back to you next quarter. ,10,0,0.0
+130,"Thank you for joining us.
+
+",5,0,0.0
+131,"Ladies and gentlemen, that does conclude today's conference. ",9,0,0.0
+132,We thank you for your participation. ,6,0,0.0
+133,You may now disconnect.,4,1,0.25

@@ -1,0 +1,169 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to hand the conference over to your speaker today, Andy Davidson. ",15,0,0.0
+1,"Please go ahead, sir.
+
+",4,0,0.0
+2,Thanks very much and hello all and thanks for joining the call. ,12,0,0.0
+3,"I'm joined by our Chief Operating Officer, Andrew Pardey; and our CFO, Pierre Louw, CFO. ",16,0,0.0
+4,So we're here and ready to take your questions. ,10,0,0.0
+5,"Thanks very much. Hello, operator? ",5,0,0.0
+6,"Are you there?
+
+",3,0,0.0
+7,"Good day, Andy. ",3,0,0.0
+8,Hope things are good for you. ,6,0,0.0
+9,"Just having a look at the CapEx, I can see that a big amount of the expansion already done. ",19,0,0.0
+10,You've indicated another $25 million to be spent this year. ,11,0,0.0
+11,"But just wanted to understand what is the CapEx expectation in total for the balance of the year.
+
+",18,0,0.0
+12,"Yeah, I've looked at.
+
+...",5,0,0.0
+13,"on slide 16 and 17, slide 16 gives you a breakdown of what we've spent so far to-date by the various cost centers. ",24,1,0.041667
+14,"And slide 17 is the expectation for the remainder of the – well, for the full year total. ",17,0,0.0
+15,"So yeah, we've clearly got another $25 million less on Stage 4. ",13,0,0.0
+16,The bulk of that will be through the remainder of the second half. ,13,1,0.076923
+17,"Beyond Stage 4, the expansion of the mining fleet, as we previously said, the overall budget for that was $65 million and we expect to spend in the region of about $45 million this year on that. Underground...
+
+",38,0,0.0
+18,"And how much have you spent of that $45 million so far this year?
+
+",14,0,0.0
+19,That's around about $30 million. ,6,0,0.0
+20,"As it says on slide 16, it says $7.",9,0,0.0
+21,2 million in the first quarter and $23.,8,0,0.0
+22,"7 million in second quarter.
+
+Okay. ",6,0,0.0
+23,"So instead of maybe bouncing from slide to slide and backwards and forwards and trying to work out what's what, for the CapEx remaining, you got $25 million for the expansion. ",32,2,0.0625
+24,You've got another $20 million for the fleet. ,9,0,0.0
+25,"You got another, what, $22 million, is it for the underground left to go?
+
+",14,0,0.0
+26,"$22 million for the full year.
+
+Okay.
+
+",7,0,0.0
+27,"We've spent around...
+
+",4,0,0.0
+28,"You've done $8 million already.
+
+",6,0,0.0
+29,"So about half of that – half way through that.
+
+Okay. ",10,0,0.0
+30,So that's $14 million. Okay. ,6,0,0.0
+31,You got your sustaining. ,4,0,0.0
+32,So $30 million for the whole year. ,7,0,0.0
+33,"You've spent $14 million so far, so that's $16 million to go.
+
+Correct, yes.
+
+Okay. ",17,0,0.0
+34,"So $25 million, plus $20 million, plus $14 million, plus $16 million, that's $75 million to remain. ",18,0,0.0
+35,Is that math sound right? ,5,0,0.0
+36,"[Inaudible]
+
+(03:33)
+
+Yeah, to remain. ",6,0,0.0
+37,"Yeah, that's right, David.
+
+Okay, good. ",7,0,0.0
+38,Just wanted to get to the bottom of that. ,9,0,0.0
+39,And then what do you think would happen for next year then? ,12,0,0.0
+40,"Most of your – well, your expansion's done. ",8,0,0.0
+41,Your fleet is done. ,4,0,0.0
+42,You've still got some ongoing underground development to go. ,10,0,0.0
+43,What would your expectation be into next year? ,8,0,0.0
+44,"It would be considerably long.
+
+Yeah. ",6,0,0.0
+45,There will be a remaining for – the open pit mining suite expansion won't be completely done. ,17,0,0.0
+46,So let's say the total budget for that is $65 million. ,12,0,0.0
+47,So circa $20 million less for next year. ,8,0,0.0
+48,"But really on that year, you're into steady state really beyond that. ",13,0,0.0
+49,"There will be around about $20 million, $25 million for the underground and around about $30 million per annum from sustaining CapEx ongoing. ",23,1,0.043478
+50,"So those are the two major contributors to CapEx on an ongoing basis.
+
+Okay. ",14,0,0.0
+51,"So that's about $75 million around about?
+
+Yeah.
+
+",9,0,0.0
+52,"And even post expansion, you're happy with that $30 million as your ballpark sustaining number?
+
+Sorry. ",17,0,0.0
+53,"Say that again, David.
+
+",4,0,0.0
+54,"So post expansion, you're happy with $30 million per annum as a reasonable sustaining number?
+
+Yeah. ",17,0,0.0
+55,That's the number we're working on that. ,9,0,0.0
+56,"We're comfortable with that number.
+
+Okay. ",7,0,0.0
+57,"And exploration, see on page 17, you got $15 million there. ",11,0,0.0
+58,"Is that also capitalized?
+
+",4,0,0.0
+59,"It is at this time, yeah.
+
+Okay. ",7,0,0.0
+60,"So should I include that in the 2013 number, a portion of that for the remainder of the year?
+
+Yeah.
+
+Yes. Correct, David.
+
+Okay. ",24,0,0.0
+61,"So maybe half that?
+
+Yeah.
+
+",5,0,0.0
+62,"Yeah, maybe [indiscernible] (05:40). ",5,0,0.0
+63,"Yeah, about half that.
+
+Okay. ",5,0,0.0
+64,"All right, that sounds all good. ",6,0,0.0
+65,"And now having a look at the recoveries, I saw your commentary. ",12,0,0.0
+66,"90%, you've done quite a bit of work to get up to that. ",14,0,0.0
+67,"Is that something that you feel comfortable with on a going-forward basis that you should have a nine handle instead of an eight handle on your recovery?
+
+",27,0,0.0
+68,"David, we're confident now of being able to maintain that recovery at around 90%. ",15,0,0.0
+69,We've done a lot of work in various areas and new [ph] valves (06:15) to enable more strips to be completed per day. ,25,0,0.0
+70,"I've done some modifications to the circuit to increase the resident time, so we can maintain that recoveries, we believe. ",21,0,0.0
+71,"It will be some additional throughput which will go through the circuit when Stage 4 comes online, hence the reason for the new carbon regeneration kiln.
+
+Thanks, Andrew. ",28,3,0.107143
+72,"And underground grade was pretty good, near 11 grams. ",9,0,0.0
+73,"Is that just sort of the sequencing that you've got or you feel that we should be thinking about that as something that could be obtained going forward as well?
+
+",31,1,0.032258
+74,"Look, around those grades, around 10 grams a tonne, you can look at for the underground going forward.
+
+All right. ",20,0,0.0
+75,So I'll let someone else have a go now. ,10,0,0.0
+76,"Thank you, guys.
+
+",3,0,0.0
+77,There are no further questions at this time. Mr. ,9,0,0.0
+78,"Davidson, please continue.
+
+Right, okay. ",5,0,0.0
+79,I guess David got everyone's questions in one go. ,10,0,0.0
+80,That's great. ,3,0,0.0
+81,But thank you for listening in and joining the call. ,10,0,0.0
+82,"We look forward to speaking to you next time. Thank you. Bye.
+
+",12,0,0.0
+83,That does conclude our conference for today. ,7,0,0.0
+84,Thank you for participating. ,4,0,0.0
+85,You may all disconnect.,4,0,0.0

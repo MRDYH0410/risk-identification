@@ -1,0 +1,277 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I'm now going to hand over to Andrew Hersom, Investor Relations to begin. ",14,0,0.0
+1,"Please go ahead.
+
+",3,0,0.0
+2,"Thank you, and good morning. ",5,0,0.0
+3,"Welcome to Argo Group's conference call for the second quarter ended June 30, 2022. ",15,0,0.0
+4,"After the market closed last night, we issued a press release on our earnings, which is available in the Investors section of our website argogroup.",25,0,0.0
+5,com and was filed with the SEC. ,7,0,0.0
+6,"Presenting on the call – today's call is Tom Bradley, Argo Group Executive Chairman and Interim Chief Executive Officer; and Scott Kirk, Chief Financial Officer.
+
+",25,0,0.0
+7,"I'll now turn the call over to Tom.
+
+",9,0,0.0
+8,"Thank you, Andrew. ",3,0,0.0
+9,And thank you to everyone for joining us today. ,9,0,0.0
+10,"Before getting into the results, I wanted to say it is a privilege to be appointed CEO and lead Argo and its dedicated employees forward into the company's next chapter. ",31,0,0.0
+11,"Together, we have transformed many aspects of the franchise over the past couple of years, positioning it well to deliver growth and profitability. ",23,0,0.0
+12,"As a result, I'm excited about the opportunities ahead to further enhance the company to better serve customers, expand our leadership role in the specialty insurance market, and maximize value for shareholders.
+
+",33,0,0.0
+13,"Now turning to the quarter, the company's performance for the second quarter and for the first six months of the year reflects our continued execution on our strategic priorities and our focused approach to profitable growth as we successfully target business lines we view the most attractive. ",48,0,0.0
+14,"For the second quarter, operating earnings were $0.",8,0,0.0
+15,"89 per diluted common share, benefited from positive underwriting income as we continue to achieve double-digit net earned premium growth in our ongoing business, primarily driven by increased retentions and positive rates continuing to earn through.
+
+",36,0,0.0
+16,"For the first six months of the year, the combined ratio of 95.",13,0,0.0
+17,6% drove an operating return on average common shareholders' equity of 10.2%. ,13,0,0.0
+18,"These results reflect significant year-over-year improvement in underwriting income, which more than offset the decline in net investment income from the alternative investment portfolio. ",24,0,0.0
+19,"In our ongoing businesses, top line growth was strong through six months, with earned premiums increasing approximately 16% from a year ago.
+
+",22,1,0.045455
+20,I am particularly pleased with our efforts to reduce CAT volatility and manage expenses as demonstrated in our underwriting results. ,20,1,0.05
+21,Catastrophe losses of $2.,4,0,0.0
+22,5 million in the second quarter marked the fifth consecutive quarter of year-over-year improvement and is Argo's lowest level since 2019. ,22,0,0.0
+23,"The reduction in our cap losses is in contrast to the level of these losses the industry is continuing to experience.
+
+",21,0,0.0
+24,"Year-to-date, catastrophe losses were $11.",5,0,0.0
+25,2 million compared to CAT losses in the first half of 2020 and 2021 of $57 million and $59 million respectively. ,21,0,0.0
+26,"The success of our strategy of reducing volatility through exiting noncore business is evident in these results.
+
+",17,0,0.0
+27,"The expense ratio improved by over 2 percentage points for both the second quarter of 2022 and on a year-to-date basis, reflecting the effectiveness of our ongoing cost reduction efforts. ",30,0,0.0
+28,"We are steadfast in our commitment to further reduce costs and remain very confident in our ability to continue improving the expense ratio.
+
+",23,2,0.086957
+29,We feel good about the rates we are seeing and the direction of our markets. ,15,0,0.0
+30,"We continue to see strong levels of both rate and premium growth in many business lines, with particular strength in casualty, environmental, and inland marine. ",25,0,0.0
+31,"Overall, consistent with the first quarter, rates increased in the mid-single digits across the vast majority of our businesses. ",19,0,0.0
+32,"Importantly, the average rate we are achieving continues to trend at or above loss cost inflation expectations.
+
+",17,0,0.0
+33,We continue to explore a wide range of potential options to maximize shareholder value and take advantage of opportunities in the market. ,22,0,0.0
+34,"Consistent with that objective, we are entering into a loss portfolio transfer with Enstar, which covers the majority of our U.S. ",22,1,0.045455
+35,"casualty insurance reserves, including construction, relating to accident years 2011 to 2019. ",12,0,0.0
+36,"While Scott will give more details on the transaction shortly, I would like to note that this gives us protection against reserve volatility and provides us with additional capital flexibility. ",30,0,0.0
+37,We remain focused on pursuing profitable growth as a U.S. ,11,0,0.0
+38,"specialty insurer with leading positions in very attractive specialty lines.
+
+",10,0,0.0
+39,"I'll now turn over to Scott to discuss the results in more detail.
+
+",14,0,0.0
+40,"Thank you, Tom; and good morning, everybody.
+
+",7,0,0.0
+41,"The current quarter's performance reflected positive underwriting income and increased fixed income returns, while perhaps as expected, there was a lower contribution from alternative investments. ",26,0,0.0
+42,Operating earnings of $31 million decreased from $56.,8,0,0.0
+43,1 million in the prior year second quarter. ,8,0,0.0
+44,"However, through the first six months of 2022, operating earnings increased nearly 4% from a year ago.
+
+",17,0,0.0
+45,We reported a net loss attributable to common shareholders of $18.,11,0,0.0
+46,9 million for the second quarter of 2022. ,8,0,0.0
+47,The difference between our net loss and our operating income is primarily attributable to pre-tax net realized investment and other losses of $40.,23,1,0.043478
+48,"4 million, which included a net loss of $21.",9,0,0.0
+49,"3 million associated with the sale of the company's Malta operations, Argo Global Holdings. ",15,0,0.0
+50,It's worth noting that our Malta operations were owned by Argo Re in Bermuda and the realized loss on the sale of the business was not subject to corporate tax. ,31,0,0.0
+51,"And this resulted in a higher effective tax rate for the current quarter.
+
+",13,0,0.0
+52,Turning now to our consolidated operating results. ,7,0,0.0
+53,Reported gross written and net earned premiums decreased 10.2% and 3.,12,0,0.0
+54,4% respectively from the prior year second quarter. ,8,0,0.0
+55,This was driven by business the company has exited. ,9,0,0.0
+56,Gross written and net earned premiums in our ongoing business grew 3.,12,0,0.0
+57,5% and 12% respectively. ,4,0,0.0
+58,"As we've said on previous calls, we are retaining more risk net on the business we feel is most attractive, resulting in net earned premiums outpacing gross written premiums on both a reported and ongoing basis. ",37,2,0.054054
+59,"Now, this is evident in our retention ratios calculated as net written premiums divided by gross written premiums and this increased 3.",22,0,0.0
+60,6 percentage points to 64.1%. ,6,0,0.0
+61,It's worth noting that after adjusting for the funding business that we write in the U.S.,18,0,0.0
+62,", our retention ratio increased 5.",5,0,0.0
+63,3 percentage points to 68.,5,0,0.0
+64,"3% in the quarter.
+
+",4,0,0.0
+65,Our loss ratio increased 3.,5,1,0.2
+66,1 percentage points to 60.,5,0,0.0
+67,"8%, driven primarily by net adverse prior year reserve development of $16.",12,0,0.0
+68,3 million or 3.,4,0,0.0
+69,6 percentage points on the loss ratio. ,7,1,0.142857
+70,The net adverse prior year reserve development of $6.,9,0,0.0
+71,7 million in the U.S. ,6,0,0.0
+72,"operations was primarily attributable to losses from business we have exited.
+
+",11,0,0.0
+73,"In our international operations, net adverse prior year reserve development was driven by a reassessment of potential losses associated with large excess claims in our professional lines business in our Bermuda operation. ",32,3,0.09375
+74,"The adverse development in our Bermuda business was partially offset by favorable development from Syndicate 1200.
+
+",16,1,0.0625
+75,"The loss ratio benefited from year-over-year lower CAT losses, which totaled $2.",12,2,0.166667
+76,5 million or 60 basis points on the loss ratio in the second quarter of 2022. ,16,2,0.125
+77,This result compares favorably to CAT losses of $11.,9,0,0.0
+78,1 million in the prior year's second quarter. ,9,0,0.0
+79,"As Tom mentioned, the successful implementation of our strategy to reduce property-related exposures has resulted in a meaningful reduction in our CAT losses.
+
+",23,2,0.086957
+80,The current accident year ex-CAT or loss ratio of 56.,10,1,0.1
+81,6% increased 1 percentage point from the prior year's second quarter. ,12,0,0.0
+82,It is worth noting that this quarter's current accident year ex-CAT loss ratio is in line with Q1 of this year and the full year of 2021. ,28,2,0.071429
+83,"And I'll provide some more color on the segment loss ratios shortly.
+
+",13,0,0.0
+84,"Turning to expenses, our expense ratio was 35.4%, a 2.",11,0,0.0
+85,3-percentage-point improvement compared to the prior year's second quarter. ,10,0,0.0
+86,"Our G&A expense ratio improved 2 percentage points versus the second quarter of 2021, while our acquisition ratio also improved slightly. ",22,0,0.0
+87,The year-over-year improvement reflects our ongoing cost reduction efforts that we began implementing at the back end of 2020. ,19,0,0.0
+88,"Now, this is evident in our expense dollars which continue to decrease as general and administrative expenses were down from $95.",21,0,0.0
+89,6 million in the second quarter of 2021 to $83.,10,0,0.0
+90,"2 million this quarter.
+
+",4,0,0.0
+91,Now moving on to our segment results. Our U.S. ,10,0,0.0
+92,operations generated underwriting income of $28.,6,0,0.0
+93,"2 million, an increase of 13.",6,0,0.0
+94,3% from the prior year's second quarter. ,8,0,0.0
+95,The combined ratio of 91.,5,0,0.0
+96,5% improved 50 basis points from a year ago. ,9,0,0.0
+97,Gross written premiums in our ongoing business increased approximately 5% in the second quarter of 2022. ,16,0,0.0
+98,Net written premiums and net earned premiums in the U.S. ,11,0,0.0
+99,ongoing business increased 9.9% and 14.,7,0,0.0
+100,"5% respectively versus the prior-year second quarter.
+
+",7,0,0.0
+101,The loss ratio increased 2.,5,1,0.2
+102,5 percentage points to 60.,5,0,0.0
+103,8% in the current year's second quarter. ,8,0,0.0
+104,The increase was primarily driven by the net adverse prior year reserve development. ,13,0,0.0
+105,"The current accident year ex-CAT loss ratio increased marginally, but was offset by lower CAT losses. ",16,2,0.125
+106,The current accident year ex-CAT loss ratio of 58.,9,1,0.111111
+107,5% increased 60 basis points in the prior-year second quarter. ,10,0,0.0
+108,And this variance is primarily attributable to the prior-year second quarter including frequency benefits from the economic slowdown during COVID-19. ,20,0,0.0
+109,"In addition, the loss ratio in the current quarter reflects our response to anticipated inflationary loss cost trends.
+
+",18,3,0.166667
+110,Current accident year ex-CAT loss ratio is in line with the current year first quarter and full year of 2021. ,20,1,0.05
+111,The expense ratio of 30.,5,0,0.0
+112,7% decreased 3 percentage points from the prior year. ,9,0,0.0
+113,This improvement was due to a 2.,7,0,0.0
+114,4 percentage point reduction in the G&A expense ratio and modestly lower acquisition expense ratio. ,16,0,0.0
+115,The reduction in the G&A expense ratio was driven by a 9% decrease in general and administrative expenses coupled with a 5.,23,0,0.0
+116,"8% increase in net earned premiums in the second quarter of 2022.
+
+",12,0,0.0
+117,Turning now to our International segment. ,6,0,0.0
+118,We reported an underwriting loss of $4.,7,0,0.0
+119,2 million compared to underwriting income of $7.,8,0,0.0
+120,5 million in the prior year quarter. ,7,0,0.0
+121,The underwriting loss in our International segment was attributable to our Bermuda business. ,13,0,0.0
+122,"Syndicate 1200, however, generated another strong quarter of underwriting income as indicated by a combined ratio of 89.5%. ",19,0,0.0
+123,"Notably, this result marks the fifth consecutive quarter of year-over-year improvement in the combined ratio for the Syndicate.
+
+",18,0,0.0
+124,"While gross written premiums in the International ongoing business were broadly in line with the prior year second quarter, earned premiums increased 5.",23,0,0.0
+125,"3%, primarily due to Syndicate 1200. ",6,0,0.0
+126,The loss ratio increased 3.,5,1,0.2
+127,7 points to 59.,4,0,0.0
+128,4% in the second quarter of 2022. ,7,0,0.0
+129,"This was driven by net adverse reserve development in our Bermuda business that I mentioned previously, partially offset by lower CAT losses.
+
+",22,3,0.136364
+130,The current accident year ex-CAT loss ratio of 51.,9,1,0.111111
+131,4% was generally in line with the prior year's second quarter. ,12,0,0.0
+132,CAT losses of $1.,4,0,0.0
+133,5 million during the second quarter of 2022 were 1.,10,0,0.0
+134,2 percentage points on the loss ratio. ,7,1,0.142857
+135,These results compared favorably CAT losses of $9.,8,0,0.0
+136,1 million or 5.,4,0,0.0
+137,"9 percentage points on the loss ratio from the prior year second quarter.
+
+",13,1,0.076923
+138,"We did not see any change in our COVID-related losses during the current quarter, and while we reduced expenses by $8 million in our International business, the expense ratio increased 4.",31,2,0.064516
+139,7 points to 44.,4,0,0.0
+140,"1%, driven by lower net earned premiums.
+
+",7,0,0.0
+141,"Turning now to investments, we generated net investment income of $29.",11,0,0.0
+142,3 million in the current quarter. ,6,0,0.0
+143,"And as expected, the decrease is due to a reduction of income from alternative investments. ",15,0,0.0
+144,"While down from the prior year's second quarter, the alternative portfolio continued to generate positive net investment income. ",19,0,0.0
+145,"And as we previously stated, alternative investment returns may continue to be more challenged over the next few quarters given the recent volatility in the markets.
+
+",26,1,0.038462
+146,"Now, we are, however, encouraged by the increased income from our fixed income portfolio, which grew approximately 20% compared to the second quarter of 2021 and approximately 10% compared to the first quarter this year. ",35,0,0.0
+147,"Now, for context, our reinvestment yields were hovering around 1.",10,0,0.0
+148,"75% at the end of 2021 and are now above 4% today and we continue to hold a relatively short duration portfolio at 2.9 years.
+
+",26,0,0.0
+149,"Before moving on to capital, let me remind you that the beginning of the first quarter this year, we increased our assumed tax rate used to calculate operating earnings to 19% from 15%. ",33,1,0.030303
+150,"This reflects our view of distribution of profits across the company and the jurisdictions we believe these profits will be generated from.
+
+",22,1,0.045455
+151,"And finally, let me talk about capital. ",7,0,0.0
+152,The reduction in shareholders' equity during the second quarter of 2022 reflects a continuation of the trends we observed during the first quarter and is largely attributable to an increase in unrealized investment losses of $121.,36,1,0.027778
+153,1 million net of tax in our fixed income portfolio. ,10,0,0.0
+154,"The unrealized position improved in July, resulting in approximately $40 million improvement net of tax in our unrealized loss position at month end.
+
+",23,1,0.043478
+155,Book value per share was $37.,6,0,0.0
+156,"65 as of June 30, 2022, down from $45.",9,0,0.0
+157,62 at the end of 2021. ,6,0,0.0
+158,"Book value per share, excluding accumulated other comprehensive income, was $44.",11,0,0.0
+159,"97 as of June 30, 2022, a decrease of just under 3% from $46.",14,0,0.0
+160,"27 at year end.
+
+",4,0,0.0
+161,"As Tom mentioned, we entered into a loss portfolio transfer for majority of our U.S. ",16,2,0.125
+162,"casualty insurance reserves, including construction, relating to accident years 2011 through 2019. ",12,0,0.0
+163,"Under the terms of the agreement, Enstar will provide a ground-up cover up to $746 million of reserves. ",18,1,0.055556
+164,"Now, we will retain a loss corridor of $75 million above the $746 million of reserves. ",16,0,0.0
+165,"Enstar will then provide an additional $275 million of cover in excess of the $821 million reserves.
+
+",17,2,0.117647
+166,We anticipate recognizing an after-tax charge of approximately $100 million in connection with this transaction in the third quarter of 2022. ,21,0,0.0
+167,Our completion of this transaction is subject to regulatory approvals and other customary closing additions and we expect the transaction to close in the second half of 2022. ,28,1,0.035714
+168,"The loss portfolio transfer transaction provides increased certainty in our reserve position, in addition to providing us with further capital flexibility.
+
+",21,1,0.047619
+169,"And with that, I will now turn the call back over to Tom for some concluding remarks.
+
+",17,1,0.058824
+170,"Secondly, as announced yesterday, we are pleased to welcome Dan Plant as a member of the Argo Board of Directors. ",20,0,0.0
+171,"The company will benefit from his valuable skills and perspectives in the areas of capital markets, strategy, corporate governance and his understanding and insights about Argo.
+
+Hi. Good morning. ",29,0,0.0
+172,Could you just help me a little bit with the math on the $100 million or so after-tax charge? ,19,2,0.105263
+173,"Does that assume then that you're booking the $75 million loss corridor up to the attachment point of the ADC with Enstar?
+
+Hi John. ",25,0,0.0
+174,It's Scott here. ,4,0,0.0
+175,"No, that does not assume we're booking the $75 million.
+
+Okay. ",12,0,0.0
+176,"And then the other quick question I had, Boy Scouts of America, it would appear to be a handful of policies that Argo has or had to in force. ",29,6,0.206897
+177,Is there any exposure there? ,5,0,0.0
+178,"And I assume it would be in the run-off book though I'm not 100% positive of that or do you have any sort of mass tort reserves that would cover it?
+
+Hi John. ",34,2,0.058824
+179,It's Scott here again. ,5,0,0.0
+180,"Look, we wouldn't comment on anything specific to an individual case.
+
+Got it. Okay. ",15,0,0.0
+181,"That's all I had, yes. Thank you.
+
+",8,0,0.0
+182,"Thank you, John.
+
+Thanks John.
+
+All right. Thank you. ",9,0,0.0
+183,"Thank you, everybody, for your time, attention this morning and your interest in Argo. Good day.
+
+",16,0,0.0
+184,That concludes today's call. ,5,0,0.0
+185,You may now disconnect your lines.,6,1,0.166667

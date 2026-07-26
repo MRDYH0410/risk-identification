@@ -1,0 +1,551 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Good day, ladies and gentlemen, and welcome to the Bsquare Corporation Third Quarter 2016 Financial Results Conference Call. ",18,0,0.0
+1,"Today's conference is being recorded.
+
+",6,0,0.0
+2,"And at this time, I'd like to turn the conference over to Jerry Chase, Chief Executive Officer. ",18,0,0.0
+3,"Please go ahead, sir.
+
+",4,0,0.0
+4,"During the third quarter, we continued to make strong progress in transitioning Bsquare to a focus on the IoT market with our DataV software offering. ",25,0,0.0
+5,We feel confident this is the right strategy for Bsquare. ,10,0,0.0
+6,We are proceeding according to plan and DataV is performing very well. ,12,0,0.0
+7,"The result of this business transformation will be, we believe, an increasing percentage of bookings and greater profitability derived from DataV.
+
+",21,2,0.095238
+8,"On the customer front, DataV is now operational with a large global Fortune 500 industrial company. ",16,0,0.0
+9,"Thanks to the success of DataV with this customer and in line with contract milestones, we received a majority of the cash associated with this project during the third quarter despite the fact that revenue will be recognized over a three-year period.
+
+",42,1,0.02381
+10,"Also, based on the success of DataV, we are currently in discussions with our customer to expand DataV within the division we are currently working with and with other domestic and international divisions. ",33,0,0.0
+11,"We continue to see a strong customer pipeline, and, in fact, received a $4.",14,0,0.0
+12,8 million DataV booking from a new customer after the close of the third quarter. ,15,0,0.0
+13,We expected this contract in the third quarter but it was delayed. ,12,1,0.083333
+14,"This project is a smart grid initiative expected to cover tens of millions of meters, highlighting the scalability aspects of DataV.
+
+",21,0,0.0
+15,"In addition, once certain application volume targets have been met, Bsquare will receive per-application royalties on a monthly basis. ",19,1,0.052632
+16,"Given the strength of our DataV customer pipeline, we continue making targeted investments in DataV. ",15,0,0.0
+17,"These investments will be focused in sales, marketing, service delivery and research and development.
+
+",14,2,0.142857
+18,"Now, let me move to our traditional lines of business. ",10,0,0.0
+19,"During Q3, third-party software sales again accounted for 81% of top-line revenue, and we maintained gross margins at 16%. ",19,0,0.0
+20,"We are pleased that a significant subset of our DataV pipeline is represented by our existing third-party software customers, giving us confidence that our 700-plus third-party software customers represent a rich opportunity for DataV.
+
+",34,0,0.0
+21,"As discussed in the Q2 earnings call, during Q3 we undertook restructuring actions within our engineering services business. ",18,1,0.055556
+22,"As part of this restructuring, we transferred certain personnel to our DataV research and development team while reducing the capacity of the remaining engineering services organization. ",26,1,0.038462
+23,"These actions resulted in severance and restructuring costs in our Q3 results of approximately $800,000 with another approximately $200,000 to be recorded in Q4. ",26,0,0.0
+24,We anticipate that this will be mostly completed during the fourth quarter of 2016. ,14,0,0.0
+25,We anticipate being able to achieve approximately $2.,8,0,0.0
+26,"6 million in annual savings from these actions.
+
+",8,0,0.0
+27,"Now, let me recap our financial results for the third quarter. ",11,0,0.0
+28,We reported total revenue this quarter of $22.,8,0,0.0
+29,"5 million, down 15% from $26.",6,0,0.0
+30,4 million in a strong third quarter of 2015. ,9,0,0.0
+31,"This was due to lower revenue from Microsoft Embedded operating systems due to the timing of a significant customers purchases and lower professional engineering services revenue compared to the prior-year period.
+
+",31,0,0.0
+32,Revenue was down 1% sequentially from $22.,7,0,0.0
+33,"7 million in the second quarter of 2016, primarily due to lower engineering services revenue offset partially by a purchase of legacy proprietary software. ",24,0,0.0
+34,Third-party software sales were $18.,5,0,0.0
+35,"2 million this quarter, down 12% year-over-year from $20.8 million. ",11,0,0.0
+36,Third-party software sales were down 1% sequentially from $18.,9,0,0.0
+37,"3 million from the second quarter of 2016.
+
+",8,0,0.0
+38,Service revenue was $3.,4,0,0.0
+39,"3 million this quarter, down 38% year-over-year from $5.",9,0,0.0
+40,"2 million, and down 19% sequentially from $4 million in Q2 2016. ",12,0,0.0
+41,"Service revenue was down year-over-year sequentially, primarily due to the completion of several large consulting projects early in the year. ",20,0,0.0
+42,"Proprietary software revenue was $990,000 this quarter, up 133% from $425,000 year-over-year, and up 149% from $398,000 quarter-over-quarter.
+
+",21,0,0.0
+43,"As we have previously noted, revenue and gross margin from our proprietary software products can fluctuate significantly from one quarter to the next, and investors should not extrapolate individual quarterly results for future periods.
+
+",34,1,0.029412
+44,"Next, I'll turn to our gross profit and margins. ",10,0,0.0
+45,Overall gross profit was $3.,5,0,0.0
+46,"7 million this quarter or 16% of total revenue, compared to $4.",12,0,0.0
+47,"9 million or 18% of revenue in the year ago quarter, and $3.",13,0,0.0
+48,"9 million or 17% of revenue in Q2 2016.
+
+",9,0,0.0
+49,"Third-party software gross margin was 16% this quarter, up from 15% during Q3 2015 and even with 16% in Q2 2016. ",21,0,0.0
+50,"As you may recall, at the end of 2015, Microsoft announced changes regarding pricing and distribution for their Embedded Windows products. ",21,1,0.047619
+51,"Although we entered into transition agreements with Microsoft and the majority of our customers are under substantially the same terms until December 31, 2016, there can be no assurance that our third-party software gross margin will remain at current levels in future periods.
+
+",43,0,0.0
+52,"Engineering services gross margin was negative 8% this quarter, 26% in the year ago quarter and 15% in Q2 2016. ",20,1,0.05
+53,"The decreases were primarily due to lower revenue, recognition of approximately $800,000 in restructuring expenses in the current quarter combined with lower utilization of engineering resources this quarter.
+
+",29,0,0.0
+54,"Non-DataV proprietary software gross margin was 96% this quarter, up from 74% in year-ago quarter and from 69% in Q2 2016. ",21,0,0.0
+55,"Fluctuations in non-DataV proprietary software gross margin are generally driven by the product mix sold and by changes in revenue as the cost of sales is relatively fixed.
+
+",28,0,0.0
+56,"Next, moving down the income statement to operating expenses. ",9,0,0.0
+57,Total operating expenses were $4.,5,0,0.0
+58,"1 million this quarter, up from $3.",7,0,0.0
+59,5 million in Q3 2015 and from $4 million in Q2 2016. ,12,0,0.0
+60,"Compared to the prior year quarter, research and development expenses increased by approximately $500,000 and SG&A expenses increased by approximately $100,000. ",24,0,0.0
+61,"The majority of the increase in SG&A expenses was due to investments in DataV sales and marketing and executive severance.
+
+",21,0,0.0
+62,Now I'll speak to bottom-line results. ,7,0,0.0
+63,"Net loss for the third quarter was $106,000 or $0.",11,0,0.0
+64,01 per share. ,3,0,0.0
+65,This is compared to net income of $1.,8,0,0.0
+66,2 million or $0.,4,0,0.0
+67,"10 per share in the year ago quarter and a net loss of $185,000 or $0.",17,0,0.0
+68,02 per share in Q2 of 2016. ,7,0,0.0
+69,"We generated positive adjusted EBITDAS of $4,000 this quarter, down $2 million compared to $2 million in the year ago quarter due to lower overall revenue, current period restructuring charges and higher DataV expenses compared to last year, and down $278,000 compared to $282,000 in Q2 2016.
+
+",50,0,0.0
+70,"Adjusted EBITDAS is a non-GAAP measure defined as operating income before depreciation, amortization and stock-based compensation. ",16,0,0.0
+71,The reconciliation to the comparable GAAP financial measure can be found in our press release and on our website at www.bsquare.com. ,23,0,0.0
+72,"We use this non-GAAP measure to monitor our ability to generate cash from the operations of our business.
+
+",18,0,0.0
+73,Cash in investments were $31.,5,0,0.0
+74,"6 million as of September 30, 2016; an increase of $4.",11,0,0.0
+75,5 million from $27.,4,0,0.0
+76,"1 million as of June 30, 2016 and an increase of $1.",12,0,0.0
+77,"6 million from $30 million as of December 31, 2015.
+
+",10,0,0.0
+78,I'd now like to speak to additional non-GAAP metrics we will be providing on a regular basis to help investors better understand our DataV business. ,26,1,0.038462
+79,"2016 DataV GAAP revenue recognized through September 30, 2016 was $300,000. ",12,0,0.0
+80,2016 DataV bookings were $4.3 million. ,7,0,0.0
+81,Bookings is a non-GAAP measure and is defined as new agreements signed with customers. ,14,0,0.0
+82,Cash receipts from DataV contracts were $2.3 million. ,9,0,0.0
+83,"DataV backlog was $4 million at September 30, 2016. ",9,0,0.0
+84,"Backlog is a non-GAAP measure and is defined as total DataV bookings less DataV revenue recognized to date.
+
+",18,0,0.0
+85,"Total GAAP deferred revenue on our consolidated balance sheet at September 30, 2016 was $3.2 million. ",17,0,0.0
+86,This balance included DataV deferred revenue of $2.,8,0,0.0
+87,8 million with $0.,4,0,0.0
+88,8 million classified as current and $2.,7,0,0.0
+89,0 million classified as long-term. ,5,0,0.0
+90,The GAAP deferred revenue balances relating to our DataV sales do not represent the total contract value of our DataV agreements. ,21,0,0.0
+91,"DataV unbilled deferred revenue, which is a non-GAAP measure, was an additional $1.",13,0,0.0
+92,"2 million at September 30, 2016. ",6,0,0.0
+93,"Unbilled deferred revenue represents future contract billings that have not been invoiced and accordingly, are not recorded in deferred revenue.
+
+",20,0,0.0
+94,"Bookings, backlog and unbilled deferred revenue are non-GAAP measures. ",9,0,0.0
+95,"These non-GAAP measures have been included because management believes they provide meaningful information related to our new DataV product sales, since revenue will often be recognized in periods later than those in which orders have been received or cash has been collected.
+
+",42,2,0.047619
+96,We currently have the following expectations for Q4 of 2016. ,10,0,0.0
+97,"For DataV, we anticipate additional DataV bookings including an order for $4.",12,0,0.0
+98,8 million that was received in November from a major industrial firm. ,12,0,0.0
+99,The first year of that order is valued at $1.,10,0,0.0
+100,9 million with an optional four-year extension valued at $2.9 million. ,12,0,0.0
+101,"Additionally, Bsquare will be entitled to collect monthly per app royalties once certain volume milestones have been achieved. ",18,1,0.055556
+102,DataV revenue will generally be recognized over the life of the contract. ,12,1,0.083333
+103,"Operating expenses will continue to reflect targeted increased investment in DataV sales, marketing, service delivery and research and development. ",19,1,0.052632
+104,"This is in an effort to capitalize on a growing customer pipeline.
+
+",12,0,0.0
+105,"In general, as DataV progresses, we may not announce every order via press release. ",14,1,0.071429
+106,"For example, we may not announce new orders from existing customers. ",11,2,0.181818
+107,Total revenue for Bsquare will be in the range of $21 million to $24 million. ,15,0,0.0
+108,Gross margin percentage for engineering services will continue to be lower than we have historically achieved as a result of our business transition to DataV. ,25,0,0.0
+109,"We anticipate a Q4 GAAP net loss with the implementation of our restructuring plan, including approximately $200,000 in estimated severance charges.
+
+",22,3,0.136364
+110,"Additionally, management expects that its commitment to targeted investments in DataV may result to net losses in upcoming quarters as Bsquare transitions to DataV. ",24,0,0.0
+111,"However, we expect that these investments will be funded by cash flow and investments on hand. ",16,2,0.125
+112,"We will continue to focus on execution within our traditional businesses and we will continue to accelerate DataV activity in order to capitalize on what we perceive to be a substantial IoT market opportunity.
+
+",34,2,0.058824
+113,"Greg, please open the call for questions.
+
+",7,2,0.285714
+114,"Good afternoon, guys.
+
+Hey, Dave.
+
+",5,0,0.0
+115,First question is in regard to third-party software. ,8,0,0.0
+116,"I see that in the last couple of quarters, it's been declining. ",13,0,0.0
+117,Is that a trend that you expect to continue for the foreseeable future? ,13,0,0.0
+118,And then I've got another question about DSO and accounts receivable with your Fortune 100 customer. ,17,0,0.0
+119,"Is there a risk at this point of that revenue and profit potentially being reversed and taking a charge for that? Thanks.
+
+Hi, Dave. ",24,0,0.0
+120,"So answering the second question first, no. ",7,2,0.285714
+121,We've previously identified that that's Honeywell and that's very high quality receivable. ,15,0,0.0
+122,We leveraged our balance sheet to win that business. ,9,0,0.0
+123,That's a very steady relationship and there's no chance that that's going to be reversed. ,18,0,0.0
+124,"And please, remind me of the first part of your question? ",11,0,0.0
+125,"[indiscernible] (15:05).
+
+",3,0,0.0
+126,"The third party, yeah.
+
+Yeah. ",5,0,0.0
+127,"So, Microsoft has renamed the business that we deal with there from Embedded to IoT. ",15,0,0.0
+128,So Microsoft is transitioning that business to try to connect more closely the Azure cloud services to the traditional business. ,20,0,0.0
+129,So they're trying to proliferate their operating systems. ,9,0,0.0
+130,Our relationship with Microsoft used to be very warm. ,9,0,0.0
+131,We've been told by Microsoft that they like what we're doing with DataV and IoT. ,17,0,0.0
+132,I think you might have seen a press release last week from us about this smart meter opportunity where we announced Azure as our partner. ,25,1,0.04
+133,"So we would expect that fluctuations in our traditional business could be a little bit softer, but as you can see that Microsoft is changing and we're certainly changing with them.
+
+Okay. ",33,0,0.0
+134,And when do you expect to start growing the top-line again? ,11,0,0.0
+135,"Do you think 2017 with your DataV initiative you could see growth overall?
+
+",13,0,0.0
+136,"Well, one of the reasons that we're giving a non-GAAP measures is that we're under software revenue recognition rules with DataV. ",23,0,0.0
+137,And the revenue might not. ,5,0,0.0
+138,"Well, we said and prepared marks in the earnings release that revenue will be recognized over the term of the contract. ",21,1,0.047619
+139,"So, one of the reasons that we're calling attention to cash collections to cash growth to deferred revenue et cetera, is because revenue might not necessarily be recognized in the top-line. ",32,2,0.0625
+140,"So we'll continue to be forthcoming and transparent on those non-GAAP measures as we move forward.
+
+Understood. Okay. ",19,0,0.0
+141,I'm going to drop back into queue and see if anyone else would like to ask questions. ,18,1,0.055556
+142,"I may have a follow-up. Thank you.
+
+Okay. Thanks, Dave.
+
+Hi. How are you?
+
+Hi, Orin.
+
+",16,0,0.0
+143,"Just one question on the Microsoft relation, if you're able to answer. ",13,0,0.0
+144,"The implication is that this will continue to be a business that provides some level of cash flow to you for the foreseeable future, even in light of the Microsoft changes. ",31,0,0.0
+145,"Is that a fair summary or a non-fair summary?
+
+Yes. ",10,0,0.0
+146,We believe that's the case. ,6,0,0.0
+147,We continue to run that business very efficiently. ,8,0,0.0
+148,And we're pleased with the relationship. ,7,0,0.0
+149,"We're pleased with the financial metrics around that and we will continue to run that business into the foreseeable future.
+
+Okay. ",22,0,0.0
+150,"And just on DataV, can you just summarize the large orders? ",11,0,0.0
+151,"The other order that you referenced, the one that was recently announced and [indiscernible] (18:19) another order.
+
+Yes. The $4.",21,0,0.0
+152,"8 million is an incremental order.
+
+",6,0,0.0
+153,"Is that the third large order?
+
+Second.
+
+I'm sorry. Second. ",11,0,0.0
+154,"And can you just go over the details of that order because it sounds like that one is a little bit different than maybe the others that you've had before?
+
+It is. ",33,1,0.030303
+155,It's just upfront. ,4,0,0.0
+156,DataV is flexible and we can meet our customers' requirements in that regard. ,13,0,0.0
+157,It is different than the one that we announced back in May. ,12,0,0.0
+158,"In this case, as we mentioned we have $1.",9,0,0.0
+159,9 million in year one. ,5,0,0.0
+160,"The contract is a five-year contract that, all things going well will automatically renew. ",14,0,0.0
+161,"Although the customer does have the option after year one of not renewing, but the contract language is that it will. ",21,2,0.095238
+162,That's additional $2.,4,0,0.0
+163,9 million in years two through five. ,7,0,0.0
+164,"And then once certain volume commitments are made and applications deployed on smart meters, Bsquare will start enjoying the benefit of a royalty on each individual application.
+
+",27,1,0.037037
+165,"In this case, your customer is related to the smart meter, is it municipality? ",14,0,0.0
+166,"I just want to make sure I understand that.
+
+Yeah. Great question. ",12,0,0.0
+167,Our customer is the manufacturer of the smart meter. ,9,0,0.0
+168,"Their customer is the utility.
+
+",5,0,0.0
+169,"And who is the driver here, the smart meter guy or the utility?
+
+",13,0,0.0
+170,"Well, both, right? ",3,0,0.0
+171,"The smart meter company, our direct customer, is trying to fulfill a demand for more intelligent energy consumption at the utility level.
+
+",22,0,0.0
+172,"And so by way of illustration, what were their other options in this particular case [indiscernible] (20:19) China can get some of that additional functionality [indiscernible] (20:22)?
+
+",29,0,0.0
+173,"So in other words, what could they have done with their customer or what would have been our competition for the deal?
+
+Yes.
+
+Okay. ",24,1,0.041667
+174,"So as far as we're aware, there's not another competitor that could have fulfilled this need for DataV. ",20,1,0.05
+175,"We operate in a very constrained environment on utilities themselves and we went through some very rigorous quality and scalability tasks, as you can imagine, when we're talking about tens of millions of devices.
+
+Okay. ",36,0,0.0
+176,And look in terms of how that $1.,8,0,0.0
+177,"9 million recognized, is it favorably over the 12 months?
+
+",10,0,0.0
+178,We're still determining that. ,5,0,0.0
+179,"And again, these are software revenue recognition rules unrelated to cash collections. ",12,0,0.0
+180,And some of this is going to depend on eventually the length of the contract. ,15,1,0.066667
+181,"Again, I mentioned there's an automatic renewal provision that could affect how we recognize revenue, but we will certainly be transparent as we understand that.
+
+",26,4,0.153846
+182,Just going back to the renewal provision. ,7,0,0.0
+183,"Do they have from the very end of the year sort of notify you if they're not going to renew, or is there something that you're going to [indiscernible] (21:53) if you can meet a certain requirement or they're happy that there's an automatic trigger [indiscernible] (21:57) renewal that could be locked in place before the end of the year?
+
+Yeah. ",67,3,0.044776
+184,"They have up until 30 days before the end of the year to notify us.
+
+Okay. ",16,0,0.0
+185,And just one last question. ,5,0,0.0
+186,"Is it on one particular meter or it's plus whole multiple line – distant line of the meters.
+
+",18,0,0.0
+187,That's a great question. ,5,0,0.0
+188,"Initially, it's focused on the electric meters.
+
+Okay. Okay. ",10,0,0.0
+189,"Thank you so much.
+
+Thank you.
+
+Okay. ",7,0,0.0
+190,First question is the $2.,5,0,0.0
+191,"6 million in annualized savings, will we realize all of that? ",11,0,0.0
+192,Or is there an offset to the investments in DataV? ,10,0,0.0
+193,"And if so, what's the net savings after the investments in DataV?
+
+Yeah. ",14,0,0.0
+194,So that's just from the engineering services actions in the restructuring. ,12,1,0.083333
+195,"We haven't offered up the net on the DataV investments, but what you're seeing there, Dave, is the company is focusing on DataV. ",25,0,0.0
+196,"We're very pleased we've taken a number of the engineering services people and have repurposed them to DataV in size accordingly, but that is a discrete number. ",29,0,0.0
+197,"That's not a net number.
+
+Okay. ",7,0,0.0
+198,I mean you're saying we've taken restructuring actions that are going to save the company $2.,18,0,0.0
+199,6 million annualized. ,3,0,0.0
+200,So the implication is OpEx is going to – or COGS is going to – combination thereof is going to drop by that amount. ,22,1,0.045455
+201,My question is what's the real savings? ,8,0,0.0
+202,"Are you going to – I mean, I'm excited about DataV, but are you going to reinvest potentially all of that back in DataV? ",24,0,0.0
+203,Is there any savings? ,4,0,0.0
+204,Is there actually a net increase? ,6,0,0.0
+205,"What kind of guidance can you give me there?
+
+Yeah. Great question. ",12,0,0.0
+206,So the savings from engineering services is just engineering services. ,10,0,0.0
+207,"We have not given a specific guidance on what we're going to be investing in the DataV itself beyond that it's targeted and tied to our expectations of customer pipeline.
+
+",32,0,0.0
+208,"The other thing that I'll caution you on a little bit because I know you're a quant guy is that not necessarily our – certainly everything will be in the income statement and on the balance sheet, but because we're under software revenue recognition rules, we may be collecting cash well in advance of actual revenue recognition. ",59,1,0.016949
+209,And the best example I can give is the deal that we announced in May where we collected $2.,19,1,0.052632
+210,"3 million in Q3, but we're not going to be able to recognize revenue for the life of the contract, which in this case is three years.
+
+Yeah.
+
+",29,0,0.0
+211,"So we're going to have to be more forthcoming on things like bookings, backlog, et cetera to help you guys understand that.
+
+Yeah. No. ",25,0,0.0
+212,I totally understand and you recorded deferred revenue liability. ,9,0,0.0
+213,I understand all of that. ,5,0,0.0
+214,I just want to understand what is the net savings? ,10,0,0.0
+215,"You went out of your way to highlight that number, is there an offset there and roughly, what is it? ",20,2,0.1
+216,Is it a wash or is it an actual savings or is it an actual increase? ,16,0,0.0
+217,"I'm just trying to understand that.
+
+",7,0,0.0
+218,"And then the other thing is, on DataV, like, I'm sure you guys have internal goals and projections. ",19,0,0.0
+219,"Two years from now, what type of annual bookings do you think we could see from DataV?
+
+Yeah. Great questions. ",20,1,0.05
+220,I certainly understand the question. ,5,0,0.0
+221,"We haven't offered guidance on that, but we do expect that DataV will become the primary focus of Bsquare. ",20,1,0.05
+222,We're out in the public domain saying that gross margins will be above 70%. ,15,1,0.066667
+223,"We would expect that shareholders, investors and, certainly, Bsquare will benefit from that. ",13,0,0.0
+224,"But to be clear, we have not given guidance beyond the next quarter.
+
+Okay. ",14,0,0.0
+225,But – all right. ,3,0,0.0
+226,"And getting back to the original question, Jerry, is there a net savings or you have no idea?
+
+Yeah. ",19,0,0.0
+227,"I have an idea, but we haven't given guidance. ",10,0,0.0
+228,"I certainly understand your question, Dave.
+
+",6,0,0.0
+229,It's just – it's peculiar you're highlighting $2.,10,0,0.0
+230,"6 million in savings, but there may not be any savings after all. ",13,1,0.076923
+231,"It's just – it's different, but I don't mean to criticize you. ",14,1,0.071429
+232,"It's just, I'm trying to figure out and model when you get profitable. ",15,0,0.0
+233,"So, it just makes a little challenging, but it sounds like you have some very good things going on, and I wish you the best. Thank you.
+
+Thanks, Dave. ",29,0,0.0
+234,Those are great comments. ,4,0,0.0
+235,"And we will – as you can see, we're trying to offer a lot more guidance, if you will, or insight into the business through these non-GAAP measures. ",28,0,0.0
+236,"And certainly, as we can, we will continue to be very forthcoming about both GAAP and non-GAAP metrics.
+
+",18,0,0.0
+237,[ph] All right (27:30). ,5,0,0.0
+238,"And moving on, we have Gary Siperstein with Eliot Rose Wealth Management.
+
+Hi, guys. How are you?
+
+Hi, Gary.
+
+",19,0,0.0
+239,"Jerry, can you – just a few things. ",7,0,0.0
+240,"So you mentioned that on the engineering services, that's where most of the restructuring took place, and the people that [ph] stayed over to (27:53) DataV. ",28,1,0.035714
+241,"Do you expect, therefore, like we've seen year-over-year and sequentially, the engineering services revenue figure to go down? ",19,0,0.0
+242,Is that ultimately going to go to zero? ,8,0,0.0
+243,Or will there always be some projects involved with the third-party software on the engineering side? ,16,0,0.0
+244,"So it might bottom at $1 million or $2 million, but then it should be steady-state?
+
+Yeah. ",17,1,0.058824
+245,So great question. ,3,0,0.0
+246,"So with a reminder, we're still – we still are very much engaged with Coca-Cola in our engineering services group. ",20,0,0.0
+247,"We're still very engaged with Google in our engineering services group and a variety of other customers.
+
+",18,0,0.0
+248,"So, we would expect to continue to service those customers in our engineering services group, but we would also expect to wrap services around our own product in an increasing fashion going forward. ",33,0,0.0
+249,"And we had also indicated in prior reporting periods that we would expect higher gross margins on the engineering services that we provide wrapped around DataV.
+
+Great. Great. ",28,0,0.0
+250,"So that's not going to zero, that will be ongoing. ",11,0,0.0
+251,"And it might bottom and then pick up again as it gets involved more with DataV?
+
+Exactly.
+
+Okay. ",18,0,0.0
+252,"And then my second question is, on the new contracts for the smart grid, the $1.",16,2,0.125
+253,9 million – not the revenue recognition side. ,7,0,0.0
+254,But did you already collect the $1.,7,0,0.0
+255,9 million in advance? ,4,0,0.0
+256,"Or how is that payment is going to go separate from revenue recognition?
+
+Great question. ",15,0,0.0
+257,"So, no, we haven't collected it yet. ",8,0,0.0
+258,"We – it's going to be a combination of integration work, et cetera, during this first year, some licenses, et cetera, that we're going to be completing during the year, but we're just getting going on that.
+
+",39,0,0.0
+259,"So, what's the cadence? ",5,0,0.0
+260,Should we divide the $1.,5,0,0.0
+261,"9 million by four quarters, or you can get more of it in the first half?
+
+Yeah. ",17,0,0.0
+262,"Potentially, we could get up to $0.",7,0,0.0
+263,"5 million of that in Q4, and then spread out over the remaining part of a year.
+
+Okay. ",18,0,0.0
+264,"And then, not to parse the English too severely, but you mentioned in the second paragraph of the news release after the close of the quarter, we secured additional DataV contract wins with an S. ",35,3,0.085714
+265,"So you've announced the grid one, were there any others that were not called out because they're non-material?
+
+Yes.
+
+Okay.
+
+",22,0,0.0
+266,"Yes, but I answered too soon. ",6,0,0.0
+267,"Yes, but I would delete the part of our material. ",10,0,0.0
+268,"In other words – yeah, we believe that it's important but we did not announce it but it was not an issue, because we didn't think it was material.
+
+",30,0,0.0
+269,"So, was there some confidentiality around that one?
+
+Potentially, yes. ",10,0,0.0
+270,"And we're still working with the customer on what we can disclose.
+
+Okay. ",14,0,0.0
+271,"So, it wasn't – I don't know if I'm saying this right. ",14,0,0.0
+272,"It was not announced not because it was immaterial – and has it been contracted, is it something you've already won? ",21,0,0.0
+273,"And it's just getting a permission from the client on what you can announce to the Street?
+
+Yes. ",19,0,0.0
+274,"That's correct.
+
+Okay. ",4,0,0.0
+275,"And then prior to that last quarter and the quarter before, you only had that one large win where you collected the $2.",23,0,0.0
+276,3 million upfront. ,3,0,0.0
+277,"Were there other wins that did indeed fall below that level either due to materiality or due to other clients not letting you say anything about them?
+
+Yes. ",28,0,0.0
+278,That's correct. ,3,0,0.0
+279,"They're smaller POs that could be characterized as proofs of concept.
+
+All right. ",14,1,0.071429
+280,"So without talking dollar value, can you give us how many wins we've actually had for DataV, different discrete customers?
+
+No. ",22,0,0.0
+281,We haven't offered guidance on that. ,7,0,0.0
+282,"We certainly will as we can, but we have not offered specificity on that yet.
+
+Okay. ",16,1,0.0625
+283,"And then to the cash balance and to the prior gentleman's question, so as you mentioned, you called out cost savings but you haven't been totally clear to the Street on the extent of the additional investment in DataV. ",41,1,0.02439
+284,So when we try to model to see if it's going to burn cash or not burn cash. ,19,0,0.0
+285,Can you give us some color on that? ,8,0,0.0
+286,"So in other words if cash is at $31 million now, I think previously you had said something to the point of you're going to make your investments in DataV from cash flow. ",34,0,0.0
+287,"So should we add a minimum expect cash to either be flat or grow as you make these investments, or are you going to – the investment's going to be so significant that they're going to exceed the $2.",40,0,0.0
+288,"6 million in cost savings and start to burn into cash?
+
+",11,0,0.0
+289,"So, we are very prudent with your investment dollars. ",9,0,0.0
+290,We match our investments to what we see where we need. ,11,0,0.0
+291,"I think we called out specifically sales, marketing, and R&D. ",11,0,0.0
+292,But we haven't offered a specific guidance. ,8,0,0.0
+293,We certainly understand what you and Dave Kanen before you are asking. ,12,0,0.0
+294,But we're being very prudent as we invest and being very targeted in order that we can chase these opportunities. ,21,0,0.0
+295,"And we do believe that we're on the front end of a pretty exciting market, with a great product.
+
+Okay. ",21,0,0.0
+296,Thanks for that color. ,4,0,0.0
+297,"And my final question is, the receivable with Honeywell, I think in the last conference call or release at that time, you had talked about that receivable would peak in the third quarter that we're in now. ",38,0,0.0
+298,"So, I'm assuming you did not get that cash in by the end of the quarter and receivables were $19 million versus, I guess, we started the year [ph] around $19 million [ph] . ",34,0,0.0
+299,"So, as Honeywell starts to pay off, and in light of the new Microsoft deal where those third-party sales might be flat to trending down. ",25,0,0.0
+300,"Should we expect going forward a smaller receivable number and that should go to cash?
+
+Yeah. ",16,0,0.0
+301,It's a great – that's a very cycle question. ,10,0,0.0
+302,"Really, we believe we've – we reached status quo with Honeywell. ",11,1,0.090909
+303,Part of that's going to depend on whether they increase or decrease their purchases of licenses. ,17,1,0.058824
+304,"But right now, we believe that we've reached a status quo with that. ",14,2,0.142857
+305,"And then overall, on receivables, to some extent, it's going to depend on DataV, but I think your question was more specific about Honeywell.
+
+Okay. ",26,1,0.038462
+306,"And if DataV, for the most part, though, separate from revenue recognitions, aren't you going to – once the client finished through it, aren't you going to get most of that cash upfront?
+
+Yes.
+
+",35,0,0.0
+307,"Sort of be a smaller receivables [ph] a year (36:31) going forward?
+
+Well. Yes, exactly. Yeah. ",17,0,0.0
+308,"But to pick up an earlier conversation about the nature of the contracts, that certainly was the case with the May contract that we announced. ",25,0,0.0
+309,We received the cash in – the majority of the cash in Q3. ,12,0,0.0
+310,"And then some of these, of course, are going to be deferred over time. ",14,0,0.0
+311,And we'll become very forthcoming about that as we announce this deal. ,13,0,0.0
+312,"But as we talked about the Honeywell situation, it's a great relationship. ",13,0,0.0
+313,"We believe that we've achieved status quo, might be a little up, might be a little bit down, but obviously that's a very high-quality receivable.
+
+Okay. ",28,1,0.035714
+314,That's all I have. ,5,0,0.0
+315,"Hey, congratulations on nice progress.
+
+All right. Thanks, Gary.
+
+",9,0,0.0
+316,"And, ladies and gentleman, that does conclude today's question-and-answer portion of the conference. ",14,0,0.0
+317,"I'd like to turn the floor back to Jerry Chase for any additional closing remarks.
+
+Thanks, Greg. ",18,0,0.0
+318,"Before concluding the call, on behalf of the entire Bsquare team, I'd like to thank our investors and our customers for your interest and for your business. ",28,0,0.0
+319,We look forward to reporting back to you next quarter. ,10,0,0.0
+320,"Thank you for joining us.
+
+",5,0,0.0
+321,"And ladies and gentlemen, that does conclude today's conference. ",10,0,0.0
+322,We appreciate your participation. ,4,0,0.0
+323,You may now disconnect.,4,1,0.25

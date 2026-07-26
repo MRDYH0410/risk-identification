@@ -1,0 +1,375 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,Good day and welcome to the Bsquare Corporation First Quarter 2018 Financial Results Call. ,14,0,0.0
+1,Today's conference call is being recorded. ,7,0,0.0
+2,"At this time, I would like to turn the conference over to Leslie Phillips, Investor Relations. ",16,0,0.0
+3,"Please go ahead.
+
+",3,0,0.0
+4,"Now I'd like to turn over the call to Andrew Harries, Bsquare Executive Chairman.
+
+",15,0,0.0
+5,"Thank you, Leslie, and good afternoon, everyone. ",7,0,0.0
+6,"As most of you know, I've been the Chairman of Bsquare's Board of Directors for the last five years. ",21,0,0.0
+7,"As a board, we have been and continue to be fully committed to building sustainable shareholder value. ",17,0,0.0
+8,"Several years ago, we decided to pursue the emerging industrial Internet of Things market with a proprietary software product, DataV. ",20,0,0.0
+9,We continue to believe that the industrial IoT market is going to be very large. ,15,0,0.0
+10,"In fact, Gartner projects $2.",5,0,0.0
+11,"7 billion business and industrial IoT endpoints by the year 2021, roughly $500 million of which are in industries we directly address. ",22,1,0.045455
+12,"We also continue to believe that with DataV, Bsquare has the potential to become a significant player in this market. ",20,0,0.0
+13,"However, it has been well-documented that the rate of adoption across the industry has been slower than many anticipated, and we have been similarly impacted. ",25,0,0.0
+14,"Thus far, progress in our DataV business has not met our expectations in terms of the rate of conversions and broader customer adoption. ",23,0,0.0
+15,"That is why the board, in conjunction with our CEO, Jerry Chase, agreed that it was the right time to change leadership.
+
+",22,0,0.0
+16,"As we announced last week, Jerry has stepped down and I have stepped up my level of involvement with the company to Executive Chairman. ",24,0,0.0
+17,"Kevin Walsh, our Head of Marketing and Product Management, has assumed the role of Acting CEO. ",16,2,0.125
+18,I would like to think Jerry for his role in leading the development of our new strategy and welcome Kevin into his new position. ,24,0,0.0
+19,We have a great deal of confidence in Kevin and the leadership team and their ability to refine the company's strategy and meet our goal of scaling DataV. ,29,0,0.0
+20,"With that, I will turn it over to Kevin to review our first quarter 2018 results.
+
+",16,0,0.0
+21,"Thank you, Andrew. ",3,0,0.0
+22,I'd like to start out today by providing a brief overview of our first quarter 2018 activities. ,18,0,0.0
+23,"And then I'll discuss our refocused strategy for DataV, as well as priorities for the remainder of the year. ",20,0,0.0
+24,"In the fourth quarter of last year, we announced a major DataV subscription renewal with Itron, a global provider of smart energy distribution systems. ",24,0,0.0
+25,"Itron has integrated DataV into their OpenWay Riva system to provide a software distribution layer that allows utilities to dynamically and securely download apps to targeted populations of smart meters.
+
+",30,0,0.0
+26,"Pursuant to this renewal, in the first quarter of 2018 we successfully delivered the associated engineering services work to reach customer acceptance, allowing us to recognize $1.",27,0,0.0
+27,9 million in revenue. ,4,0,0.0
+28,Peter will provide more detail on revenue recognition for the remainder of the contract. ,14,1,0.071429
+29,During the first quarter we also entered into a DataV engineering services contract with a Fortune 100 firm valued at just under $1 million. ,24,0,0.0
+30,"That work was a result of DataV pilot conducted during the fourth quarter of 2017.
+
+",15,0,0.0
+31,"Today, we announced that that same customer has signed the associated DataV SaaS agreement. ",14,0,0.0
+32,We expect the SaaS value to approach $0.,8,0,0.0
+33,"5 million per year, once the customer is fully deployed. ",10,0,0.0
+34,"With this contract, the customer will use DataV to onboard, manage, update and ensure compliance across tens of thousands of devices in North America and Europe.
+
+",26,1,0.038462
+35,This deployment leverages a number of IoT specific services provided by Amazon Web Services. ,14,0,0.0
+36,This customer is the largest in their segment and our agreement represents a significant validation of our DataV IoT device management strategy. ,22,0,0.0
+37,"Building on Andrew's remarks, while DataV had some early successes, the pace of converting pilots to deployments and overall customer acquisition over the past year has not met our expectations. ",31,0,0.0
+38,"We still have confidence in the product and believe that wider customer adoption is an achievable goal.
+
+",17,0,0.0
+39,"We believe now is the appropriate time to revamp our go-to-market approach and refine our focus in rolling out DataV, which brings me to our three priorities for the remainder of the year. ",33,0,0.0
+40,Our number one priority is to delight our customers across all areas of our business. ,15,0,0.0
+41,"Toward that end, we are realigning our structure to more effectively deliver customer needs. ",14,0,0.0
+42,Our second priority is to accelerate the pace of DataV customer acquisition and conversion. ,14,0,0.0
+43,"In 2017, we closed 19 new DataV pilots across an array of customer types and industries. ",16,0,0.0
+44,"Since reporting our 2017 results, we have reevaluated the likelihood of these pilot customers moving forward with production deployments and determined that roughly half are unlikely to proceed within the next 12 months. ",33,3,0.090909
+45,"To our knowledge, we did not lose these potential customers to competing IoT solutions.
+
+",14,1,0.071429
+46,"Looking back on our pilot activity in 2017, we did not adequately qualify those opportunities to ensure their capacity for production deployment following completion of an evaluation period, and this is something we intend to correct going forward. ",38,0,0.0
+47,"We will no longer focus purely on the number of pilots signed, but rather we'll focus more on engaging customers who have clear and funded plans to move from pilot to production deployment. ",34,0,0.0
+48,"We did not close new pilots in the first quarter but several of the pilots initiated in 2017 still have potential to move forward towards production deployments.
+
+",27,0,0.0
+49,This brings me to our third priority which is improving Bsquare's overall financial performance. ,15,0,0.0
+50,"Beginning in the current quarter, we are reducing our annualized marketing, sales and administrative costs by an estimated $5 million as part of sharpening our DataV product and go-to-market strategy. ",30,0,0.0
+51,"A key part of this strategy is lowering our customer acquisition costs made possible through collaboration with Amazon Web Services and Microsoft.
+
+",22,1,0.045455
+52,"In the current quarter, we made progress to this end and solidified our collaboration with AWS in the IoT Device Management segment. ",22,0,0.0
+53,"We believe these changes are appropriate given our current position and our goals for DataV.
+
+",15,2,0.133333
+54,"Now, I would like to turn the call over to our CFO, Peter Biere, to address our financial performance in the first quarter.
+
+",23,0,0.0
+55,"Thank you, Kevin. ",3,0,0.0
+56,"First, let's review our revenue for the first quarter. ",10,0,0.0
+57,Total revenue was $20.,4,0,0.0
+58,"7 million, which includes $1.",5,0,0.0
+59,9 million of revenue recognized under our Itron contract. ,9,0,0.0
+60,"Excluding Itron, our total revenue was $18.",7,0,0.0
+61,8 million coming in at the upper end of the $17.,11,0,0.0
+62,5 million and $19 million range we announced in our Q4 earnings call. ,13,0,0.0
+63,"Compared to the prior year quarter, total revenue was down 9% from $22.",13,0,0.0
+64,8 million and up 6% from $19.,7,0,0.0
+65,5 million sequentially. ,3,0,0.0
+66,I'll break down the changes by revenue grouping. ,9,1,0.111111
+67,Third-party software revenue was $16.,5,0,0.0
+68,"1 million lower compared to Q4 of 2017, which reflected heavier customer purchases before year-end. ",15,0,0.0
+69,"Year-over-year third-party revenue declined 4%.
+
+",5,0,0.0
+70,"Over the past few quarters, we've stated that we believe we've seen the bulk of any competitive fallout due to changes in Microsoft contract terms, but that there might be variability in this revenue line. ",37,1,0.027027
+71,"Late in the first quarter, we participated in a competitive auction for Honeywell's EMEA business. ",16,0,0.0
+72,We were unwilling to match the winning bid at the expense of gross margin and as such we will no longer be selling to this Honeywell division starting in the second quarter. ,32,1,0.03125
+73,We expect this customer loss to impact quarterly revenue by approximately $1.,12,1,0.083333
+74,2 million to $1.,4,0,0.0
+75,5 million going forward. ,4,0,0.0
+76,"While we've had some success in winning back business that had been previously lost and we'll continue to push to win new opportunities, we do expect that third-party software revenue could fluctuate moderately.
+
+",35,6,0.171429
+77,Proprietary software revenue was $1.,5,0,0.0
+78,8 million and included $1.,5,0,0.0
+79,4 million of revenue recognized on our Itron contract. ,9,0,0.0
+80,This value represents two years of the five year license revenue and we expect to recognize the remaining $2 million of this license revenue annually in quarter four over each of the contracts' remaining three years. ,36,0,0.0
+81,First quarter proprietary software revenue increased sequentially due to the Itron revenue recognition. ,13,0,0.0
+82,Proprietary software declined $0.,4,0,0.0
+83,"8 million compared to Q1 of 2017 as we've recognized the entire value of the PACCAR license revenue in that quarter.
+
+",22,0,0.0
+84,Professional engineering service revenue which include our DataV and traditional service contracts was $2.,14,0,0.0
+85,"8 million this quarter, down 17% year-over-year and up 45% from the sequential quarter. ",14,0,0.0
+86,"During 2017, a number of traditional service contracts reached their final delivery point, which explains the year-over-year decline. ",18,2,0.111111
+87,The sequential increase was primarily due to services revenue recognized upon customer acceptance from Itron in the first quarter. ,19,0,0.0
+88,"During the first quarter 2018, we recorded approximately $2.",9,0,0.0
+89,"6 million in total DataV revenue between both proprietary software and professional engineering services segments.
+
+",15,0,0.0
+90,"Now, I'll turn to our gross profit and margins in the first quarter. ",14,0,0.0
+91,Gross profit totaled $5.,4,0,0.0
+92,2 million or 25.,4,0,0.0
+93,1% of revenue which included $1.,6,0,0.0
+94,6 million of gross profit recognized under our Itron contract. ,10,0,0.0
+95,"Excluding the impact from the Itron transaction, total gross profit was $3.",12,0,0.0
+96,6 million or 19.,4,0,0.0
+97,"1% of revenue, slightly exceeding our guidance range of 17% to 19% due primarily to some of end-of-life buying for a non-Microsoft product.
+
+",23,0,0.0
+98,"Gross margin slightly decreased from the prior year period, primarily driven by a shift in our revenue mix. ",18,0,0.0
+99,Higher margin proprietary software revenue comprised a lower portion of the overall total revenue. ,14,0,0.0
+100,Total gross profit was down $1.,6,0,0.0
+101,1 million from the year-ago quarter primarily due to lower revenue levels in our third-party software business and proprietary software. ,20,0,0.0
+102,"The sequential increase in both gross margin and gross profit was driven primarily by higher proprietary software revenue.
+
+",18,0,0.0
+103,Next I'll speak to operating expenses and our bottom line results in the first quarter. ,16,0,0.0
+104,Total operating expenses were $7.,5,0,0.0
+105,"7 million, up from $1.",5,0,0.0
+106,"5 million in quarter one of 2017 and down $235,000 from quarter four of 2017. ",16,0,0.0
+107,"The increase from the prior year period reflects our investment during 2017 in product development sales, marketing and customer support teams to scale DataV. ",24,0,0.0
+108,"The decrease from the sequential quarter was primarily due to lower overall sales and marketing costs.
+
+",16,0,0.0
+109,"As Kevin mentioned earlier, part of our sharpening of focus with DataV, we are reducing annualized marketing sales and administrative costs by approximately $5 million. ",25,0,0.0
+110,"This will begin in the second quarter, but will be partly offset by onetime costs associated with severance payments. ",19,1,0.052632
+111,We expect the full impact of cost reductions to materialize in the third quarter of 2018. ,16,0,0.0
+112,We recorded a net loss of approximately $2.,8,0,0.0
+113,4 million or $0.,4,0,0.0
+114,"19 per share for the first quarter of 2018, compared to net income of $202,000 or $0.",18,0,0.0
+115,02 per share in the year-ago quarter and a net loss of $4.,13,0,0.0
+116,2 million or $0.,4,0,0.0
+117,33 per share for the fourth quarter of 2017. ,9,0,0.0
+118,"Adjusted EBITDAS, a non-GAAP measure defined as operating income before depreciation, amortization and stock-based compensation was negative $2 million for the first quarter of 2018 compared with positive $0.",29,0,0.0
+119,"6 million in the year ago quarter, primarily due to lower third-party software and proprietary software revenue, combined with higher DataV expenses incurred compared to the prior year.
+
+",28,0,0.0
+120,Moving to the balance sheet. ,5,0,0.0
+121,Cash and investments totaled $21.,5,0,0.0
+122,"4 million as of March 31, 2018, down $3.",9,0,0.0
+123,3 million sequentially. ,3,0,0.0
+124,Cash usage for the quarter was $1.,7,0,0.0
+125,"3 million higher sequentially due primarily to timing of DataV payments received in quarter four, as well as seasonally-driven operating expense payments in quarter one of 2018. ",27,0,0.0
+126,"Our accounts receivable balance totaled approximately $18 million at March 31, 2018, about $9.",14,0,0.0
+127,1 million of which is due from Honeywell. ,8,0,0.0
+128,"We extend 270-day terms to Honeywell net of payments due to Microsoft, approximately $7.",14,0,0.0
+129,6 million of this receivable will convert to cash. ,9,0,0.0
+130,"Related to the loss of Honeywell's EMEA business, we expect approximately $4 million of cash conversion during the balance of 2018.
+
+",22,0,0.0
+131,"I'll now turn the call back to Kevin to provide an outlook for the second quarter and closing remarks.
+
+",20,0,0.0
+132,"Thank you, Peter. ",3,0,0.0
+133,"As noted in today's press release, we currently have the following expectations for Q2 2018: revenue in the range of $16 million to $18 million, reflecting a reduction in third-party software sales to Honeywell, which we expect will impact revenue by $1.",43,1,0.023256
+134,2 million to $1.,4,0,0.0
+135,"5 million per quarter; blended gross margin will be in the 17% to 19% range; and a net loss reflecting moderated investments to grow DataV and one-time realignment costs, partially offset by reduced marketing, sales, and administrative costs.
+
+",38,0,0.0
+136,"Moderator, please open the call for questions.
+
+Hey, guys. ",9,2,0.222222
+137,Thank you for taking my questions. ,6,2,0.333333
+138,Of the pilots that are remaining that you think are perhaps possible to convert. ,14,1,0.071429
+139,"What are the vintages of those pilots from last year?
+
+",10,0,0.0
+140,"Well, we signed up as you may know beginning in Q2 four pilots and then five in Q3 and seven in the Q4. ",23,1,0.043478
+141,"So, they vary – the vintages of the pilots vary, but that's when they were initiated.
+
+",16,0,0.0
+142,"I guess of the half that are unlikely to proceed in the next 12 months, can you kind of let us know what buckets of those three quarters they would come out of?
+
+",33,0,0.0
+143,"Actually, we don't have that information. ",7,0,0.0
+144,"Peter, do you?
+
+",3,0,0.0
+145,"Well, I think – at our fingertips. ",6,0,0.0
+146,"I think it's varied, Ryan. ",6,0,0.0
+147,"But most of the pilots that are still active with a chance to convert were later in the year.
+
+Okay. ",20,0,0.0
+148,"That's helpful.
+
+",3,0,0.0
+149,"I wouldn't say that's 100% of them, but most of them were later.
+
+",15,0,0.0
+150,"And do you see that, the rest of these pilots are of similar magnitude in size as the one that converted this quarter?
+
+",23,0,0.0
+151,"I'd say the one that we converted this quarter is on the larger end.
+
+Okay. ",16,0,0.0
+152,"I think that does it for me for now. Thank you.
+
+Okay. ",12,0,0.0
+153,"Thank you, Ryan.
+
+Thank you. ",5,0,0.0
+154,We will go next to Joe Vidich with Manalapan Oracle Advisers. ,11,0,0.0
+155,"Please go ahead.
+
+Yes. Hello, guys. ",6,0,0.0
+156,"I guess the question I have is do you have a number for what currently your annualized DataV revenues are?
+
+",20,0,0.0
+157,"So, let's see how I can answer that question. ",10,1,0.1
+158,"We're just embarking on our very first SaaS license, which is more accurately reportable on either monthly recurring or in our case probably annual recurring basis. ",27,0,0.0
+159,"The licenses we've signed so far with the three major customers that we've announced, the PACCAR license is perpetual and so it's a one-time license fee with a 15% ongoing annual maintenance and support agreement.
+
+",38,0,0.0
+160,"The Itron license which we just announced, recognizing a couple of years of the revenue is a subscription, but because of its nature we recognize that subscription in a chunk every year. ",32,0,0.0
+161,"And so, we have – we had $1.",7,0,0.0
+162,"4 million, roughly $700,000 a year would be the annual run rate for the Itron license. ",17,0,0.0
+163,"That also carries some maintenance and support payments.
+
+",8,0,0.0
+164,"The third customer, the name of which we have not announced is smaller and it has the potential to scale, but they're buying perpetual licenses based on the number of machines that they operate in. ",36,0,0.0
+165,And so heretofore it's been reasonably small and again it has a chance to grow quite a bit. ,19,0,0.0
+166,"The announcement we just made today, Kevin mentioned, at scale that could become a $0.",15,2,0.133333
+167,5 million dollars per year. ,5,0,0.0
+168,"So, it at least gives you an idea of the few that we booked, what that looks like and we would hope and believe that most of these licenses that we sell in the future will be subscription- or SaaS-based.
+
+Okay. ",41,1,0.02439
+169,And I wasn't quite sure if I caught this or not. ,12,0,0.0
+170,"Did you mention how many trials you have now that you feel are likely to convert within the next 18 months?
+
+",21,0,0.0
+171,We didn't make a forecast of that. ,8,0,0.0
+172,What we said was about half of the pilots that we signed last year are still in motion. ,18,0,0.0
+173,"And just like we felt last year when we were signing these up, we were optimistic that we could do a good job for the customer and that every customer would convert. ",32,0,0.0
+174,"That's proving to be too optimistic, but I'd say we have a chance to record more than a handful of the licenses that are left and we continue to work with [ph] ease (00:21:24). ",38,0,0.0
+175,"So, I think as long as they're alive and by the way some of the customers that did not convert, we had some successful pilots, so there's still opportunity for us to go back to those folks. ",39,0,0.0
+176,"I think our comment was we didn't [ph] right away (00:21:38) expect it in the next year, but you never know.
+
+Okay. ",25,0,0.0
+177,"And just I guess one last question is, do you run those pilots on like a – so you actually breakeven on them or do you – how does that work in terms of revenue or costs?
+
+",35,0,0.0
+178,"Well, they're paid engagements. ",5,0,0.0
+179,They pay for the services they consume and they pay for the license while they're pilot is under way and pilots tend to be 90 days to 120 days in duration and we expect not to lose money on those pilots. ,42,1,0.02381
+180,"Many of the pilots by the way, as was announced in the prior earnings call, are co-funded by either AWS or Microsoft.
+
+Right. Okay. Okay, great. ",26,0,0.0
+181,I appreciate it. ,3,0,0.0
+182,"And good luck with it.
+
+Great. Thank you.
+
+Thank you. ",10,0,0.0
+183,We'll go next to [ph] Jason Jones (00:22:35) who is a Private Investor. ,16,0,0.0
+184,"Please go ahead.
+
+Yes. Thank you. ",6,0,0.0
+185,"So, the tally I have is that we've lost the CEO. ",12,0,0.0
+186,"We've lost a piece of Honeywell business, one half of the POCs, which we're used as a gauge for DataV uptake we're now understanding to be worthless. ",30,0,0.0
+187,"We're reducing marketing spend, which is going to impact at least in every business I've ever seen, it impacts negatively the ability to attract new business and to bring on new customers. ",34,2,0.058824
+188,And I guess that everybody who has bought a share of this and still holds it over the last couple of years is underwater. ,24,0,0.0
+189,"So, at this stage, is there anything positive going on, is there any good news?
+
+",15,0,0.0
+190,"Let me tackle it, Jason. ",5,0,0.0
+191,"I mean, one, we did announce today a pretty significant SaaS contract with a Fortune 100 firm that is the largest in their segment. ",24,1,0.041667
+192,"So, we do that as good news.
+
+",7,0,0.0
+193,"Regarding the pilot, we didn't say they're worthless, we said that roughly half, we didn't think would materialize within the next 12 months and we're not going to focus on those quite as much. ",38,0,0.0
+194,The other half roughly are still [ph] in flight (00:23:49) and those are still a variety of companies and a variety of industries that potentially have value. ,29,1,0.034483
+195,"And regarding the reduced, where you said reduced marketing, but I'm sure you more broadly mean they reduced customer acquisition cost, and as we mentioned we are taking steps to more closely align ourselves with AWS and Microsoft, and that's from a selling and marketing standpoint [ph] this is from a (00:24:20) demand generation standpoint. ",59,0,0.0
+196,"We believe we can do that because we believe we have something that adds value to their solution and allows us to draft off of their own very, very significant demand generation efforts as well as embedded base. ",38,0,0.0
+197,"So, we view all those as positive indications and are optimistic going forward.
+
+Thank you. ",15,0,0.0
+198,"We will take our next question from [ph] Steven Label (00:24:49), who is a Private Investor. ",18,1,0.055556
+199,"Please go ahead.
+
+Hi. ",4,0,0.0
+200,"I would like to know how much contribution would we get from today's announced contract?
+
+",16,2,0.125
+201,"Well, so, we previously said that we had a services arrangement for this contract which was approaching $1 million and that gets worked until the contract goes into production. ",29,0,0.0
+202,"And then once they're in production, we believe at scale which no projection or how quickly that takes, but we believe at scale, there is a $0.",28,0,0.0
+203,"5 million of annual subscription or under the SaaS license.
+
+So, it's $0.",14,0,0.0
+204,"5 million every year, right. ",5,0,0.0
+205,"Jerry Chase had mentioned earlier this year that BSQR was expecting a significant contract and he was also asked whether the return on investment on all the DataV investments, would it bear fruit? ",33,1,0.030303
+206,And he had confidently said that the return on investments would be many times over the investments that were made on DataV. ,22,0,0.0
+207,"So, first question is the significant contract that Jerry Chase was referring to earlier this year, was it this particular contract that the Fortune 100 company that was announced today?
+
+Yes. ",31,1,0.032258
+208,"This is the contract...
+
+",4,0,0.0
+209,But okay – and would you say that's a significant amount $0.,12,0,0.0
+210,"5 million a year, is that something that the investor should be all excited about? $0.",16,0,0.0
+211,"5 million a year and looking at all of the losses that you're reporting quarter-over-quarter, losses that amount to $3 million per quarter...
+
+Yes...
+
+",25,0,0.0
+212,I think it's – is this a joke? ,8,0,0.0
+213,"I mean, I can't understand this. ",7,0,0.0
+214,I mean if you're referring to a significant contract and then you're reporting just $0.,17,0,0.0
+215,"5 million a year for a SaaS revenue and considering all the costs that's involved, how can it be a profitable contract?
+
+",23,1,0.043478
+216,"So, couple of things to keep in mind there, I mean, A, if you look at the industry of industrial Internet of Things and SaaS offerings and using that as a benchmark, $500,000 a year is quite significant. ",39,0,0.0
+217,"From a margin standpoint, from a gross margin standpoint, Peter could speak to this more eloquently than I can, but there's little, if any – excuse me, probably in the 80% to 90% gross margin range on that business as opposed to the type of business we've done in the past. ",52,1,0.019231
+218,"So, from that standpoint it's very significant. ",8,0,0.0
+219,"It's also and probably more importantly, it's emblematic of where the industry is going. ",16,1,0.0625
+220,"And as Andrew said at the outset, it's broadly understood and it's been published by analyst firms that the [ph] market wallet (00:27:49) has great promise, has matured more slowly than any of us had hoped for. ",41,2,0.04878
+221,"That's just the reality that we have to deal with and it's partly due to the fact that all of these implementations are relatively complex undertakings by large industrial corporations, not only from a technology standpoint but from a business process standpoint. ",44,0,0.0
+222,"So, we believe we're getting through that starting period of customers understanding what they can do with this and are optimistic that this contract, as I said, is emblematic of what we'll see in the future.
+
+",38,2,0.052632
+223,And thank you. ,3,0,0.0
+224,We will take our final question from Ryan Vardeman with Palogic. ,11,0,0.0
+225,"Please go ahead.
+
+Hey guys. ",5,0,0.0
+226,Thanks for taking the follow-up. ,5,0,0.0
+227,"If we're cutting sales and marketing and the paid pilots were a go-to-market strategy before, how would you characterize the new go-to-market strategy and how are we pushing sales going forward? Thank you.
+
+",34,0,0.0
+228,"So, part of what I just talked about is closely aligning ourselves with our key cloud partners and by the way we didn't mentioned this, but I think most people know that almost all of these implementations from any vendor are cloud-based implementation. ",44,1,0.022727
+229,"So, being partnered with the two largest cloud suppliers in the world is important for us. ",16,0,0.0
+230,"So, it does reduce a lot of those costs associated with that and brings us better deal flow.
+
+",18,0,0.0
+231,"The other aspect, I mean I think we referred to it three or four times during the call and the other release that was issued today, 0.",27,0,0.0
+232,"2 IoT device management as a key use case that's foundational to a lot of IoT undertakings and one of the reasons that we're enthused about IoT device management as a use case is not only the fact that a number of our customers already, Itron for instance, fits squarely within that use case category. ",57,0,0.0
+233,"In many cases, we believe it's not required that the customer enter into pilot agreements before they proceed to full production. ",22,1,0.045455
+234,Pilot agreements tend to be used when there's a lot of data science work that will proceed predictive exercises of one type or another. ,25,1,0.04
+235,"In IoT device management, there is none of that complexity. ",10,0,0.0
+236,"So, we believe that we can proceed much, much more quickly and significantly less expensively from customer engagement into full production.
+
+Thank you.
+
+",23,1,0.043478
+237,"Before including the call, on behalf of the entire Bsquare team, I would like to thank our investors and our customers for your interest and your business. ",27,0,0.0
+238,We look forward to reporting back to you next quarter. ,10,0,0.0
+239,"Thank you for joining us.
+
+",5,0,0.0
+240,"Ladies and gentlemen, this does conclude today's conference. ",9,0,0.0
+241,Thank you for your participation and you may now disconnect.,10,2,0.2

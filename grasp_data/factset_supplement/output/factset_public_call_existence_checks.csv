@@ -1,0 +1,4 @@
+﻿text_company_id,evidence_call_date,description,source_url,finance_company_id,current_latest_call,proxy_event_date,later_than_current_latest,use
+CalAmp Corp.,2023-04-26,CalAmp Q4 FY2023 earnings call,https://www.calamp.com/press-releases/calamp-reports-fourth-quarter-and-fiscal-year-2023-financial-results/,128126208,2021-04-22,2024-08-01,True,Existence check only; re-query the licensed FactSet transcript
+Rite Aid Corp.,2023-04-20,Rite Aid Q4 FY2023 earnings call,https://s27.q4cdn.com/633053956/files/doc_financials/2023/q4/Rite-Aid-Corporation-Q4-2023-Earnings-Call-Apr-20-2023-1.pdf,767754872,2021-04-15,2024-09-03,True,Existence check only; re-query the licensed FactSet transcript
+Fleetwood Enterprises,2008-08-28,Fleetwood Q1 FY2009 conference call,https://www.sec.gov/Archives/edgar/data/314132/000114420408050764/v125360_8k.htm,339099103,2006-03-09,2010-08-23,True,Existence check only; re-query the licensed FactSet transcript

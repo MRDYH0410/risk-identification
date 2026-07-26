@@ -1,0 +1,477 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the call over to your host today, Mr. ",14,0,0.0
+1,"Fred Callon, Chairman and Chief Executive Officer of Callon Petroleum. Please proceed.
+
+Good afternoon. ",14,0,0.0
+2,Thank you for taking time to call in to our third quarter conference call. ,14,0,0.0
+3,"Before we begin, I'd like to ask Joe Gatto, our Senior Vice President of Corporate Finance to make a few comments.
+
+",22,0,0.0
+4,"We may also discuss non-GAAP financial measures, such as discretionary cash flow, PV10 measure and adjusted net income. ",18,0,0.0
+5,"Reconciliation and calculation schedules for such non-GAAP financial measures are available in our third quarter 2013 results news release and also in our filings with the SEC.
+
+",27,0,0.0
+6,"I'll now turn the call back over to Fred.
+
+",10,0,0.0
+7,"Thank you, Joe. ",3,0,0.0
+8,"Today's call is certainly a milestone event for the company, a call that finds the company in the final stages of its transformation to an onshore operator focused exclusively on the Permian Basin.
+
+",34,0,0.0
+9,"We closed on the sale for the majority of our Gulf of Mexico assets earlier this week, as part of the divestiture that was announced last month. ",27,0,0.0
+10,We also closed the sale of our Swan Lake deal in the Haynesville shale. ,14,0,0.0
+11,"We've come a long way in the Permian Basin since November of 2009 when we were producing 350 barrels of oil a day to today when we expect to be producing roughly 10 times that amount by yearend.
+
+",39,1,0.025641
+12,"The past quarter alone, we grew our Permian volumes by over 30%, from the second quarter due to our strong well-performance and increasing level of drilling and completion activity. ",29,0,0.0
+13,"Our outlook for the company is probably straightforward, continue to deliver production and reserve growth from our de-risk asset base in the Southern and Central Midland Basin, expand our inventory through continued delineation of emerging horizontal zones, Northern Midland acreage and down-spacing initiatives. ",43,1,0.023256
+14,"Selectively pursue acquisitions at core areas for efficient horizontal program development, and aggressively pursue further improvements in our cost of capital, as a pure play onshore company.
+
+",27,0,0.0
+15,We are in the midst of an exciting growth phase for the company. ,13,0,0.0
+16,"I'll now turn the call over to Gary Newberry, Senior Vice President of Operations for an update on our recent activities in the Permian Basin.
+
+",26,0,0.0
+17,"Thanks Fred, and good afternoon. ",5,0,0.0
+18,"I will start off by saying, how pleased our team is with the progress we continue to make in the Midland Basin. ",22,0,0.0
+19,"This progress extends beyond the well performance that I will talk about in a minute.
+
+",15,0,0.0
+20,"Callon recently received the Bruno Hanson/Midland College Award for Environmental Excellence, which recognizes an environmental project procedure or proposal that exceeds industry standards in the basin. ",27,0,0.0
+21,We received this award for our team's work within the City of Midland to address landowner concerns while safely developing our asset base. ,24,4,0.166667
+22,"This achievement speaks volumes for our status of a well-respected operator in the Permian Basin.
+
+",15,0,0.0
+23,I will now move to an operations update starting at the East Bloxom field. ,14,0,0.0
+24,"We have recently placed three long lateral Upper Wolfcamp B wells on to production with strong early time results similar to the four Upper Wolfcamp B wells previously on production.
+
+",30,0,0.0
+25,"We continue to see strong performance at this field, which started last year with the 321H. ",16,0,0.0
+26,"The four Upper Wolfcamp B wells drilled and completed to-date have averaged 24-hour IP rates of 1,031 barrels of oil equivalent per day, and 30-day rates of 600 barrels of oil equivalent per day. ",35,0,0.0
+27,"Based on these production results, which capture over one-year of history, we recently increased our Upper Wolfcamp B type curve to 480,000 barrels oil equivalent in the area and we'll continue to review this estimate based on our increased number of wells with well-established production histories.
+
+",48,0,0.0
+28,"With the Upper Wolfcamp B de-risked at East Bloxom, we are focused on continuing to realize the cost efficiencies from our established infrastructure, as well as expand our portfolio of drillable locations. ",32,0,0.0
+29,"I will point out some recent initiatives on that front.
+
+",10,2,0.2
+30,"During the third quarter, we completed our first Wolfcamp A well to the Neal 341H. ",15,0,0.0
+31,"The well encountered a mechanical issue with the frac plugs, resulting in less than one-third of the well being properly stimulated. ",21,0,0.0
+32,"Despite these issues, the well produced a 24-hour peak rate of 302 barrels oil equivalent per day and a 30-day rate of 178 barrels oil equivalent per day. ",28,0,0.0
+33,"We remain encouraged with this formation and plan to drill our second Wolfcamp A well in the first quarter of 2014.
+
+",21,0,0.0
+34,"Also in 2014, we will be drilling our first well targeting the Lower Wolfcamp B shale at East Bloxom. ",19,0,0.0
+35,"Similar to the concept that we have proven at our Taylor Draw field with production from both the Upper and Lower Wolfcamp B zones.
+
+",24,0,0.0
+36,"Finally, we have started to plan our next round of pad development based on balance spacing. ",16,0,0.0
+37,"This will allow us to place seven laterals across the section versus the six previously planned.
+
+",16,1,0.0625
+38,I will now turn to operations at the Taylor Draw field. ,11,1,0.090909
+39,"We've drilled and completed five wells to-date with short laterals of approximately 5,000 feet based on lease configurations on the eastern side of the field. ",27,0,0.0
+40,"Four of these wells were completed in the Upper Wolfcamp B zone, two of which were completed in the third quarter. ",21,0,0.0
+41,"These two wells, the Weatherby 2H and 3H produced an average peak 24-hour rate of 634 barrels of oil equivalent per day, which was 92% oil. ",26,0,0.0
+42,And an average 30-day rate of 354 barrels oil equivalent per day. ,12,0,0.0
+43,"The fifth well, the Weatherby 1H, was completed in the Lower Wolfcamp B shale, which produced at a peak rate of 755 barrels oil equivalent per day, or 86% oil, and a peak 30-day rate of 455 barrels oil equivalent per day.
+
+",42,0,0.0
+44,"As discussed previously, we believe the Wolfcamp B can effectively and efficiently be developed with two independent and distinct levels of horizontal wells, based on microseismic analysis in the field. ",30,0,0.0
+45,"We're in the process of completing a three-well pad targeting the Lower Wolfcamp B with laterals of over 8,200 feet in length on the western side of the field. ",31,0,0.0
+46,This pad is currently expected to come online in December. ,10,0,0.0
+47,"These two fields provide a solid base of potential production and reserve growth for the foreseeable future.
+
+",17,0,0.0
+48,"Importantly, we have established the infrastructure and water capacity to support efficient pad development and are also moving up the learning curve on the important issue of well interference during completion work. ",32,2,0.0625
+49,"This will become an increasingly important issue for Permian operators as pad drilling becomes more prevalent.
+
+",16,1,0.0625
+50,"With enhanced horizontal operating experience deemed over the last year and a half, along with increased understanding of multiple [ph] ventures (9:05) of potential resource to be developed, we added our second horizontal rig in the third quarter. ",39,0,0.0
+51,The rig drilled its first well at our Garrison Draw field in Reagan County and is currently drilling a two well pad at our Carpe Diem field in Midland County. ,30,0,0.0
+52,"The Garrison Draw well was a 5,400 foot lateral and is currently flowing back with encouraging early results. ",19,0,0.0
+53,"The two Carpe Diem wells are planned to be completed in the first quarter of 2014.
+
+",16,0,0.0
+54,"Overall, we expect the coming months to be busy for the team in the Southern and Central Basin. ",18,0,0.0
+55,"The company currently plans to bring six horizontal wells on production in the fourth quarter of 2013, including the Neal 323H and the 324H that are currently flowing back. ",29,0,0.0
+56,"We expect this pace of activity will continue into 2014 with our two horizontal rig program.
+
+",16,1,0.0625
+57,I will move to a discussion of recent activity in the Northern Midland Basin and specifically our Borden County acreage. ,20,2,0.1
+58,"Our most recent vertical test, the Lacey Newton 2801, was completed as a single stage completion, targeting the Mississippian chat formation. ",21,0,0.0
+59,"The well produced at a 24-hour peak rate of 326 barrels oil equivalent per day, which was 92% oil. ",19,0,0.0
+60,"We are encouraged with this recent result and plan to drill another vertical well in early 2014 to continue our delineation efforts for this zone.
+
+",25,0,0.0
+61,"I will now turn the call over to Bob Weatherly, our Executive Vice President and CFO.
+
+",16,1,0.0625
+62,"Thank you, Gary. ",3,0,0.0
+63,"Our net loss for the quarter was $892,000, or $0.",11,0,0.0
+64,02 per diluted share. ,4,0,0.0
+65,This figure included an unrealized loss on commodity derivatives of $3.1 million. ,13,0,0.0
+66,"Excluding this unrealized loss and the related income tax effect, adjusted net income was $1.",15,0,0.0
+67,"1 million, or $0.",4,0,0.0
+68,"03 per diluted share.
+
+",4,0,0.0
+69,Operating revenues for the three months ended September 30 included oil and natural gas sales of $30.,17,0,0.0
+70,"8 million, from average production of 4,370 barrels of oil equivalent per day. ",14,0,0.0
+71,These results compare with oil and natural gas sales of $27.,11,0,0.0
+72,"4 million, from average production of 4,337 Boe per day during the comparable 2012 period.
+
+",16,0,0.0
+73,Crude oil revenues increased 12% to $27 million for the three months ended December 31 (sic) [September 30] 2013 compared to revenues of $24.,24,0,0.0
+74,1 million for the same period in 2012. ,8,0,0.0
+75,"Contributing to the increase in crude oil revenue was a 10% increase in realized crude oil prices, compounded by a 2% increase in production.
+
+",24,0,0.0
+76,The average realized sales price increased to $105.,8,0,0.0
+77,"11 per barrel during the third quarter of 2013, compared to $95.",12,0,0.0
+78,86 during the same period in 2012. ,7,0,0.0
+79,"The increase in production was primarily attributable to a 43,000 barrel increase in production from our Permian properties, partially offset by the sale of our deepwater Habanero field and normal than expected declines in our Gulf of Mexico fields.
+
+",40,1,0.025
+80,Natural gas revenue of $3.,5,0,0.0
+81,"8 million increased 13% during the three months ended September 30, 2013 as compared to natural gas revenue of $3.",20,0,0.0
+82,3 million for the same period of 2012. ,8,0,0.0
+83,"The increase primarily relates to a 16% increase in the average price realized, partially offset by 3% decrease in natural gas volumes. ",22,0,0.0
+84,The decrease in production was largely offset by the 106 million cubic feet increase in natural gas production from our Permian properties. ,22,0,0.0
+85,"The decline in production was primarily attributable to the previously discussed sale of our Habanero properties and abandonment of the Mobile Bay 908 property, which was partially offset by an increase from our East Cam 257 field.
+
+",37,1,0.027027
+86,"From a cost perspective, all of our line item expenses were in line with previously provided guidance. ",17,0,0.0
+87,"Our LOE for the quarter, which includes ad valorem taxes was $13.",12,0,0.0
+88,11 per Boe total company. ,5,0,0.0
+89,"For just our Permian operations, our LOE was $11.",9,0,0.0
+90,"21 per Boe representing a 15% sequential decrease from the second quarter of 2013.
+
+",14,0,0.0
+91,"General and administrative expenses, net of amounts capitalized, decreased $600,000 during the three months ended September 30 compared to the same period of 2012, and relates primarily to cost at 2012 from nonrecurring employee related items including early retirements and severance expense of which we had no similar cost in the current period.
+
+",54,0,0.0
+92,"Discretionary cash flow for the three months ended September 30, 2013 totaled $19.",13,0,0.0
+93,2 million and net cash flow provided by operating activities as defined by U.S. ,15,0,0.0
+94,"GAAP was $15 million for the quarter.
+
+",7,0,0.0
+95,Our capital expenditures for the quarter were $44 million with 86% of these expenditures directed to drilling and completion operations. ,20,0,0.0
+96,"At September 30, our total liquidity position was $59 million based on the availability under our credit facility in cash on hand. ",22,0,0.0
+97,"We've recently completed a regularly scheduled redetermination of the borrowing base under the facility, which also factored in our recent Gulf of Mexico divestitures. ",25,3,0.12
+98,Our current borrowing base stands at $83 million pro-forma for the sale of the Gulf of Mexico properties. ,18,0,0.0
+99,And this assumes the repayment of 50% of the outstanding principal of our unsecured senior notes. ,16,1,0.0625
+100,"To the extent the company elects not to redeem the senior notes before December 20, 2013, the borrowing base would be reduced by an amount equal to 25% of the aggregate principal balance of the 2016 senior notes outstanding on December 20, 2013, in excess of $48 million.
+
+",48,0,0.0
+101,I'll now take a minute to discuss guidance for the full year 2013. ,14,0,0.0
+102,"We project the total company production rate for the full year to be 3,800 Boe per day to 4,100 Boe per day with oil accounting for 65% of these volumes. ",32,0,0.0
+103,"These numbers include our latest estimates for the timing of the closing of both the remaining Gulf of Mexico asset sales and the Haynesville divestiture.
+
+",25,1,0.04
+104,"We expect production from our Permian assets to be 2,200 Boe per day to 2,400 Boe per day for the full year, an approximate 40% increase over the full year 2012 production in the Permian basin based on 2013 midpoint. ",42,0,0.0
+105,"Please refer to our guidance press release, which provides additional details providing guidance for 2013. ",15,0,0.0
+106,"This guidance will also be posted on our website in the Investors section.
+
+",13,0,0.0
+107,"Now I'll turn the call back to Fred for his final comments.
+
+",13,0,0.0
+108,"Our first question is from Will Green with Stephens. Please proceed.
+
+",11,1,0.090909
+109,"Good afternoon, guys.
+
+Good afternoon.
+
+",5,0,0.0
+110,I wonder if we could start in Borden with the vertical test that you guys talked about. ,17,1,0.058824
+111,"Could you expand on maybe what you learn with this test, I mean, is it a sweeter spot of the formation or just any color around that would be great.
+
+",30,0,0.0
+112,"Yeah, Will, this is Gary. ",5,0,0.0
+113,You're familiar with our previous results. ,7,0,0.0
+114,"I won't get into those, but our goal was actually with this well was to show that we had a significant resource to mine in this area which we knew was there [ph] in the miss (17:44). ",39,1,0.025641
+115,"And whether or not, we could actually effectively stimulate that well without getting into a lot of water. ",18,1,0.055556
+116,And frankly that's exactly what we proved. ,8,0,0.0
+117,We got a good IP and is making 10 barrels of water a day. ,14,0,0.0
+118,So I think we achieved pretty much our goal. ,9,0,0.0
+119,We actually located this well with a lot of geophysical information. ,11,0,0.0
+120,We got 3D seismic across the area and we're utilizing the 3D seismic actually to help us understand where the best chat porosity is across the basin. ,28,1,0.035714
+121,And now we got to go show you that and show ourselves that interpretation is correct and we can deliver similar results. ,22,0,0.0
+122,"And that's what the purpose of the early well in 2014 will do.
+
+Got you. ",16,0,0.0
+123,"And then just kind of shifting to the land side, you guys after the GOM sale, I assume you guys are maybe looking to bulk up around existing acreage in the Permian. ",32,0,0.0
+124,"Can you talk about, are there many land deals out there to be had still in kind of the core of the play, and is that something we should expect you guys to be looking at over the next handful of quarters.
+
+",42,0,0.0
+125,"Will, yeah, this is Fred. ",5,0,0.0
+126,"I think the answer is yes, we are looking at it and certainly we like to find additional acreage acquisition opportunities in and around the areas, we're currently focused in, the counties and we think that there are opportunities out there. ",42,0,0.0
+127,"They may not be large opportunities, but we do think they continue to be opportunities to add kind of bolt-on opportunities. ",21,1,0.047619
+128,"As we mentioned before, we also continue to look at acquisition opportunities again in our core area here, as we said before and I think everyone knows them. ",28,0,0.0
+129,"They're certainly not large un-leased acreage positions out here, but we do feel like there are opportunities where there's acreage out here that we could add and, maybe through a series of these transactions, kind of materially add to our position out here.
+
+Right. ",46,0,0.0
+130,"Well, thank you, guys. ",4,0,0.0
+131,"I will let someone else get a try.
+
+",8,1,0.125
+132,"Our next question comes from the line of Jeb Bachmann with Howard Weil. Please proceed.
+
+",15,3,0.2
+133,"Good afternoon, guys.
+
+Hi, Jeb.
+
+",5,0,0.0
+134,"Just had a few questions looking at some of the results and, notably in Taylor Draw, those Upper Wolfcamp Bs, those compare favorably to your expectations or in line with expectations, just a little more comments there if you could?
+
+Yeah, Jeb. ",42,3,0.071429
+135,It's Gary again. ,4,0,0.0
+136,We've done a fairly extensive review of well results in and around this. ,14,0,0.0
+137,And the results we're getting kind of match up with about a 380 MBoe type curve for that area in Reagan County. ,23,0,0.0
+138,"And that's really what we're expecting, that's what we're seeing.
+
+Okay. ",15,0,0.0
+139,"Do you guys have any plans for next year to drill a Wolfcamp B test in Taylor Draw?
+
+",18,0,0.0
+140,We're kicking that around right now. ,7,0,0.0
+141,We've got some couple of slots that we can do that on and we may end up doing it. ,20,1,0.05
+142,We're really watching closely all the nearby industry activity. ,10,0,0.0
+143,"We're kind of in a bit of a unique spot, and we kind of like it, the fact that we've got a lot of really good operators in and around us doing a lot of work proving up these different levels. ",43,0,0.0
+144,"So, we just got to pay close attention to it and be a very quick follower of when those things really start materializing.
+
+",23,0,0.0
+145,"And, Gary, have you guys drilled or are you drilling any deep Wolfberry pads at this point?
+
+",17,0,0.0
+146,"The only place we're drilling Wolfberry, meaning the vertical wells that we drill, would be in the Pecan Acres area, Jeb. ",22,0,0.0
+147,"And we just recently completed another Pecan Acres well that was deep, clear to the Barnett again. ",17,0,0.0
+148,"And it's currently flowing back and we'll have it performing here shortly.
+
+",14,0,0.0
+149,"And are there any Spraberry tests for 2014, any that you guys are scheduled at this point?
+
+",17,0,0.0
+150,"We're thinking about it, but we don't have it firmly on the schedule. ",15,0,0.0
+151,"And likely, we might even focus more up in our Central Midland Basin, is where we're thinking about it, Jeb, but we don't have it firmly on the schedule at this point in time, a lot of good activity going on up in that area right now.
+
+",49,1,0.020408
+152,"And just a couple more quick ones, if I may. ",10,1,0.1
+153,"One, Bob, I think if I heard this correctly, you said the LOEs for the Permian were $11.",18,0,0.0
+154,21 per Boe for the quarter. ,6,0,0.0
+155,"Is that right?
+
+",3,0,0.0
+156,"For the Permian, yes.
+
+",4,0,0.0
+157,"And do you think that's a decent number going forward for the Permian?
+
+Sure. ",15,0,0.0
+158,"We'll always try to trend it back, but I think for planning purposes, that's probably a good number for right now to go forward.
+
+",26,1,0.038462
+159,"And then last one, Fred, the chances of not repaying that 50% you guys handicapped that at all?
+
+",18,0,0.0
+160,"I think there is, at this point, I think there is a very good chance that we will pay down 50%.
+
+Okay. Thanks, guys.
+
+Uh huh.
+
+",26,0,0.0
+161,"Our next question comes from the line of Ryan Oatman with SunTrust. Please proceed.
+
+",14,1,0.071429
+162,"Hello, good afternoon.
+
+Hi, Ryan.
+
+",5,0,0.0
+163,"I don't want to lose sight of the broader story of your improving leverage and liquidity, while you're focusing on the Central and Southern Midland Basin, but, that said, you do have a very big position up in the Northern Midland Basin. ",44,3,0.068182
+164,So I do want to understand this vertical test. ,9,0,0.0
+165,You guys provided that 24-hour rate over 300 barrels of oil equivalent per day. ,14,0,0.0
+166,"Can you provide any information on how the extended performance looks, maybe perhaps pressures, et cetera? ",16,1,0.0625
+167,"Is that similar to what you've seen in a Wolfberry well or do you expect that well to kind of come off a little bit stronger, any color you can provide on the extended performance of that test?
+
+",39,0,0.0
+168,"Ryan, we're really early in this test. ",8,0,0.0
+169,It came on with that initial IP about 20 days ago. ,11,0,0.0
+170,We're encouraged in the fact that it seems to be leveling out and has some pressure behind it. ,19,0,0.0
+171,"So being only 20 days into the test, we're still making today about 130 barrels a day. ",18,0,0.0
+172,"So, it looks like it's going to hold in there nicely. ",12,0,0.0
+173,"So, I can't tell you much more than that, I can only tell you what I know today. ",19,0,0.0
+174,"So in another three months or four months, I'll know better. ",12,0,0.0
+175,But the encouraging thing is it looks like it's got some pressure to it. ,15,0,0.0
+176,It looks like it's got some longer-term performance indications to it. ,12,0,0.0
+177,"And we're happy with the fact that we're not making hardly any water, which was really the drawback that we had when we drilled our Mississippian horizontal well. ",30,1,0.033333
+178,"We got into some water, and we just couldn't pump it off. ",13,0,0.0
+179,"So, it's very encouraging.
+
+I agree. ",7,0,0.0
+180,"Why is that, why were you able to prevent this one from frac-ing into water versus the horizontals?
+
+",18,1,0.055556
+181,"Well, a couple of things we changed. ",7,0,0.0
+182,"We actually used the linear gel on the first horizontal well, and we used a slickwater system on this one. ",20,0,0.0
+183,"And we used a much smaller stimulation, so we were very careful that we didn't grow up, and that we did not grow down. ",25,0,0.0
+184,"And all the transient analysis suggests we got a good stimulation on the zone that we have open.
+
+Great. ",19,3,0.157895
+185,"And what about the well cost for this one or if that's not really kind of applicable, do you think this is something that could be vertically developed or do you think this is something that needs to be developed horizontally to be economic and really just trying to kind of prove same zone, prove that you've got a producing zone here without the water and then eventually go back horizontally after it?
+
+",75,0,0.0
+186,"It's a little too early to tell Ryan, but my initial thoughts are that we put a lot of science into this effort. ",24,0,0.0
+187,"After our initial stumble, we put a lot of science into this effort. ",13,0,0.0
+188,And we need to prove up at least our current technical analysis of where the Mississippian porosity is best developed with our next well. ,24,0,0.0
+189,"And then we will know more about how we would go about developing this from either a vertical perspective, which would be a very low cost vertical development or as well as the potential for horizontal development, but it's just too early to tell today.
+
+Got it. ",48,1,0.020833
+190,And correct me if I'm wrong. ,7,0,0.0
+191,"Have you guys provided any sort of potential locations for this concept, I mean do you feel one way or the other about prospectivity of those locations either as that exists now or that number potentially moving higher and I'll leave it at that? Thank you.
+
+No. ",48,0,0.0
+192,"We have not provided any potential locations for either a vertical play or a horizontal play because we're way too early in Borden County or thinking about how we would efficiently go forward with getting access to that resource.
+
+Makes sense. Thank you.
+
+Thank you.
+
+",46,0,0.0
+193,"Our next question comes from the line of Mike Kelly with Global Hunter Securities. Please proceed.
+
+Hi, guys. Good afternoon. ",20,2,0.1
+194,I was hoping to take a look at some of your assumptions in the Permian going forward. ,17,0,0.0
+195,"Last quarter, you gave 5,750 barrels of oil equivalent per day exit rate for 2014. ",16,0,0.0
+196,"Just wanted to confirm if that's still the right number and then just talk about how you get there in terms of assumptions, really just the completion count you could allocate it out over the next four quarters or five quarters, I think that would be helpful? Thanks.
+
+",49,0,0.0
+197,"I guess, I gave you some general guidelines on how we came up with that number, Mike. ",17,0,0.0
+198,"We just took our two horizontal rig concept throughout the year, drilling in and around the four areas of development that we currently have and that's Carpe Diem, East Bloxom, Garrison Draw and Taylor Draw focused primarily on our de-risked areas of two levels in the Wolfcamp B, Southern Midland Basin, one level of Wolfcamp B in the Central Midland Basin and one level of Wolfcamp A across our entire de-risked acreage position and carry that out through 2014, ran it out and said this is what it could be. ",91,0,0.0
+199,"So that's about 15 wells per rig here, so about 30 wells is what that is. ",17,0,0.0
+200,"We are in the process right now of further refining our 2014 plan, both capital and forecast, and we will have something more refined for you sometime, I guess, first quarter next year. ",33,1,0.030303
+201,So that's generally how we built that out. ,9,0,0.0
+202,"The assumptions we gave on performance were really around a 480 MBoe type curve at East Bloxom and really about 380 MBoe type curve at the other three areas.
+
+Great. ",30,2,0.066667
+203,It's very helpful. ,4,0,0.0
+204,"And just kind of a general sense, as you are transitioning now to really a very fast growing Permian pure play here, just the balance of adding acreage, spending on an increased well count here and how that really meshes with liquidity? ",42,0,0.0
+205,"How do you guys see it in terms of liquidity situation, how that plays out in 2014, and maybe even a little bit beyond that, you've amply prepared now post the sale of GOM?
+
+",35,0,0.0
+206,"Yeah, this is Bob. ",4,0,0.0
+207,"I think as far as liquidity, I think we are looking very carefully, we're completing our budgeting of course for 2014, some of which, I guess, the timing had a little bit to do with exactly when we would complete our Gulf of Mexico sale. ",46,0,0.0
+208,But it's a little bit earlier than we thought we would. ,12,0,0.0
+209,"And we're looking ahead, I think that, as we've seen our, I think as I noted that our borrowing base grew, actually grew by 10%, before it was even taking out the impact of losing the reserves that we have in the Gulf of Mexico, primarily the oily reserves we had at Medusa.
+
+",55,4,0.072727
+210,And we look with Gary's program that seems to be going very well. ,14,0,0.0
+211,"We look to continue to add PDP reserves at pretty good rate for 2014, which we believe will continue to drive that borrowing base up at a good pace and we certainly are planning around cash flow, strong cash flow from operations next year, which obviously with increasing production will be much better. ",53,0,0.0
+212,"And we also look for a borrowing base to be there, so we feel very good about our liquidity going into next year.
+
+All right. Thanks.
+
+",26,0,0.0
+213,"Our next question comes from the line of Chad Mabry with MLV & Company. Please proceed.
+
+Thank you. ",17,1,0.058824
+214,"Curious to get your thoughts looking into next year on the Carpe Diem area, and kind of what your program is going to look like, what you're targets are, specifically looking at some offset operator showing some nice Cline wells kind of in the vicinity, curious if you had looked at the potential for maybe some Cline wells up there next year.
+
+",63,0,0.0
+215,"Yeah, Chad, this is Gary. ",5,0,0.0
+216,Our focus initially here is going to be on the middle Wolfcamp B. ,13,0,0.0
+217,"And with the two wells we're drilling right now, we'll get those completed early first quarter next year. ",20,0,0.0
+218,"We'll move the rig away back to Bloxom and drill some wells, then we'll come back and actually drill two additional wells.
+
+",24,0,0.0
+219,"So we'll be in and out of Carpe Diem, focused on the Wolfcamp B, the middle Wolfcamp well. ",19,0,0.0
+220,"We're really encouraged with that, simply because of some of the offset wells to the east of us. ",19,0,0.0
+221,"Some very good wells have been reported there and what's driving some of that is the lateral length, and we've got plenty of room there to drill long laterals, as well as the deeper area that we are in the basin. ",43,0,0.0
+222,"We're much deeper in the basin, so we have higher pore pressures, and we have good drive for the fluids to get to the wellbore.
+
+",26,0,0.0
+223,So we're encouraged with that and that's what we're initially focused on. ,15,0,0.0
+224,"We're also very aware of the Cline development going on, as well as the Lower Spraberry and Jo Mill development that's going on in that area. ",28,0,0.0
+225,"So we're watching it all and we'll be very flexible on how we kind of move to another level, once we see some additional emerging information coming out of the other offset operators.
+
+",35,0,0.0
+226,That's great. ,3,0,0.0
+227,"And just as a follow up, just kind of curious what pre-drill expectations are for those first two wells with the 9,000 foot laterals, if you could.
+
+",28,0,0.0
+228,"The Carpe Diem wells, we actually finished one of them and it was only an 8,100 foot lateral. ",19,0,0.0
+229,"We cut it a little short, but the next one we'll be making it to 9,000 feet and we're about nearly ready to set in immediately to go the with curve now. ",35,0,0.0
+230,But pre-drilled expectations are anywhere from really 400 to 600 MBoe. ,11,0,0.0
+231,We see some incredible results up in that area. ,9,0,0.0
+232,"So varied as they are, we think that the way we execute, the way we frac wells, the way we perform and at least the performance of our wells compared to others around us, we should be in the upper end of that side.
+
+Sounds good. Thanks, guys.
+
+",48,1,0.020833
+233,"Our next question comes from the line of Jeff Grampp with Northland Capital Markets. Please proceed.
+
+Hey, guys. ",18,1,0.055556
+234,"Thanks for taking my question.
+
+Hi, Jeff.
+
+",7,1,0.142857
+235,"Just curious, and most of my questions have been asked, but at East Bloxom, the downspacing is obviously a real positive there, but was curious what's the densest spacing you guys have results on to-date if you've actually drilled on that spacing yet, and if not, kind of what the plans are around actually testing that spacing going forward?
+
+",61,4,0.065574
+236,"We have, Jeff. ",3,0,0.0
+237,"Actually, the wells at Taylor Draw today are actually on about 700 foot spacing distance now. ",16,0,0.0
+238,And that's really what the seven wells per section gets you is about 724 feet between wells. ,18,0,0.0
+239,"And since those Taylor Draw wells are a little – those Taylor Draw sections are skinny and long, we get a little closer whenever we push six wells into those sections. ",30,0,0.0
+240,"So we have tested it a little already and we believe it will certainly work at East Bloxom.
+
+Okay. ",19,2,0.105263
+241,"So then in terms of, I mean, do you guys have plans for that, maybe at the tail end of this year or into next year to actually go on lateral spacing them?
+
+",33,0,0.0
+242,"Well, we actually intend to actually kind of lock this down at seven wells per section for now and kind of watch. ",22,0,0.0
+243,We pay a lot attention to what's going on in the basin. ,13,0,0.0
+244,"And, frankly, this concept's being tested by many. ",9,0,0.0
+245,"So, I think I'm just going to wait and see kind of what emerges as the standard development pattern from companies such as Diamondback and Pioneer and others that are putting a lot of effort into this.
+
+Okay. Fair enough. ",41,0,0.0
+246,"That's all I got. Thanks, guys.
+
+",7,0,0.0
+247,"Our next question comes from the line of Don Crist with Johnson Rice. Please proceed.
+
+",15,1,0.066667
+248,"Good afternoon, guys.
+
+Hi, Don.
+
+",5,0,0.0
+249,"It was certainly drilled to the same formation, the Mississippian formation. ",11,0,0.0
+250,"Based on our 3-D seismic, we were focused on some very well-developed porosity within our acreage position. ",17,0,0.0
+251,"We don't have 3D over the SM acreage, so I can't tell you how it compares favorably or unfavorably. ",21,0,0.0
+252,"And I know the SM wells, whether they are vertical or horizontal, I think they've had some exceptional results. ",20,0,0.0
+253,And I think they've had other wells that didn't pay up very well. ,15,0,0.0
+254,"But at the end of the day, we're just pleased to say that we've proven that we've got a significant resource on our acreage position and we think our 3D seismic interpretation supports further work.
+
+",38,0,0.0
+255,"And are you ready to give sort of an inventory or tell us how many kind of bright spots you see across your acreage right now?
+
+No, sir. ",28,0,0.0
+256,I want to prove the concept for myself before I start touting it to others. ,15,0,0.0
+257,"So, let me keep proving it. ",6,0,0.0
+258,"I feel real good about it today, and I might well feel even better about it at the end of the first quarter of 2014.
+
+Okay. I agree. ",28,0,0.0
+259,So everything else has been asked. Thanks. ,7,0,0.0
+260,"I'll turn it back.
+
+",5,0,0.0
+261,"Ladies and gentlemen, that concludes our question-and-answer session.
+
+",8,0,0.0
+262,"Again, we appreciate everyone taking the time to call in. ",10,0,0.0
+263,"In the meantime, if you have any questions, don't hesitate to give us a call. Thank you.",18,1,0.055556

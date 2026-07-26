@@ -1,0 +1,534 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to hand over to your host for today, Ross Jerrard. ",14,0,0.0
+1,"Ross, you have the line.
+
+",5,0,0.0
+2,"Thank you, Joshua. ",3,0,0.0
+3,"Good afternoon, everyone. ",3,0,0.0
+4,Thank you for taking the time to dial into our first quarter results webcast and conference call. ,17,0,0.0
+5,I must say these are extraordinary times to be living in and I do hope that you and your families are all well and keeping safe. ,26,2,0.076923
+6,"Joining me today on the call is Martin Horgan, our recently appointed CEO, and Alexandra Carse, our Head of Investor Relations. ",21,0,0.0
+7,"Martin will be available for questions, but please remember he only joined us two weeks ago and is in the midst of an intensive handover. ",25,1,0.04
+8,"Martin, a very warm welcome to you on your first results call. ",12,0,0.0
+9,"Is there anything you would like to add before we actually start?
+
+",12,0,0.0
+10,"Thank you, Ross. ",3,0,0.0
+11,Just to say thank you for your efforts of the last six months. ,13,0,0.0
+12,I think given your role as interim CEO in a [ph] defense (01:05) situation followed by COVID and so I'd like to thank you for your efforts and an astonishingly sort of excellent first set of Q1 results as well. ,42,0,0.0
+13,But really just to say I'm delighted to have the opportunity to join you and the team at Centamin. ,20,0,0.0
+14,I'm really looking forward to what I believe is the sort of the next phase of evolution of the business. ,21,4,0.190476
+15,I think Sukari is attractive as a world-class asset. ,9,0,0.0
+16,That's been the foundation of the business over the last decade. ,12,0,0.0
+17,"I think the team has done an exceptional job to be able to deliver and operate the mine over that time.
+
+",21,0,0.0
+18,"Look, I think as we look forward about the next decade at Sukari, as that asset matures, that will be the foundation for the business. ",25,2,0.08
+19,"But I'm also keen to sort of explore both the organic opportunities for development within the business, West Africa and regionally within Egypt and also potentially externally as well as we seek to sort of grow [ph] our asset (01:54) business of high quality assets to give us a diversification and growth story. ",55,0,0.0
+20,"Anyway, I look forward to sort of engaging more formally with everybody at the half year. ",16,0,0.0
+21,"Obviously, as Ross said it's only my second week in the hot seat and I've certainly picked my timing given the current COVID situation that Ross alluded to earlier, but I think I'll say just again, thank you to you, Ross, for what's been a fantastic start to the year. ",54,0,0.0
+22,You've certainly set the benchmark for me to try and follow on from here. ,15,0,0.0
+23,"And so with that I will hand back to you for now.
+
+",12,0,0.0
+24,We have appointed Martin who brings strong operational and strategic expertise and we have a series of optimization studies underway targeting this approach. ,23,0,0.0
+25,There are also a number of cost-saving ESG and other initiatives to support the strategy. ,15,0,0.0
+26,Central to our strategy is our commitment to stakeholder returns. ,10,0,0.0
+27,Centamin has an established track record of delivering meaningful and reliable returns to stakeholders including corporate share dividends to our Egyptian partner EMRA and returning surplus cash as dividends to our shareholders. ,32,0,0.0
+28,We have approximately $380 million of cash liquid assets with no debt. ,12,0,0.0
+29,"And importantly we have a six-year track record of paying dividends.
+
+",11,0,0.0
+30,Last but not least is our growth pillar where Centamin strives to be a multi-asset producer but not at any cost. ,21,0,0.0
+31,Our strong balance sheet means our internal growth pipeline is self-funded including some exciting brown and greenfield resource development across the portfolio both at Sukari and Doropo. ,27,0,0.0
+32,"We do look and we'll continue to look beyond our existing portfolio and are encouraged by the new bid round launched in Egypt, but all growth initiatives, organic or inorganic, has to make good business and creating value for our shareholders and more broadly stakeholders.
+
+",46,0,0.0
+33,"Turning to page 4 and our COVID-19 response, presently Centamin has no recorded cases of COVID-19 at our site and have experienced no material disruption to the supply chain or gold shipment. ",32,1,0.03125
+34,"We took early action to protect the health, safety and well-being of our employees and communities in response to the global threat of COVID-19 and are well positioned to manage future impacts within the company's control. ",37,4,0.108108
+35,"In line with our Severe Communicable Disease Outbreak Management Plan and in accordance with advice from government and relevant Health Authorities, while the impact and potential duration of the COVID-19 pandemic remains uncertain, we are confident in the active response framework in place to manage and mitigate future impacts within our control.
+
+",52,3,0.057692
+36,Our work force has been superb in their collective response commitment and flexibility throughout this time. ,16,1,0.0625
+37,We have sufficient staffing and supply through Q2. ,8,0,0.0
+38,"Should government impose travel restrictions be extended into the second half of the year, operations may become a bit affected, but we are well positioned and confident with the response framework in place and we'll update you on material changes. ",41,4,0.097561
+39,"We have highlighted some of the key actions across people, supply chain and gold shipments on this slide.
+
+",18,0,0.0
+40,"Moving on to our leadership team, Centamin has transformed the board and management over the last few years as the company evolves and refits ahead of the next stage of growth. ",31,0,0.0
+41,"With Martin joining as CEO, we really feel like we have made one of the final step changes in strengthening the Centamin leadership team and that includes the General Manager of Sukari reporting directly to the CEO with Jeremy Langford resigning from his position as Chief Operating Officer to pursue other interests.
+
+",52,2,0.038462
+42,"Over the last 18 months, substantial work has also gone into restructuring the group organizational chart, developing robust chains of command to ensure timely and effective decision-making. ",27,2,0.074074
+43,"This has involved flattening the operating structure, expanding departments and simplifying reporting lines. ",13,0,0.0
+44,These changes have meant Centamin is better equipped to respond to challenges such as those that are currently being posed by COVID-19. ,22,1,0.045455
+45,"Specific to our COVID-19 response, we established a COVID-19 executive committee to provide oversight during the pandemic supported by multi-functional teams in a framework led by both risks and operations. ",30,0,0.0
+46,"At a minimum the board are updated weekly, the executive committee meets three times a week and the support team meets daily, providing workforce updates and supply chain assessments.
+
+",29,0,0.0
+47,"ESG initiatives, ESG to us means good business from conduct to decision making. ",13,0,0.0
+48,"And testament to the work we are doing in our business conduct, we became constituents of the FTSE4Good Index in Q1. ",21,0,0.0
+49,"For the past 25 years, Centamin has been building a responsible culture that values and supports people, creating jobs, infrastructure and opportunity, as well as developing our assets and delivering strong returns. ",32,0,0.0
+50,"The health, safety and well-being of our workforce is central to our culture and Centamin have established a reputation as a safe, ethical, local and international employer.
+
+",27,0,0.0
+51,"This stems from a clear culture of awareness and responsibility, training and ensuring processes and procedures are constantly evolving in line with the changing environment. ",25,0,0.0
+52,We respect the areas in which we operate both socially and environmentally and are happy that there are no major incidents recorded and again there are no recorded cases of COVID. ,31,1,0.032258
+53,We continue to target improvements in recycled water. ,8,0,0.0
+54,The TSF2 construction progresses on schedule and on budget. ,9,0,0.0
+55,"We have temporarily postponed the solar construction to minimize the spread of COVID-19 and protect our people and operation.
+
+",19,3,0.157895
+56,Strong long-term relationships are paramount to the success of any business. ,11,0,0.0
+57,"We have constructively worked with our local Egyptian partners, EMRA, the Egyptian Mineral Resources Authority since 1994 with the same shared vision of creating opportunity now and for future generations through gold mining. ",33,0,0.0
+58,"Since commencing mining operations, we have made a cumulative direct financial investment of over $4.",15,0,0.0
+59,"2 billion in Egypt, including $500 million distributed to EMRA in profit share and royalties. ",15,0,0.0
+60,Further to profit share we are proactive in our financial and logistical support both within our local communities and nationally. ,20,0,0.0
+61,"During Q1 we committed EGP 100 million to support the Egyptian response to combat COVID and locally we have donated PP&E and sanitation supplies.
+
+",25,2,0.08
+62,"Slide 7 lays out our financial strength and commitment to shareholder return, which is core to our strategy, and today was no different. ",23,4,0.173913
+63,To ensure our shareholders receive their dividend in an acceptable timeframe the board resolved to replace the financial 2019 year final dividend with a 2020 first interim dividend. ,28,0,0.0
+64,The quantum remains the same at $0.,7,0,0.0
+65,"06 per share, equating to $69.4 million.
+
+",8,0,0.0
+66,"Our business model centered around a high quality cost advantageous asset base gives us confidence in continuing to deliver strong, sustainable shareholder returns. ",23,0,0.0
+67,You can see our track record of cumulative dividend returns against a backdrop of our cash position over the last six years which provides flexibility to deliver on our strategy. ,30,2,0.066667
+68,We feel this demonstration is of a good working dividend policy. ,11,0,0.0
+69,"As a reminder our dividend policy is two-staged, a minimum of 30% of free cash flow and secondly after assessment of growth capital, therefore thereafter excess is returned. ",28,0,0.0
+70,"The last four years we have returned 100% of free cash flow.
+
+",12,0,0.0
+71,"Again with just shy of $300 million of cash liquid assets in the balance sheet with no debt hedging loans or gold streaming we are in a very strong financial position to balance shareholder return with significant investment for the future.
+
+",41,0,0.0
+72,"Moving on to slide 8, our first quarter highlights. ",9,0,0.0
+73,The first quarter was a strong start to the year with operational and financial performance delivered ahead of plan. ,19,0,0.0
+74,"Gold produced was 125,000 ounces, up 8% year-on-year and 6% ahead of market consensus. ",15,0,0.0
+75,"Gold sold 139,000 ounces, a 26% improvement year-on-year, reflecting a higher production and increased gold inventory we held at year-end. ",21,0,0.0
+76,Both unit cash costs at $659 and all-in sustaining costs at $902 per ounce are tracking to budget. ,18,0,0.0
+77,And we are 7% and 6% respectively above consensus. ,9,0,0.0
+78,Net cash generated from operating activities was $110.,8,0,0.0
+79,"5 million, an 88% improvement year-on-year. ",6,0,0.0
+80,"After Sukari profit share distribution and group investing activities, group free cash flow was $45.",15,0,0.0
+81,"6 million, a 175% improvement, which underpins a good start to the year. ",13,0,0.0
+82,"I'll highlight that the second quarter is scheduled to be a lower production quarter, producing approximately 115,000 ounces of gold, reflecting a reduction in underground output as the key focus is development and upgrades in underground.
+
+",38,1,0.026316
+83,"Investing in the future and for 2020, although the impact and potential duration of COVID-19 remain uncertain, the company has carried out scenario risk analysis of the business and believes that it is well-positioned to continue to navigate these difficult times. ",41,4,0.097561
+84,Centamin is closely monitoring the situation with an active response framework in place to manage and mitigate future impacts within its control. ,22,0,0.0
+85,Sukari operations continue uninterrupted and as mentioned we have sufficient staffing resources and critical supplies in Q2. ,17,0,0.0
+86,We expect global travel restrictions to begin to ease later in Q2. ,12,2,0.166667
+87,"However, should global lockdowns extend into the second half, it is possible operations may be affected. ",16,2,0.125
+88,"But we continue to proactively work on our longer term contingency planning.
+
+",12,1,0.083333
+89,"As such Centamin maintains its 2020 full year guidance targeting between 510,000 and 540,000 ounces of gold at cash cost between $630 and $680 per ounce produced and all-in sustaining costs between $870 and $920 per ounce sold. ",40,0,0.0
+90,Our production is weighted 45/55 between H1 and H2. ,10,0,0.0
+91,This was previously 40/60 and open pit material is contributing 80% with full year production driven by higher grade Stage 4 ore. ,23,0,0.0
+92,"The balance is scheduled to come from underground, specifically the Ptah as the focus [ph] remains (11:57) infrastructure upgrades. ",20,0,0.0
+93,"We have made the decision to defer some non-sustaining, non-essential capital, primarily the solar plants during the COVID-19 challenges.
+
+",19,2,0.105263
+94,"Taking a bit of a closer look on our core asset and turning to page 11, the beauty of Sukari is that there are multiple assets all within one porphyry which provides us flexibility. ",34,0,0.0
+95,"There you can see the long section of the resource [ph] defined (12:22) porphyry posted effectively to five separate areas, the current open pit, Amun, Ptah, Horus Deeps and Cleopatra. ",31,0,0.0
+96,"Open pit is a large bolt-on operation and the underground is a high-grade system.
+
+",14,0,0.0
+97,Underground is not yet fully defined and is open at depth and a long strike. ,15,0,0.0
+98,While the underground is typically a five-year life of mine we have a 10-year track record of reserve replacement. ,19,0,0.0
+99,"It is important that I highlight that with the success of the underground program and particularly the Horus Deeps discovery just last year which shows mineralization up to 200 meters below the current underground, we have reassessed the scale and underground upgrades required with the future underground of mine.
+
+",49,1,0.020408
+100,"Accounting for the strength of the open pit contribution this year, it is an opportune time to invest in the underground infrastructure upgrades to position for the longer term, specifically the upgrading of the ventilation system which will significantly improve the air quality at greater depth, allowing for increased future mining activity.
+
+",52,2,0.038462
+101,"In order to carry out this work in a safe and efficient manner and with minimal disruption to operation, ore mining in the Amun area has reduced in 2020 with us targeting development, while Ptah and Stage 4 of the open pit will provide the ore source for 2020.
+
+",49,6,0.122449
+102,"Slide 12 shows the plan view of the open pit with the Stage 4 areas highlighted, just to give some color and orientation of Stage 4, moving across to slide 13 which shows open pit performance which performed ahead of budget for the first quarter.
+
+",45,0,0.0
+103,"Looking ahead, we expect to see continued delivery of above 1.",11,0,0.0
+104,1 grams per tonne ore feed as we continue to mine Stage 4. ,13,0,0.0
+105,"In 2020 the open pit is scheduled to contribute 80% of the full year ounces and assessing the potential risk from COVID-19 on operations the open pit is robust, benefiting from being owned and operated with a strong open pit equipment availability and productivity, sufficient supplies and a skilled workforce sufficient for multiple rosters. ",54,1,0.018519
+106,During Q1 total ore mined was 4.,7,0,0.0
+107,2 million tonnes at an average grade of 1.,9,0,0.0
+108,"1 grams per tonne, a 34% increase in tonnes year-on-year and a 54% improvement in grade year-on-year, of which 2.",20,0,0.0
+109,9 million tonnes was delivered to the mill at an average mill grade of 1.,15,0,0.0
+110,3 grams per tonne. ,4,0,0.0
+111,Nearly 1 million tonnes net was delivered to the stockpile at 0.,12,0,0.0
+112,"4 grams per tonne.
+
+",4,0,0.0
+113,During the quarter there was a benefit from some waste being classified as low grade ore for stockpile which has optically reduced the strip ratio. ,25,0,0.0
+114,The short-term mine plan was updated during the quarter to maintain efficient mining operations and support the annual production guidance while maintaining the planned waste stripping volumes. ,27,0,0.0
+115,"And the open pit optimization studies progressed well for the second half of the year.
+
+",15,0,0.0
+116,"Talking a little bit about underground, as we have said 2020 with underground is focused on development and upgrades. ",19,0,0.0
+117,The strength in the open pit gives us the flexibility to pull back on underground mining and focus on delivering these upgrades. ,22,0,0.0
+118,As such underground mining is targeting specifically the Ptah with Amun being focused with infrastructure upgrade. ,16,0,0.0
+119,"Total ore mined was 154,000 tonnes at an average grade of 4.",13,0,0.0
+120,98 grams per tonne. ,4,0,0.0
+121,"This represented 43% decrease in tonnes year-on-year and a 21% decrease in grade year-on-year, predominantly a function of the mine plant.
+
+",21,0,0.0
+122,"That being said, underground mine grade was 27% ahead of budget driven by higher stripping grades delivered in the quarter due to improved dilution controls including the use of cemented rock fill to backfill certain areas and a [ph] stope (15:48) coming in higher than expected resulting in sloping grade of 7.",53,0,0.0
+123,"4 grams per tonne.
+
+",4,0,0.0
+124,Total underground tonnes were approximately 20% less than scheduled due to restricted slope access in Ptah. ,16,0,0.0
+125,Q2 tonnes are scheduled to largely be flat but at a lower grade due to more lower grade development. ,19,0,0.0
+126,"Touching on the processing front, 3.",6,0,0.0
+127,1 million tonnes were processed at 1.,7,0,0.0
+128,5 grams per tonne material at an 87.,8,0,0.0
+129,"5% recovery rate and 96% utilization.
+
+",6,0,0.0
+130,The focus in 2020 continues to be on optimizing tonne throughput with an emphasis on reducing reagent consumption while maintaining recoveries. ,21,0,0.0
+131,We continue to maintain a disciplined focus with cost management and a focus on our bottom line with all our costs tracking in line with budget for Q1 and full year guidance. ,32,0,0.0
+132,"The company full costs, additional costs and cash flow associated with the COVID-19 is coming in Q2 including a buildup in working capital through increasing stockpiles and consumables is a temporary increase in payroll costs and support costs resulting from logistics planning, including quarantines and increased sterilization measures, as well as transport costs due to the government curfews in place. ",60,0,0.0
+133,"These cost operations are not expected to be material in the short term and are therefore not expected to affect guidance but we continue to actively manage our cost base to mitigate any future effects from COVID-19.
+
+",37,0,0.0
+134,Slide 18 shows some of the Q1 2020 drill highlights. ,10,0,0.0
+135,"The Sukari porphyry continues to return excellent results, which are mineralization that remains open at depth in a long strike with some high grade structures within the porphyry which is still not defined. ",33,0,0.0
+136,"A total of 12,000 meters of underground diamond drilling was completed in Q1. ",14,0,0.0
+137,"Drilling was focused on resource conversion within the main areas of Ptah, Osiris, Top of Horus and a step-out exploration program targeting the Horus Deep structures. ",26,0,0.0
+138,"We have budgeted 70,000 meters of diamond drilling in 2020.
+
+",11,0,0.0
+139,"Slide 19 outlines the expansion framework to more fully understand the Horus porphyry system where we are targeting a 10,000 meters step-out program with two surface drill rigs. ",29,0,0.0
+140,"In Q1, near mine surface drilling commenced targeting Horus Deeps expansion, up plunge to the south and down plunge to the north, two deep holes, an 850 meter deep hole in the south and a 1,400 meter hole in the north are in progress and calibrating well within the known porphyry context. ",53,0,0.0
+141,"The results of these are expected to improve understanding of the structural controls and we look forward to providing future updates.
+
+",21,0,0.0
+142,"Slide 20 gives a quick update on West Africa where exploration activities continue, but the work programs have been limited due to restrictions imposed by COVID-19. ",26,2,0.076923
+143,"During Q1, exploration activities slightly ramped up at the Doropo Project and ABC Project in Ivory Coast. ",17,0,0.0
+144,A second multi-purpose drill rig was brought in on the Doropo Project in line with the increased surface exploration program. ,20,0,0.0
+145,We have no reported cases of COVID-19 with a 100-kilometer radius of our licensed lease. ,15,0,0.0
+146,Drilling and exploration field work is continued and uninterrupted in Q1 but is expected to be reduced in Q2 as government impose restrictions on the movement of goods and people impact activity. ,32,4,0.125
+147,Double shifts have been implemented on the drill rigs at Doropo. ,11,0,0.0
+148,"However, disruptions experienced with receiving drilling consumables could impact Q2. ",10,1,0.1
+149,"We are still assessing alternatives and our geophysics programs have also been temporarily postponed.
+
+",14,1,0.071429
+150,"Turning to page 20, 2020 is a budgeted year [indiscernible] (19:21) investment. ",13,0,0.0
+151,"Our sustaining capital spend remains stable at around the $90 million mark, but we have [ph] full cause (19:27) to reduce some of our non-sustaining CapEx. ",27,0,0.0
+152,Cost mitigation and cash management are fundamental to Centamin's strategy and critical to mitigating the impact of COVID-19. ,19,0,0.0
+153,The company is reducing capital expenditure for 2020 to between $150 million and $170 million. ,15,0,0.0
+154,"Previously we guided $190 million through short-term deferral of non-essential growth capital, optimization of capital projects and reductions in discretionary spend. ",21,0,0.0
+155,"Changes to the non-essential capital expenditure programs are measures taken to protect our workforce and secure the operation and are not expected to impact guidance for 2020.
+
+",27,0,0.0
+156,We continue our growth initiatives and opportunities. ,7,0,0.0
+157,Short-term initiatives are detailed on the left of the slide with the life of mine extensions and optimization studies as well as our 2D seismic programs being the most eminent. ,30,0,0.0
+158,"And on the right side of the slide we have the longer-term opportunities of Doropo, ABC and Batie and also including some – assessing some inorganic opportunities.
+
+",26,0,0.0
+159,Slide 23 summarizes our position and that is to maximize Sukari and leverage our balance sheet strength to deliver consistent shareholder returns with a clear but simple strategy and position for the future. ,33,0,0.0
+160,Centamin is a resilient and responsibly run business with zero debt and $379 million in cash and liquid assets at the 31st of March. ,24,0,0.0
+161,I'm confident on our long-term strategy and our ability to respond quickly in this difficult environment. ,17,0,0.0
+162,We continue to operate diligently and invest prudently. ,8,0,0.0
+163,I believe Centamin is both well-equipped to navigate these challenges and remain positioned for the future. ,16,2,0.125
+164,"Our solid Q1 performance has been a small step on that journey.
+
+",12,0,0.0
+165,"Before I hand back to the operator, I did want to address the obvious question of timing of our financials. ",20,3,0.15
+166,We have indicated that our financial year 2019 results will be published by mid-May. ,14,2,0.142857
+167,"I fully acknowledge that this is unusual, but we are living in unusual times. ",14,2,0.142857
+168,Our delay is purely [ph] crisis driven (21:23). ,9,1,0.111111
+169,"If there was something material, we would certainly be updating you in a timely manner. ",15,0,0.0
+170,The main process to be finalized in our assessment item is the consideration of COVID-19. ,15,0,0.0
+171,"There is no precedent for this event and the board wants to ensure that thorough assessment is done, which is required from a going concern and a viability assessment for the full year account.
+
+",34,0,0.0
+172,I do not want to flag unnecessary concern. ,8,0,0.0
+173,Centamin are currently in a solid position as detailed in today's results and we are confident in the response framework in place. ,23,0,0.0
+174,But it's still fundamental that all risks are adequately considered and documented. ,13,0,0.0
+175,"To that extent, we have Craig Murray who recently joined us as the Head of Risk and obviously with Martin joining as our new CEO we all collectively had been very focused on COVID and the future implications. ",38,2,0.052632
+176,"The regulators have allowed this extended period of time for a reason and whilst we don't intend to use the full time, because our priority is to get the Q1 results [ph] after schedule (22:14) and we will get to annual accounts after as soon as we can.
+
+",50,0,0.0
+177,The first question on the phone line comes from Justin Chan from Numis Securities. ,14,0,0.0
+178,"Justin, your line is now open.
+
+Hi, everyone. Thanks. ",9,0,0.0
+179,Thanks very much for hosting the call. ,7,0,0.0
+180,"Really pleased to see the good results this quarter and welcome to you, Martin. ",14,0,0.0
+181,"My first one's perhaps for Martin, just in your initial remarks, you mentioned growth both organic and external. ",19,0,0.0
+182,"Could you perhaps just share your vision in terms of what parameters drive considerations of growth assets in terms of – is that primarily driven by IRR and unit returns, is there a size cut-off in your view that's meaningful for Centamin? ",42,1,0.02381
+183,"And I think from my perspective, your asset base is quite interesting in that you've got your production centered in Egypt, it kind of opens it up to perhaps some of the regions in Central Asia or Turkey or geographically not in relative terms that far, you've also got West Africa in exploration there. ",56,1,0.017857
+184,"So could you perhaps give us a sense of how you view the world, what is a relevant asset in terms of size and how you view the returns that you'd like to see?
+
+Sure. Thank you. ",38,2,0.052632
+185,"Look, I think just as an approved caveat, let's say this is week two, three of being in the hot seat as it were. ",25,0,0.0
+186,"Look, I think [indiscernible] (23:48) more generally speaking as Martin Horgan's view that any sort of agreed strategy with the [ph] ExCo and the board (23:53) which obviously will flow through in time as we get into this. ",41,1,0.02439
+187,I think sort of first and foremost is the sort of understanding and the optimization of Sukari I think is a clear short-term focus. ,24,0,0.0
+188,"That's the foundation on which I think the next phase of the company or the growth will be built on.
+
+",21,2,0.095238
+189,"So I think that's a clear focus and obviously we have the life of asset review which has been already initiated and is underway, [indiscernible] (24:19) to understand that. ",31,0,0.0
+190,And I think importantly as well when we look at sort of growth opportunities is that one of the things I'm keen to look at is capital allocation and competition for capital and ability to diversify away from Sukari clearly has some advantages around both country and operational risk diversification. ,51,2,0.039216
+191,"But in terms of brownfield expansions sort of competition for capital we'll have to look carefully at where we get the best bang for our buck as well.
+
+",29,0,0.0
+192,"So I think first and foremost getting Sukari right and understanding the levers at Sukari through investment, what that can return is a key focus on that. ",27,0,0.0
+193,"I think, secondly, West Africa, obviously I'm familiar with West Africa and I'm keen to understand the opportunities at both Doropo and Batie and how that can sort of grow from the existing portfolio. ",36,0,0.0
+194,And finally to say as Ross alluded to there that the Egyptian bid round is currently open and clearly is the only commercial scale gold mine operator in Egypt. ,29,2,0.068966
+195,"That should put us in a good position to be able to look very, very carefully with a strong operating and exploration base at Sukari to look at other opportunities within Egypt. ",32,0,0.0
+196,"But I think there's quite a lot on our plate in the short term to really understand, as Ross alluded to as well, discipline around sort of the investment criteria and return is going to be key to making sure we allocate capital correctly to the business.
+
+",48,0,0.0
+197,On a personal basis in terms of – I wouldn't like to put sort of pigeon holes around or [ph] poppies (25:41) around what I see as the project. ,30,0,0.0
+198,"I think there's some clear sort of metric that people will probably talk about in terms of minimum annual production rates of ounces per annum, minimum sort of lowest-quartile cash costs, sort of 8 to 10 year mine life as well. ",42,0,0.0
+199,I think they're fairly sort of well-established metrics that most people would understand. ,14,0,0.0
+200,I think that also that I look very carefully at both political and security risk as an overlay. ,18,1,0.055556
+201,"And I think if I think back to sort of 10 years ago in West Africa it was a very sort of opening up, opportune place to conduct business. ",29,0,0.0
+202,"I think today the world has unfortunately moved on in quite a significant way.
+
+",14,2,0.142857
+203,But I would also be sort of cautioning it not only looking at sort of technical merits of projects and also the financial returns or for cash returns I've been looking very carefully to ensure that we maintain a balanced portfolio both political and security risk-wise as well. ,49,1,0.020408
+204,And so I think at this stage happy to have a fuller conversation at the mid-year point when obviously I'm a lot further down the track with my sort of first period at Centamin here and obviously then develop those discussions with both the ExCo and the [ph] board (26:47) as well. ,54,0,0.0
+205,"That obviously gives you a sort of flavor of the sort of thinking around the capital allocation discipline around that on a political and sort of security overlay as well.
+
+Definitely. ",31,1,0.032258
+206,That's very instructive and helpful. ,6,0,0.0
+207,"So, from a relatively exciting question to relatively boring one, I just have one on, my second one is related to working capital in H1. ",25,0,0.0
+208,We don't know the full-year financials yet. ,8,0,0.0
+209,"I'm just wondering in absolute terms prices are going to rise, do you expect the levels to be relatively similar to last year H1 or should we anticipate a noticeable increase in dollar million terms?
+
+",36,1,0.027778
+210,"It's not going to be materially different, Justin. ",9,0,0.0
+211,But you'd build up to between $6 million and $10 million in terms of building up especially on those consumables and supplies. ,23,0,0.0
+212,"We've really been looking at restocking a lot of the consumables, holding [ph] fuel as full (27:43) as we can and getting in all the supplies that we could. ",31,0,0.0
+213,"That's maybe a 5 to 10 times increase in stock levels.
+
+Okay. Great. Thanks. ",15,0,0.0
+214,"And then just two more from me, one on the solar plant, given movement in fuel prices, is there any reconsideration of that or is this just a deferral based on site activity levels and maintaining proper, call it, precautionary protocol and then, yeah, maybe I'll let you answer that one first.
+
+Yeah. ",54,1,0.018519
+215,"So the solar, it's really around the COVID and the limiting, we really wanted to quarantine or sterilize [ph] prices (28:15) and limit any inbound consumption as possible. ",30,2,0.066667
+216,"That's really a deferral rather than a cancellation and that's moving things to the right from [ph] there (28:27) and then the impact of fuels...
+
+Okay. Great. ",30,0,0.0
+217,"And to be honest, I've got... ",7,0,0.0
+218,"[indiscernible]
+
+(28:29)
+
+Sorry.
+
+Sorry. No. ",6,0,0.0
+219,I didn't mean to cut you off. ,8,0,0.0
+220,"Please go ahead.
+
+Yeah. Yeah. ",5,0,0.0
+221,"Just on the global fuel, we are – the global fuel pricing has obviously gone down, but for us in Egypt, it is regulated or governed by government. ",27,3,0.111111
+222,So we haven't seen [indiscernible] (28:48) impact yet on our operation and in terms of how we model that going forward is basically how we set the budget which is sitting at $0.,35,0,0.0
+223,"60 for the year [indiscernible] (28:57).
+
+Okay. ",8,0,0.0
+224,"So just high level summarizing, the CapEx was deferred from this year, it's probably best to treat as as moving into next year?
+
+",24,4,0.166667
+225,That's right. ,3,0,0.0
+226,"It's pushing it to the right, the two main projects of the solar were – is the solar. ",18,0,0.0
+227,We're still going along with some of our HP upgrades. ,11,0,0.0
+228,"So some of that spend is there, but the bulk of it, or the best part of $25 million would be pushed right into next year as we have set [ph] that solar project (29:22). ",36,0,0.0
+229,"And then some of the CapEx spend on the raised ore and this is some of the advantages, COVID challenges is looking at alternatives and the team at site has looked to what else, or what other alternatives could we do with the raised ore and could it be done on a staged approach. ",54,2,0.037037
+230,So about half of that CapEx that was allocated to the raised ore is expected to be spent. The $12.,20,0,0.0
+231,"5 million that we had flagged and guided to would probably be down at $6.5 million.
+
+Okay, great. ",19,2,0.105263
+232,Thanks very much. ,3,0,0.0
+233,That's very clear. ,4,0,0.0
+234,Thank you very much. ,4,0,0.0
+235,"I will clear the line but I hope all of you are doing well.
+
+Thanks.
+
+",15,1,0.066667
+236,The next question on the phone line comes from Alan Spence from Jefferies. ,13,1,0.076923
+237,"Alan, your line is now open.
+
+Yeah. Thanks, guys. ",9,0,0.0
+238,"And welcome, Martin. ",3,0,0.0
+239,Just two from my side. ,5,0,0.0
+240,"And the first is a little bit from the back, what Justin was asking there. ",15,0,0.0
+241,"Just around that CapEx deferral, is this something – I know you said it will basically get pushed into next year but will this ultimately delay the development timeline for the solar plant? ",32,3,0.09375
+242,"Or can you kind of catch up on the timeline and if you could remind us when you had initially been expecting that to be completed?
+
+",26,2,0.076923
+243,"So the preparation works are still continuing, Alan. ",8,0,0.0
+244,"So we'll have the electrical upgrade and the early works and the ground preparation but the actual mobilization of I guess equipment and people on to site is the big, big challenge. ",33,2,0.060606
+245,"That was originally scheduled to occur between now and the first quarter of next year and we will be pushing that further to the right, but we've got no visibility on the timelines just yet because of COVID and it's a pretty fluid situation. ",46,0,0.0
+246,But I don't expect it will make a huge impact in terms of timing. ,15,2,0.133333
+247,It will be a pretty quick build if it all comes together. ,12,0,0.0
+248,"But I'm sorry, I can't give you an exact date.
+
+",12,0,0.0
+249,"Okay, that's fine. ",4,0,0.0
+250,So my second question is on the open pit. ,9,1,0.111111
+251,You noted in the report some positive grade reconciliation there. ,10,0,0.0
+252,"I was just wondering if you could tell us what was in budget for Q1 for the open pit mine grades and then what you're expecting there explicitly in Q2, please?
+
+",32,2,0.0625
+253,It depends on the areas that we were mining. ,9,1,0.111111
+254,We are basically budgeted at circa 1 gram a tonne top material coming off from the open pit and that's been well in excess of 1.,27,0,0.0
+255,1 gram and above. ,4,0,0.0
+256,So we've actually done very well in terms of grade reconciliation there. ,13,0,0.0
+257,And there's also been some of the material that was forecast or budgeted to be waste that came in at lower grade material which has also helped. ,28,0,0.0
+258,"And the key thing is the great profile for open pit during the rest of the year, we'll be above that or we expect to get to be above that 1.",32,0,0.0
+259,1 gram or at that 1.,6,0,0.0
+260,"1 gram level.
+
+Okay. Thanks. ",5,0,0.0
+261,"And actually just one quick follow-up, you mentioned kind of global travel restrictions. ",13,0,0.0
+262,"If they extend into the second half, then you might see some impact on guidance, the second half can also be bit of a wide range. ",26,1,0.038462
+263,"Is this something where if this extends into July, do you think there's risk or do we need to actually see it get a little bit further into the back half of the year?
+
+Yeah. ",36,0,0.0
+264,I think it's all on timing. ,7,0,0.0
+265,"The critical thing for us, we've been very fortunate that the teams in site have been very supportive in terms of staying on site and extending rosters and the like, and that's basically been locked down. ",38,0,0.0
+266,That opens up an ability to move people on the north site and our service providers that also have to be assessed in terms of where that goes. ,28,0,0.0
+267,"But from a people and a movement perspective, I think we will be okay, depending on how quickly everything opens up.
+
+",21,0,0.0
+268,"I think a number of the concerns that are really about the longer term lead items in supply chain down the track, though, we've had discussions, it's all been around the impact of supplies will probably be only 3Q, 4Q and beyond in terms of some of the long life lead items like, new liners and the like, so we're covered for the moment in the short term, but it's the impact of what that means down the track and being able to get them back on to [indiscernible] (33:16). ",95,2,0.021053
+269,"Martin, I don't know if you got any comments in that area?
+
+",13,0,0.0
+270,"No, I think that's exactly right, Ross. ",8,0,0.0
+271,"I think, in terms of sort of short-term supplier reagents and consumables, I think we're well set and obviously looking at alternative suppliers and supply routes for that. ",29,0,0.0
+272,"I think the more interesting challenge for the industry as a whole will be you just mentioned for example things like new liners, I think we'll just do a reline if I'm correct, Ross, I've always done before [indiscernible] (33:42), but we have spares on site. ",50,3,0.06
+273,"But ultimately restarting of heavy industry in South Africa, Southeast Asia and the like and flow-on impacts from that extended delay there, sourcing alternative routes for those larger strategic actions I think is going to be one of the – the focus is for the business as we go forward, I think for the sector, not just necessarily for us. ",59,1,0.016949
+274,"So I think that's right.
+
+All right. Perfect. Very helpful. ",11,0,0.0
+275,"Thank you, guys.
+
+",3,0,0.0
+276,The next question on the phone line comes from Laurie Kimman from Berenberg. ,13,1,0.076923
+277,"Laurie, your line is now open.
+
+",6,0,0.0
+278,"Good afternoon, guys. ",3,0,0.0
+279,"Thanks for the call and welcome to the team, Martin. ",10,0,0.0
+280,"Just a few from me if I could start on the underground, how should we look at underground stoping grades for Q2?
+
+Hi, Laurie. ",24,2,0.083333
+281,For underground and particularly in the Q2 I think you've got to factor in lower grade is real focus is on development there. ,24,0,0.0
+282,"So I think it's really having a low quarter coming and 4Q, which will then ramp up Q3 and Q4 as we move forward, but they are going to be below reserve grade in that short-term period.
+
+Okay. Great. ",40,0,0.0
+283,"And then in terms of – sorry, yeah, continue.
+
+Yeah. ",9,0,0.0
+284,"So then I would go back up towards reserve grade model lower Q2 ramping up in Q3, Q4.
+
+Okay. Great. ",20,0,0.0
+285,"And then in terms of underground tons mined in Q3 and Q4, is that sort of a significant increase on Q1 and Q2?
+
+",23,0,0.0
+286,"Wouldn't be step change increases, it's all around how the [ph] intervention (35:18) alternatives get or what solution gets put in but it's not that it will be a step change, but – some increase but not wholesale changes.
+
+Okay. Great. ",44,1,0.022727
+287,And if I could just on the plant performance I noticed a slight decrease in the recovery rate in Q1. ,20,1,0.05
+288,"How should we look at recovery rates for the rest of the year, is it similar to Q1 or was it sort of closer to 90%?
+
+",26,0,0.0
+289,Recovery is one of the big areas that we're pushing in turn it's trying to get that optimal balance in terms of slowing the throughput to increase recovery and getting that balanced though. ,35,2,0.057143
+290,"To be perfectly honest we were somewhat disappointed in the recovery rate coming through with the lowest throughput so with luck [indiscernible] (36:02) moving up again as we go through the year.
+
+Okay. Great. ",35,2,0.057143
+291,"And then, Martin, one for you if I can. ",9,0,0.0
+292,"Just on ESG, given your sort of experience and success at Toro on the ESG front and the kind of improvements Centamin has made so far and is there a particular area that you would like to focus on, on that front going forward?
+
+",44,0,0.0
+293,"No, look, again, I think early days and recognizing if you like the sort of the environmental and social setting of the Sukari operation, I mean it is a remote setting as we know, it's a fairly benign environment, but obviously has had some mixed [ph] maturities (36:43) around the COVID response. ",54,0,0.0
+294,"So I think the sort of environmental and sort of social architecture of Sukari lends itself, not a particularly challenging environment that you might see for example, say, in West Africa. ",31,2,0.064516
+295,"I think at Sukari it's more the initiatives around solar and so on, social programs [indiscernible] (37:01) around that. ",21,0,0.0
+296,"So I think Sukari is well set and mature operation and I think that sort of the more opportunity there would be around Doropo, Batie West and sort of West Africa more generally bringing some of that sort of experience and skill set around the West African context I think is probably more applicable to my immediate sort of focus on that.
+
+",62,0,0.0
+297,"But to be blunt or to be very frank, it's, I view E&S issues as central to the business, it's sort of a bit on the side along production for us. ",34,0,0.0
+298,It's inherent or it's an essential tenet of the management process here as well. ,16,0,0.0
+299,So from what I've seen today the guys have been doing an excellent job. ,15,0,0.0
+300,"And really [ph] I have to say (37:40) what sort of experience can we bring I think probably in the first instance to West Africa but also supporting the total project from the Sukari perspective.
+
+Okay, great. Understood. ",39,4,0.102564
+301,I'll leave it there for now. ,7,0,0.0
+302,"Thanks a lot, guys.
+
+",4,0,0.0
+303,The next question on the phone line comes from James Bell from RBC Capital Markets. ,15,2,0.133333
+304,"James, your line is now open.
+
+",6,0,0.0
+305,"Yes, good afternoon. ",3,0,0.0
+306,Thanks for taking the question. ,5,1,0.2
+307,Just looking at the life of mine plan sort of update you talk about there being some releases through the year. ,21,0,0.0
+308,I just wondered if you could give more details on what we can expect when. ,15,0,0.0
+309,"And secondly, does the departure of your CLO with Martin's appointment, does that change anything in terms of the overall kind of strategic planning around the group?
+
+Sure. ",29,0,0.0
+310,"Can you take that one, Ross?
+
+Yeah. Thanks, James. ",9,0,0.0
+311,"I think, Martin, it's good to put some context on that.
+
+Sure. Sure. No problem. ",16,0,0.0
+312,"Well, look, I think, Ken, I think the important thing to note there in terms of the life of asset review is that was initiated during the second half of last year. ",32,0,0.0
+313,"So [indiscernible] (38:50) have been retained and they have been given a brief and they have been very busy over the last sort of six months looking at a number of shall we say ancillary studies and where we're getting into now is that the basis of the ancillary studies should now feed into if you like this overall strategic review life of asset review both on an open pit and underground integrated basis as well.
+
+",78,0,0.0
+314,"So I think importantly that process is established, it's well underway and will continue to be delivered into as we go forward into the second half of this year as well. ",32,3,0.09375
+315,"So that's one of the key focuses of my side, is to ensure that we have continuity in that process and be very clear about what deliverables we're expecting from it and how that can be assessed by both the company and the board before we sort of update the market more broadly on that. ",57,0,0.0
+316,"So I think first and foremost, no delay or change to that process. ",13,1,0.076923
+317,"And I expect as we said [ph] probably more broadly (39:48) at second half of this year.
+
+",18,1,0.055556
+318,"But again at the half year, we should have a lot more clarity around timetables, deliverables for us as well. ",20,0,0.0
+319,We put no changes. ,4,0,0.0
+320,And in terms of Jeremy's departure and I'd say it was an independent event to my appointment and – but I've known Jeremy for a number of years just around the industry. ,34,0,0.0
+321,"Jeremy has got a run-off period now and he's an, I should expect, being the sort of consummate professional that he is he's working very closely with myself to ensure we end up with a smooth transition and handover and continue on a number of those initiatives that he started during his tenure as CEO as well. ",59,0,0.0
+322,So I think there's no sort of planned interruption to the life of asset review and the projects that Ross discussed earlier continuing as well in terms of their implementation. ,31,2,0.064516
+323,"So I don't think there should be any significant disruptions to sort of previously stated plans at this stage.
+
+Okay. ",21,2,0.095238
+324,That's great. ,3,0,0.0
+325,"And then maybe one for you, Ross, just in terms of thinking about capital allocation. ",15,0,0.0
+326,"Do you think in an environment where there was a slowdown of operations that the board would use the group's cash balance to continue to pay a sort of similar level of dividend to that that we've seen last year or do you feel like dividends would have to come down just purely on a ratio basis?
+
+",59,0,0.0
+327,We do have the cash balance in buffer there. ,9,0,0.0
+328,And as we've always said dividends [indiscernible] (41:12) to the core pillars. ,14,0,0.0
+329,I think it would really take a lot to move the needle on that. ,14,0,0.0
+330,Obviously that needs to be put back into context of operating responsibly and not doing something really outrageous. ,18,0,0.0
+331,But certainly we wouldn't be looking to move our core strategy away from normal procedure and dividend is very much core to that position. ,25,0,0.0
+332,"So, I know the dividend policy is a function of free cash flow and things but that also is very much considered in terms of our cash balance that we actually hold at any point in time.
+
+",37,0,0.0
+333,So you think in an environment where your free cash flow is lower the board may consider using your cash balance to top up the dividend to keep levels flat year year-over-year. ,32,1,0.03125
+334,"Is that a fair assumption or is it just to wait and see what happens in terms of the situation?
+
+",20,0,0.0
+335,That would certainly be part of the consideration in the absence of cash being allocated elsewhere for specific projects or operations and there's no other home for us and we've got a reasonable position. ,36,4,0.111111
+336,"That distribution would certainly be one of the considerations here.
+
+",10,0,0.0
+337,"It would appear that we have no further questions being registered on the phone lines.
+
+",15,0,0.0
+338,"Well, thank you very much to everybody for attending today's call. ",12,0,0.0
+339,As always please reach out if you do have any questions or queries and we'll certainly look to respond as quickly as we can. ,25,0,0.0
+340,"But, otherwise, I hope everybody stays safe. ",7,0,0.0
+341,"And have a good day. Cheers.
+
+",6,0,0.0
+342,"Ladies and gentlemen, this does now conclude today's call. ",10,0,0.0
+343,Thank you for joining. ,4,0,0.0
+344,And have a wonderful day.,5,0,0.0

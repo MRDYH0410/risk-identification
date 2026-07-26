@@ -1,0 +1,439 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would like to remind everyone that this conference call is being recorded today, Tuesday, February 25, 2020, at 8:30 AM Eastern Time, and will be available for replay.
+
+",30,0,0.0
+1,"I'll now turn the conference over to Tony Hull, Chief Financial Officer. ",13,0,0.0
+2,"Please go ahead, sir.
+
+",4,0,0.0
+3,"Thank you, Rob, and good morning, everyone. ",7,0,0.0
+4,"Right now, you should have access to our earnings announcement released earlier this morning, which is available on our website at www.carrols.",23,0,0.0
+5,"com under the Investor Relations section.
+
+",6,0,0.0
+6,"With that, I will now turn the call over to our Chairman and CEO, Dan Accordino. Dan?
+
+",17,0,0.0
+7,"Thanks, Tony, and good morning, everyone. ",6,0,0.0
+8,"Let me briefly recap 2019 and discuss our strategy for 2020 before I turn the call over to Tony to review our quarterly financial results and provide 2020 guidance.
+
+",29,0,0.0
+9,"2019 was a busy and productive year at Carrols, where we put in place growth catalyst from which we intend to reap benefits for years to come. ",27,0,0.0
+10,We increased our total revenue by 24% to $1.,9,0,0.0
+11,"46 billion and substantially expanded our portfolio size by over 30% to 1,101 restaurants in 23 states, primarily through our transformational transaction with Cambridge that we completed on April 30.
+
+",31,0,0.0
+12,"In addition, over the course of the year, we successfully built 31 new restaurants, including 21 Burger King and 10 Popeyes restaurants and remodeled 74 Burger King restaurants. ",28,0,0.0
+13,"Importantly, as you know, the Cambridge acquisition brought to us a strong – a growing and strong second brand in Popeyes. ",20,0,0.0
+14,"We're very excited about the tremendous potential this brand has within our portfolio as part of the transaction, but even more so now given the success of the chicken sandwich platform since its launch last August and relaunch in November. ",41,0,0.0
+15,"Specifically, we think the sandwich is changing the demographic profile of the Popeyes' customer because as a handheld item, it is more lunch-friendly and more female-friendly. ",26,0,0.0
+16,"Over time and supported by further product extensions, we believe it can have significantly positive implications for Popeyes' financial performance and future development.
+
+",23,2,0.086957
+17,"Nevertheless, we also faced some real challenges last year. ",9,2,0.222222
+18,While we posted 2.,4,0,0.0
+19,"2% growth in Burger King comparable restaurant sales for a solid two-year trend of 6%, this annual result was at the lower end of our expectations due to a deceleration during the last two months of the year. ",38,0,0.0
+20,"For the fourth quarter itself, comparable restaurant sales rose 2%. ",10,0,0.0
+21,October started out strong and we had anticipated that momentum would continue. ,12,0,0.0
+22,"However, unfortunately, trend softened in November and December despite the success of the Impossible Whopper and are lapping the highest levels of discounting during those two months.
+
+",27,2,0.074074
+23,"During the fourth quarter, promotions and discounting fell to 19% at comparable Burger King restaurants as a percentage of restaurant sales compared to 26.",24,0,0.0
+24,"6% in the year-ago fourth quarter.
+
+",6,0,0.0
+25,"Recapping Burger King's fourth quarter marketing and promotions, the brand featured the 2 for $6 Mix & Match, the Impossible Whopper, the $1.",23,1,0.043478
+26,"49 10-piece Chicken Nuggets, the $4, $5, and $6 Whopper Meal Deal, the Crispy Taco, the Pretzel Bacon King, Chicken Caesar Sandwiches, and a Rodeo Stacker King.
+
+",27,0,0.0
+27,"Notably, in the year-ago fourth quarter, 10-piece chicken nuggets were $1. ",11,0,0.0
+28,"Although, adjusted restaurant-level EBITDA on a per restaurant basis at Carrols has historically been relatively consistent over long periods of time, our full year 2019 adjusted restaurant-level margins declined by 300 basis points and our adjusted EBITDA margin declined by 280 basis points compared to 2018. ",46,0,0.0
+29,"Adjusted EBITDA for 2019 was $86.1 million.
+
+",8,0,0.0
+30,"These 2019 results were impacted by labor cost pressure and commodity inflation at our legacy Burger King restaurants, investments in restaurant staffing – staff training and management oversight as part of the Cambridge integration, and the excess sales discounts to certain customers over a 10-week period last summer as we've previously disclosed.
+
+",52,0,0.0
+31,The Cambridge integration is on track. ,6,0,0.0
+32,"In terms of our integration playbook, we completed the POS system implementation in November and are now working with the ops team to increase customer satisfaction scores, which will lead to higher sales and optimize food and labor costs among other items.
+
+",42,1,0.02381
+33,We began 2020 with renewed optimism regarding what we can accomplish with respect to our restaurant sales and EBITDA growth trajectory. ,21,0,0.0
+34,I have been in this business for a long while and I'm confident that we will return to normalized cycle average restaurant-level profitability over the longer term. ,28,0,0.0
+35,"In addition, as I will explain in more detail in a moment, we have reset our priorities for 2020 in terms of capital allocation, taking a more disciplined approach to expenditures that we believe will lead to free cash flow generation this year. ",43,3,0.069767
+36,"Based upon Burger King's marketing initiatives and product rollout schedule, including adding a delivery option for customers beginning late in the second quarter, we project a 2% to 3% improvement in comparable restaurant sales for 2020. ",37,0,0.0
+37,"Our top line will also reflect a full year's benefit of revenue from the 349 restaurants we acquired, remodeled and built during 2019 and early 2020.
+
+",27,2,0.074074
+38,"Additionally, with all of our IT systems now in place for inventory management, and scheduling the labor investments in training on these systems already completed, we expect to improve cost of sales margins at our Cambridge Burger King restaurants by approximately 100 basis points in each of the first three quarters of 2020.
+
+",53,0,0.0
+39,"We are also confident that we can close the sales gap between our Cambridge and legacy Burger King restaurants as we narrow the differential in guest satisfaction scores and eliminate the remaining cash in food loss issues at the Cambridge restaurants.
+
+",41,3,0.073171
+40,"In terms of Popeyes, we expect to improve cost of sales and restaurant labor costs in 2020 by 200 basis points and 300 basis points respectively as a percent of sales in 2020. ",33,0,0.0
+41,"Finally, we expect reduced headwinds at our legacy Burger King restaurants, on the cost of goods sold and labor [indiscernible] (06:41) in 2020 compared to the steep headwinds faced in 2019.
+
+",32,0,0.0
+42,"Now, let us discuss our 2020 strategy. ",7,0,0.0
+43,"Given the work remaining to be done in improving the restaurants that we acquired last year, we have consulted with our board and have decided to reset our growth and capital allocation strategy in 2020 to prioritize organic sales and marketing improvement within our current restaurant portfolio and to aggressively reduce our capital spending in order to generate free cash flow and de-lever our balance sheet.
+
+",66,0,0.0
+44,The company will be uncompromising and unemotional in its commitment to only the highest ROI projects. ,16,0,0.0
+45,Not all CapEx projects have equal returns. ,7,0,0.0
+46,"For example, new restaurant development and markets with advantageous real estate and labor cost will be prioritized above others. ",19,1,0.052632
+47,The ROIs and associated payback periods on restaurants that we can develop ourselves are significantly more attractive than where larger portfolios can be purchased today. ,25,0,0.0
+48,"This is especially true in our Southern markets, where land and development costs are lower than in other markets.
+
+",19,0,0.0
+49,The history of this company was owning and buying stores in the Northeast region. ,14,0,0.0
+50,That's a fantastic high-barrier market if you already own stories there as we do. ,15,0,0.0
+51,Focusing on our new development in the South is simply a better proposition and you're going to see that over the coming years as our store mix increasingly skews South. ,31,0,0.0
+52,"In summary, for 2020, we are laser-focused on capital allocation. ",10,0,0.0
+53,"Our priorities are expediting free cash flow generation and using that free cash flow for de-leveraging.
+
+",16,0,0.0
+54,We will accomplish this objective through the following strategic steps. ,10,1,0.1
+55,"First, slowing down the pace of acquisition activity; second, limiting new restaurant development in 2020 to six new Burger King restaurants, with attractive expected returns on capital. ",27,5,0.185185
+56,We also are completing the new-build of six Burger King restaurants this quarter that we started in late 2019. ,19,0,0.0
+57,"In total, we plan to open 12 Burger King restaurants this year. ",12,0,0.0
+58,"By comparison, we opened 21 Burger King restaurants last year and 10 Popeyes restaurants last year.
+
+",16,0,0.0
+59,"Third, reducing our remodeling activity this year to just 12 Burger King restaurants, with high returns on capital. ",18,0,0.0
+60,"By comparison, we remodeled 74 Burger King restaurants and 4 Popeyes restaurants last year. ",14,0,0.0
+61,"Fourth, taking a renewed look at operating expenses across the expanded business, with the goal of creating greater efficiencies and improve margins over time.
+
+",24,0,0.0
+62,"While we still firmly believe that Carrols is better positioned than most operators to pursue acquisitions within both the Burger King and Popeyes systems, we also appreciate the need to pause our pace so that in the near term, we can demonstrate organic growth within our existing business and de-lever our balance sheet. ",53,1,0.018868
+63,This will be accomplished by strengthening the performance of our entire restaurant portfolio and ensuring that our acquired restaurants are contributing to this overall growth. ,25,4,0.16
+64,"Therefore, we are placing on hold the Popeyes transaction that I referenced on our third quarter conference call among other acquisition opportunities.
+
+",22,0,0.0
+65,"As mentioned earlier, we have already remodeled approximately 85% of our Burger King restaurants, making the Carrols' fleet one of the freshest and newest among all Burger King franchise operators. ",30,0,0.0
+66,"We will be maniacally focused on returns on capital for the remaining restaurants that need to be remodeled.
+
+",18,0,0.0
+67,"In total, we expect to reduce our net capital expenditures in 2020 to approximately $55 million to $65 million. ",19,0,0.0
+68,This compares favorably to our net capital expenditures of about $100 million in 2019. ,14,0,0.0
+69,"Based upon our outlook that Tony will detail shortly, we expect to generate up to $25 million in free cash flow this year. ",23,0,0.0
+70,"Assuming neutral working capital changes, our free cash flow will be deployed to reduce our debt in absolute dollars as well as our debt leverage ratios as defined by our covenants.
+
+",31,3,0.096774
+71,"With that, let me turn the call over to Tony to review our financials in further detail and discuss our 2020 guidance.
+
+Thanks, Dan. ",24,0,0.0
+72,"As this is my inaugural conference call as CFO, I wanted to express how excited I am about the opportunities we have ahead of us and look forward to working with Dan and the team, as we strengthen Carrols' foundation for operating two world-class brands.
+
+",45,0,0.0
+73,"Now, let's delve into the fourth quarter results. ",9,0,0.0
+74,Revenue increased 30.,3,0,0.0
+75,3% over the prior-year period to $401.,7,0,0.0
+76,"1 million, including $73.",4,0,0.0
+77,6 million in restaurant sales and $3.,7,0,0.0
+78,4 million of convenience store sales from the Cambridge acquisition. ,10,0,0.0
+79,"The convenience stores were closed and sublet to a third party in January, and we will no longer have operating results to report.
+
+",23,1,0.043478
+80,"Burger King comparable restaurant sales during the quarter outpaced the US Burger King system by about 140 basis points, increasing 2%. ",21,0,0.0
+81,"Our comp sales gain consisted of an 8% increase in average check, including menu pricing of 2% and a 6% decrease in traffic. ",23,0,0.0
+82,"The sharp increase in average check was due to substantially lower promotions and discounts as a percentage of restaurant sales, which fell to 19% compared to 26.",27,0,0.0
+83,"6% during the same period last year, which also had a corresponding – this also had a corresponding negative impact on traffic. ",21,4,0.190476
+84,"On a two-year stacked basis, comparable restaurant sales rose 4.7%.
+
+",11,0,0.0
+85,Results at the Cambridge Burger King restaurants were impacted by our integration playbook as we added labor and repair and maintenance costs to improve operations. ,25,0,0.0
+86,"With Carrols systems now in place and our best practices being embedded operationally, we expect to see meaningful improvement in both top line and restaurant-level operating margins.
+
+",27,0,0.0
+87,"As Dan mentioned earlier, in 2020, we believe we are on track to improve cost of sales margin in our Cambridge restaurants, and we are optimistic about closing the sales gap between our Cambridge and legacy Burger King restaurants this year.
+
+",41,0,0.0
+88,Adjusted EBITDA declined $1.,4,0,0.0
+89,8 million during the quarter to $22.,7,0,0.0
+90,7 million from $24.,4,0,0.0
+91,5 million in the fourth quarter of last year. ,9,0,0.0
+92,Adjusted EBITDA margin decreased 220 basis points to 5.,9,0,0.0
+93,7% of restaurant sales. ,4,0,0.0
+94,Adjusted restaurant-level EBITDA increased $3.,5,0,0.0
+95,4 million to $42.,4,0,0.0
+96,9 million in the quarter from $39.,7,0,0.0
+97,5 million in the fourth quarter last year. ,8,0,0.0
+98,Restaurant-level adjusted EBITDA margin was 10.,6,0,0.0
+99,"8% of restaurant sales and decreased 200 basis points.
+
+",9,0,0.0
+100,"Turning to our expense line items, Q4 cost of sales increased approximately 65 basis points in aggregate. ",17,0,0.0
+101,"If you adjust our convenience store revenue and related cost of sales, restaurant-only cost of sales increased 10 basis points as a percentage of restaurant sales compared to the prior year.
+
+",31,0,0.0
+102,Ground beef averaged $2.,4,0,0.0
+103,26 per pound in the fourth quarter of 2020 and increased 21% from about $1.,15,0,0.0
+104,87 per pound in the fourth quarter of last year. ,10,0,0.0
+105,"Beef cost has stabilized since December, and for 2020, we are forecasting year-over-year beef inflation of approximately 9% compared to the annual average of $2.16 in 2019.
+
+",28,0,0.0
+106,"Restaurant labor expense increased 85 basis points as a percentage of sales compared to the prior year quarter, inclusive of a 5.",22,0,0.0
+107,7% increase in the hourly wage rate in our legacy Burger King restaurants and a dilution due to the inclusion of Cambridge restaurants. ,23,0,0.0
+108,"Restaurant rent expenses increased 40 basis points as a percentage of sales compared to the prior year, primarily due to the higher rents as a percentage of sales on restaurants we acquired in 2019 and the elimination of a deferred gain amortization on sale/leaseback transactions as a result of the new lease accounting standard.
+
+",55,0,0.0
+109,"Our restaurant operating expenses increased 75 basis points as a percentage of sales compared to the prior-year period, due to proportionately more credit card usage and related fees, higher general liability accruals and increased levels of operating expense from restaurants we acquired in 2019.
+
+",44,0,0.0
+110,"General and administrative expenses were $23 million in the fourth quarter of 2019, including $1.",15,0,0.0
+111,5 million in Cambridge acquisition costs and integration costs compared to $16.,12,0,0.0
+112,8 million in the prior-year period. ,6,0,0.0
+113,Those expenses included in that period were $0.,8,0,0.0
+114,4 million in acquisition and integration costs. ,7,0,0.0
+115,"Excluding acquisition and integration cost in both periods, general and administrative expenses increased slightly to 5.",16,0,0.0
+116,4% as a percentage of total revenues from 5.3% last year. ,12,0,0.0
+117,"This reflects the larger initial scope of required oversight due to the expanded restaurant base.
+
+",15,0,0.0
+118,Our net loss was $9.,5,0,0.0
+119,9 million in the fourth quarter of 2019 or $0.,10,0,0.0
+120,20 per diluted share compared to net income of $1.,10,0,0.0
+121,8 million or $0.,4,0,0.0
+122,04 per diluted share in the prior year. ,8,0,0.0
+123,The net loss for the fourth quarter of 2019 included $1.,11,0,0.0
+124,8 million of impairment and other lease charges and $1.,10,0,0.0
+125,"5 million of integration and acquisition expenses.
+
+",7,0,0.0
+126,Net income for the prior-year quarter included $0.,8,0,0.0
+127,3 million of impairment and other lease charges as well as $0.,12,0,0.0
+128,4 million of acquisition expenses. ,5,0,0.0
+129,"Excluding these charges, adjusted net loss in the fourth quarter of 2019 was $6.",14,0,0.0
+130,2 million or $0.,4,0,0.0
+131,"12 per diluted share, compared to adjusted net income of $2.",11,0,0.0
+132,5 million or $0.,4,0,0.0
+133,"05 per diluted share in the prior-year quarter.
+
+",8,0,0.0
+134,"As a reminder, a summary of the adjustments in arriving at adjusted net income or loss, including impairment, acquisition and integration costs and other items are detailed in the tables accompanying this morning's release. ",35,1,0.028571
+135,Total capital expenditures were $49 million in the fourth quarter of 2019 and $146 million for the full year. ,19,0,0.0
+136,"However, with $48.",3,0,0.0
+137,"4 million of sale/leasebacks last year, net capital expenditures for 2019 were $98 million.
+
+",15,0,0.0
+138,"At the end of the fourth quarter, our cash balances were $3 million, and total outstanding debt and finance lease liabilities was $472.3 million. ",25,0,0.0
+139,"At December 29, our first lien leverage ratio, as defined in our senior credit facility, was approximately 4.",18,1,0.055556
+140,11 times compared to a maximum permitted of 5.75 times. ,11,0,0.0
+141,"As of February 24, we had $70.",7,0,0.0
+142,8 million of borrowings drawn on our revolver. ,8,0,0.0
+143,"This represents an elevated level of borrowing for us, as during the first two months of the year, we funded carryover capital expenditure payments and working capital payables from 2019 during the lowest revenue and earnings generation period of the year. ",41,0,0.0
+144,"As we move into the stronger revenue and earnings periods in the second and third quarters, we expect to see the revolver balance decline accordingly.
+
+",25,1,0.04
+145,"Lastly, we repurchased 270,043 shares of our common stock during the fourth quarter at a cost of approximately $2 million and an average purchase price of $7.",28,0,0.0
+146,44 per share. ,3,0,0.0
+147,"Since our Board of Directors approved our $25 million stock repurchase program in August 2019, we have purchased 553,112 shares for a total cost of approximately $4 million and an average cost of $7.",35,0,0.0
+148,"26 per share.
+
+",3,0,0.0
+149,"As a reminder, we have no obligation to repurchase stock under this program and the timing, actual number, and value of the shares purchased will depend on the stock price, trading volume, general market, and economic conditions, and other factors.
+
+",40,5,0.125
+150,"With that, let me provide you with the following guidance for 2020, which has an extra week compared to 2019. ",20,0,0.0
+151,We expect total restaurant sales of $1.,7,0,0.0
+152,64 billion to $1.69 billion. ,6,0,0.0
+153,Comparable restaurant sales for our Burger King restaurants that have been owned for more than 12 months as of the end of 2019 is expected to be 2% to 3%. ,30,0,0.0
+154,"Note that the Cambridge Burger King restaurants will enter the comparable restaurant base on May 1.
+
+",16,0,0.0
+155,"Commodity costs are expected to increase 2% to 3%, with the beef costs, as I mentioned earlier, expected to rise 9%. ",21,0,0.0
+156,"General and administrative expenses are expected to be $80 million to $85 million excluding stock comp expense, reflecting the full year impact of overhead costs required to oversee and support our enlarged restaurant base. ",34,1,0.029412
+157,Adjusted EBITDA is expected to be $100 million to $110 million. ,11,0,0.0
+158,"Interest expense is expected to be approximately $30 million based on our debt terms and stable LIBOR levels.
+
+",18,0,0.0
+159,"Gross capital expenditures are expected to be $70 million to $75 million, including approximately 35% for maintenance, 15% for remodeling, and 40% for construction of new restaurants. ",27,1,0.037037
+160,"Of the total, approximately $25 million will be expended in the first quarter of 2020 primarily relating to the completion of new restaurants and remodels that commenced in 2019. ",29,0,0.0
+161,"Proceeds from the sale/leasebacks in 2020 are expected to be approximately $10 million to $15 million, resulting in net capital expenditures of $55 million to $65 million.
+
+",28,0,0.0
+162,"To reiterate, the substantial reduction in our net capital expenditures in 2020 compared to 2019, coupled with improved margins and operations at our restaurants should provide us with the means to generate positive free cash flow this year.
+
+",38,0,0.0
+163,We intend to use that free cash flow to reduce our outstanding debt and the debt leverage ratio. ,18,0,0.0
+164,We are fortunate to have a supportive franchisor in RBI who is fully in lockstep with us adjusting our capital priorities for 2020. ,23,0,0.0
+165,"Our intention is to balance the goals of solid organic growth by realizing the full potential of our current restaurant portfolio while maintaining a strong balance sheet, and we are confident in our ability to do just that.
+
+Great. ",39,0,0.0
+166,Thanks for taking the questions. ,5,1,0.2
+167,"Dan, you mentioned in the press release that you're entering 2020 with great optimism about the sales trajectory. ",19,0,0.0
+168,"I'm hoping you can provide us maybe with some detail about current trends or any other sources of that optimism.
+
+",21,4,0.190476
+169,"Well, the Burger King marketing calendar I think is similar to what we had expected, and we would consider – we would expect to continue to see product improvements, new product launches and a competitive value component to the marketing calendar. ",40,0,0.0
+170,"As we've said earlier, there will be an expansion of the plant-based product line. ",15,1,0.066667
+171,"I think that Burger King has a pretty compelling marketing calendar.
+
+Okay. ",12,0,0.0
+172,Any comments on current trends? ,5,0,0.0
+173,"I just – I note that through, I think, about now last year, you were still going up against the $1 for 10 nuggets. ",23,0,0.0
+174,"Did that produce kind of the same trend that we saw in the fourth quarter, maybe even what you saw as a deceleration in November and December?
+
+Yeah. ",28,1,0.035714
+175,"The trend in the first quarter is pretty similar to what you saw at the end of the fourth quarter, Jake, yeah.
+
+Okay.
+
+",23,0,0.0
+176,"So, [indiscernible] (20:54) nuggets on February 14.
+
+Got it. ",10,0,0.0
+177,"And then – and just turning to margins, can you break out what the margins were in the fourth quarter, the restaurant-level margins for the legacy stores versus the Cambridge stores?
+
+Yeah. ",31,1,0.032258
+178,"We don't break that out, but they definitely are lower and that's where I think a lot of the optimism for 2020 comes from being able to have plans in place to get those margins improve and to improve the overall margins for the company.
+
+Got it. I think...
+
+",51,0,0.0
+179,"I will tell you...
+
+Yeah. Sorry.
+
+",6,0,0.0
+180,"I'll tell you, Jake, so far, we have improved the Burger King Cambridge cost of sales margins by over 100 basis points already from where they were in September and both Popeyes and Burger King, the labor margins have improved by over 200 basis points from where they were in September.
+
+",52,0,0.0
+181,"So, we're on track to making the improvements that we expected to make. ",14,0,0.0
+182,What's going to take a bit longer at the Cambridge Burger King is increasing the – having the – getting the sales to the level that they should be. ,28,0,0.0
+183,Some of that's due to operational improvement and some which is just due to the geography where they're located. ,21,0,0.0
+184,"The overall Burger King trend in the South Central is the softest part of the country right now because it's a very value-oriented part of the store base.
+
+Got it. ",31,0,0.0
+185,And then last question. ,4,0,0.0
+186,"Just thinking about the legacy stores, aside from the impact of the Cambridge stores, margins improving, do you think that margins could improve at those legacy stores in 2020 on their own and that being a function of some of the initiatives that you're – as you're focusing on costs as well as maybe the pricing level that you expect to be flowing through?
+
+",65,0,0.0
+187,"The legacy margins from an efficiency standpoint, they're not going to be any more efficient in terms of their controls. ",21,0,0.0
+188,"So, the legacy margins will be a function of primarily where commodity costs are. ",14,1,0.071429
+189,"If commodity costs are in the 2% to 3% range, then the – and given the anticipated pricing at the legacy restaurants, the margins will be similar to what they were in 2019.
+
+Great. ",33,1,0.030303
+190,"Thank you very much.
+
+",4,0,0.0
+191,Our next question comes from the line of Jeremy Hamblin with Craig-Hallum. ,12,1,0.083333
+192,"Please proceed with your question.
+
+Thanks. ",6,0,0.0
+193,And I wanted to follow up on those acquired locations out. ,11,0,0.0
+194,I think you had mentioned that they were comping down mid-single digits the last couple of quarters. ,17,0,0.0
+195,"I think you had indicated it's going to take a little bit more time really to improve those but you are starting to see the improvements on the margin side, [indiscernible] (23:36) general operations are improving and hopefully the guest satisfaction and experience, can you give any sense directionally on whether or not same-store sales even though it's taken a step back, nationally is that – are you starting to see improvements take hold at those acquired locations on same-store sales that moving maybe to down low single digits or?
+
+No. ",93,0,0.0
+196,"It's still mid-single-digits negative, which is about where it was in the fourth quarter, Jeremy. ",16,0,0.0
+197,We really haven't seen very much improvement at all. ,10,0,0.0
+198,"But again those restaurants responded very favorably a year ago to the $1 nuggets, and we just lapped that last week. ",21,0,0.0
+199,"So, we're expecting that in March that sales trend relative to last year should be less negative.
+
+Okay. ",19,0,0.0
+200,"So, on a relative basis, it's actually starting to improve and that should forward even more as we get into March?
+
+",22,0,0.0
+201,"That is our expectation.
+
+Okay. ",5,0,0.0
+202,"And then I wanted to see that the six convenience stores that came along with the transaction last year, that seems to be a one-off and given the pivot in strategy to focus on free cash flow, is that – are you looking to potentially sell those and just [indiscernible] (24:57)...
+
+",51,0,0.0
+203,"They're already gone, Jeremy. ",5,0,0.0
+204,We got rid of them before the end of 2019. ,10,0,0.0
+205,"They're gone.
+
+Okay. Great.
+
+",5,0,0.0
+206,"I'm not in the [indiscernible] (25:07) business.
+
+Okay. ",10,0,0.0
+207,And then I wanted to just – I think in the release you talked about delivery coming on board in Q2. ,20,0,0.0
+208,"In terms of thinking about expectations based on what other BK locations have seen thus far, what type of impact might that have on both the sales side of things but also on margin?
+
+",34,1,0.029412
+209,"I'm not certain, Jeremy. ",5,0,0.0
+210,We were not a big fan of delivery until the model change so that there will be a more restrictive menu in terms of what's going to be delivered. ,30,0,0.0
+211,And we have the opportunity to increase prices on delivery by 10%. ,12,0,0.0
+212,And that's what essentially we were waiting for. ,9,0,0.0
+213,"In May, we will have the opportunity to have our POS devices program so that we have a dual-pricing capability so that we can charge that premium. ",27,1,0.037037
+214,"And at that point, we'll test delivery and see what the margin impact will be.
+
+",16,1,0.0625
+215,"Okay, fair enough. ",3,0,0.0
+216,"And then also, again, as you pivot [ph] your (26:12) strategy and focus on reducing debt and improving leverage ratios, in terms of looking at the portfolio, Tony, as you've had a chance to look at profitability and store-by-store location profitability, is there any meaningful change in terms of the closure rate expected to have in 2020 or potentially beyond that or...
+
+No. ",65,3,0.046154
+217,"It's about the same as last year, about 8 to 12 restaurants are expected to close based on various factors. ",21,0,0.0
+218,"Obviously, the biggest one being lack of profitability.
+
+",8,0,0.0
+219,"And lease expiration.
+
+Understood. Okay. ",5,0,0.0
+220,"And then last thing, in terms of – in the release, you talk about Burger King openings, and even though you're slowing that after the first half of the year, no mention of Popeyes – new Popeyes being opened. ",38,1,0.026316
+221,Can you just provide a little color on that? ,9,0,0.0
+222,It's obviously a brand that's on fire right now. ,11,0,0.0
+223,And that was a little bit of a surprise that you wouldn't look at new openings in that. ,19,0,0.0
+224,"Can you provide any color on [indiscernible] (27:21)?
+
+Sure. ",10,0,0.0
+225,"Well, there may be Popeyes openings. ",6,0,0.0
+226,"What we're – because of the introduction of the sandwich, the demographic profile of Popeyes is changing. ",17,0,0.0
+227,"And constant – we're meeting with the Popeyes folks, as a matter of fact, this week, to look at where might be the better opportunities to develop Popeyes. ",28,0,0.0
+228,"We're just slowing this down at this point, generating free cash flow and reducing our debt, and at the same time, evaluating where the opportunities might be to better leverage new Popeyes development.
+
+Great. ",35,1,0.028571
+229,"That's great to see the discipline. Thanks, guys. Good luck.
+
+Thank you.
+
+Hey, guys. ",15,0,0.0
+230,Thanks for taking the question. ,5,1,0.2
+231,"The release says there's a near-term plan to drive efficiencies in the business, which sounds separate maybe from the operational improvements expected from the integration of the Cambridge stores. ",30,1,0.033333
+232,Just wondering if you could elaborate on that. ,8,0,0.0
+233,"Is that a G&A opportunity or maybe something more far-wide reaching?
+
+",12,0,0.0
+234,"It's more wide ranging than that, Brian, and we're in the process of looking at our technology transformation and which items, processes we can more quickly put on a systems [indiscernible] (28:42) with improved technology as opposed to dealing with these functions manually. ",46,1,0.021739
+235,We're also evaluating all of the costs in the restaurant P&L outside of cost of sales and labor. ,20,0,0.0
+236,"And we think now that with our critical mass, there are some things there that we can better streamline.
+
+Okay. Great. ",21,0,0.0
+237,"And just as a follow-up, with the strategy reset, comes across, very clearly, the objective for the year free cash flow and reduced debt leverage, just wondering is there an actual firm target for net leverage at the end of this year. ",42,1,0.02381
+238,"And then if not, maybe bigger picture...
+
+3 handle.
+
+3 handle?
+
+3 handle.
+
+",13,1,0.076923
+239,By then end of 2020. Understood. Okay. ,7,0,0.0
+240,"Thank you very much.
+
+",4,0,0.0
+241,"Yeah, that could – that would be the goal, but there's a lot of stuff that can happen between now and then, but clearly we're going to limit CapEx. ",30,1,0.033333
+242,"Our EBITDA targets would allow us to get the leverage down and our goal over time is to get to a high 3 type of handle.
+
+Okay. Understood. ",28,0,0.0
+243,"Thanks a lot.
+
+Thank you. ",5,0,0.0
+244,"At this time, we've reached the end of our allotted of time for question-and-answer session. ",16,0,0.0
+245,"I'll now turn the floor back to management for closing remarks.
+
+",12,0,0.0
+246,"Thank you all and we will speak to you again in a few months. Thank you.
+
+Thank you.
+
+Thank you. ",20,1,0.05
+247,This concludes today's conference. ,5,0,0.0
+248,You may disconnect your lines at this time. ,8,1,0.125
+249,Thank you for your participation.,5,0,0.0

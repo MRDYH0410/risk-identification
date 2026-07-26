@@ -1,0 +1,506 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I will now turn the conference over to Mr. ,9,1,0.111111
+1,"Tim LaLonde, Interim Chief Financial Officer. ",6,0,0.0
+2,"Please go ahead, sir.
+
+",4,0,0.0
+3,Good morning everyone. ,3,0,0.0
+4,"By now you should have access to our earnings announcements released earlier this morning, which is available on our website at www.carrols.",23,0,0.0
+5,"com under the Investor Relations section.
+
+",6,0,0.0
+6,"With that, I will now turn the call over to Chairman and CEO of Carrols Restaurant Group, Dan Accordino.
+
+",19,0,0.0
+7,"Thanks, Tim, and good morning, everyone. ",6,0,0.0
+8,"Let me begin by expressing our deep sadness over the September passing of Paul Flanders, who served as our CFO for over two decades. ",24,0,0.0
+9,He was a dear friend and colleague and he is sorely missed by the entire Carrols team. ,17,1,0.058824
+10,We extend our deepest sympathies to his family during this difficult time. ,12,2,0.166667
+11,"We have commenced a search for a new permanent CFO, but in the meantime, I'm thankful that Tim LaLonde has been able to step in on an interim basis until a permanent replacement can be identified and appointed. ",39,0,0.0
+12,Tim is a seasoned professional with over four decades of finance and accounting experience and has served as our own controller for 20 years. ,24,0,0.0
+13,"In the past two months, we have experienced the seamless transition as he temporarily rejoined at the company.
+
+",18,0,0.0
+14,"With that, let's discuss the quarter. ",7,0,0.0
+15,"Total restaurant sales grew by more than 34% compared to the year ago period to $402 million, mainly because of the Cambridge merger and was completed in the second quarter, which contributed nearly $72 million of restaurant sales to our top line as well as other smaller acquisitions completed over the past year. ",53,2,0.037736
+16,We also generated a robust 4.,6,0,0.0
+17,"5% increase in comparable restaurant sales due to the effectiveness of Burger King's marketing strategy during the third quarter, with a gain consisting of both mix and traffic increases. ",30,0,0.0
+18,"On a two-year basis, comparable restaurant sales grew 6.1%.
+
+",10,0,0.0
+19,We are further encouraged that the sales momentum we experienced in the third quarter has continued through October as well. ,20,0,0.0
+20,"However, restaurant-level EBITDA rose only modestly to $43 million from $41.",11,0,0.0
+21,6 million and restaurant-level EBITDA margin decreased 330 basis points to 10.7%. ,13,0,0.0
+22,"Adjusted EBITDA decreased $800,000 to $25.",7,0,0.0
+23,"6 million, and adjusted EBITDA margin declined 250 basis points to 6.4%. ",13,0,0.0
+24,"Finally, our adjusted net loss was $0.",7,1,0.142857
+25,09 per diluted share compared to adjusted net income of $0.,11,0,0.0
+26,"09 per diluted share in the prior quarter.
+
+",8,0,0.0
+27,"As referenced in the press release, our results were negatively impacted by combining sales discounts with respect to separate Whopper value meal promotions between June 3 and August 26, which resulted in significant additional sales discounts at our restaurants relative to those experienced in the Burger King franchise system and reduced restaurant sales by approximately $8.",56,2,0.035714
+28,3 million and reduced adjusted EBITDA by $7.3 million. ,10,0,0.0
+29,Adjusting for the excess sales discounts our comparable same-store sales would have increased approximately 7.,15,0,0.0
+30,4% and our adjusted EBITDA would have been approximately $32.,10,0,0.0
+31,9 million in the third quarter. ,6,0,0.0
+32,"This issue also negatively impacted our restaurant sales in June, and on a year-to-date basis reduced our restaurant sales by approximately $12.",22,1,0.045455
+33,4 million and adjusted EBITDA by approximately $10.9 million. ,10,0,0.0
+34,"I will give more detail on the stack promotion later in my remarks, but will first comment on the most significant factors affecting our core top line performance in the third quarter.
+
+",32,3,0.09375
+35,"Beginning with comparable restaurant sales, the Impossible Whopper launch in August was undoubtedly the biggest product news of the third quarter. ",21,3,0.142857
+36,The Impossible Whopper was not only additive to average check but also appears to have attracted new guests into our restaurants across all demographics and ages. ,26,3,0.115385
+37,"From our observation, these guests included many millennials and Gen Z customers who appreciate its messaging around sustainability and lapped users including older customers who had not visited us in a while but came back because of the Impossible Whopper. ",40,2,0.05
+38,"We are also encouraged by the product's healthy rates of repurchase, and are therefore, optimistic that over time Burger King can meaningfully build on the success that this plant-based platform has shown so far in 2019, and we expect will continue to show through the remainder of this year and beyond.
+
+",52,1,0.019231
+39,"Importantly, the Impossible Whopper wasn't the only driver of Burger King's successful promotional messaging during the third quarter, the 2 for $6 Mix and Match sandwich platform delivered a consistent performance during the quarter as did other limited-time offers such as the $4, $5, $6 Whopper meal deal. ",50,1,0.02
+40,"In the value segment the full margin $1 Crispy Taco offer helped address a perceived gap in the value menu noted in the second quarter.
+
+",25,0,0.0
+41,I now want to provide more detail around the nonrecurring promotional area that impacted our financial results. ,17,0,0.0
+42,"Had it not been for this issue, our results would have been much more in line with our expectations. ",19,0,0.0
+43,"They also would have been much more in line with what we expected to achieve in the fourth quarter and beyond, given the strong momentum we've seen carry us over from September into October. ",35,0,0.0
+44,"We discovered the issue in late August 2019 when comparing our significantly higher level promotional discounts relative to the rest of the Burger King franchise system and our lagging same-store sales performance relative to other franchisees during the preceding 12 weeks.
+
+",41,1,0.02439
+45,"For those of you who follow Carrols closely, you will know that we typically outperform the Burger King system which is why our underperformance raised a red flag when we received the comparative information for review. ",36,3,0.083333
+46,"We eliminated these excess sales discounts on August 27, which resulted in an immediate improvement in sales and a immediate decline in promotional discounts. ",24,0,0.0
+47,"This led to improved sales and margin trends sequentially during the remainder of the third quarter, which you can see from the encouraging and unaffected September results that we disclosed in our press release. ",34,0,0.0
+48,"Note that these positive trends continued through October, so that in both September and October, we are once again back to outperforming the broader US Burger King system from a same-store sales perspective.
+
+",33,0,0.0
+49,Now a brief comment on Popeyes. ,6,0,0.0
+50,"Although this brand currently represents less than 5% of our sales, same-store sales compared to pre-acquisition Cambridge sales increased 8.",20,0,0.0
+51,"2% in the third quarter, driven by the successful launch of the new chicken sandwich, which was only featured for about two weeks in mid-August before being sold out. ",29,0,0.0
+52,The sandwich just returned in early November as a permanent menu item chain-wide and the initial results are extremely favorable. ,20,0,0.0
+53,"We are excited to grow our Popeyes business through both acquisitions and new restaurant development.
+
+",15,0,0.0
+54,Turning to other factors that affected profitability. ,7,0,0.0
+55,We were challenged by higher beef cost which rose nearly 11% year-over-year and by labor cost pressures as our average rate increased approximately 5.5%. ,25,2,0.08
+56,"Although Cambridge did not contribute materially to our overall profitability in the third quarter, the integration of the Cambridge restaurants is progressing very well and is proceeding on schedule. ",29,0,0.0
+57,We've applied the same Carrols integration playbook that we developed and honed over the last decade. ,17,0,0.0
+58,"We are adding labor in training which leads to improved guest satisfaction and accelerated same-store sales, and we are installing our point-of-sale and back of house systems at the Cambridge Burger King restaurants which should improve cost of sales due to the reduced theft and food waste. ",47,0,0.0
+59,"We will be finished with the rollout by mid-November.
+
+",9,0,0.0
+60,The current performance of the Cambridge restaurants is not a reflection of any shift in our business model fundamentals. ,19,0,0.0
+61,It is simply a reflection of the investments required to drive long-term results. ,13,0,0.0
+62,We've realized and it will take some time to see the full benefit of the acquisition flow through to our financial results and we do not expect that will be evident till next year. ,35,0,0.0
+63,"However, we are confident based on our experience and our prior track record that we can improve the sales and overall financial performance of these restaurants, so that they contribute meaningfully to our overall growth and profitability. ",37,0,0.0
+64,"By realizing these improvements, we believe we can drive meaningful value creation from the Cambridge restaurants as we have with so many acquisitions in the past.
+
+",26,0,0.0
+65,"On the M&A front, we continue to pursue a capital-allocation strategy to drive long-term shareholder value and have a compelling pipeline of acquisition targets at both Burger King and Popeyes that we expect to close in the coming months. ",40,1,0.025
+66,"As a reminder, we have a $25 million share repurchase authorization in place, reflecting the board's continued confidence in our strategy and value-creation potential. ",25,0,0.0
+67,"During the third quarter, we repurchased $2 million of our common stock in open market transactions.
+
+",16,0,0.0
+68,"While that we believe that the Carrols stock price does not reflect the fair value of our business, we have many competing high return options for capital allocation and are disciplined in balancing all of them, while also maintaining sufficient liquidity and approved level of leverage. ",46,0,0.0
+69,"And on approximately four times net debt-to-EBITDA with a covenant-light term loan, we believe we are well-capitalized to pursue our growth goals and will continue to evaluate all capital allocation decisions rigorously to compound shareholder value and attractive rates of return.
+
+",41,2,0.04878
+70,"With that, let me turn the call over to Tim to review our financials in further detail and update our annual guidance.
+
+Thanks, Dan. ",24,0,0.0
+71,Restaurant sales for the third quarter increased 34.,8,0,0.0
+72,2% over the prior-year period to $398.,7,0,0.0
+73,"4 million, including $71.",4,0,0.0
+74,6 million in restaurant sales from the Cambridge acquisition. ,9,0,0.0
+75,"Comparable restaurant sales for our core Burger King restaurants, which excludes Cambridge and other restaurants acquired in the past 12 months, increased 5% consisting of a 2.",27,0,0.0
+76,3% increase in average check and a 2.,8,0,0.0
+77,2% increase in customer traffic. ,5,0,0.0
+78,Our average check increase reflected menu price increases of 1.,10,0,0.0
+79,2% in the quarter. ,4,0,0.0
+80,"Note that the excess discounts relative to our Whopper value meals, that Dan mentioned, negatively impacted our same-store sales by approximately 290 basis points during the third quarter. ",28,0,0.0
+81,"And adjusting for the impact of that issue, our comparable restaurant sales would have increased 7.",16,0,0.0
+82,"4% in the third quarter and would have outperformed the broader Burger King North American system, which had a 5% comp sales increase by approximately 240 basis points.
+
+",28,1,0.035714
+83,"Adjusted EBITDA declined $800,000 in the quarter to $25.",10,0,0.0
+84,6 million from $25.,4,0,0.0
+85,6 million (sic) [$26.,4,0,0.0
+86,5 million] in the third quarter last year. ,8,0,0.0
+87,"As Dan mentioned, the excess sales discounts on our Whopper value meals reduced adjusted EBITDA by approximately $7.",18,0,0.0
+88,"3 million in the third quarter and reduced adjusted EBITDA margin by approximately 180 basis points in the third quarter.
+
+",20,0,0.0
+89,"We have made investments in training labor, as Dan mentioned, for the Cambridge Burger King restaurants as part of the integration to our restaurant systems, which we believe will enhance restaurant-level margins in the future. ",35,1,0.028571
+90,Restaurant-level EBITDA increased $1.,4,0,0.0
+91,4 million to $43 million in the quarter from $41.,10,0,0.0
+92,6 million in the third quarter of last year. ,9,0,0.0
+93,Restaurant-level EBITDA margin was 10.,5,0,0.0
+94,7% of restaurant sales and decreased 330 basis points. ,9,0,0.0
+95,"The impact for the excess sales discounts also reduced restaurant-level EBITDA margin by 180 basis points in the third quarter.
+
+",20,0,0.0
+96,Turning to other cost line items. ,6,0,0.0
+97,"Cost of sales, excluding the Cambridge six convenience stores, increased 190 basis points as a percentage of restaurant sales compared to the prior-year period, which primarily reflected higher commodity costs, including a 10.",33,0,0.0
+98,7% increase in beef costs. ,5,0,0.0
+99,Ground beef averaged $2.,4,0,0.0
+100,20 a pound in the third quarter compared to $1.,10,0,0.0
+101,97 per pound in the third quarter last year. ,9,0,0.0
+102,"Restaurant labor expense increased in the third quarter at 77 basis points as a percentage of restaurant sales compared to the prior-year quarter due primarily to a 5% increase in our average hourly rate in our Burger King restaurants.
+
+",39,0,0.0
+103,"Rent expense increased 46 basis points in the third quarter as a percentage of total revenues compared to the prior-year period, due to the high rents as a percentage of sales acquired in 2019, and the elimination of deferred gain amortization on sale leaseback transactions this year as a result of the new lease accounting standard. ",56,0,0.0
+104,"Other operating expenses increased 42 basis points in the third quarter as a percentage of total revenues compared to the prior year due to higher repair and maintenance expenses.
+
+",29,0,0.0
+105,General and administrative expenses were $21.,6,0,0.0
+106,"4 million in the third quarter of 2019, including $2.",10,0,0.0
+107,"2 million in Cambridge acquisition costs and the integration costs, compared to $17.",13,0,0.0
+108,"6 million in the prior-year period, which included $800,000 in acquisition costs and integration costs. ",16,0,0.0
+109,"Excluding these costs in both periods, general and administrative expenses declined 102 basis points to 4.",16,0,0.0
+110,"6% as a percentage of total revenues.
+
+",7,0,0.0
+111,Our net loss was $6.,5,0,0.0
+112,8 million in the third quarter or $0.,8,0,0.0
+113,15 per diluted share compared to net income of $3.,10,0,0.0
+114,6 million or $0.,4,0,0.0
+115,08 per diluted share in the prior period. ,8,0,0.0
+116,The net loss for the third quarter of 2019 included a $0.,12,0,0.0
+117,5 million of impairment charges and other lease charges and $2.,11,0,0.0
+118,8 million of acquisition and the integration costs. ,8,0,0.0
+119,"Net income for the period included – for the prior-year quarter included $200,000 of impairment costs and charges and $800,000 of acquisition expenses. ",24,0,0.0
+120,"Excluding these charges, adjusted net loss in the third quarter was $3.",12,0,0.0
+121,9 million or $0.,4,0,0.0
+122,09 per diluted share compared to adjusted net income of $4.,11,0,0.0
+123,2 million or $0.,4,0,0.0
+124,09 per diluted share. ,4,0,0.0
+125,"As a reminder, a summary of these adjustments and arriving at adjusted net loss are detailed in the tables accompanying this morning's release.
+
+",24,1,0.041667
+126,Total capital expenditures were $54.,5,0,0.0
+127,3 million in the third quarter of 2019 compared to $97.,11,0,0.0
+128,4 million in the first nine months. ,7,0,0.0
+129,"At the end of the third quarter, our cash balances were $2.",12,0,0.0
+130,6 million and total long-term debt and finance lease liabilities were $486.5 million. ,14,0,0.0
+131,"With regard to liquidity, we ended the third quarter with $2.",11,0,0.0
+132,6 million in cash and at the end of the third quarter we had available under a revolving credit facility $53.9 million. ,23,0,0.0
+133,"Our net leverage ratio was approximately four times consolidated EBITDA as defined in our senior credit facility.
+
+",17,1,0.058824
+134,"Lastly, as we've announced during our last call, our board authorized a $25 million stock repurchase program which we can use at our discretion to provide a tangible return of capital and support the long-term enhancement of value to shareholders. ",41,0,0.0
+135,"To that end, we repurchased in open market transactions a little over 283,000 shares of our stock for approximately $2 million during the third quarter which was at an average purchase price of $7.",35,0,0.0
+136,"10 per share.
+
+",3,0,0.0
+137,Turning now to our 2019 guidance. ,6,0,0.0
+138,We are revising certain items while maintaining others. ,8,0,0.0
+139,These estimates exclude any other potential acquisitions that we may complete in 2019. ,13,0,0.0
+140,Total restaurant sales are still expected to be $1.,9,0,0.0
+141,44 billion to $1.,4,0,0.0
+142,"47 billion, including approximately $200 million of total revenues for Cambridge for approximately eight months of results in 2019. ",19,0,0.0
+143,Comparable restaurant sales are still expected to increase 2% to 3% for the year. ,14,0,0.0
+144,"Commodity costs are still expected to increase 3% to 4% with beef costs increasing 7% to 9% for the year.
+
+",20,0,0.0
+145,"General and administrative expenses are still expected to be $68 million to $72 million, which excludes stock compensation expense and acquisition and integration costs. ",24,0,0.0
+146,We expect to fully integrate the Cambridge corporate functions by the end of the year. ,15,0,0.0
+147,Our previous guidance of adjusted EBITDA of $100 million to $105 million remains unchanged other than for the negative impact on adjusted EBITDA of $10.,25,0,0.0
+148,"9 million in the second and third quarters due to the excess sales discounts discussed earlier.
+
+",16,0,0.0
+149,"We are building more restaurants in Q4 than we previously guided, and as a result, capital expenditures are now expected to be $145 million to $155 million, which was previously $120 million to $130 million. ",35,0,0.0
+150,This includes $55 million to $65 million for the construction of 22 to 24 new Burger King restaurants and nine to 11 new Popeyes restaurants. ,25,0,0.0
+151,"We also plan, in 2019, to remodel a total of 90, approximately 92 Burger King restaurants and four Popeyes restaurants.
+
+",20,0,0.0
+152,Our CapEx guidance for 2019 is gross of an $8 million landlord contribution related to certain 2019 remodels to be received in 2020. ,23,0,0.0
+153,"Proceeds from sale leasebacks are now expected to be approximately $44 million to $48 million, previously $15 million to $25 million. ",21,0,0.0
+154,"Finally, we expect to close up to 15 Burger King restaurants, including two restaurants that were relocated in their respective trade areas, and of which 13 have already closed through the end of the third quarter.
+
+Thanks. ",37,0,0.0
+155,I'd first just to express my condolences for Paul's passing. ,12,0,0.0
+156,"And I think the rest of the investment community, I think, we really appreciated the work he did with us, and he was a great guy. ",26,0,0.0
+157,"And so, Dan, my first question is just really on this excess discounting, and if you can just kind of really kind of clearly explain what it was? ",28,0,0.0
+158,"And my understanding is that it related to the $4, $5, $6 Whopper promotion and that came with a small drink and sides and you're offering any size for those but you didn't see a related boost in traffic. ",41,0,0.0
+159,"If you could just clarify that, that understanding is right or wrong that would be helpful.
+
+Yeah. ",17,1,0.058824
+160,"That's pretty close, Jake. ",5,0,0.0
+161,"What we typically do when we run a 2 for $4 promotion or a 2 for $6 promotion which doesn't include any ancillary items, is we induce people to attempt a – to trade up to a higher quantity medium or large. ",42,0,0.0
+162,"This promotion was intended for only a value meal – I mean, a value fry and a value drink to be purchased for a Whopper Jr. ",25,0,0.0
+163,"at $4, a Whopper at $5 and a Double Whopper at $6. ",12,0,0.0
+164,"What we did was attempt to induce people to a trade-up and what, therefore, happened was you end up with a double discount because we typically don't do this with a value meal.
+
+",34,0,0.0
+165,A value meal is already discounted and by the way we handled this you essentially ended up with a further discount on a value meal that was already discounted. ,29,0,0.0
+166,So if you had $1.,5,0,0.0
+167,"5 discount off a value meal, we gave you an additional discount on top of that. ",16,0,0.0
+168,So it was not a successful strategy. ,7,0,0.0
+169,It was not an accounting issue. ,6,0,0.0
+170,It was not a systems issue. ,6,0,0.0
+171,It was a mistake. ,4,0,0.0
+172,"We screwed up and it cost us a fair amount of money, and when I saw the margins and I contacted Burger King after Q2 and said, what in the world happened here because we always outperform the system. ",39,2,0.051282
+173,"We did some research with them, some analysis with them, and looked at our incidence of $4, $5 and $6 compared to the rest of the system and essentially, we were giving a discount to everybody and we shouldn't have, and we didn't get a corresponding increase in traffic nor sales.
+
+",53,0,0.0
+174,"And you feel confident that it didn't boost your traffic, you feel confident of how you are able to kind of tease out the impact?
+
+Yeah. ",27,0,0.0
+175,We looked at. ,3,0,0.0
+176,We analyzed it three different ways here. ,7,0,0.0
+177,"And I had Burger King analyze it separately and our incidence of $4, $5 and $6 was exactly the same as the balance of the system. ",26,0,0.0
+178,"So in terms of people who actually took advantage of the promotion as it was intended, which was to buy it with a value fry and a value drink, we were giving discounts to people who otherwise didn't expect those discounts and we didn't get any additional traffic from that at all.
+
+Got it. ",56,0,0.0
+179,"And then I think...
+
+",4,0,0.0
+180,"So, I think the issue, Jake, is we spent a lot of time dealing with this convoluted mistake. ",18,0,0.0
+181,"The fact of the matter is, it was a mistake. ",10,0,0.0
+182,We screwed up. ,3,0,0.0
+183,The underlying business is stronger than what our numbers reflect. ,10,0,0.0
+184,"And that's what we should be focused on is the fact that it was a one-time error and the underlying business is very good.
+
+Got it. ",27,0,0.0
+185,I appreciate that. ,3,0,0.0
+186,"And I think, maybe, to that end, it would be helpful if you could quantify your performance in October because, obviously, you already stated the strong results in September. ",29,2,0.068966
+187,"I think that was also lapping Hurricane Florence if I'm correct, but I think it would be helpful just to hear how the trends in October have been, which are maybe a little more clean?
+
+",36,0,0.0
+188,"October is also trending very strong compared to – it's consistent with what we had expected and were higher than the balance of the system.
+
+Okay. ",26,0,0.0
+189,"Would it be stronger than September number that you've disclosed?
+
+No. ",12,1,0.083333
+190,"Not in terms of same-store sales but in terms of – relative to the balance of the system, there's still an adequate delta.
+
+Got it. And then...
+
+",27,0,0.0
+191,"Now when you look at traffic where you're going, Jake, if you look at the Q4 sales comps it's embedded in the annual guidance of 2% to 3%.
+
+Got it. Okay.
+
+All right?
+
+Yeah. ",36,0,0.0
+192,That's really helpful. ,4,0,0.0
+193,"And then just lastly, I'm just trying to understand...
+
+",10,0,0.0
+194,"Did you understand the press release, Jake, because I am not sure I did?
+
+",14,0,0.0
+195,"I think, I'm finally – I think, I'm getting it. ",11,0,0.0
+196,"I think, I'm starting to get it now so I appreciate it. ",13,0,0.0
+197,It's very helpful. ,4,0,0.0
+198,"Lastly, for me, I wanted to just see if I can better understand the drag on margins from the Cambridge stores. ",21,0,0.0
+199,"If you could quantify that it would be really helpful, if there's a kind of a number you could provide as to, what maybe their margins were versus yours or we could do the math to see what kind of a drag it was? ",45,2,0.044444
+200,"But I wanted to see if I could get that answer, and then also just to understand how quickly you expect the margins of those stores to improve in the coming quarters?
+
+",32,0,0.0
+201,"Tim can give you what the margins were, and then I'll tell you what our expectation is in terms of the improvement.
+
+Yeah. ",24,0,0.0
+202,"The Cambridge stores, from a same-store sales standpoint, are not performing nearly as well as our legacy restaurants and that impacted the margins quite significantly. ",25,0,0.0
+203,"We have a lot of opportunity in food cost and we will be beginning those, recognizing those once we complete our POS installations which will be done here in the next couple of weeks. ",34,0,0.0
+204,"And then as mentioned in the release, we also added some labor for training.
+
+",14,0,0.0
+205,"But what was the margin in Q3, that's what he's asking. ",13,0,0.0
+206,"He's looking up that answer.
+
+Great.
+
+",7,0,0.0
+207,"As far as the improvements, right now, Jake, there's about a 350 to 400 basis point delta in cost of sales between the Cambridge restaurants and our legacy stores. ",30,0,0.0
+208,"Now that we have our own POS systems and we've been able to quantify that, our expectation is that half of that will be corrected by mid-2020 and we will be on target with the legacy restaurant cost of sales improvements by the end of the year of 2020.
+
+",50,2,0.04
+209,"Labor, we're already making the modifications that need to be make and those things will be on target by the end of Q1. ",24,0,0.0
+210,"What we're really focused on is the sales increase because right now the delta between the Cambridge sales and the legacy sales in terms of comp store sales is not where it needs to be and that's primarily an operating issue, which is why we're adding labor currently to improve the restaurants. ",55,0,0.0
+211,"We've added management staffing and we've added team-member staffing and we would expect, again, by the mid-2020 that those restaurants will be in a competitive shape.
+
+",28,0,0.0
+212,"Yeah, Jake, our restaurant EBITDA contribution for Burger King and the Popeyes was about $3.",15,0,0.0
+213,"2 million and at a margin between 4% to 5%.
+
+",10,0,0.0
+214,"It was de minimis, Jake.
+
+Got it. ",7,0,0.0
+215,Thank you very much. ,4,0,0.0
+216,"I appreciate it.
+
+Yeah. Thank you.
+
+Thank you. ",8,0,0.0
+217,Your next question comes from Will Slabaugh from Stephens Inc. ,10,1,0.1
+218,"Please go ahead.
+
+Yeah. Thanks, guys. ",6,0,0.0
+219,I know there's a lot of noise in the quarter but I was wondering how you would describe the underlying momentum of the business as you've worked throughout the quarter. ,32,0,0.0
+220,"And I know you mentioned on the last call, I think you were up 1.",15,0,0.0
+221,"5% or so in July, but I'm assuming that's just not an adjusted number. ",16,1,0.0625
+222,"So just curious how you would describe sort of the cadence of the quarter as you work throughout the three months.
+
+",21,0,0.0
+223,"Got stronger as the quarter went on, Jake (sic) [Will]. ",10,0,0.0
+224,"Each month, well, part of it is because the numbers that we were lapping last year got a little bit easier, but our sales trend is as we had expected and forecasted on our Q2 call, and we ended Q3 on a much stronger note, and we expect that Q4 will also be consistent with our expectations.
+
+",57,0,0.0
+225,"September benefited from the launch of the Impossible Whopper, which did what we thought it was going to do. ",19,2,0.105263
+226,"And looking at the rest of our menu item sales appeared to be almost 100% incremental.
+
+Great. ",17,0,0.0
+227,And I had a Cambridge follow-up as well. ,8,0,0.0
+228,How are you thinking about the earnings power of that business for 2020 and beyond today versus when the acquisition was announced? ,22,0,0.0
+229,"I'm just curious if any thoughts of change there.
+
+No. No. ",12,0,0.0
+230,"No, I'm still very optimistic about Cambridge. ",8,0,0.0
+231,"One of the things that we were impressed by was the fact that we had real favorable opportunities in wage rates, which we can leverage and we knew that the operating metrics were not strong and that we had a real opportunity to improve the operations, and when you improve the operations the sales also will be strong. ",58,0,0.0
+232,"The one thing I think that we have learned is that it's a very value-sensitive market, and consequently, will be focused in that area as well in terms of things that we can do to continue value offerings in those. ",41,1,0.02439
+233,"Well, there's two things. ",5,0,0.0
+234,"It's a value-oriented market and it's not responding to the Impossible Whopper to the extent that other places are, probably not surprising.
+
+Makes sense. ",26,5,0.192308
+235,And then one more question if I could on the acquisition pipeline and plans for both Burger King and Popeyes. ,20,0,0.0
+236,You mentioned you had a few stores or a few deals rather you're hoping to close by year end. ,20,0,0.0
+237,"I'm curious if those are all Burger Kings, if you have some Popeyes in there, and just if you could talk about the pipelines in general for both brands.
+
+",30,0,0.0
+238,"We will have a few Burger Kings closed in this year, in 2019, and we have a significant Popeyes acquisition that we're in negotiation with. ",26,0,0.0
+239,"We're, matter of fact, dealing with the contract issues as we speak, and we will close on that deal in the first quarter of 2020. ",26,2,0.076923
+240,"So the acquisition pipeline in both brands is still quite strong, and our expectation is that we'll be at 130, 140 Popeyes by Q2 of 2020, and we will continue to be acquisitive with that brand as well as continue the new build opportunities.
+
+Great. Thank you.
+
+Yeah.
+
+",49,1,0.020408
+241,"Thanks, and good morning. ",4,0,0.0
+242,I just wanted to circle back on the Impossible Whopper. ,10,1,0.1
+243,"Obviously, a very strong product launch. ",6,0,0.0
+244,"Could you provide a little more color on how demand for the product or unit sales trended through the quarter and perhaps into October?
+
+",24,1,0.041667
+245,The Impossible Whopper trend is pretty stable. ,7,2,0.285714
+246,We've been running at 30 units to 35 units per day over the past several weeks and that continues to be the trend. ,24,0,0.0
+247,"And as Tim indicated, it appears to be 100% incremental because it has not negatively impacted our SKUs on the Whopper sales at all.
+
+",24,0,0.0
+248,"If you look to, as Dan mentioned, the per store per day counts vary greatly within our system depending on the demographics. ",22,4,0.181818
+249,"But we're averaging in the 30s.
+
+Okay. ",8,0,0.0
+250,"And the discounting issue and the promotion issue that, obviously, you'd identified. ",13,0,0.0
+251,"Did that impact both Cambridge units and the legacy units?
+
+No. ",11,0,0.0
+252,"Just the legacy restaurants.
+
+Just legacy. Okay. ",7,0,0.0
+253,"And then, Dan, I want to ask about the updated guidance, excluding the discounting piece or, I guess, just can you talk about the Cambridge assumption that's embedded in your $100 million to $105 million of adjusted EBITDA? ",39,1,0.025641
+254,"Did that change at all versus last quarter?
+
+",8,0,0.0
+255,"I think the way to think of that would be, as I mentioned before on the margins, a slight improvement in the restaurant EBITDA.
+
+",24,0,0.0
+256,"So versus your prior guide you expect a little higher margins on those units?
+
+No. ",15,0,0.0
+257,"Sequentially from the third quarter was what I was referencing.
+
+No. ",11,0,0.0
+258,"It's consistent with what we guided to previously, Brian.
+
+Okay. All right. ",13,0,0.0
+259,"And then on the sale leaseback, the change there, Dan, can you elaborate a little bit on that sort of building up, buying some incremental land, it sounds line for future organic growth.
+
+No.
+
+",34,0,0.0
+260,"And what was the year-to-date proceeds so far?
+
+",8,0,0.0
+261,"Let me answer the first part, yeah, that the Cambridge restaurants, there were some Burger King opportunities and Popeyes opportunities that were already in the pipeline when we did the deal and it was owned real estate. ",37,0,0.0
+262,"So we were able to build those things in a more rapid pace in Q4, and that's part of the sale leaseback issue. ",24,0,0.0
+263,"Right now, currently, in terms of sale leaseback dollars, what have they got in the bank right now?
+
+",18,0,0.0
+264,"We're expecting to close, in the fourth quarter here, about $39 million of sale leasebacks in about four or five different transactions, some transactions with multiple restaurants included.
+
+Okay. ",30,0,0.0
+265,"And then, I guess, last one. ",6,0,0.0
+266,Dan you talked about the Popeyes acquisition in the early part of next year. ,14,0,0.0
+267,I noticed you're just thinking about the balance sheet a little bit. ,13,0,0.0
+268,I noticed that that I think was close to $490 million. ,11,0,0.0
+269,I guess how are you balancing the organic unit growth opportunity versus acquisitions? ,13,0,0.0
+270,"And is there an expected sort of amendment or additional capacity you might pursue in the next year to provide that funding?
+
+",22,3,0.136364
+271,"Yeah, I think that your question is how am I going to pay for this? ",15,0,0.0
+272,"Yes, we're in the process, currently, of looking at financing alternatives, and we're in pretty good shape in terms of locking those up and our leverage will be south of 4 times and, consequently, we're confident that we'll be able to get the financing that we need at very favorable terms.
+
+Okay. ",56,1,0.017857
+273,"And any color on the multiple on the Popeyes units, even a range?
+
+",13,0,0.0
+274,"It'll be between $6 million and $7 million.
+
+",9,0,0.0
+275,"A store-level EBITDA?
+
+Yeah.
+
+Thank you.
+
+Yeah.
+
+Thank you. ",9,0,0.0
+276,We have reached the end of the question-and-answer session. ,9,0,0.0
+277,"And I will now turn the call over to the management team for closing remarks.
+
+Yeah. ",16,0,0.0
+278,"I'd say, this is Dan.
+
+",6,0,0.0
+279,"Apologies, we do have a follow-up question. ",7,0,0.0
+280,"Apologies, we do have a follow-up question.
+
+Okay.
+
+",8,0,0.0
+281,From Jake Bartlett at SunTrust. ,5,0,0.0
+282,"Please go ahead.
+
+",3,0,0.0
+283,I just snuck it in there. ,6,0,0.0
+284,"It was ending quicker than I thought.
+
+",7,0,0.0
+285,"Well, you just made it, Jake.
+
+I know. ",8,0,0.0
+286,"So, Dan, I just want to maybe pin you down on this a little bit more. ",16,0,0.0
+287,"As I look at the fourth quarter, the guidance range is just pretty wide when you kind of look at the implied guidance, I think it's about 1% to 5% for the fourth quarter. ",35,0,0.0
+288,So any more color on where you think you're going to fall in that range? ,16,0,0.0
+289,"As I look to last fourth quarter...
+
+",7,0,0.0
+290,At the high end. ,4,0,0.0
+291,"At the high end, Jake.
+
+Okay. Great. ",7,0,0.0
+292,"Thank you so much.
+
+Yeah. ",5,0,0.0
+293,"As a final comment, this is Dan, what I would like to say is, again, I apologize for the confusion around this discounting issue. ",24,1,0.041667
+294,"It's difficult to explain, and I just want to make sure everybody understands it. ",15,1,0.066667
+295,It's not an accounting issue. ,6,0,0.0
+296,It's not an add-back issue. ,6,0,0.0
+297,It's not a restatement issue. ,6,0,0.0
+298,It was a mistake. ,4,0,0.0
+299,"And the underlying business is very strong, and I think that's what we focus on, and I think that's what our investors focus on.
+
+",26,0,0.0
+300,"So, thank you, and I will talk to you in February.",11,0,0.0

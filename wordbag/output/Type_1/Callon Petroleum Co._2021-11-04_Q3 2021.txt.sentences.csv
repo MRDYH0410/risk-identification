@@ -1,0 +1,299 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the call over to Mark Brewer, Director of Investor Relations, for opening remarks. ",19,0,0.0
+1,"Please go ahead, sir.
+
+",4,0,0.0
+2,"And with that, I would like to turn the call over to Joe Gatto.
+
+",14,0,0.0
+3,"Our near-term focus is simple, deploy a scaled co-development model across a diversified portfolio of core investment opportunities to drive rapid deleveraging from leading cash margins. ",26,0,0.0
+4,This focus is best exemplified by an expected reduction in our net debt to EBITDA to under 2.,18,1,0.055556
+5,5 times by year end. ,5,0,0.0
+6,"This progress reflects a leverage improvement of 2 turns since the first quarter, which is amongst the best rates of change in the industry. ",24,0,0.0
+7,"Importantly, through thoughtful co-development of our resource base, we maintain a life of field development view that preserves longer-term inventory quality and depth, supporting capital efficiency and free cash flow sustainability over time.
+
+",33,0,0.0
+8,"We recently completed a strategic consolidation transaction in the Delaware Basin, increasing our footprint to 110,000 net acres in the basin. ",22,0,0.0
+9,"The acquisition of the Primexx assets, which we announced along with our second quarter earnings, closed at the beginning of October and we are well on our way with the integration process. ",32,0,0.0
+10,"We have been very pleased with recent results from the properties as activity resumed at the beginning of the year, targeting two primary zones, new generation completion designs, and refined landing zones. ",32,0,0.0
+11,"Early time productivity has been evident with average peak oil rates of over 1,200 barrels of oil per day across 19 wells in the Wolfcamp A and B. ",29,0,0.0
+12,"And longer-term performance has also been attractive with 180-day average cumulative oil production approximately 120,000 barrels of oil, which represents over 72% of the hydrocarbon mix on a two-stream basis.
+
+",31,0,0.0
+13,"While we won't have the chance to incorporate Callon's completion designs into new wells until later this year, we've been able to use our more conservative flowback strategy on a recent three-well project in the area. ",39,0,0.0
+14,The combined well package is responding favorably to the modification with all three wells performing ahead of the project type curve through the first 20 days online. ,27,0,0.0
+15,"In addition, we are currently transitioning development on the acquired assets to the Callon philosophy of scaled co-development. ",18,0,0.0
+16,"This transition is currently focused on building an inventory of drilled wells to support larger average project sizes, with our initial three projects in 2022 slated to average six wells a piece.
+
+",32,0,0.0
+17,"As we look a little deeper into 2022, the large majority of our development program will focus on both the Delaware and Midland basins, with the Eagle Ford returning to more of a supporting role. ",35,3,0.085714
+18,"We've talked at length about the optionality that our diversified portfolio offers in terms of cash conversion cycles and returns on capital, but we were unable to fully optimize investment in the Delaware Basin over the last two years as we focus on shorter cash conversion cycle projects. ",49,0,0.0
+19,"The scale and scope of our Permian position and associated core inventory of over 1,100 locations in the Delaware alone enable us to establish a durable program that builds on substantial project-level returns on capital to support a robust free cash flow profile through mid-cycle commodity pricing.
+
+",48,0,0.0
+20,"Despite the significant uplift we have seen in the forward curve for oil, we intend to maintain our capital reinvestment framework based on more conservative planning prices that reflect a longer-term outlook and focus on continued simplification of the capital structure and deleveraging on both a net debt to EBITDA and absolute debt basis.
+
+",54,0,0.0
+21,"Since the second quarter of 2020, we have laid out plans and consistently executed on strategic financial initiatives that have dramatically changed our outlook and allowed us to get back on our front foot. ",34,0,0.0
+22,"As part of that execution, multiple non-core monetizations have produced cash proceeds of roughly $210 million in 2021.
+
+",18,0,0.0
+23,"We expect that these last few transactions announced since early October, including a smaller monetization of select water disposal assets to close by year end, which will put us near the top end of our guidance range of $125 million to $225 million of proceeds for the year. ",48,0,0.0
+24,These proceeds combined with our 2021 free cash flow generation expectations have established a tangible path to bring leverage under 2 times by mid-2022 and subsequently drive to our next round of targets of debt to EBITDA below 1.,39,0,0.0
+25,"5 times and absolutely leverage of under $2 billion.
+
+",9,0,0.0
+26,"Given this trajectory, in addition to our focus on sustainability and the importance of controlling critical operations in our core areas, we believe that retaining our larger portfolio of water gathering, recycling and disposal assets provides the greatest value proposition for our shareholders. ",43,0,0.0
+27,"As such, we are not pursuing additional monetizations related to water assets at this time. ",15,0,0.0
+28,"Building upon that theme, advancing environmental sustainability has become a critical piece of the conversation.
+
+",15,0,0.0
+29,"[Technical Difficulty] (00:08:02-00:13:36)
+
+Thank you, Debbie. ",10,0,0.0
+30,Apologize for technical difficulties. ,4,0,0.0
+31,"Hopefully, everyone can hear us okay right now. ",8,0,0.0
+32,I'm going to finish off my section here quick. ,10,0,0.0
+33,"Potential of overlapping, but just to make sure we try to be seamless, obviously we'll make sure that the full transcript is posted in its entirety.
+
+",27,0,0.0
+34,But I think I left off just talking about environmental sustainability and how that's been a critical piece of the conversation both internally and externally. ,26,0,0.0
+35,"Earlier this year, we laid out specific near-term goals and shared our plans for how we're addressing environmental, social and governance-related topics. ",23,0,0.0
+36,"After issuing our 2020 sustainability report in July, we've seen our performance scores rise across multiple independent rating platforms, reflecting the market's recognition of the progress we've made. ",31,0,0.0
+37,"Specifically, we have effected change in our emissions, safety, and governance practices. ",12,0,0.0
+38,"With a greater portion of executive compensation directly tied to achieving our sustainability goals, we're advancing interests of not only shareholders but all stakeholders.
+
+",25,0,0.0
+39,"With that, I'm going to turn things over to Jeff to discuss operations.
+
+Great. ",15,0,0.0
+40,Thank you very much and good morning. ,7,0,0.0
+41,I'd like to start by recognizing our operations team and really Callon as a whole. ,16,0,0.0
+42,"Not only do they knock it out of the park across the board, but they do this while working to integrate the Primexx assets and simultaneously move forward our 2022 planning process. ",32,0,0.0
+43,"So hats off to all of you; you put Callon in a great position.
+
+",14,0,0.0
+44,"As Joe mentioned, our performance during the third quarter was very positive with well performance above expectations, capital costs better than expected, and our lifting costs improving slightly on a unit basis. ",32,0,0.0
+45,And I think this bodes well for what we should be able to accomplish as we finish integrating the recently acquired Southern Delaware assets. ,24,0,0.0
+46,"Our electrification program, which started in the Permian, has been a real success story in the Eagle Ford. ",18,0,0.0
+47,"We recently wrapped up work there, removing another 25 generators from service. ",12,0,0.0
+48,"And this not only helps our carbon footprint but, with the changes we've made year-to-date, actually equates to nearly $1.",21,1,0.047619
+49,"5 million in annualized savings.
+
+",5,0,0.0
+50,"Across the Delaware, we've been converting old gas lift systems to ESPs or electric submersible pumps, and with newer wells moving directly to ESP after natural flow begins to drop off. ",32,0,0.0
+51,"Across the board, this has been extremely beneficial and is helping to improve overall well performance and reduce the upfront costs of artificial lifts. ",24,3,0.125
+52,"Our ESP management program has resulted in an 80% improvement in runtime since 2018, saving us valuable workover dollars. ",19,0,0.0
+53,"Additionally, we've seen some of the recent conversions to ESPs such as our Limber Pine project in the Delaware gain upwards of 1,900 barrels of oil per day in additional uplift. ",33,0,0.0
+54,"This equates to more than 250 barrels of oil per day per well and it also carries forward an uplift in production curve for multiple months thereafter.
+
+",27,0,0.0
+55,"We're already identifying opportunities and beginning to implement our Callon best practices across the acquired acreage, which were fantastic to start with. ",23,0,0.0
+56,"As we've discussed previously, our in-house technical expertise and chemicals management allowed for significant operating cost reductions and improved well performance for our previous asset additions. ",27,0,0.0
+57,"And also, continued application of our peer-leading ESP management practices should provide another avenue for synergy realization. ",17,0,0.0
+58,"As we begin modifying the current program in place on the acquired assets, we would expect to defer initial artificial lift installations by optimizing early time performance from our moderated flowback strategy. ",32,2,0.0625
+59,"And the early flowback performance of this new [indiscernible] (00:17:22) three-well pad supports this concept and should be a good example of what's to come.
+
+",28,0,0.0
+60,Our continued field efficiency has been an important factor in meeting expectations. ,12,0,0.0
+61,"Our year-to-date drilling and completion costs have remained generally flat with 2020, and this is primarily due to solid performance by our team in realizing cost savings through operational efficiencies. ",30,0,0.0
+62,"As we continue with the budgeting process for 2022, we're building a reasonable estimate for potential inflation, likely something in the high single to low double-digit range for capital development activity. ",32,0,0.0
+63,"But of course, our team will be working hard to deliver efficiencies that allow us to keep that cost pressure at bay as well as anyone in the business.
+
+",29,0,0.0
+64,We continue to see development activity shift away from one and two-well pads and move to much larger projects that provide better opportunities to retain that much-needed peak capital efficiencies. ,30,0,0.0
+65,"These larger projects ensure that we're developing the resource in place appropriately to optimize recoveries by eliminating future child wells and developing net inventory prior to the effects of depletion affecting the future locations.
+
+",35,1,0.028571
+66,"Our combined Delaware footprint of approximately 110,000 net acres has become the cornerstone of our development program. ",18,2,0.111111
+67,"As Joe mentioned, we expect capital deployed to both the Delaware and Midland basins more prominently, with the Eagle Ford playing more of a supporting role going forward. ",28,0,0.0
+68,"And make no mistake, it's a great asset with fantastic cash flow, but our growth focus will be on the Permian and the tremendous resource we've assembled.
+
+",29,0,0.0
+69,We're off to a very good start in the fourth quarter with six rigs currently in the field drilling across all the asset areas and helping to replace some of the DUC backlog that we drew down through the middle of the year in 2021. ,46,0,0.0
+70,"As we rebuild this inventory as an operational buffer and to account for timing issues related to our larger-scale development, we'll have a very balanced opportunity set to draw upon as we schedule completion activity for the first half of the year.
+
+",43,0,0.0
+71,"At this time, I'm going to turn it over to Kevin to handle the financials.
+
+Thanks, Jeff. ",18,0,0.0
+72,The second quarter was a record one in many ways for us. ,12,0,0.0
+73,I want to quickly mention some of the more impressive elements of our execution this quarter. ,16,0,0.0
+74,We set new quarterly performance records for Callon. ,8,0,0.0
+75,"We had our highest-ever quarterly revenues with more than $500 million of revenue and had record cash flow from operations of $295 million in the quarter.
+
+",26,0,0.0
+76,"Our adjusted EBITDA for the quarter was $292 million, an almost 50% increase from the second quarter of this year. ",20,1,0.05
+77,Helping us in this improvement was our peer-leading operating margin. ,10,0,0.0
+78,This margin increased 15% from our Q2 performance as we reached approximately $45 per BOE. ,15,0,0.0
+79,"In addition, LOE was $4.",5,0,0.0
+80,66 per BOE in the quarter. ,6,0,0.0
+81,"But more impressive, total LOE was down over 8% from the second quarter despite placing a combined 70 gross wells on production during the second and third quarter.
+
+",28,0,0.0
+82,Let's talk about what impact these strong margins have had on our balance sheet. ,15,0,0.0
+83,"With almost $120 million of adjusted free cash flow in the quarter, which went directly to paying down debt, we were able to achieve a 5% reduction in our total debt in a single quarter. ",35,0,0.0
+84,"I want to thank our very active business development team who managed a significant amount of activity this year and helped us deliver at the high end of our 2021 target for cash from asset sales and dispositions, which were also applied to debt reduction.
+
+",45,0,0.0
+85,"Also, we're pleased to announce today that the equitization of nearly $200 million of second lien notes from Kimmeridge helps to de-lever the balance sheet and, equally as important, eliminates almost $20 million of future interest payments. ",38,2,0.052632
+86,"And we are starting to accelerate the pace at which we can pay down this debt.
+
+",16,0,0.0
+87,"Since Q2 2020 and through the end of Q3, we have generated cumulative adjusted free cash flow of nearly $275 million; have been able to reduce debt by almost $700 million during that period inclusive of the Kimmeridge second lien equitization. ",41,1,0.02439
+88,"Street estimates per Bloomberg show expectations for another $120 million of free cash flow in the fourth quarter, helping us achieve our leverage target for 2021. ",26,0,0.0
+89,"And with estimates calling for nearly $650 million in 2022, we will be well on our way to achieving our stated target of less than 2 times net debt to EBITDA.
+
+",31,3,0.096774
+90,I want to make a couple final points on the balance sheet. ,12,0,0.0
+91,"Even though we drew on our credit facility to fund the cash portion of the Primexx purchase price, you will see a total debt picture at year-end that should look equal to or better than Q2 and an RBL that gets close to 50% utilization. ",45,1,0.022222
+92,"Just as a reminder, the RBL draw, the majority of asset sale settlements, and robust cash flow all happened intra-quarter in Q4.
+
+",22,2,0.090909
+93,"On the hedging side, we were proactive in adding incremental hedges prior to the announcement of the Primexx transaction. ",19,0,0.0
+94,"And as a result, we find ourselves well-positioned for 2022 at this point with price levels and percentages hedged we are comfortable with.
+
+",23,0,0.0
+95,I know there have been questions out there about our timeline to pay cash taxes given the higher commodity prices and whether this means models need to be adjusted. ,29,0,0.0
+96,We look at this on a regular basis with our tax team as part of the work we do in scenario planning. ,22,0,0.0
+97,"To give you some guideposts and realizing there are a lot of inputs to this planning that can move around, at current strip prices, we would expect to pay minimal cash taxes over the next several years and not be a significant payer until four to five years from now. ",50,0,0.0
+98,"If we had $85 flat oil for the next several years that would certainly accelerate our cash tax payments to around the 2024 time horizon.
+
+",25,0,0.0
+99,What does all this solid financial performance get us? ,9,0,0.0
+100,"We believe as we continue to execute against these near-term deleveraging targets, we are quickly moving into a range more representative of companies with a solid B to B+ rating, which we hope to see the agencies recognize formally. ",39,1,0.025641
+101,"This should result in a lower cost of capital and will help us as we think about proactively addressing upcoming bond maturities.
+
+Thanks, Kevin. ",24,0,0.0
+102,"In sum, over the past year, Callon has experienced an extraordinary turnaround from where we stood in fall 2020. ",19,0,0.0
+103,"We're adamant that the quality of our assets, talent of our staff, and the determination of the team as a whole leads back to the position we're in today. ",31,0,0.0
+104,We now look firmly forward and can see our financial goals not only within reach but much closer than most thought possible in such a short time. ,27,2,0.074074
+105,"And with every dollar of debt that we continue to retire, we're paying back our shareholders for their faith and our ability to do so.
+
+",26,0,0.0
+106,"Thanks and good morning, all, and congrats on your quarter and progress in general.
+
+Thanks, Derrick. Thank you.
+
+",18,0,0.0
+107,"Perhaps for Joe or Kevin, your leverage stats have dramatically improved to-date as a result of asset sales, the Kimmeridge equitization, the Primexx transaction and commodity strength in general. ",29,1,0.034483
+108,"With the potential to achieve a sub-2 times net debt/EBITDA deleverage in 2022, how should we think about your longer-term preference for capital allocation of the free cash flow once you achieve a sub-1 time, 1.",37,0,0.0
+109,"5 times net debt/EBITDA?
+
+",5,0,0.0
+110,"Sure, Derrick, and thanks for the question, and it's good to be here thinking about these types of questions. ",20,0,0.0
+111,"In the near-term, it's pretty simple. ",7,0,0.0
+112,"We laid out we're going to give equityholders value through debt repayment, so that's pretty clear for the coming quarters. ",22,0,0.0
+113,"But with the pace of deleveraging as you mentioned, at least the credit metrics will improve dramatically. ",17,1,0.058824
+114,"I guess, the other part of the equation there is absolute debt as well, so there's probably two targets that we need to be thinking about as we start progressing towards returns of capital. ",35,1,0.028571
+115,But we've made some longer-term goals around leverage metrics of 1.,12,0,0.0
+116,5 times and below 2 times absolute debt reduction. ,9,0,0.0
+117,"So that was our firm and we got to make sure we don't lose sight of that, but we think that over time we can look at returns of capital to shareholders and complement that continued debt reduction to those long-term goals.
+
+",43,1,0.023256
+118,"Valuation parameters, I think we put out some, at least with the assets in the Midland sort of headline production numbers, so whether you're going to do that on a headline flowing barrel equivalent or attribute some value to PDP and look at the acreage value, I think they're both very compelling. ",54,0,0.0
+119,"In terms of LOE impact, I guess probably related to the water, the small water transaction. ",16,2,0.125
+120,"The LOE impact there is roughly about $4 million per annum.
+
+",11,0,0.0
+121,"Yeah, maybe with some of the technical difficulties. ",8,0,0.0
+122,"But at this time, Derrick, we're very pleased with the outcome with the smaller monetization of the water package. ",20,0,0.0
+123,"But water assets are very critical to our operations, we've been very clear about that over time, and maintaining control. ",21,0,0.0
+124,"And we've been working on JV types of structures to allow us to maintain operational control and get some economic benefits, whether it be upfront cash proceeds or monetizing some latent capacity in the system. ",36,0,0.0
+125,I think the short answer as we sit here today is we don't see that value proposition being compelling to offset the operational mandates that we have. ,28,1,0.035714
+126,"So at this time, we're not actively pursuing broader monetizations of the water asset especially given the profile we have and the free cash flow outlook. ",27,0,0.0
+127,Feel comfortable that's going to get us where we need to be on the deleveraging side. ,17,0,0.0
+128,"So hopefully, that answers your question in terms of where do we go next. ",14,1,0.071429
+129,"But you are right to point out there is a substantial value proposition there; we just think it's best for us to retain that for shareholders.
+
+",27,1,0.037037
+130,That makes complete sense. ,4,0,0.0
+131,"Great update and thanks for your time.
+
+Thank you.
+
+",9,0,0.0
+132,The next question is from Bertrand Donnes with Truist. ,9,1,0.111111
+133,"Please go ahead.
+
+Hey. ",4,0,0.0
+134,"Good morning, guys. ",3,0,0.0
+135,Just wanted to ask on the activity levels on the Primexx acreage. ,12,0,0.0
+136,Where are you going to focus after the first half 2022 wells? ,12,0,0.0
+137,"I see on that map, you kind of have that cluster spaced out, but I wasn't sure if after that you were planning on going back south near some of those first half 2021 wells or if it was – you kind of want to look at the results from the wells and then decide afterwards.
+
+",56,0,0.0
+138,It's actually a little bit of both. ,8,0,0.0
+139,"So, the subsurface analysis that's been done over the last 30 days has really confirmed what an outstanding asset the Primexx position encompassed. ",24,0,0.0
+140,"Taking a look at some of the opportunities we have for the robust top to bottom development opportunities is really the next stage in the back half of 2022.
+
+",29,0,0.0
+141,"We have a few obligations, very manageable obligations that we're focused on in the front half. ",17,0,0.0
+142,"So you'll see opportunities where we have a larger stack, potentially kind of in the north, northeast in Wolfcamp A that we'll give some attention as well as some opportunities down south in all likelihood. ",37,3,0.081081
+143,"But, obviously, just as you had mentioned, we'll learn a little bit as we go along and then adjust as needed.
+
+",22,0,0.0
+144,That makes perfect sense. ,4,0,0.0
+145,"And then, really, just my follow-up is the rates that you announced from the Primexx, the wells that came on, is there – are they doing something differently than you would or is it a – it looks like it's exceeding the type curves that you were looking for. ",48,0,0.0
+146,"So, is there something you think you'd keep applying to improve it further or is it maybe something that they did that you can bring in-house on your other properties?
+
+Yeah. ",32,1,0.03125
+147,"And again, you nailed some very complementary things relative to the assets. ",12,0,0.0
+148,"Any time that you get an opportunity to combine the assets, it's also the best practices from both squads. ",20,2,0.1
+149,Those rates are both related to physically how the wells are being handled at the surface as well as outstanding geology. ,21,0,0.0
+150,"And so, generally speaking, what we've tried to apply is a little bit of a managed flow-back from the perspective of not ripping the wells wide open and having them throwing a bunch of sand into the wells and potentially have very steep declines, if not immediate workover candidates.
+
+",50,0,0.0
+151,"And so, I think what we've seen with the Primexx assets is that while potentially a little bit more aggressive that wells have hang in there, fantastic. ",28,0,0.0
+152,"And so we'll take a very thoughtful approach to what those wells do in year one, back end of year one and two, and really apply the combined best practices of both companies to see what fits this particular well set the best. ",44,2,0.045455
+153,"So, I would anticipate a little bit of a hybrid between what Callon has done historically and what Primexx has already done.
+
+",22,3,0.136364
+154,"That's perfect. Thanks, guys.
+
+Thank you.
+
+",7,0,0.0
+155,The next question comes from Gabe Daoud with Cowen. ,9,1,0.111111
+156,"Please go ahead.
+
+Hey. ",4,0,0.0
+157,"Good morning, guys. ",3,0,0.0
+158,"Just curious, Joe, I think in the press release, it mentioned capital moving forward likely be predominantly focused on the Permian and, within that, the Delaware. ",26,0,0.0
+159,"So, just curious if you could give us some updated thoughts on the Eagle Ford and how that maybe fits in to the portfolio longer-term.
+
+Sure. ",26,0,0.0
+160,"The Eagle ford is certainly a big part of what we do and in our broader portfolio and offering that diversification not only location but around cash conversion cycles over the last couple of years has been really important and has really proved to be a critical asset and generating free cash flow.
+
+",53,0,0.0
+161,"As we move forward, if we look at longer-term sustainability of free cash flow, we have an enormous machine in the Delaware with very high impact wells that we can get into large-scale development, realize those efficiencies. ",37,0,0.0
+162,"We see that as being the backbone of not only our leverage reduction, but potential backbone for returns of capital down the road and really using that as a foundation.
+
+",30,0,0.0
+163,"So the Eagle Ford, similar to after the Carrizo transaction, we talked about the free cash flow machine that it was. ",21,0,0.0
+164,That will certainly be the case going forward. ,8,1,0.125
+165,We still have a good inventory. ,6,0,0.0
+166,We have a very efficient team and operations that will continue to bear fruit. ,14,1,0.071429
+167,"We'll also look at ways to expand our inventory in that part of the world, whether it be some smaller bolt-ons around our area or some exploration. ",28,0,0.0
+168,"We haven't obviously said a lot of detail around 2022 yet, that'll be coming, but we always put a few exploration or delineation wells into the mix, and the Austin Chalk is going to be one that is in the mix. ",43,0,0.0
+169,"Once we finalize the plans, we can talk a little bit about that more. ",14,0,0.0
+170,"But, again, this is – while we're emphasizing the Delaware and broader Permian from a capital standpoint, Eagle Ford is still a very important part of our machine.
+
+Thanks. ",29,0,0.0
+171,That's helpful. ,3,0,0.0
+172,"And then my follow-up was going to be around 2022 and anything you could say, but I guess just kind of stay tuned for the 4Q update.
+
+",27,1,0.037037
+173,"Well said, yes.
+
+Thanks. Okay. Got it. Thanks, Joe. Good quarter.
+
+Okay. Thanks, Gabe.
+
+",14,0,0.0
+174,"Thanks, Debbie, and thanks, everyone, for joining today. ",8,0,0.0
+175,"And before we sign off, actually, I have one more special thank you for our Director of IR, Mark Brewer. ",20,0,0.0
+176,Mark's going to be leaving us at the end of the year after leading the charge with investors and research analysts since 2017. ,24,0,0.0
+177,"I know most of you have spent a lot of quality time with Mark over the years, and I have no doubt that you enjoyed working with him as much as we all have here at Callon. ",37,0,0.0
+178,"So Mark, wish you all the best. ",7,0,0.0
+179,"And for everyone on the phone, we look forward to a strong finish to the year and look forward to our next call in early 2022. Thank you.",28,0,0.0

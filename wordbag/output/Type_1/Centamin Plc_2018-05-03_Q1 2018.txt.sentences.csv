@@ -1,0 +1,450 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Today, I'm pleased to present Andrew Pardey, CEO. ",9,0,0.0
+1,"Please begin your meeting.
+
+",4,0,0.0
+2,Good morning to everyone for joining the call and dialing in. ,11,0,0.0
+3,"Joining me today on the call is Ross Jerrard, our Chief Financial Officer; and Alexandra Carse, our Investor Relations Officer. ",20,0,0.0
+4,"Following the release of the Q1 production results three weeks ago, we are pleased to announce today our full financial results for quarter one 2018.
+
+",25,0,0.0
+5,Q1 has been an overall [indiscernible] (00:00:48) start for Centamin. ,12,0,0.0
+6,But it has also not been without its challenges. ,9,1,0.111111
+7,"In particular, as we had previously flagged, lower than expected grade from the open pit as we mine through the oxide transitional zone providing access to the higher grade sulfide ore in Stage 4A which provides the primary ore source for the coming years.
+
+",44,0,0.0
+8,"We also have our strong exploration portfolio and over 4,500 square kilometers of license holdings in West Africa. ",19,0,0.0
+9,"And we have a strong exploration and development plan both in Egypt and outside in West Africa as well, all progressing well and returning very encouraging results.
+
+",27,0,0.0
+10,"Obviously, also we've had during the quarter, the board and senior management changes. ",14,0,0.0
+11,We've been very active on this side. ,8,0,0.0
+12,We announced the appropriate migration from an executive chair to a non-executive chairman with the retirement of Josef. ,18,0,0.0
+13,"An active search is underway and we look forward to announcing this in the future.
+
+",15,0,0.0
+14,Ross Jerrard has also joined me on the board as an executive director. ,13,0,0.0
+15,And we're also delighted to welcome Alison to our board. ,11,0,0.0
+16,"She further strengthens the financial, capital market and sector experience of our board. ",13,0,0.0
+17,"We've also made an appointment of Mark Morcombe as Chief Operating Officer to bulk up the technical expertise of the team.
+
+",22,0,0.0
+18,We also have in Egypt – we have our strong relations with the Government of Egypt where we have Youssef El-Raghy. ,20,0,0.0
+19,"He's established an excellent team and framework in the country managing government relations and is supported by myself and Ross Jerrard and our finance team.
+
+Okay. ",27,0,0.0
+20,Moving on to the operational side of things. ,8,0,0.0
+21,"Obviously, Egypt is a great operating environment. ",7,0,0.0
+22,We have strong government relations and are a meaningful contributor to the country and the community. ,16,0,0.0
+23,"We have excellent production growth and significant development spend against an evolving political backdrop.
+
+",14,1,0.071429
+24,"During the quarter, we also had the re-election of President Sisi for another term as President of Egypt. ",18,0,0.0
+25,And we also had strong health and safety. ,8,0,0.0
+26,"Again, we had a further improvement in the group LTIFR rate reducing from 0.14 down to 0.",18,0,0.0
+27,12 in Q1 2018 and this downward trend continues. ,9,1,0.111111
+28,Sukari's was slightly higher at 0.,7,0,0.0
+29,14 where we had one lost time injury during the quarter with over 1.,14,0,0.0
+30,"4 million hours worked.
+
+Okay. ",5,0,0.0
+31,"Quarterly, the operational highlights. ",4,0,0.0
+32,"Obviously, a strong health and safety record. ",7,0,0.0
+33,"We've maintained our 2018 guidance of 580,000 ounces at a $555-per-ounce cash cost and an all-in sustaining cost of $770 per ounce. ",24,0,0.0
+34,"During the quarter, Sukari produced 124,296 ounces. ",8,0,0.0
+35,The cash cost of production on gold produced was $581 per ounce. ,12,0,0.0
+36,"And the all-in sustaining cost in gold sold was $825 per ounce.
+
+",12,0,0.0
+37,We had solid processing plant performance with increased throughput at just under 3.,13,0,0.0
+38,1 million tonnes milled during the period. ,7,0,0.0
+39,We had improved recoveries with recoveries improving to 89.6%. ,10,0,0.0
+40,"And underground operations, we mined 312,000 tonnes at an average grade of 6.",14,0,0.0
+41,"69 grams per tonne.
+
+",4,0,0.0
+42,2018 guidance for the underground is 1.,7,0,0.0
+43,3 million tonnes at a grade of 7.,8,0,0.0
+44,7 grams per tonne. ,4,0,0.0
+45,"2018 open pit guidance has been updated to a total movement of 75 million tonnes, including 21 million tonnes of ore at a mine grade of 0.",27,0,0.0
+46,"64 grams per tonne, which includes material going to dump leach and stockpiles. ",13,0,0.0
+47,We had record open pit mining rates during the quarter of just over 18.,14,0,0.0
+48,5 million tonnes. ,3,0,0.0
+49,And there was just over 6.,6,0,0.0
+50,05 million tonnes of ore at a lower than expected average grade of 0.,14,0,0.0
+51,"5 grams per tonne.
+
+",4,0,0.0
+52,Further quarterly production summary. ,4,0,0.0
+53,"We had record open pit material movement from the open pit when we had significant improvements in recovery through the elution circuits, an additional elution circuit coming online.
+
+",28,0,0.0
+54,"Okay, on the open pit. ",5,0,0.0
+55,Open pit mine grade has been lower than forecast to date whilst mining through the transitional zone to provide access to the higher grade sulfide in Stage 4. ,28,0,0.0
+56,The shortfall in ounces is expected to be made up from the existing operations through rescheduling of the open pit and also from the underground and plus additional dump leach material. ,31,0,0.0
+57,"So the open pit mining rate has been increased to 75 million tonnes, of which 21 million tonnes will be ore to be mined in the overall grade of 0.",30,2,0.066667
+58,64 grams per tonne with the average feed grade to the plant for the year from the open pit of 0.,21,0,0.0
+59,"81 grams per tonne.
+
+",4,0,0.0
+60,"The open pit mining activities are focused on Stage 4A of the north wall, which is a predominant source of ore for the next five years. ",26,0,0.0
+61,The updated mine schedules have us mining through the transitional ore and into the higher grade primary ore in Q3 2018. 1.,22,0,0.0
+62,3 million tonnes of underground ore has been scheduled to be mined from Amun/Ptah at a higher grade of 7.,21,0,0.0
+63,7 grams per tonne comprising an overall 65:35 split between stoping ore and development ore. ,16,0,0.0
+64,We've also got increased development coming from Cleopatra. ,9,0,0.0
+65,"And a second dump leach pad is also currently being prepared but has just under 500,000 tonnes of material to the north of Sukari with irrigation plan to commence in Q3 2018.
+
+",33,0,0.0
+66,"On slide 11, this basically is just a summary diagram. ",10,0,0.0
+67,It shows the pit and where the mining will be from January to December on the north wall. ,18,0,0.0
+68,"On that Stage 4 cutback on the western side, we are basically progressing the western side of that cutback two benches in front of the eastern side on the northern section of the wall, whilst at the same time in the second half of the year also bringing down the western wall from July to December.
+
+",56,2,0.035714
+69,"Okay, underground operations. ",3,0,0.0
+70,"We had a record underground mining rate of 312,000 tonnes at 6.",13,0,0.0
+71,69 grams per tonne. ,4,0,0.0
+72,"Production from stoping was 160,000 tonnes at 7.",9,0,0.0
+73,"27 grams per tonne and ore from development was 152,000 tonnes at 6.",14,0,0.0
+74,08 grams per tonne. ,4,0,0.0
+75,The Amun/Ptah and Horus development has progressed on plan. ,10,0,0.0
+76,"During the last part of the quarter in March, we had an issue with long haul drill rig availability. ",19,0,0.0
+77,"Hence why we didn't have as much production ore coming out as per the ratios we talked about previously of 65%, 35%. ",23,0,0.0
+78,That long haul drill rig is now back in production. ,10,0,0.0
+79,"And the higher grade ore that wasn't mined during March is being mined in Q2 this year.
+
+Processing plant. ",20,0,0.0
+80,The processing plant had performed very well. ,7,0,0.0
+81,"And our average throughput rates of a circuit to 1,509 tonnes per hour to the float circuits with an annualized rate of 12.",24,0,0.0
+82,3 million tonnes. ,3,0,0.0
+83,"And improvements to the elution circuit [indiscernible] (00:09:32) a material improvement in the recoveries.
+
+Okay. ",17,0,0.0
+84,"With that, I'd like to hand over to Ross Jerrard. ",11,0,0.0
+85,"And Ross will give you a financial overview.
+
+Thanks, Andrew. ",10,1,0.1
+86,I'll just talk to slide 15 and the next couple of slides from there. ,15,0,0.0
+87,"So from a financial point of view, Centamin delivered another solid quarter with impressive all-in sustaining cost margins of $503 per ounce sold, which sets up a strong base for the remainder of the year. ",35,0,0.0
+88,"Our cash costs remain well controlled at $581 an ounce.
+
+",10,0,0.0
+89,"Importantly, we generated $34.",4,0,0.0
+90,"5 million worth of free cash flow for the quarter, which was up from $19.",15,0,0.0
+91,6 million in the first quarter of 2017. ,8,0,0.0
+92,We remain with a strong balance sheet at the end of the quarter. ,13,0,0.0
+93,We're very proud of the balanced distribution with an even split of thirds across governments of $33.,18,0,0.0
+94,"6 million, our internal investments for future growth which totaled some $32.",12,0,0.0
+95,"2 million and our free cash flow generation of $34.5 million.
+
+",12,0,0.0
+96,"A quick few numbers to highlight include our EBITDA, which is up at $91 million for the quarter, driven by increased gold sales and gold price. ",26,0,0.0
+97,Our regular payments of profit share of $28 million for the quarter resulted in a net profit of $36.4 million. ,21,0,0.0
+98,We do have a high CapEx profile for 2018 and this is driven primarily by our planned rebuild schedule and our underground development program. ,24,0,0.0
+99,"So although sustaining CapEx is higher than this time last year, the CapEx is well controlled and is on plan.
+
+",20,0,0.0
+100,"Our explorations then for the quarter consists of Burkina Faso, $2.",11,0,0.0
+101,7 million; Cote d'Ivoire $4.,6,0,0.0
+102,3 million and Cleopatra which is the remainder of the $2.,11,0,0.0
+103,6 million then net of $1.,6,0,0.0
+104,9 million offset from ounces. ,5,0,0.0
+105,"We finished the quarter with cash and liquid assets of $426.5 million.
+
+",13,0,0.0
+106,Going on to slide 17. ,5,0,0.0
+107,We're particularly proud of our cost profile. ,8,0,0.0
+108,"And although mine production costs have increased from previous quarters, this has mainly been due to volume variances as well as the continued cost pressures locally, which have mainly being driven by increased fuel price. ",35,0,0.0
+109,"Of our sustaining CapEx, $11.",5,0,0.0
+110,8 million has been spent on underground development and the remaining $12.,12,0,0.0
+111,6 million is largely due to the scheduled fleet rebuild program which I've already mentioned. ,16,0,0.0
+112,Our overall all-in sustaining cost for the quarter of $106.,10,0,0.0
+113,"9 million are on plan.
+
+",5,0,0.0
+114,"The breakdown in cost base shows that in most areas, we've been able to maintain or reduce our costs against the comparable period of the first quarter of 2017. ",30,2,0.066667
+115,And our mix across major cost categories is broadly consistent with the main fluctuations being fuel and also consumables. ,19,0,0.0
+116,"So, overall, our balance sheet remains strong, clean and simple, with cash and liquid assets of $426.",17,0,0.0
+117,5 million as at the end of March 2018. ,9,0,0.0
+118,"We do have no debts, hedging, loans or gold streams. ",10,0,0.0
+119,"So it is very clean.
+
+",5,0,0.0
+120,"[Technical Difficulty] (00:13:00-00:13:17)
+
+Sorry, apologies for that. ",11,0,0.0
+121,We do flag that the cash balance of $426 million is ahead of the final dividend payment which was made on the 6th of April amounting to $115 million. ,29,0,0.0
+122,We generated the $34.,4,0,0.0
+123,"5 million after profit share, exploration and development capital which lays a solid foundation for the rest of the financial year.
+
+",21,0,0.0
+124,"And with that, I'll hand back to Andrew.
+
+Okay. ",10,0,0.0
+125,"Thank you, Ross. ",3,0,0.0
+126,"Just still talking about Egypt and the contributions in our operating country, supporting the host country and the local community. ",20,0,0.0
+127,"During the quarter, we paid $28.",6,0,0.0
+128,4 million in profit share and $5.,7,0,0.0
+129,2 million in royalties to the government of Egypt. ,9,0,0.0
+130,"So the total paid in profit share and royalties since we've commenced production is $308.6 million.
+
+",18,0,0.0
+131,Moving on to our exploration results. ,6,0,0.0
+132,"Sukari, we've had long-term sustainability. ",6,0,0.0
+133,"We've had very encouraging quarter of results which continues to support our expectation of a minimum to replace the underground reserves and also potential for resource expansion from Cleopatra, the BAST area which we previously referred to as The Gap and Ptah Deeps.
+
+",44,0,0.0
+134,"As you can see from Cleopatra, some of the results that we received. ",13,0,0.0
+135,50 meters at 5.,4,0,0.0
+136,"3 grams per tonne, 11 meters at 40 grams per tonne, 1.",12,0,0.0
+137,"7 meters at 52 grams per tonne, 1.",8,0,0.0
+138,"15 meters at 56 grams per tonne, 2 meters at 36 grams per tonne, 2.",15,0,0.0
+139,1 meters at 308 grams per tonne. ,7,0,0.0
+140,"As you can see, there are some very, very positive results coming through from Cleopatra. ",15,0,0.0
+141,"And with these results coming through, we're also accelerating Cleopatra.
+
+",11,0,0.0
+142,Where we've got Cleopatra now is where we would have liked to have had it last year. ,18,0,0.0
+143,And we're now in a position where we're really going to start accelerating the development of Cleopatra over the remainder of this year. ,25,0,0.0
+144,"Whilst on Cleopatra, with a small amount of development that was done; it was predominantly drilling. ",16,0,0.0
+145,"We also mined just over 18,900 tonnes of development ore at a grade of 2.",16,0,0.0
+146,"5 grams per tonne.
+
+",4,0,0.0
+147,"In the Ptah area, again, we've had further encouraging results on the Ptah porphyry Keel area. ",17,0,0.0
+148,"We've had results including 11 meter at 40 grams per tonne, 16 meters at 4 grams per tonne, 7 meters at 6 grams a tonne, 1.",27,0,0.0
+149,"7 meters at 50 grams a tonne, 1.",8,0,0.0
+150,"15 meters at 56 grams a tonne, 2.",8,0,0.0
+151,"6 meters at 35 grams a tonne, 9 meters at 40 grams per tonne, 2.",15,0,0.0
+152,1 meters at 308 grams per tonne. ,7,0,0.0
+153,"Again, these results coming out of this Ptah Keel area, they were all outside of the current resources that have been reported.
+
+",22,0,0.0
+154,"And also, we've had further encouraging results from the BAST/The Gap area between Amun and Ptah, where grades have included 1 meter at 17 grams per tonne, 1 meter at 21.",33,0,0.0
+155,"4 grams per tonne, 3 meters at 5 grams per tonne, 6 meters at 6.",15,0,0.0
+156,"5 grams per tonne, 3 meters at 6.",8,0,0.0
+157,3 grams per tonne. ,4,0,0.0
+158,"Again, all with current decline development going through those areas. ",10,0,0.0
+159,"So development of those areas should be relatively straightforward.
+
+",9,0,0.0
+160,"Again, just looking at a couple of the other slides. ",10,0,0.0
+161,There are some sections showing through the Ptah area looking to the north. ,13,0,0.0
+162,"And importantly, on the contact zones, again reiterating; we've had on the contact zone, 2.",16,0,0.0
+163,"1 meters at 300 grams per tonne, 9 meters at 40 grams per tonne, 1 meter at 21.",18,0,0.0
+164,"4 grams per tonne; again, all very, very encouraging results that are outside of the existing resources.
+
+",17,0,0.0
+165,"And the next slide shows more on the western stockwork zones, including 11.",13,0,0.0
+166,"4 meters at 40 grams per tonne, 16 meters at 4 grams per tonne. ",14,0,0.0
+167,"Down in the Keel area, 5.",6,0,0.0
+168,4 meters at 4.,4,0,0.0
+169,"4 grams per tonne, 4 meters at 22.",8,0,0.0
+170,"7 grams per tonne and overall, a 50-meter intercept at 5.",11,0,0.0
+171,3 grams per tonne. ,4,0,0.0
+172,"Again, further very encouraging results.
+
+",5,0,0.0
+173,Moving over to West Africa. ,5,0,0.0
+174,"Our greenfield exploration has delivered strong results, really demonstrating the highly prospective nature of Cote d'Ivoire. ",17,0,0.0
+175,"As I said, we announced an upgraded resource during the quarter of 1.",13,0,0.0
+176,35 million ounces at 1.,5,0,0.0
+177,3 grams per tonne indicated and 0.,7,0,0.0
+178,9 million ounces at 1.,5,0,0.0
+179,2 grams per tonne. ,4,0,0.0
+180,We've also got the ABC Project across on the western side of Cote d'Ivoire. ,16,0,0.0
+181,"That is, again, we've had drilling going on there during the quarter. ",13,0,0.0
+182,"We did just over 1,200 meters of diamond drilling to get a good understanding of lithologies and structures. ",19,0,0.0
+183,"And we're now in the process of going back to do further RC drilling on that area.
+
+",18,0,0.0
+184,"With the Doropo resource, which I mentioned previously, all of those resources are within a 7-kilometer radius and further drilling is continuing to show extending Souwa and Chegue section of the resource. ",32,0,0.0
+185,"Early metallurgical test work on the fresh material is returning recoveries of 85% to 91%, which is also encouraging and gives us the go-ahead to move forward with deeper drilling to test further the fresh rock potential of those resources. ",40,0,0.0
+186,Detailed oxide met test work has been undertaken. ,8,0,0.0
+187,"We're now doing very detailed studies on that at the labs in Perth to again look at further grade potential from the Doropo Project.
+
+",25,0,0.0
+188,"Outside of Doropo but within 35 kilometers, the team has identified further anomalies in the 15 kilometer radius from Doropo and then out on the Tehini 1 and Tehini 2 projects which are 30 kilometers away from the existing resource area. ",41,2,0.04878
+189,"These are showing very, very geochem anomalies and will also be drilled out through quarter two and quarter three of this year.
+
+",22,0,0.0
+190,"As I said with the ABC Project, we did just over 1,500 meters of diamond drilling. ",17,0,0.0
+191,"I think I said 1,200 before. ",7,0,0.0
+192,"And we also did 3,000 meters of auger drilling. ",10,0,0.0
+193,The geological mapping has confirmed the structure extends over 80 kilometers across the permits that we have issued and permits under application. ,22,0,0.0
+194,"Now, if all goes to plan as we expect, we would like to think with the drilling that's going to commence – which is commencing now on this project as well, we're targeting a maiden resource to also come out of the ABC Project by the end of this year.
+
+",51,0,0.0
+195,"Burkina Faso, we've also undertaken a program of air core drilling mainly around the Konkera west and east areas to delineate potential strike extensions of the current resource. ",29,0,0.0
+196,Some of those results have come in. ,7,0,0.0
+197,"The rest of those results are still outstanding.
+
+",8,0,0.0
+198,"So in summary, Q1 2018, we had production of 124,000 ounces of gold at a cash cost of $581 an ounce and an all-in sustaining cost of $825 an ounce. ",31,0,0.0
+199,We've had encouraging exploration results from the West African portfolio and the Sukari underground as well as underpinning long-term sustainability. ,21,0,0.0
+200,We have a strong balance sheet of $426.,8,0,0.0
+201,"5 million with no debt and no hedging.
+
+",8,0,0.0
+202,"And ongoing for 2018, delivering on guidance, underground reserve replacement, grow the Doropo resource and assess feasibility of the development projects at Doropo, delivering a first pass resource to the ABC Project, further exploration target generation across the portfolio, progressing at Sukari, a solar project feasibility study. ",47,0,0.0
+203,"And importantly, also maintaining and returning our excess cash to our shareholders.
+
+Great. ",13,0,0.0
+204,"Thank you, Andrew. ",3,0,0.0
+205,"Thank you, everybody. ",3,0,0.0
+206,Just two questions from my side. ,6,2,0.333333
+207,The first one just with the acceleration of the development at Cleopatra that you were speaking about. ,17,0,0.0
+208,When do you think that you'll be able to start expecting to get a better understanding of how much ore is going to be able to come from this and then sort of what kind of production targets you'll be able to reach? ,45,0,0.0
+209,"And then, secondly, just on the transitional ore, what was it that caused the miscalculation, I guess, from the plan? ",20,1,0.05
+210,"And then how much transitional ore fits into the mine plan going forward as well? Thank you.
+
+Okay. ",18,0,0.0
+211,"Look, on Cleopatra, we've done a lot of drilling at Cleopatra and we're starting to see some very positive results. ",22,0,0.0
+212,"So that's now allowed us, with the results that we've seen, to start to accelerate the decline development so we can start progressing to some of these areas where we've seen the higher grade results. ",38,2,0.052632
+213,"In a perfect world, potentially, we could possibly see some production coming out of Cleopatra towards the end of the year. ",21,1,0.047619
+214,But that's in a perfect world. ,7,0,0.0
+215,We've still got a lot more drilling to do. ,10,0,0.0
+216,"And we've got to get development in position, but Cleopatra is looking encouraging. ",14,0,0.0
+217,But we've got the existing underground as well. ,9,0,0.0
+218,"We've also got those very high grades coming out of the Ptah area and The Gap area where we currently have ore very close to development as well that can also be brought online.
+
+",35,0,0.0
+219,"As far as the transitional material, again, Sukari is unique. ",10,0,0.0
+220,We mine a hill. ,4,0,0.0
+221,So you have a point that's coming down unlike a conventional sort of open pit where you'll start with a relatively flat surface. ,25,0,0.0
+222,So the drill spacing in the higher areas is limited and restricted when you're doing the resource calculations. ,19,0,0.0
+223,"And the transitional area, it was actually 15 to 18 meters thicker than what we had in our models at the time. ",22,0,0.0
+224,"We expect to be through just about all of the transitional towards the end of this quarter, early into Q3 of this year.
+
+",23,0,0.0
+225,"And then just as a follow-up, is there any other sort of expectations? ",13,0,0.0
+226,Once you push this back and you've now got through the transitions on that. ,15,0,0.0
+227,"So that's four or five years you were saying you'll be mining from this area of -
+
+Yeah. ",20,0,0.0
+228,"Four or five years of mining sulfide but also ensuring further improvements in the scheduling as well, Tyler, so that you've always got a continual supply of sulfide ore while developing that Stage 6 and Stage 7 of the pit.
+
+",41,2,0.04878
+229,"For sure, great. ",3,0,0.0
+230,"Well, thank you very much.
+
+",5,0,0.0
+231,And the next question is from the line of Dan Shaw from Morgan Stanley. ,14,1,0.071429
+232,Please go ahead. ,3,0,0.0
+233,"Your line is open.
+
+Hi. ",5,0,0.0
+234,"Good morning, everyone. ",3,0,0.0
+235,Just one from me actually. ,5,0,0.0
+236,"On the grade guidance that you've given in the release today; you're basically saying, if I understand correctly, that the open pit grade delivered to the mill is going to be approximately in line with where we were last year. ",42,0,0.0
+237,And the underground grade at 7.,6,0,0.0
+238,7 grams is actually going to be a bit lower than where we were last year. ,16,0,0.0
+239,"But, of course, you've got a step up in production in terms of your guidance, 580,000 ounces versus, was it, 545,000 ounces that you did last year. ",30,0,0.0
+240,So can you just walk me through how you're going to bridge that gap? ,15,0,0.0
+241,I know that there is some small increase in overall tonnes through the mill. ,14,0,0.0
+242,"But, yeah, if you can just help me bridge the gap between last year and this year, given the great guidance that you've given today? Thank you.
+
+Okay. ",29,0,0.0
+243,"Look, additional production was the second dump leach coming on in Q3 2018, which we previously didn't have. ",19,0,0.0
+244,"Also, with the increased developments coming out of Cleopatra, there'll be potentially further development ore tonnes coming through there and looking at optimizing further the grade from the existing underground.
+
+Okay, thanks. ",33,0,0.0
+245,So just on the dump leach. ,6,0,0.0
+246,"What's your best guess that that could potentially contribute in the second half of this year, the second one?
+
+",20,0,0.0
+247,We'll start irrigation in Q3. ,6,0,0.0
+248,"So the dump leach should provide an extra 6,000 ounces.
+
+",11,0,0.0
+249,"Okay, thank you. ",3,0,0.0
+250,"So that just about gets you to the 580,000 ounces. ",11,0,0.0
+251,"I guess the potential upside comes from, if you can put some development ore from Cleopatra through, which is not included within your 1.",24,0,0.0
+252,"3 million tonnes of underground or is that correct?
+
+",9,0,0.0
+253,That's correct. ,3,0,0.0
+254,"Anything from Cleopatra is extra.
+
+",5,0,0.0
+255,"Okay, thank you.
+
+",3,0,0.0
+256,And next question is from the line of Alan Spence from Jefferies. ,12,2,0.166667
+257,Please go ahead. ,3,0,0.0
+258,"Your line is open.
+
+",4,0,0.0
+259,"Yeah, thank you. ",3,0,0.0
+260,Two questions for me. ,4,1,0.25
+261,Just firstly around cost guidance. ,5,0,0.0
+262,How comfortable are you with that $555 per ounce target just in terms of the revised plan for 2018 looks to be including about an additional 5 million tonnes of material mined in the open pit? ,36,0,0.0
+263,"And on the open pit, the guidance; can you perhaps quantify what we should be expecting in Q2 and then in Q3 once you're fully into that higher grade primary ore?
+
+Thanks, Alan. It's Ross. ",37,0,0.0
+264,I'll take the cost question. ,6,0,0.0
+265,"Obviously, costs are key and we're keeping a watching brief on that. ",13,0,0.0
+266,We believe that we can maintain our cost profile in terms of quantum. ,13,0,0.0
+267,The key feature there is obviously the fuel price where we have seen two lots of fuel increases over the last few quarters. ,23,0,0.0
+268,We do believe that we can offset any increase in that against other cost savings. ,15,2,0.133333
+269,But it will be tighter and it is going to be based on the delivery of those ounces. ,18,1,0.055556
+270,"But overall, the quantum of costs, I think, is certainly manageable.
+
+Okay. ",12,0,0.0
+271,"And, [ph] Jeffrey (00:28:43), on the open pit grade for Q2; we're expecting to see similar grades to the mill. ",23,0,0.0
+272,We're expecting to see a grade of approximately 0.,10,2,0.2
+273,71 to the mill from the open pit. ,8,0,0.0
+274,That grade then lifting into Q3 and Q4 up to around 0.,12,0,0.0
+275,95 to 1 gram per tonne in the latter part of the year. ,13,0,0.0
+276,"But that's mill feed from the open pit.
+
+Perfect. ",10,0,0.0
+277,"Thank you very much.
+
+",4,0,0.0
+278,Next question is from the line of Andrew Breichmanas from BMO Capital Markets. ,13,2,0.153846
+279,Please go ahead. ,3,0,0.0
+280,"Your line is open.
+
+",4,0,0.0
+281,"Thanks, good morning. ",3,0,0.0
+282,I think just going back to the first question really on Cleopatra. ,12,0,0.0
+283,"Based on the drilling that you've done to date, you mentioned that you've got some positive results and sort of defined the ore body a bit. ",28,0,0.0
+284,"Has your thinking on development and mining at Cleopatra changed at all as a result of the drilling you've done to date?
+
+",23,0,0.0
+285,"Well, look, Andrew, as you do further drilling, you could have developed – it's the development exploration phase. ",18,1,0.055556
+286,The planning is always changing. ,5,1,0.2
+287,"But with some of the results coming through, it looks like there could be some potential for further development and potential stoping coming out of Cleopatra later in the year or early next year.
+
+Okay. ",35,1,0.028571
+288,"And is it too early to really put out some thinking in terms of the tonnes and grades that you might expect to be mining at Cleopatra just in order to try and kind of reconcile what you're mining versus the expectation there?
+
+",44,1,0.022727
+289,It's still too early. ,5,0,0.0
+290,The engineers and the mining team has to do their work on development and compiling all the numbers before we can put anything firmly out. ,25,0,0.0
+291,But results are looking more positive. ,6,0,0.0
+292,"The development is where we wanted to be last year and we've had development results that's looking more encouraging.
+
+",21,0,0.0
+293,"So when do you think you'll be in a position to provide a bit more detail based on that engineering work that you're doing now?
+
+",27,0,0.0
+294,"Well, the way I'm pushing them, I would like to think by the end of this current quarter.
+
+Okay, great. Thank you.
+
+",23,0,0.0
+295,And there are currently no further questions registered. ,8,0,0.0
+296,So I'll hand the call back to the speakers. ,10,0,0.0
+297,"Please go ahead.
+
+Okay. ",4,0,0.0
+298,"As we reiterated, Q1 was a solid quarter for Centamin but not without its challenges, which we flagged previously. ",19,1,0.052632
+299,I'd like to say thank you to all of you for joining us on this call this morning. ,19,0,0.0
+300,And we're also available after this call to answer any – should you have any further questions. ,17,1,0.058824
+301,"Okay, thank you very much.
+
+",5,0,0.0
+302,And this now concludes the conference call. ,7,0,0.0
+303,Thank you all for attending. ,5,0,0.0
+304,You may now disconnect your lines.,6,1,0.166667

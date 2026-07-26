@@ -1,0 +1,414 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Good day, and welcome to the Avid Q2 Earnings Conference Call. ",11,0,0.0
+1,Today's conference is being recorded. ,6,0,0.0
+2,"At this time, I would like to turn the conference over to Mr. Dean Ridlon. ",15,0,0.0
+3,"Sir, please go ahead.
+
+",4,0,0.0
+4,"Thank you, Todd, and good evening, everyone. ",7,0,0.0
+5,"I'm Dean Ridlon, Vice President of Investor Relations at Avid Technology. ",12,0,0.0
+6,Welcome to our Q2 2018 earnings call. ,7,0,0.0
+7,"With me today are Jeff Rosica, our Avid's CEO and President; and Ken Gayron, Avid's Executive Vice President and Chief Financial Officer.
+
+",24,0,0.0
+8,"On our call today, we'll be using both non-GAAP measures and certain operational metrics, both of which are defined in our Form 8-K and supplemental financial and operational datasheet available on our Investor Relations webpage. ",36,0,0.0
+9,"These non-GAAP measures are also reconciled with GAAP measures in the tables to our press release and in the supplemental financial and operational datasheet available on the Investor Relations section of our website.
+
+",33,0,0.0
+10,"And now, I'd like to turn the call over to Jeff.
+
+",12,0,0.0
+11,"But first, I'd like to take a couple of minutes to step through how we think about Avid and the opportunity for investors, as well as how we're aligning our strategy to the prospects we see moving forward. Okay. ",41,0,0.0
+12,So let's get to it. ,6,0,0.0
+13,Avid has come a long way after the transformation we've been through over the past several years. ,18,0,0.0
+14,But today stands on the threshold that we firmly believe is a significant opportunity for the company. ,17,2,0.117647
+15,"With a strong market position and leading brand, combined with our unique strategy and highly differentiated solutions, we are well-positioned to capitalize on key market dynamics and industry trends. ",29,0,0.0
+16,"As such, I'll outline why we believe Avid is an attractive investment opportunity.
+
+",14,0,0.0
+17,"First of all, I'd like to ensure that investment or ensure that the investment community fully appreciates that Avid has become a company where today more than half of our revenue is recurring. ",34,0,0.0
+18,"We have a significant opportunity to continue to grow recurring revenue as we shift more of our customer base from professional licenses to subscriptions, further expand our subscription offerings and continue to sign additional long-term agreements with existing and new customers and channel partners.
+
+",44,0,0.0
+19,"Next, I'll also emphasize that Avid's move to shift the centerpiece of our strategy towards high margin software is succeeding, and we've built a large and growing portfolio of software platforms and applications, which together with maintenance, now represent more than half of the company's revenues. ",50,0,0.0
+20,"Additionally, Avid's unique platform strategy has positioned us very well to help our large enterprise customer base navigate the disruption impacting media and entertainment, and also help them to optimize our operations and business, thus creating an opportunity for us to grow wallet share in these accounts. ",48,1,0.020833
+21,"As well, Avid is well-positioned to capture the big emerging opportunity, leveraging the strategic partnership with Microsoft and our next generation MediaCentral platform with cloud and SaaS offerings specifically targeted at media entertainment.
+
+",33,0,0.0
+22,"Finally, the evolution of our business, together with the changes we're making with the cost structure and with a more focused execution of our strategy, Avid is poised to deliver improved EBITDA and cash flow moving forward. ",38,0,0.0
+23,And I'd like to also offer our perspective on how to think about three key components of our portfolio each of which have distinct attributes that drive business performance and create value. ,33,0,0.0
+24,"If you remember from our last earnings call, we showed you how we think about our business, reflecting a clear and simpler way to think about our overall portfolio.
+
+",29,0,0.0
+25,"The Software portion of our business consists of both our creative software and enterprise software suites, which make up a large, high-margin software and maintenance business for the company. ",29,0,0.0
+26,"As part of our strategy, we are transitioning from perpetual license to subscription-based models, as well as setting the stage for more growth fueled by our move to cloud and SaaS offerings. ",32,0,0.0
+27,"The vast majority of the revenue from this part of our portfolio is recurring in nature.
+
+",16,0,0.0
+28,"Now, the Integrated Solutions part of our business consists of uniquely differentiated, value-added integrated solutions that are made up of best-in-class hardware platforms combined with tightly integrated high-value software. ",29,0,0.0
+29,"These solutions also directly support our software strategy and enhance the overall economics, and we expect to see better growth and margin profile in this area moving forward. ",28,0,0.0
+30,"As part of our strategy to secure long-term agreements with our enterprise customers and key channel partners around the globe, this portion of our portfolio does also contribute to the recurring revenue element of our business.
+
+",36,0,0.0
+31,"All this is supported by our comprehensive services offerings including Professional Services, Training & Education. ",14,0,0.0
+32,"While these have historically been lower margin areas for Avid, we believe there's an opportunity to migrate toward more strategic, higher value add services especially as we move into cloud and SaaS offerings, which have a much higher margin profile for our business. ",44,3,0.068182
+33,"Now that I've provided our view on how to think about the opportunity and took a brief look at the portfolio strategy and the business drivers underlying it, let me now give you some highlights and how we performed during the second quarter.
+
+",44,0,0.0
+34,Avid made substantial progress during the quarter on the initiative I outlined in our last [audio gap] (07:19). ,19,0,0.0
+35,"We continue to execute on our plans to move to higher quality recurring revenue streams and to grow software revenues, while putting in the motion the actions that will also improve hardware product margins as we look ahead to 2019. ",40,2,0.05
+36,"Notably, bookings in Q2 continued to be very strong, growing by 12% year-over-year and further increasing our backlog with the two additional long-term agreements, which expand our recurring revenue. ",29,0,0.0
+37,We were quite pleased to see our business with large Tier 1 Enterprise customers rebound during the quarter as we saw strong sequential growth. ,24,0,0.0
+38,"Likewise, both our Tier 2 and Tier 3 customer segments continued to perform quite well.
+
+",15,0,0.0
+39,"Looking at the specific products, our Storage business had a very good quarter, while our creative software solutions had another quarter of significant double-digit growth driven heavily by subscriptions and our e-commerce channels. ",33,0,0.0
+40,"And the Live Sound product introductions that generated so much excitement for us after unveiling during Avid Connect and NAB back in April drove the strongest bookings we've seen in this category over the past three years, which positions us really well as we prepare for the delivery of these new products starting in the second half of this year. ",61,0,0.0
+41,"These Live Sound consoles are examples of the integrated solutions we deliver that also support our software strategy.
+
+",18,0,0.0
+42,Turning to revenue. ,3,0,0.0
+43,"While it did grow sequentially and was in line with guidance, it would have been slightly better have my team not made the difficult but I think correct decision to delay the initial shipment of our next-generation MediaCentral platform from June until the end of July to resolve some remaining software quality concerns. ",53,3,0.056604
+44,This meant that we're unable to recognize revenue from the scheduled backlog for the related products during Q2. ,19,2,0.105263
+45,"However, because the product is now shipping, we'll be recognizing that revenue starting in Q3. ",16,0,0.0
+46,"With that said we are, though, very encouraged by the underlying business performance as bookings, billings and shipments were strong across our Software and Integrated Solutions segments, relative to the prior quarter and prior year. ",35,0,0.0
+47,"We also resolved the HDX card supply shortage in the quarter and supply is now returned to normal availability and delivery.
+
+",21,1,0.047619
+48,"Gross margins for Q2 were in line with our plan despite headwinds in professional services as we continue to see strength in margins across software, hardware and maintenance segments. ",29,0,0.0
+49,"Increasing our gross margins remains an important area of focus for us, and we'll continue improving the efficiency of our professional services business specifically to that end. ",28,0,0.0
+50,"We have identified several opportunities to improve and our action plans are underway and thus expect to see higher gross margins in the back half of this year and into early 2019.
+
+",32,0,0.0
+51,Adjusted EBITDA was in line with our guidance. ,8,0,0.0
+52,We do believe though there is an additional opportunity to drive EBITDA margin expansion to even more rigor around costs. ,20,0,0.0
+53,"To help deliver improved EBITDA margins, the management team has identified additional cost savings opportunities that are targeted at non-personnel-related activities that we expect would reduce our expense run rate by approximately $20 million next year. ",36,0,0.0
+54,Ken will dive in the details about this initiative during his remarks. ,12,2,0.166667
+55,"Overall, I'm encouraged by the progress we've made in Q2 and the work that we've accomplished during the quarter to improve the underlying business. ",27,0,0.0
+56,"And we remain confident that our momentum will continue throughout the second half.
+
+",13,0,0.0
+57,"Now, among my priorities in the first hundred days as CEO was to ensure that Avid have the right management across all functions of our organization to effectively lead us forward and to have the right level of operational execution and focus on business performance. ",45,0,0.0
+58,I'm quite happy to inform you that the complete executive management team is now fully in place with the transition being quite swift and successful. ,26,0,0.0
+59,"While we leverage key management talent from within the company to fill many of the roles, Avid has also attracted top talent from the outside.
+
+",25,0,0.0
+60,"At the end of May, we announced a series of changes to the company's leadership when Avid also welcomed new talent, including the hiring of Diana Brunelle, as our new Chief Human Resources Officer. ",35,0,0.0
+61,"Also at that time, I promoted Dave Perillo, a highly accomplished manufacturing supply chain expert, who also recently joined the company to lead our global supply chain operations. ",28,0,0.0
+62,"Just recently, we also welcomed our new Chief Marketing Officer, Melissa Puls, who has filled the post I vacated when I became CEO. ",23,0,0.0
+63,"And finally, I'm pleased to introduce Ken Gayron, as our new Chief Financial Officer, who will walk you through the details of our results for the second quarter. ",29,1,0.034483
+64,He's also going to unveil some insights into our business with our new approach to revenue reporting and metrics and he'll discuss guidance. ,25,0,0.0
+65,"Ken will then hand the call to me for some short closing remarks before we take your questions.
+
+",18,1,0.055556
+66,"So over to you Ken.
+
+",5,0,0.0
+67,"Thank you, Jeff, and good evening, everyone. ",7,0,0.0
+68,I'm very excited by the opportunity to be part of the Avid family enjoying Jeff's leadership team. ,19,0,0.0
+69,"Prior to Avid, I was Chief Financial Officer of two other technology driven organizations where I help lead business transformations, resulting in significant value creation for shareholders. ",27,0,0.0
+70,"Prior to becoming a CFO, I held senior finance roles and worked in investment banking in New York for 10 years. ",21,0,0.0
+71,"What attracted me to Avid is that it's a company with a great brand, a strong technology platform and an incredibly loyal customer base. ",25,0,0.0
+72,The software part of our business is growing and the opportunity to help our customers leverage the cloud is quite compelling. ,21,0,0.0
+73,"I also see a clear path to improve margins, free cash flow and shareholder value overtime.
+
+",16,0,0.0
+74,"With that, let's get into our Q2 results. ",9,0,0.0
+75,Q2 saw continued momentum in bookings. ,6,0,0.0
+76,"Also, revenue and adjusted EBITDA for the quarter were within guidance. ",11,0,0.0
+77,Bookings were $110.,3,0,0.0
+78,"3 million, an increase of 12% year-over-year and 9% sequentially. ",10,0,0.0
+79,This growth was primarily driven by the signing of strategic purchase agreements with enterprises and our large resellers. ,18,0,0.0
+80,"Specifically, our Tier 1 business rebounded from the weakness we saw in Q1 and grew sequentially. ",16,1,0.0625
+81,Revenue was $98.,3,0,0.0
+82,6 million for the quarter within guidance. ,7,0,0.0
+83,"Results were mixed with continued good growth in our direct digital e-commerce and subscription businesses [ph] however (13:35) we had a delay in shipping MediaCentral, which Jeff talked about earlier, which negatively impacted Q2 revenue.
+
+",36,2,0.055556
+84,"I wanted to clearly point out to investors that on a comparative basis, our revenue is ahead of last year by 4% when you exclude non-cash revenue. ",27,1,0.037037
+85,"Non-cash revenue in the first half of 2017 included software products that had been recognized on a ratable basis over many years under old revenue recognition guidance, even though the company had collected cash for these products in years prior to 2016. ",42,0,0.0
+86,The impact of non-cash revenue was approximately $10 million in Q2 2017 and is down considerably to $2 million in Q2 2018. ,22,0,0.0
+87,"However, the $8 million delta creates immediate headwind when you compare revenue and gross profit on a year-over-year comparison. ",19,0,0.0
+88,"As the new CFO, I want to be very transparent on the non-cash elements with our investors and we'll continue to track this moving forward.
+
+",26,0,0.0
+89,"Additionally, given the transformation Avid has been making towards software, subscription and driving more long-term agreements, I wanted to introduce a new operational metric called recurring revenue that we'll define later during the call to help investors track the progress we are making both in our business and strategy. ",50,0,0.0
+90,"Recurring revenue as a percentage of total revenue increased from 51% in the second quarter of 2017 to 57% in the second quarter of 2018 due to growth in our subscriptions and businesses under long-term agreements.
+
+",36,0,0.0
+91,Gross margin was flat with Q1 and in line with our plan. ,12,0,0.0
+92,We continue to see good margins for software in our core hardware products like storage that contain high value software. ,20,0,0.0
+93,"However, the margins on professional services this quarter adversely impacted overall gross margins. ",13,0,0.0
+94,"We remained focused on making improvements in professional services and have also identified areas of opportunity, including items like freight and logistics that we expect to return to margin improvements over time.
+
+",32,0,0.0
+95,Non-GAAP operating expenses for the quarter were $56 million in line with our plan. ,14,0,0.0
+96,Adjusted EBITDA was $5.,4,0,0.0
+97,3 million for the quarter in line with guidance. ,9,0,0.0
+98,"Adjusted EBITDA is down sequentially due to a multimillion dollar marketing investment for our annual attendance at the NAB conference, and down year-over-year due to the impact that non-cash revenue had on Q2 2017 results. ",35,0,0.0
+99,Free cash flow was negative $8.,6,0,0.0
+100,7 million in Q2 largely due to the payment of the 2017 bonus for our employees during the quarter as planned and expected. ,23,0,0.0
+101,"We expect that free cash flow to improve in the coming quarters due to normal seasonality plus the benefits of our cost saving initiatives that will start impacting profitability in Q4 2018 and in 2019.
+
+",35,0,0.0
+102,Now moving to the balance sheet. ,6,0,0.0
+103,"At June 30, 2018, we had cash of $60.2 million. ",11,0,0.0
+104,The balance excludes the $8.,5,0,0.0
+105,5 million letter of credit issued last quarter in favor of one of our current hardware suppliers and is reflected on our balance sheet under restricted cash. ,27,0,0.0
+106,"We are currently making progress with our main suppliers on several business terms, and are working to have the letter of credit released over time. ",25,0,0.0
+107,We ended Q2 at $47.,5,0,0.0
+108,"7 million of accounts receivable, reflecting turnover of 44 days. ",10,0,0.0
+109,Inventory was relatively flat and we continue to expect to see an increase in the back half of the year due to some planned new product releases in hardware production transitions. ,31,0,0.0
+110,Deferred revenue was $97.,4,0,0.0
+111,"7 million at June 30, down from $106.",8,0,0.0
+112,"4 million in Q1 2018 as a result of the seasonality in our maintenance revenue as the first quarter is a seasonal high point where renew and bill are significant portion of our annual [audio gap] (17:33).
+
+",38,0,0.0
+113,"Moving forward, we expect deferred revenue to be roughly in line with the current level in the third quarter, and then start increasing in the fourth quarter of 2018 and first quarter of 2019 due to normal seasonality. ",38,1,0.026316
+114,Contractually committed backlog was $350.,5,0,0.0
+115,5 million at June 30 and has grown by $67 million or 24% over the past year. ,17,0,0.0
+116,"Our backlog is significant asset and we remain focused on continuing to harvest it to contribute to our revenue, EBITDA, and cash.
+
+",22,0,0.0
+117,"Annual contract value, another new operational metric being introduced by the company, has grown over 20% annually the past four years and was $245 million at the end of Q2. ",30,1,0.033333
+118,We believe we'll make progress on this metric as we both grow our high margin software revenue streams and add more long-term agreements. ,24,0,0.0
+119,"At the end of Q2, long-term debt was $230.7 million. ",11,0,0.0
+120,The increase from March 31 balance of $203 million is primarily the result of the $22.,16,0,0.0
+121,7 million increase in our term loan in May. ,9,1,0.111111
+122,"We were compliant with our covenant leverage ratio at the end of Q2.
+
+",13,1,0.076923
+123,"As you recall, this year, free cash flow will be a primarily reported cash flow metric. ",16,1,0.0625
+124,This graph shows the quarterly free cash flow as well as the normalized view for the 2016 bonus payment made in Q4 2017. ,23,0,0.0
+125,Free cash flow for the second quarter of 2018 was negative $8.,12,0,0.0
+126,7 million due to the payment to our employees of the 2017 bonus of $8.,15,0,0.0
+127,3 million in the quarter. ,5,0,0.0
+128,When you bridge free cash flow from the first quarter of 2018 of positive $3.,15,0,0.0
+129,3 million to negative $8.,5,0,0.0
+130,"7 million in the second quarter of 2018, in addition to the $8.",13,0,0.0
+131,"3 million bonus, the other elements in the second quarter of 2018 for the June 30 semiannual interest payment on the convertible note, higher capital expenditures to support the move to Microsoft Azure and higher marketing investment related to the NAB Show. ",42,0,0.0
+132,"As we turn to the second half of 2018, we expect to generate positive free cash flow and remain confident in achieving our guidance for free cash flow for fiscal 2018.
+
+",31,0,0.0
+133,"Now, moving on to reporting. ",5,0,0.0
+134,Avid's business has evolved to be more software-oriented. ,9,0,0.0
+135,"However, our financial reporting has not kept pace. ",8,0,0.0
+136,"As the new CFO, I am introducing a transparent and more detailed depiction of Avid's revenue streams today that better maps to our business. ",25,0,0.0
+137,"We are showing the new revenue categories that we are planning on using in our 10-Q and 10-K filings beginning in fiscal 2019; the first category is revenue from software licenses and maintenance, which includes both subscriptions and perpetual licenses; the second category is revenue from products in integrated software; lastly, is revenue from professional services.
+
+",56,0,0.0
+138,"As you can see, so far this year, over half of Avid's revenues comes from high margin software licenses and maintenance. ",22,0,0.0
+139,Much of our software licenses and maintenance revenue comes to us as part of subscriptions and long-term agreements. ,18,0,0.0
+140,"In addition, some of our long-term agreements include a portion of hardware sales that are part of an integrated solution and are strategically important to our high margin software business. ",30,0,0.0
+141,"The revenue from these long-term deals is inherently sticky as we currently have over 44 long-term agreements with excellent renewal rates since we introduced them three years ago.
+
+",28,0,0.0
+142,"To give you a better view into how sticky our revenue has become, we are going to start reporting each quarter on the percentage of our revenue that is recurring in our annual contract value. ",35,0,0.0
+143,"This page gives you the definitions we are using for how to calculate both items.
+
+",15,0,0.0
+144,"With that explanation of our methodology, let's turn to the next slide for the results that show the progress we are realizing with our strategy. ",26,0,0.0
+145,This graph shows the percentage of recurring and non-recurring revenue for each period. ,13,0,0.0
+146,"As you can see, as we have signed more long-term enterprise customer agreements and grew our software subscription revenues, resulting in a consistent increase in the percentage of recurring revenue in our business. ",33,0,0.0
+147,"This quarter, 57% of total revenue was recurring, up significantly from 49% in 2017 and 22% in 2014. ",18,0,0.0
+148,"We expect recurring revenue to grow over time given the strong growth we are seeing in subscriptions in our long-term agreements.
+
+Now to ACV. ",24,0,0.0
+149,This graph shows our annual contract value has also steadily increased. ,11,1,0.090909
+150,"ACV has grown by over 20% annually driven from our strategy to focus on high quality, higher margin software and long-term agreements. ",22,0,0.0
+151,We expect to see continued growth in ACV over time given our strategy and the improvement in our pipelines. ,19,0,0.0
+152,"The increase in both recurring revenue in ACV are important metrics to us and provides transparency, visibility, and confidence as a management team as we look forward.
+
+",27,0,0.0
+153,"During my two months here, I've reviewed with the management team opportunities to further optimize our expense structure based on my prior experiences transforming other technology-driven organizations. ",28,0,0.0
+154,I believe there is an opportunity to reduce our annual cost by approximately $20 million for 2019 with a heavy focus on non-personnel-related initiatives. ,24,0,0.0
+155,"Importantly, we believe we'll be able to do this utilizing minimal cash. ",13,0,0.0
+156,"These opportunities will favorably impact both our gross margin and operating margin, and ultimately drive improved EBITDA and cash flow.
+
+",20,1,0.05
+157,"In addition to the supply chain savings that Jeff discussed earlier, we plan to consolidate our facilities as leases expire, amend our travel policies, reduce our use of outside consultants and scale back our spending with third-party service providers. ",39,1,0.025641
+158,"Overall, it's about being more efficient with our spending. ",10,0,0.0
+159,"We plan to report on our progress on this important initiative in the coming quarters.
+
+",15,0,0.0
+160,"Lastly, let's turn to guidance. ",6,0,0.0
+161,"In terms of guidance, we are reaffirming and tightening the range for our full year 2018 guidance. ",17,0,0.0
+162,"For full year 2018, our revenue guidance is now $410 million to $420 million. ",14,0,0.0
+163,The adjusted EBITDA guidance is $40 million to $46 million and free cash flow guidance is $4 million to $12 million. ,21,0,0.0
+164,"As we have reaffirmed and tightened the range for our 2018 full-year guidance and since I just arrived at the company, Avid will not be issuing quarterly guidance for the balance of 2018.
+
+",33,1,0.030303
+165,"With that, I'd like to turn the call back to Jeff for a few closing remarks.
+
+All right. Thanks, Ken. ",21,0,0.0
+166,"So in closing, I want to take this moment to underscore that our management team remains focused on delivering better performance, including driving growth, EBITDA margin expansion and higher free cash flow. ",32,0,0.0
+167,"In line with this, there are a number of important things we're focused on. ",15,0,0.0
+168,"First, continuing to grow our recurring revenue as we expand our subscription offerings and sign more long-term agreements, just as important, driving our higher-margin Software business by delivering innovative applications and expanding our e-commerce channels.
+
+",35,0,0.0
+169,"Next, delivering on our next generation MediaCentral platform is important to our Tier 1 Enterprise customers to help further grow wallet share and drive higher contract values. ",27,0,0.0
+170,"As well, we'll soon start to capitalize on the cloud opportunity as our initial SaaS offerings come to market in late Q4 and throughout 2019. ",26,0,0.0
+171,"And finally, we expect to improve EBITDA and cash flow by focusing on all of this, as well as executing on our new $20 million cost savings program that includes the elements of our supply chain initiative and shipping important new product releases in the second half that are already in our pipeline.
+
+",53,0,0.0
+172,Good afternoon and thank you for taking my questions. ,9,2,0.222222
+173,"Could you give us some estimate on what the impact of the delay in MediaCentral was on revenue in the quarter?
+
+Yeah. ",22,2,0.090909
+174,"Hi, Steve, by the way. ",5,0,0.0
+175,"We're not going to quantify it precisely, but let's just say it's in the millions. ",18,0,0.0
+176,"The revenue we did miss in Q2 though has been included in our guidance for the fiscal 2018 full year as deliveries have now begun late last month.
+
+Okay. ",29,0,0.0
+177,And the company used to be very proud of this MediaCentral license number that Louis talked about every quarter. ,19,0,0.0
+178,And I noticed you're no longer disclosing that. ,9,1,0.111111
+179,"Could you tell us why you no longer think that's an important metric that we should be focused on?
+
+",20,1,0.05
+180,"So in terms of metrics, I think we're introducing two new metrics, which is recurring revenue and ACV. ",19,0,0.0
+181,"And we think those are very good metrics to judge the progress of our business as we're growing our recurring revenue streams, our software streams, our high margin maintenance agreements, as well as the long-term agreements. ",37,0,0.0
+182,"We are disclosing subscriptions, which is a key element in terms of measuring the progress of those revenue streams. ",19,1,0.052632
+183,"And that's what we're at this point moving forward with in terms of operational metrics at this point.
+
+",20,0,0.0
+184,"And Ken, if you don't mind me just adding in, Steve, also don't forget that we weren't giving numbers on our software business, the maintenance business before, which we are now. ",34,0,0.0
+185,"So we're using a lot of indicative metrics before, operational metrics. ",12,0,0.0
+186,"So I think now you can clearly see the numbers associated in the software numbers.
+
+All right. ",17,1,0.058824
+187,And do you disclose – maybe I missed it and all the numbers today. ,13,0,0.0
+188,"What percent maintenance is of that recurring revenue portion?
+
+",9,0,0.0
+189,"So maintenance in terms of recurring revenue, if you look at the numbers, it's $102 million for the first half of 2018, the maintenance portion is roughly $70 million of it.
+
+Okay. ",33,0,0.0
+190,"And then you talked about a $20 million incremental expense reduction, but $20 million off of what level?
+
+Yeah. ",19,0,0.0
+191,So the $20 million annual kind of – I would call it spend optimization is off of the existing cost structure that's in place today. ,25,0,0.0
+192,"When we look at the cost structure, the areas of opportunities that we see are really non-personnel-related. ",17,0,0.0
+193,"The areas that we're looking at are in the supply chain mainly, also amending travel and expense policies, areas like facilities, as well as looking at our service providers and looking for ways to, I guess, maximize those initiatives in terms of the spend of those service providers. ",49,0,0.0
+194,"I will say that there are number of areas in those expense categories that we see clear visibility to getting to the $20 million.
+
+",24,2,0.083333
+195,So we feel good about the savings target. ,8,0,0.0
+196,The leadership team has reviewed it. ,6,0,0.0
+197,We are now in the process of executing it. ,9,0,0.0
+198,And the savings will start being realized in our P&L by the fourth quarter of 2018 and be all realized by the fourth quarter of 2019. ,27,0,0.0
+199,"So the full $20 million of savings will be in the 2019 cost structure.
+
+Okay. ",15,1,0.066667
+200,"And then back to bookings, was nice to see the Tier 1 bookings rebound. ",14,0,0.0
+201,"Were there one or two large deals that you characterized as the strength in the quarter, or was it more broad-based than that?
+
+",23,0,0.0
+202,"Well, it was broad-based, Steve. ",5,0,0.0
+203,"I mean, yes, every quarter – when our Tier 1 business is at its full [indiscernible] (30:45) if I can use that term, it always has made up of some large deals because that's typical of that market segment. ",40,2,0.05
+204,"So, yes, there are some deals in there. ",8,0,0.0
+205,"But actually, overall, we saw more broad-based improvements in the Tier 1 area including, as I mentioned, the Storage area. ",20,0,0.0
+206,A lot of our Storage is sold in the Tier 1 and we had quite a good quarter with Storage too. ,21,0,0.0
+207,"So there was a number of things hitting well in Tier 1 in the second quarter.
+
+Okay. ",17,0,0.0
+208,And you also mentioned a large channel deal in Q1. ,10,0,0.0
+209,"I don't typically think about the channel is doing bookings, it's more – historically, it's been a booking ship business. ",22,0,0.0
+210,"What's the structure of this deal that gives you more visibility with the channel?
+
+",15,0,0.0
+211,"Well, actually, some of our long-term agreements or portion of our long-term agreements are with channel partners. ",17,0,0.0
+212,"Sometimes, there are back-to-back agreements to support enterprise agreement with an end customer and sometimes, they're just commitments that we make with a partner for a given piece of business. ",31,2,0.064516
+213,"So actually, there is more than one. ",7,0,0.0
+214,There's many we have with key channel partners especially our largest channel partners that are long-term commitments with those partners. ,21,0,0.0
+215,"So it's a model we're evolving to more and more and it really does help us create that visibility for the business going forward, and to have that committed level of investment and effort from these key partners.
+
+",40,0,0.0
+216,"And any update on the performance in China during the quarter given your new partnership there?
+
+",16,0,0.0
+217,"It met our expectations.
+
+Yeah. ",5,0,0.0
+218,"In terms of the contractual agreements, we've met our expectations. ",11,0,0.0
+219,"And the China business is on target.
+
+Okay. Great. Thank you.
+
+Thank you.
+
+Thank you.
+
+",15,0,0.0
+220,"We'll take our next question from Hamed Khorsand with BWS Financial.
+
+Hi. ",13,1,0.076923
+221,Just a couple of questions here. ,6,0,0.0
+222,"First off, could you just talk about what you're getting from the customers, the Enterprise customers this quarter versus last quarter? ",22,1,0.045455
+223,I know last time you were talking about push outs. ,10,0,0.0
+224,"This time around, you're not really talking about much from the Enterprise side other than buying storage.
+
+Hey, Hamed. ",20,0,0.0
+225,This is Jeff. ,3,0,0.0
+226,"So as I said to Steve, it is a more broad-based set of business. ",14,0,0.0
+227,"I mean, it's across all of our portfolio. ",9,0,0.0
+228,"I mean, we saw improvement pretty much across the product range, both software and hardware in the Tier 1 space. ",20,0,0.0
+229,I mentioned Storage because we talked about Storage before and we really had a very strong Storage or strong quarter for Storage. ,22,0,0.0
+230,But it really was across much of the product base and it was across a lot of the customer base. ,20,0,0.0
+231,"We did see strength overall but the EME region did perform quite well for us in the quarter.
+
+Okay. ",19,0,0.0
+232,And Storage has historically been a cycle as far as Q2 and Q3 timeframe. ,14,0,0.0
+233,"I mean, was it just pent up demand and then it just goes back to being a normal kind of revenue stream in Q3 and Q4 now that you've got the first two quarters?
+
+",35,0,0.0
+234,"Well, I don't know – I mean, I know – if you remember, we've talked about transitioning from our previous product range to the NEXIS product range. ",27,0,0.0
+235,It took some time for that transition. ,7,0,0.0
+236,"Now that said, obviously, some quarters, quarterly, you've got different levels of Tier 1 business that happened with big customers. ",21,0,0.0
+237,"But generally, Storage is a pretty consistent business overall in the industry and for us. ",15,0,0.0
+238,And so there are some cycles because of customers' upgrade cycles but it was largely driven on the business that we closed with a lot of the customers. ,28,0,0.0
+239,We also see Tier 1 isn't the only contributor to our Storage business. ,14,0,0.0
+240,"We do a significant portion of our Storage business in what we've referred to as Tier 2, which is a lot of more of the small to medium-sized businesses and more creative teams or production environments.
+
+Okay. ",38,0,0.0
+241,"And then has there been any improvement as far as the conversion going from the premium product to a paid subscription?
+
+",21,0,0.0
+242,I wouldn't say there's been an improvement. ,9,0,0.0
+243,I don't have numbers in front of me. ,9,0,0.0
+244,"But I think we've seen pretty consistent patterns in those conversions overtime.
+
+Yeah. ",14,0,0.0
+245,"I mean, the subscription revenue, as you can see, in terms of the recurring revenue, is growing quite nicely over the past year. ",23,0,0.0
+246,"And in terms of subscribers, we're up over 40%, our paid subscribers.
+
+Okay. ",14,0,0.0
+247,And then as far as just the savings plan that you're trying to implement. ,15,0,0.0
+248,"I guess since it's more related to spending, what's your timeline of your expectations for Q4 since you're saying that some of it will happen in Q4?
+
+Yeah. ",31,0,0.0
+249,"So in terms of the cost savings, we have about $1.",11,0,0.0
+250,5 million that will be in Q4 in terms of realized in the P&L. ,15,0,0.0
+251,"And then it's roughly $6 million in Q1, $6 million in Q2 of 2019 and then the balance in Q3 of 2019.
+
+Okay. ",24,0,0.0
+252,"So that'll just have immediate benefit to your cash flow?
+
+",11,0,0.0
+253,So that will have immediate benefits to cash flow. ,9,1,0.111111
+254,"As we said in the call, it could be a minimal outlay in terms of cash but again, they're non-personnel-related.
+
+Okay. Thank you.
+
+Thanks, Hamed.
+
+Thank you.
+
+",28,0,0.0
+255,So thank you all again for joining us today. ,9,0,0.0
+256,And we look forward to speaking with you again next quarter. ,11,0,0.0
+257,"Have a great evening.
+
+",4,0,0.0
+258,"Thank you, ladies and gentlemen. ",5,0,0.0
+259,This concludes today's conference. ,5,0,0.0
+260,You may now disconnect.,4,1,0.25

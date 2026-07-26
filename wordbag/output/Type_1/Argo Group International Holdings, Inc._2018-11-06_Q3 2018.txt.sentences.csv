@@ -1,0 +1,416 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I would now like to turn the conference over to Susan Spivak Bernstein. ,13,0,0.0
+1,"Please go ahead, ma'am.
+
+",5,0,0.0
+2,Thank you and let me add my good morning and welcome to Argo Group's call for the third quarter of 2018. ,22,0,0.0
+3,"Last night, we issued a press release on earnings, which is available in the Investors section of our website at www.argolimited.com.
+
+",23,0,0.0
+4,"Presenting on the call today is Mark Watson, Chief Executive Officer; and Jay Bullock, Chief Financial Officer. ",17,0,0.0
+5,"As the operator mentioned, this call is being recorded.
+
+",9,0,0.0
+6,"With that, I'll turn the call over now to Mark Watson, Chief Executive Officer of Argo Group. Mark?
+
+Good morning. ",21,0,0.0
+7,And I'd also like to welcome you to today's call on our third quarter 2018 earnings. ,18,0,0.0
+8,"As I reported last night, our third quarter 2018 adjusted operating income was $0.",14,0,0.0
+9,68 per diluted share versus a loss of $1.,9,0,0.0
+10,66 per share in the 2017 third quarter. ,8,0,0.0
+11,And then adjusted operating earnings for the first nine months of 2018 of $2.,14,0,0.0
+12,68 per diluted share compares to $0.,7,0,0.0
+13,"15 per diluted share in the first nine months of 2017.
+
+",11,0,0.0
+14,"We've all heard that expression, what a difference a year makes, and well, here so far this year, we've had one. ",23,0,0.0
+15,Let me explain. ,3,0,0.0
+16,For our industry the third quarter is usually full of cat activity from somewhere in the world and Argo is no different. ,22,2,0.090909
+17,What is different is how we manage our volatility this year. ,11,0,0.0
+18,"A year ago, we discussed the financial output of multiple reinsurance and retro retentions and how things would look differently in 2018 versus 2017. ",24,0,0.0
+19,"Unfortunately, as we suspected last year, there is an obvious difference and that is reduced volatility in an active catastrophe loss quarter with the important commonality of continued strong underlying performance as evidenced by the core non-cat loss ratios.
+
+",39,5,0.128205
+20,"Following the integration of Ariel Re, moving into the [ph] 2018 (00:03:14) underwriting year, we're now using more capacity from the capital markets, as well as restructuring our reinsurance program to reduce earnings volatility. ",37,0,0.0
+21,"And while it isn't necessarily something that you want to test, results in the third quarter of 2018 demonstrated that the changes we made are doing just what we set up to do, protect our income statement and balance sheet from losses in a period of similar frequency to the third quarter of 2017, where industry results were impacted by several natural catastrophe loss events on a global basis.
+
+",70,1,0.014286
+22,"Looking further into our results for 2018, you can see the benefits of the strategic growth in digital initiatives. ",19,0,0.0
+23,"In both the third quarter and first nine months of 2018, the company grew overall premiums, but more importantly, improved margins on both the calendar year and accident-year basis, improved our expense ratio and generated an underwriting profit despite high catastrophe loss activity in the quarter.
+
+",46,0,0.0
+24,"In terms of overall pricing adequacy for the group year-to-date rates are finally moving up again, not as much as they should in some places, the London market in particular, but moving up nonetheless. In the U.S.",38,0,0.0
+25,", our operations continue to generate very strong underwriting results with double-digit growth in gross written premium and the top quartile loss ratios.
+
+",22,0,0.0
+26,Gross written premiums rose 12.,5,0,0.0
+27,5% in the third quarter and 11.,7,0,0.0
+28,9% for the first nine months of 2018. ,8,0,0.0
+29,"More importantly, all of our strategic business lines property, liability, professional and specialty grew in both the third quarter and nine-month period.
+
+",22,0,0.0
+30,The use of digital tools in process optimization have enabled us to increase efficiency. ,14,0,0.0
+31,"Simply put, we're now in a place in the U.S. ",12,0,0.0
+32,"where we're finally getting to scale and I plan to talk more about this when we report our [ph] fourth (00:05:15) quarter results.
+
+",26,0,0.0
+33,"From a profitability standpoint, our combined ratio improved to 88.6% from 97.9% (sic) [97.",16,0,0.0
+34,7%] (00:05:24) and the ex-CAT accident year loss ratio was essentially flat in the 2017 quarter and moved up slightly to 58.4% from 57.,27,1,0.037037
+35,5% in the nine-month comparison. ,5,0,0.0
+36,The change in this ratio is primarily due to a modest business mix shift. ,14,0,0.0
+37,Pre-tax underwriting income was $31.,5,0,0.0
+38,"8 million in the third quarter, a significant increase from the $5.",12,0,0.0
+39,6 million in 2017 for the U.S. ,8,0,0.0
+40,Prior year loss development continues to be a positive contributor to the U.S. ,14,1,0.071429
+41,results for both the quarter and nine-month period. ,8,0,0.0
+42,"For the first nine months of 2018, pre-tax underwriting income was $74.",12,0,0.0
+43,2 million compared to $55.,5,0,0.0
+44,7 million in 2017. ,4,0,0.0
+45,I think it's been a really good nine months for the U.S. ,14,0,0.0
+46,"and I want to congratulate Kevin Rehnberg and his team for how well things are going so far this year.
+
+",20,0,0.0
+47,"Now, moving on to our international operations, which are also seeing improvement in execution on our strategic initiatives. ",18,0,0.0
+48,While we had a reported gross written premium decline of 5.,11,0,0.0
+49,"5% in the third quarter of 2018 compared to 2017, it is important to note this decline was the direct result of actions we've discussed before. ",27,1,0.037037
+50,"First, we increased the use of third-party capital on our Syndicate operations which had the effect of reducing our top line by approximately $53 million year over year. ",28,2,0.071429
+51,"This was also part of the post Ariel Re restructure integration I mentioned a moment ago, an important part of the reduced earnings volatility.
+
+",24,2,0.083333
+52,"In addition, the reduced premium reflects underwriting actions we began a year-ago on select business lines at Syndicate 1200, most notably in property classes, as well as the non-renewal of certain casualty accounts in our Bermuda operations. ",37,0,0.0
+53,"So [indiscernible] (00:07:33) I have more to say at the end of the fourth quarter, it's important to note that many of the issues the industry is facing in London we started responding to over a year-ago, not just in the third quarter of this year.
+
+",49,0,0.0
+54,International results in both 2017 and 2018 reflect the elevated level of catastrophic activity. ,14,0,0.0
+55,While we reported a pre-tax underwriting loss of $7.,9,0,0.0
+56,7 million in our international business that resulted to in much improvement compared to the loss of $82.,18,0,0.0
+57,7 million in the 2017 third quarter. ,7,0,0.0
+58,"From a profitability standpoint, the ex-CAT accident year loss ratio improved to 54.",13,1,0.076923
+59,3% compared to 60.,4,0,0.0
+60,9% in the 2017 third quarter and a 55.7% from 57.,12,0,0.0
+61,"2% in the nine-month comparison.
+
+",5,0,0.0
+62,"For the nine month period, we generated an underwriting profit of $14.",12,0,0.0
+63,5 million in our international business compared to a loss of $78.,12,0,0.0
+64,1 million in the same period for 2017. ,8,0,0.0
+65,"For the first nine months of 2018, pre-tax underwriting income was $34.",12,0,0.0
+66,9 million compared to a loss of $60.,8,0,0.0
+67,"1 million in 2017.
+
+",4,0,0.0
+68,"Turning to investments, performance in the quarter was positive with the total return of 1% and a 12% increase in net investment income compared to the prior year. ",28,0,0.0
+69,Driving net investment income is our growth in our core bond income of 13% and growth in our risk portfolios bond income of 45% year over year. ,27,0,0.0
+70,While treasury rates increased 20 basis point as measured by the U.S. ,13,0,0.0
+71,"10-year, corporate credit spreads tighten supporting some positive contribution by our bond portfolio.
+
+",13,0,0.0
+72,The Fed September rate hike occurred as expected and did not disrupt the markets. ,14,0,0.0
+73,"For Argo, our core bond portfolio was up 0.",9,0,0.0
+74,4% in the quarter due to our short duration of 2.,11,0,0.0
+75,"4 years, including cash and [ph] $1 billion plus (00:09:46) risk portfolio was up 2.",17,0,0.0
+76,"6% in the quarter benefiting from stock gains and solid performance from alternatives, which were primarily hedge funds and PE structured funds. ",22,0,0.0
+77,"Much like prior quarters, we continued to trim the risk portfolio as it grows. ",14,0,0.0
+78,"In the third quarter, we reduced the risk portfolio by nearly $70 million through the sale of stocks, high-yield bonds and fund redemptions. ",23,0,0.0
+79,"Offsetting this reduction was growth [ph] in AU (00:10:14) – was growth or asset appreciation of $33 million.
+
+",19,0,0.0
+80,"Furthermore, as new money was generated from Argo's underwriting operations during the quarter, it was invested in the core bond portfolio were nearly 90% of all bonds added were rated AAA, which is a phenomenon we haven't seen in a couple of years and a positive outcome. ",49,0,0.0
+81,"In this continued environment of limited absolute returns, we believe our total return investment strategy is the best way to create shareholder value and has been and will continue to be a meaningful contributor to the growth in book value per share over time. ",44,2,0.045455
+82,"As you all have noticed, October was a fairly volatile month in the capital markets. ",15,0,0.0
+83,"Considering this, and of course, subject to the balance of the year, contribution to investment income from what we identify as alternatives could be a pretty flat number for the fourth quarter.
+
+",32,2,0.0625
+84,"Turning back to our underwriting operations, over the last year, at many of the conferences I've participated in as a speaker or panelist, the focus has been on the impact of technology, artificial intelligence in particular and digitization of our business. ",42,0,0.0
+85,"As I've said before, this is a trend that we saw coming and identified nearly two decades ago. ",19,3,0.157895
+86,What surprised us is how long it's taken the industry to embrace the inevitable change. ,16,1,0.0625
+87,"Now that it has, many companies are scrambling to keep up and those that don't naturally adapt the change quickly, I think maybe left behind the curve. ",28,1,0.035714
+88,"The commitment we made to develop our digital platform provides us with the opportunity to anticipate the changes in the business model, not simply respond to changes as they happen as others might.
+
+",33,5,0.151515
+89,"At Argo, we continue to drive the contributions of our digital transformation with the combination of traditional IT modernization, refinement of our digital strategy, use of an investment and new technology from our [ph] Insurtech partners (00:12:19) and the efforts of our own international solutions group, Argo Digital.
+
+",50,0,0.0
+90,Our technology strategy focuses on improving the customer experience by simplifying the underwriting process to make Argo the preferred specialty carrier within [ph] brokers and insureds (00:12:36) look to transact business in each of our defined niches. ,39,0,0.0
+91,"About a year ago, we launched an online quick quote system from one of our businesses. ",16,0,0.0
+92,"We've seen submission flow increase significantly quarter over quarter, including a number of new business quotes from several brokers that had never previously transacted with Argo.
+
+",27,1,0.037037
+93,"This system developed internally by our own digital group not only improves the speed and accuracy for the brokers, but helps us with the risk selection as well. ",28,2,0.071429
+94,"In previous quarters, I've also mentioned a new application tool for our smaller management liability business. ",17,0,0.0
+95,"We are getting very positive feedback for all the self-service, rate, quote, bind and issue platform from private company [ph] DNO. ",21,0,0.0
+96,"(00:13:24)
+
+Before the platform was launched, it was not uncommon to experience submission to quote times of four days. ",21,0,0.0
+97,That same process is now down to three hours. ,9,0,0.0
+98,The growth rate of the program this year is impressive and I look forward to updating you with further detail in future quarters. ,23,0,0.0
+99,"Following these positive experiences, we are in the process of bringing other specialty products onto the same quick quoting platforms, deepen and strengthen our relationships with brokers and insureds by simplifying the underwriting process and the ease of doing business through our proprietary digital tools.
+
+",45,0,0.0
+100,"In addition to leveraging the benefit of our digital tools externally, the investment in digitization has brought a number of tools to our internal IT operations that are geared towards improving operating efficiencies. ",33,0,0.0
+101,We continue improving the speed and efficiency of our submission clearance allowing our underwriters the ability to handle a higher volume of submissions as we automate rote tasks. ,28,0,0.0
+102,"By digitizing the underwriting guidelines for over 1,200 classes of business, we've been able to provide automated clearance for a portion of our small account portfolio and we will continue to add functionality to this platform as well. ",40,0,0.0
+103,"And eventually, this platform will be applied to all of our high volume transactions or at least, that's our goal.
+
+",21,0,0.0
+104,"Another digital tool, first version of our next generation predictive analytics underwriting dashboard Developed by Argo Digital in collaboration with our actuarial group, this is the first iteration of a platform that utilizes our underwriting data blended with a large volume of third-party data and applies proprietary algorithm aimed at optimizing underwriting outcomes. ",53,1,0.018868
+105,It deploys artificial intelligence to provide continuous feedback which should improve [ph] client (00:15:16) experience and underwriting profitability. ,20,0,0.0
+106,"We see great future benefits from this initiative, and again, I look forward to updating you on the progress of this initiative in future quarters.
+
+",25,0,0.0
+107,I hope you can tell from the amount of time that I'm spending on these quarterly calls how important digitization of our company is and our business future as well. ,31,0,0.0
+108,"As I said earlier, our industry is changing radically, and I really believe those who win in the future will be focused on using technology to reduce losses through risk management and meaningfully improving the customer experience.
+
+",37,8,0.216216
+109,Just moving on to capital management for a minute. ,9,0,0.0
+110,"We're, in my opinion, a financially stable and operationally nimble with the ability to go in and out of markets, and also take our available capital and put it quickly into opportunities as they show up. ",37,0,0.0
+111,"If we don't see immediate opportunities, we have demonstrated that we're a good steward of capital and will repatriate to shareholders.
+
+",23,0,0.0
+112,Our number one priority remains deploying our capital into the business where we see attractive returns. ,16,0,0.0
+113,This can be achieved through organic growth or by acquisition. ,10,0,0.0
+114,"However, if we don't see opportunities to deploy the capital in the business, we will return capital to our shareholders through share repurchases, and in addition to the quarterly cash dividend, historically, our board has declared both stock and special cash dividend to our shareholders as well.
+
+",48,2,0.041667
+115,"During the first nine months of 2018, we repurchased $30 million of our stock and between stock buybacks and dividends paid, we've repatriated nearly $640 million of capital since 2010. ",31,0,0.0
+116,"So in summary, while we prefer not to [ph] have had kind (00:17:09) of the level of CAT activity that we saw in the third quarter, it did show that we have the right reinsurance and retro programs in place protecting our income stream and balance sheet.
+
+",49,0,0.0
+117,Our underwriting results continue to improve. ,6,0,0.0
+118,We're growing in the areas where we planned. ,9,0,0.0
+119,"I believe our expense ratio is headed in the right direction and we expect the combination of the above to generate higher returns for our shareholders and look forward to updating you on our continued progress at the end of the next quarter.
+
+",43,2,0.046512
+120,"And with that, I'll turn the call over to our CFO, Jay Bull.
+
+",14,0,0.0
+121,"Thanks, Mark and good morning, everyone. ",6,0,0.0
+122,I'll focus my comments today on some key highlights and explanation to the financial results were reported last night and then open it up to questions. ,27,1,0.037037
+123,"Commenting first on revenue, the U.S. ",7,0,0.0
+124,"business continued to perform well through the third quarter, growth in target markets reflects our investment in people, digitization and technology as Mark discussed.
+
+",24,0,0.0
+125,"Two things worth mentioning again in our International segment, the year-over-year third quarter gross revenue numbers, as expected, declined compared to the same period into 2017, primarily as the result of an increased use of third party capital. ",38,0,0.0
+126,"This increase, coupled with the restructured and combined reinsurance program Mark discussed, is reflected in the quarter's results for several loss events. ",23,1,0.043478
+127,I'll provide some more detail on that in a moment. ,11,0,0.0
+128,"In addition, for comparison, we mentioned in our release that net earned premium for the International segment in the quarter included the benefit of approximately $11 million from binders received in the quarter related to the 2017 Year of Account within Syndicate 1200.
+
+",43,0,0.0
+129,"As binder premium is based on estimates at origination, this simply represents a greater amount reported than originally estimated. ",19,0,0.0
+130,"And when adjusting for this premium and the resulting acquisition costs and loss pick, ratios for the group remain effectively unchanged.
+
+",21,0,0.0
+131,"Turning to our margins, the overall loss ratio for the quarter was 62.",13,3,0.230769
+132,1% compared to 83.8% in 2017. ,7,0,0.0
+133,The improvement reflects [ph] forecasts (00:19:11) and a lower current year loss ratio. ,15,1,0.066667
+134,"The accident year loss ratio, excluding CATs and prior-year development improved to 56.",13,1,0.076923
+135,5% in the third quarter from 58.,7,0,0.0
+136,"9% in 2017, reflecting selected reunderwriting primarily on our international businesses. ",11,0,0.0
+137,"And as we discussed previously, premium adjustments related to last year's CAT reinsurance programs.
+
+",15,0,0.0
+138,"For the nine-month period, the loss ratio was 59.",9,1,0.111111
+139,"4% in 2018, an improvement from 66.",7,0,0.0
+140,"7% in 2017, excluding [ph] CATs from (00:19:46) prior-year development, the loss ratio was 57.",17,1,0.058824
+141,3% compared to 57.,4,0,0.0
+142,"4% in the same period, so in effect unchanged. ",9,0,0.0
+143,"As we preannounced, the provision for catastrophe losses in the quarter was $24.",13,0,0.0
+144,"6 million and included losses from Hurricane Florence, Typhoon Jebi and other smaller events.
+
+",14,1,0.071429
+145,As well this provision included approximately $3.,7,1,0.142857
+146,5 million related to aggregate contracts in our reinsurance business that were impacted by the catastrophe losses. ,17,0,0.0
+147,"The inclusion of losses on these contracts in catastrophe is reflected in the slightly lower than expected ex-CAT and prior year loss ratio for the quarter reported in the international segment.
+
+",31,2,0.064516
+148,"In the third quarter of 2018, development on prior-year reserves was unfavorable by $0.",14,1,0.071429
+149,3 million compared to favorable development of $1.,8,0,0.0
+150,"3 million in the third quarter of 2017, bringing the 2018 year-to-date development to $4.",15,0,0.0
+151,"1 million favorable compared to unfavorable development at the same time last year of $4.4 million.
+
+",17,0,0.0
+152,"Finishing up on margins, the expense ratio was 37.",9,0,0.0
+153,6% in the 2018 third quarter and 37.,8,0,0.0
+154,"9% for the nine months of 2018, fairly stable with 37.",11,0,0.0
+155,5% reported in the second quarter of 2018 and improved from 38.,12,0,0.0
+156,"1% in the first six months of 2018.
+
+",8,0,0.0
+157,"Expense ratio improvement reflects operating efficiencies, increased scale, and the use of technology in our digital initiatives. ",17,0,0.0
+158,"Comparisons to the reported prior year expense ratio are less meaningful as 2017 ratios were inflated as the on- time catastrophe and risk management reinsurance purchases in 2017, reduced premiums earned and some one-time expenses. ",35,1,0.028571
+159,"However, when these items are excluded from the 2017 three and nine-month periods, the 2017 expense ratio would have been 39.",21,0,0.0
+160,"5% and 39%, respectively. ",4,0,0.0
+161,"So again, we feel good about the improvement in our expense ratio.
+
+",12,0,0.0
+162,"Moving along to address some other items in the financials, the drop in fee income for the quarter reflects the gain on sale in 2017 of a portion of our business unit focused on managed premiums. ",36,0,0.0
+163,The fee income in the current quarter reflects [ph] some more (00:22:08) normal run rate in this line item for the foreseeable quarters. ,25,0,0.0
+164,"Through income tax, the expense for the quarter was $4.",10,0,0.0
+165,7 million and represents a 10.,6,0,0.0
+166,"2% effective tax rate versus an assumed rate of 20%.
+
+",10,0,0.0
+167,The lower tax rate primarily reflects the benefits of amended returns in the U.S. ,15,2,0.133333
+168,"for the 2014 and 2015 tax years, which lowered the group effective tax rate in the quarter by approximately 5 points, and to a lesser extent, by the earnings contribution percentage in the 2018 third quarter from our Bermuda operations.
+
+",40,2,0.05
+169,Our year-to-date effective tax rate is 15.,7,0,0.0
+170,8% and the benefit impact of the amended returns was approximately 2 points. ,13,1,0.076923
+171,"So excluding this one-time benefit, the effective tax rate for the 9 months would be 17% to 18%. ",18,0,0.0
+172,"And as we've discussed in prior quarters, [ph] we tend to (00:22:59) evaluate the impact of U.S. ",21,0,0.0
+173,"tax changes and our tax planning strategies and we'll communicate changes to our assumed tax rate if and when appropriate.
+
+",21,1,0.047619
+174,"Next, to the balance sheet, the modest increase in several balance sheet items reflects growth we've seen in our business in the last nine months and to a lesser extent, the effects of the small acquisition we made in Italy earlier this year. ",44,0,0.0
+175,"The biggest impact on the capital accounts through the nine months has been the rising rate environment which has led to a decline in unrealized gains of approximately $84 million.
+
+",30,0,0.0
+176,"I think look, I think the simplest thing that drove the improvement is [ph] stale (00:24:49) and relatively flat overall expense for the quarter and for the nine months. ",31,0,0.0
+177,"So expenses have been pretty close to flat over that period, which the scale I think is a reflection of some of the things that we've done in our digital initiatives, enabling us essentially to process more business with the same amount of people because we're getting that business in front of people in a more efficient fashion and we have tools that help those underwriters make decisions on that business more quickly.
+
+",75,0,0.0
+178,"And a lot of the tools have been developed by Argo Digital.
+
+Got it. Thank you. ",16,0,0.0
+179,"And my second question is around the reserves
+
+You guys, I think, posted the unfavorable development in the quarter and reserves have been developing favorably for over the past several quarters. ",31,2,0.064516
+180,"So is there anything there that you guys would add to?
+
+",11,0,0.0
+181,"Well, I mean, it deteriorated in the aggregate by $300,000 on a reserve base of $3 billion. ",18,0,0.0
+182,So I wouldn't read anything into that. ,8,0,0.0
+183,"For the most part, our reserves have been developing favorably for the last 13 years and there's always a bit of lumpiness from one quarter to another.
+
+Okay. Thank you. ",31,0,0.0
+184,And just finally. ,3,0,0.0
+185,"Do you guys have any visibility around – Michael losses for the fourth quarter?
+
+",13,0,0.0
+186,"Well, I know that a few people have put out an estimate. ",12,0,0.0
+187,I think it's a little earlier out for us to do so given all the different places that we might see some losses coming in. ,26,1,0.038462
+188,"But, I think that if the third quarter is any guidance for the fourth quarter as compared to a year ago, and I think that should give everybody a fair amount of comfort on the net impact to us.
+
+Okay. ",40,0,0.0
+189,Thank you for your answers. ,5,0,0.0
+190,"Congrats on the quarter.
+
+Thank you.
+
+Thank you. ",8,0,0.0
+191,"And the next question comes from Christopher Campbell with KBW.
+
+Yes. ",11,1,0.090909
+192,"Hi, good morning. ",3,0,0.0
+193,My first question is on the expense ratio. ,8,0,0.0
+194,"So, if I'm looking at it, ,just how much of what we're seeing is regular IT expenses versus these digitization investments? ",23,0,0.0
+195,"And do these – or these and how long are you anticipating that these digitization investments continue?
+
+",16,0,0.0
+196,"So, Chris, the majority of the money that's – the majority of the money that's – the majority of our expense every quarter is on general IT supporting our infrastructure, supporting the business applications, and lesser amount on our digital initiatives. ",41,0,0.0
+197,"And I would expect that both of them would go on and they are core part of the company, we will always be spending money on IT to support our business. ",31,1,0.032258
+198,"It's all based upon technology, and most of the innovation we have today is coming out of our digital team. ",21,0,0.0
+199,"So I would expect that to continue as well.
+
+Okay, got it. ",12,0,0.0
+200,"And just switching to the buybacks, I think we are a little bit lower than I expected. ",17,0,0.0
+201,"Is that just normal like third quarter not buying back [indiscernible] (00:28:28) during CAT season or anything special there?
+
+",21,0,0.0
+202,"Well, no, I mean, actually, on average, we've bought back about $40 million worth of stock each year. ",19,0,0.0
+203,So I think we're kind of on track for the year. ,12,0,0.0
+204,"Having said that, there have been years when we bought back less in the third quarter, last year was a good example of that. ",24,0,0.0
+205,"But I think if you look back over the last seven or eight years, I think we've averaged about $40 million a year. ",24,0,0.0
+206,"And by the way, just to go back to your expense ratio question. ",13,1,0.076923
+207,"I think that we'll keep spending the same amount of money, but keep in mind as we keep growing earned premium, which will become a smaller amount on a relational basis meaning we should see our expense ratio begin to decline.
+
+Got it. ",44,1,0.022727
+208,"And just following up, that's a good point, on the expense ratio like where long-term are you targeting? ",19,0,0.0
+209,"Is it like 36%, 35%?
+
+",5,0,0.0
+210,"Well, I think that Jay and I have both been pretty consistent in saying what we care most about is underwriting margin or combined ratio and we'd like to see that in the low-90s that's going to come from a combination of both improved loss ratio and improved expense ratio given where our loss ratios are in the mid to high-50s. ",63,2,0.031746
+211,In order for us to get to the low-90s you would imagine a lot of that improvement has to come from improving the expense ratio. ,25,0,0.0
+212,"And so, yeah, I think our goal is to get it down from just under 38% to 37%, 36% and maybe down to 35% million. ",25,0,0.0
+213,"But I think that that that's something that I think we will spend more time talking about next year as some of the things that we're doing this year begin to impact the financial statements in a more positive way next year.
+
+",44,2,0.045455
+214,Right now my focus is just making sure that we're able to manage volatility the way that we talked about a year ago. ,24,0,0.0
+215,"And fortunately, I think the third quarter has gone well for us in that respect. ",15,0,0.0
+216,"Yeah, by the way, the expense ratio did improve.
+
+",9,0,0.0
+217,"Lloyd's Yeah, yeah, [indiscernible] (00:30:58) I'm just – getting improved more, right, is the next question. ",19,1,0.052632
+218,"Just one final one on Lloyd's, I'm just thinking about Syndicate 1200, you guys have been ramping down the participation in that annually and Lloyd's is doing a lot of work to kind of weed out underperforming syndicates being tougher on the business plans. ",47,1,0.021277
+219,"How is all of that work happening at Lloyd's impacting your view of participation azure, as you submitted this year's business plan for 2019.
+
+",26,0,0.0
+220,"And so, a lot of what I think you and others have been reading about in the media are things that we began working on at one of our Syndicate 1200 a year ago. ",34,0,0.0
+221,"And so, [ph] ours was our – are (00:31:45) the things that we were – the changes that we wanted to make in the Syndicate, we had started a year ago and really got into at the beginning of this year. ",41,0,0.0
+222,"So I mean, we're getting near the end of the things that we wanted to do. ",17,0,0.0
+223,"How that impacts our participation for next year, my guess is that we'll take a larger share of 1200 in 2019 that we did in 2018.
+
+Okay. ",28,0,0.0
+224,"Well, thanks for all the answers. ",6,0,0.0
+225,"Best of luck the rest of the year.
+
+Thank you.
+
+Thank you. ",12,2,0.166667
+226,"And then next question comes from Jeff Schmitt with William Blair.
+
+Hi. ",12,1,0.083333
+227,"Good morning, everyone. ",3,0,0.0
+228,Question on the online quick quote platform. ,7,0,0.0
+229,"How much premium volume do you have flowing through that now and in what lines did you say are on there now?
+
+",22,0,0.0
+230,"So it's still – I mean, this is brand new. ",10,0,0.0
+231,"So it's still measured in millions of dollars, not hundreds of millions of dollars, and it's [ph] mainly all liability (00:32:47) business.
+
+Okay. ",27,0,0.0
+232,That's what I thought. ,5,0,0.0
+233,"And what lines can you put on there obviously higher transaction type of business...
+
+",14,0,0.0
+234,"Well, as I think I've said in my remarks earlier. ",11,0,0.0
+235,"I think we'll put – I think I've said high volume, what I probably should have said was, I think we can put all of our small account business on that over time. ",34,0,0.0
+236,"Having said that, I think it'll be an iterative process. ",11,0,0.0
+237,"Remember, the first thing that we did was, oh gosh, over five years ago when we launched our Protector platform for professionals in Brazil, which we now – I mean, this is just an iterative of that in the U.S. ",40,0,0.0
+238,So the goal is to have all small account business on either this platform or a platform similar to this over the next couple of years. ,26,0,0.0
+239,"But it does take a while to kind of roll things on.
+
+Okay. ",13,0,0.0
+240,"And then the predictive analytics platform, I guess, you could – I mean, is the idea to put all lines of business on that over time or would there be any that that wouldn't apply to?
+
+",36,0,0.0
+241,"Well, again, I mean, the goal would be to try and do everything. ",13,0,0.0
+242,"I think as a practical matter, it's more useful for small and medium accounts. ",15,0,0.0
+243,"There's a lot more nuance in the larger accounts, which I think also continue to be relationship driven. ",19,0,0.0
+244,"So we're going to start with a small account business and we'll see where we go from there.
+
+",20,0,0.0
+245,"And how far is that, [ph] how long is that? ",10,0,0.0
+246,"Is early stages the – is the online quick quote?
+
+",9,0,0.0
+247,"I think it's even earlier. So...
+
+Okay. Got it. Got it. ",12,0,0.0
+248,"So there's not even much anecdotal evidence of its benefits on?
+
+",12,0,0.0
+249,"Well, no, there's not. ",5,0,0.0
+250,"You're right.
+
+Okay. Okay. ",5,0,0.0
+251,"That's all I had. Thank you.
+
+Thank you. ",9,0,0.0
+252,"And this concludes the question-and-answer session, so I would like to turn the floor back over to Mark Watson for any closing comments.
+
+Excuse me. ",25,0,0.0
+253,I'm allergic to something we're talking about. ,9,0,0.0
+254,I'd like to thank everyone for being on the call. ,11,0,0.0
+255,We've had a lot going on over the last year and I think that we had a chance to show some of that on a year-over-year basis for the third quarter and we look forward to talking to everyone at the end of the fourth quarter. ,47,0,0.0
+256,And that concludes my remarks. Thank you.,7,0,0.0

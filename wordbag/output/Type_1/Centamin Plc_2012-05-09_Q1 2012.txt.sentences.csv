@@ -1,0 +1,337 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Today, I'm pleased to present Josef El-Raghy, Chairman; Pierre Louw, Chief Financial Officer; and Andrew Pardey, Chief Operating Officer.
+
+",20,0,0.0
+1,"Good morning, all. ",3,0,0.0
+2,And thank you for making yourself available to us this morning. ,11,0,0.0
+3,"You may not be aware but your line was not muted in your intro, so we heard all about your light today, Josef. ",23,0,0.0
+4,"The question that, I guess I've got, is really a couple of ones. ",14,0,0.0
+5,"Firstly, the treatment of that fuel payment, at what time will you know whether you can flip that from expense to capital and do you already expect to get some money back from the Egyptian government on the back of it?
+
+",41,1,0.02439
+6,"Pierre, do you want to talk about when we flip it or...
+
+",12,0,0.0
+7,[Inaudible] (1:59). ,3,0,0.0
+8,"David, just on the question, the treatment at the moment, we're treating it in our books as a prepayment as you would have picked up on the [ph] balance sheet (02:08). ",33,0,0.0
+9,"And once we have an outcome, a positive outcome from the government or from our negotiations with government, we will then bring that number back into our operating cost and capital – the portion that belongs to capital. ",37,3,0.081081
+10,"At this point, I'm not sure what the date of that would be, as we are continuing our negotiations with government.
+
+",22,0,0.0
+11,"But would you expect to get some of that money reimbursed to you from the government?
+
+",16,0,0.0
+12,It's not paid to government. ,6,0,0.0
+13,"It's actually paid directly to Chevron, the fuel supplier.
+
+Yes.
+
+",11,0,0.0
+14,"So, what would happen – our arrangement with them at the moment is that – what would happen is that they will continue delivering until the money is used up. ",28,0,0.0
+15,"In other words, it is a pure [ph] pre-payment, to a certain extent (02:57)...
+
+Got you. ",17,0,0.0
+16,"Yeah, all right.
+
+...",3,0,0.0
+17,"on what the rate would be.
+
+Yeah, okay. ",8,0,0.0
+18,"Now, I understand.
+
+",3,0,0.0
+19,Our next question comes from the line of Andrew Mikitchook [Investec Securities (Australia)]. ,13,2,0.153846
+20,Please go ahead with your question. ,6,0,0.0
+21,"Your line is now open.
+
+Hello, gentlemen. ",7,0,0.0
+22,"Just a quick follow-up question, at least for the balance of this year, are you expecting any other scheduled engine rebuilds on excavators or significant maintenance, say, on the mill or mill equipment that would at least in your mine plan have significant decreases in throughput in any, say, the next three quarters here for the balance of the year?
+
+No, Andrew. ",62,0,0.0
+23,"There's two excavators there was two of the – the original two RH120 excavators, they had their engines changed out from C18 engines to C27 engines, it's something that O&K and Caterpillar have been doing all across the world because the new ones come with a C27 engines which are bigger and more powerful. ",56,0,0.0
+24,"So, it's retrofitting them. ",5,0,0.0
+25,That's been done and completed. ,6,0,0.0
+26,"So, we will not be having any more issues with mining fleet parked up for that period of time.
+
+",19,1,0.052632
+27,"And the mills – as far as the mills go, the only downtime for the mills is scheduled maintenance, planned maintenance and relines, and we have to do them. ",28,0,0.0
+28,"And the re-lines now, we've got all the other equipment on site because the re-lines take place in a much shorter period of time. ",25,0,0.0
+29,"In fact, we just completed a segment re-line in early May, it was basically done in 48 hours.
+
+",18,0,0.0
+30,"So, there shouldn't be any significant variations in, all being equal in tonnes moved on a quarterly basis or tonnes processed, I guess, actually more accurate.
+
+",27,2,0.074074
+31,"Tonnes, prices, availability will come up within milling, as we said, at 656 tonnes an hour and that's the rate we expect it to continue milling at.
+
+",28,1,0.035714
+32,"On the mining front there – quarters, I'm not sure if there's some ahead of us, but in that last quarter, it wasn't purely a downtime that was a contributor. ",32,1,0.03125
+33,"It was mining in tighter areas, and that will happen from quarter-to-quarter.
+
+Right. ",13,1,0.076923
+34,"And to some degree, likely you did this quarter, you supplemented from stockpile, and I guess you want to rebuild the stockpile to have that flexibility?
+
+Yes.
+
+",27,0,0.0
+35,"Yes, that's correct.
+
+Okay. ",5,0,0.0
+36,Thank you very much. ,4,0,0.0
+37,"I'll sign off.
+
+",4,0,0.0
+38,Our next question comes from the line of David Haughton. ,10,1,0.1
+39,Please go ahead with your question. ,6,0,0.0
+40,"Your line is now open.
+
+Yes. Hi, guys. ",8,0,0.0
+41,I had more than one question. ,6,0,0.0
+42,"With that mine plan, do you expect now for a rescheduling to smooth out that grade dip and the spike in stripping in 2014 and 2015? ",26,0,0.0
+43,"Is that the kind of thing that we should be thinking about in the revised plan?
+
+",16,0,0.0
+44,"That's correct, David.
+
+",4,0,0.0
+45,"And should – it probably won't be the kind of grades that we would have expected in 2013 through 2016 on that plan, but at least a lot better than what you had before. ",34,0,0.0
+46,"Is that how we should be thinking about it?
+
+",9,0,0.0
+47,"That is correct, David. ",4,0,0.0
+48,"There's significant improvement.
+
+Good. ",5,0,0.0
+49,"On the underground front, sticking to your guidance of the grade and throughput for the year, it's kind of required quite a step-up to get the average grade into your range. ",32,1,0.03125
+50,"So, what are you seeing down there to make you feel confident that that's going to be delivered?
+
+",19,0,0.0
+51,"Well, what we've said all along, David, is 10 to 12 grams per tonne. ",15,0,0.0
+52,"And with the other stopes, we concentrated on the bulk tonnage stockwork stopes for this particular quarter and with the development dirt going on and we're going to be pulling out of those high stopes, we'll be delivering in the 10 to 12 gram-tonne range, combination of development dirt and the stopeing dirt.
+
+",55,0,0.0
+53,"If you look at the previous couple of quarters of underground grade...
+
+Yeah.
+
+...",13,0,0.0
+54,"then one quarter [ph] a day (07:38) is not that difficult to drag it back up to the 10 to 12.
+
+No, no, no. Fair enough. ",27,1,0.037037
+55,"And so, what you're going for – you just think that stockwork area now, the bigger areas, I guess, is just where you have those blow-out veins that's just carrying all the grade. ",34,0,0.0
+56,"I guess that with this, you could hit, I guess, a bonanza spot at any particular point in time. ",19,0,0.0
+57,"So, it's kind of have a bit of variability I would expect. ",13,0,0.0
+58,"Is that a reasonable way to think of it?
+
+",9,0,0.0
+59,"That's correct, David.
+
+Okay. ",5,0,0.0
+60,Thanks for providing the cash cost helps on Table 3 or Figure 3 of the report. ,16,0,0.0
+61,"I'm just scratching my head as to how I'm going to reconcile that back to the average of $637 per ounce because when I add the open pit cash cost together with processing and the G&A and add around about $50 per ounce for the royalty, I don't kind of get to the $637. ",58,0,0.0
+62,"So, maybe a little bit of a hand at how I should understand, that would be gratefully accepted.
+
+",18,1,0.055556
+63,"I think if you take the face value of that table, we're talking about the mining operating cost of $194 an ounce; underground, $52; processing, $314; and G&A, $77 per ounce. ",33,0,0.0
+64,"That adds up to $637...
+
+",5,0,0.0
+65,"All right, I would've – yeah, I've got that as an addition, yeah. ",14,0,0.0
+66,"But I would've expected that if I'm looking for the open pit cost, that the open pit cost, I would've been looking at $194 plus the processing, plus the G&A, which would be separate from the underground processing which is the $52 plus the $314 plus the $77. ",52,0,0.0
+67,"So, I was trying to get a sense as to what the different costs were coming from.
+
+",17,0,0.0
+68,"No, it's actually just an accumulation of them to get to the $637. ",14,0,0.0
+69,"So, the portion of the underground, for instance, going to the process plant.
+
+Right. Okay. ",15,0,0.0
+70,"So, I can pro-rata that out if I want to really work out that the underground cost that was for mining, milling, admin.
+
+Correct, yes.
+
+Okay. ",26,0,0.0
+71,"I'll work that out.
+
+",5,0,0.0
+72,"And it does not – just for clarity, it does not include the royalty.
+
+Yeah. Yeah. ",15,0,0.0
+73,"I could see that, which is another $50 an ounce. ",10,0,0.0
+74,What should we be thinking about for the path forward on the subsidy? ,13,0,0.0
+75,"Would we be looking at a progressive phase-in of international pricing, or do you have any sense as to how that might unfold for you?
+
+",25,0,0.0
+76,"The government – the discussion at the cabinet level at the moment is that subsidies will be phased out over three to five years.
+
+Okay.
+
+",24,2,0.083333
+77,"On heavy fuel oil, they have just increased the price of heavy fuel oil by 25%. ",16,0,0.0
+78,"And now, they're working on the mechanism for diesel. ",10,0,0.0
+79,And the discussion is 25% to 30%. ,7,0,0.0
+80,"So, we just got caught with the – a period of time in [indiscernible] (10:59) where there's not enough discipline and structure and a lower-level bureaucrat right into fuel distributors, saying that he believed that we should pay international price. ",41,1,0.02439
+81,"And because there's a lack of structure, no one's jumped on him.
+
+Okay. ",15,0,0.0
+82,"I can understand that what we saw this quarter is different to the longer-term kind of unfolding pattern here.
+
+",19,0,0.0
+83,"Look, we has said that the reason it's been treated as a prepayment is that we do regard the position as rectifiable. ",23,0,0.0
+84,"And we would say that we – we'll get that money or not back, we will probably end up taking fuel deliveries without advancing funds once we rectified the problem.
+
+Okay. ",31,0,0.0
+85,"For the underground, one of the areas for a big step-up potential in production is access from the north. ",19,0,0.0
+86,"How are you going on that?
+
+",6,0,0.0
+87,"That's progressing well, David. ",5,0,0.0
+88,"From the takeoff from the Amun decline, at Ptah that's advanced, that's 250 meters further along now and that's still on target that will be hitting those zones to the north in late Q3, early Q4.
+
+Okay. ",40,1,0.025
+89,"And once you get those two declines working, can you see your throughput exceeding the 0.",16,0,0.0
+90,"5 million tonnes per annum?
+
+Yes, realistically. ",7,0,0.0
+91,"The decline and the vent system and all that can hold – it can easily accommodate hauling over 600,000 tonnes up the existing decline.
+
+All right. ",26,0,0.0
+92,"Well, that's good. Thank you.
+
+Great. ",7,0,0.0
+93,"Thanks all, everyone. ",3,0,0.0
+94,"Say, we're having problems getting the cash cost, right, when we take the dollars per ounce and work it back to dollars per tonne, we're coming out with not credible figures. ",33,0,0.0
+95,"Could you just run through for us on open pit, the mining cost dollar per tonne milled, processing cost, dollar per tonne milled and now the mining cost for the underground?
+
+",31,1,0.032258
+96,I do not have those numbers in front of me. ,10,0,0.0
+97,I've actually just got the document as we published it this morning. ,13,0,0.0
+98,"But our thought is, because we published the ounces and we published what we got from underground, that would be an easy calculate back.
+
+",24,0,0.0
+99,"Yeah, it's not. ",4,0,0.0
+100,"In Q4, it calculates at $1 – sorry, $118. ",8,0,0.0
+101,"And then for Q1, this is underground, $35. ",8,0,0.0
+102,"So, unless there's a lot of costs that are being capitalized and perhaps that's where we should – where we need to look. ",24,1,0.041667
+103,"But if you add the dollar per tonne to those numbers, perhaps the CFO can help us out there.
+
+Okay. ",20,1,0.05
+104,"Which one are you having problem with, just the underground or open?
+
+Both. ",13,1,0.076923
+105,"Well, if you give us the dollars per tonne mined for the open pit, dollars per tonne mined for the underground and milling costs and then we can have the G&A as well, that would be good. ",38,0,0.0
+106,"[indiscernible] (14:41) would just kill it entirely so as we can get this model reconciled.
+
+All right. Okay. ",19,0,0.0
+107,We'll look at that with the quarters going forward. ,10,0,0.0
+108,"And if you want to have a chat offline on how to back calculate these, it shouldn't be too difficult.
+
+Okay. ",22,1,0.045455
+109,"Just on the capitalized costs for this quarter, do you have an estimate of – on millions of dollars that's capitalized?
+
+",21,0,0.0
+110,"For which part of the project?
+
+",6,0,0.0
+111,"For the mine.
+
+",3,0,0.0
+112,"For open pit and underground, or are we talking about stage four development?
+
+",13,0,0.0
+113,"The underground, there is a quite a lot of capital development, so if you do have those numbers split out, that would be great.
+
+Right. ",25,0,0.0
+114,"But we don't have them at hand at the moment, George. ",12,0,0.0
+115,"Why don't we pick that up if Pierre can get back to you this afternoon?
+
+Okay. ",17,0,0.0
+116,That'll be good. ,4,0,0.0
+117,And just the last question on the inventory. The $8.,10,0,0.0
+118,"5 million inventory move, is there more to it than just the 3,600 ounces, because if you divide the $8.",21,0,0.0
+119,"5 million by the 3,600 ounces, it comes out at $2,300 per ounce, which, of course, the gold prices unfortunately not attuned. ",24,0,0.0
+120,"Is there more to it than just that?
+
+",8,0,0.0
+121,"It is the implementation of IFRIC 20 which we've described in the accounting rules, in the accounting note. ",19,0,0.0
+122,That's basically where the change comes in from previously. ,10,0,0.0
+123,"Again, that's something that I can do a break-up – breakdown and we can take it from there, which I can provide later this afternoon.
+
+Okay. ",26,0,0.0
+124,"Because obviously the impact on earnings, it's higher than it would normally be. ",14,0,0.0
+125,"And then just lastly on the depreciation, we noted that depreciation went from $18 million in Q4 to $6.",19,0,0.0
+126,"5 million in Q1, not a big decline on production. ",10,0,0.0
+127,"So, I'm just wondering why did depreciation fall by so much?
+
+",12,0,0.0
+128,It's a combination again. ,5,0,0.0
+129,One is the ounces and those items we write down on the ounces that we produce. ,16,0,0.0
+130,"And the other would be then again the introduction of IFRIC 20, and that's the treatment of the stripping. ",20,0,0.0
+131,"So, IFRIC 20 has a big impact on the numbers for the quarter.
+
+All right. ",15,0,0.0
+132,"So, we can look for that depreciation to be low for the rest of the year, is that the case? ",20,0,0.0
+133,"This is now the accounting rules and these are applied from here on.
+
+Correct. ",14,0,0.0
+134,"If we just look what we did previously, is that your waste would be capitalized and that would be depreciated or amortized at least over the units of production. ",29,0,0.0
+135,"What IFRIC 20 does, it actually brings that depreciation portion, which is then based on your stripping ratio back into your operating cost. ",23,0,0.0
+136,"So, it's a total change in the way that we've done it previously.
+
+Right.
+
+",16,0,0.0
+137,"And as you know, that is why things like IFRIC 20 does come in. ",14,0,0.0
+138,"So, the companies standardize on their treatment of the cash cost.
+
+Yes. All right. ",14,0,0.0
+139,"Well, let's chat later. Thank you.
+
+Sure, George.
+
+Hi. ",10,0,0.0
+140,"I'm just George Topping's colleague, [ph] Dave (19:02). ",11,0,0.0
+141,"Firstly, if we – about the run-of-mine stockpiles which you're saying decreased of 499,000 tonnes. ",16,0,0.0
+142,"When I'm trying to do the math, it seems like you mined 1.",14,0,0.0
+143,"075 million open pit and underground and you processed [ph] 1020 (19:19) from the mill and you stocked 264,000 tonnes from the dump leach, that shows that the stockpile has grown considerably around 210,000 tonnes. ",38,0,0.0
+144,"Can you just clarify that?
+
+",5,0,0.0
+145,Those numbers that you reeled off then don't really add up. ,12,0,0.0
+146,"I mean, there are actual numbers, but I can't follow what you're trying to do there.
+
+",18,0,0.0
+147,I was just trying to calculate what those – how much you drew from – how much oil you took from the inventory. ,21,0,0.0
+148,"So, when I add it up, what was mined in total, what was processed, including the dump leach I'm not getting the 499,000 tonnes decrease.
+
+",27,0,0.0
+149,"We can't calculate it that way because we don't know what went to low-grade stockpiles.
+
+",17,0,0.0
+150,"So, how much do you stockpile to the low grade?
+
+",10,0,0.0
+151,I don't know for the quarter. ,7,0,0.0
+152,"I can – we can probably calculate it from all those numbers, but – where are those numbers? ",16,2,0.125
+153,"So, the mining numbers, I'll probably not going to add all these up from these quarterly numbers. ",18,0,0.0
+154,"Or [indiscernible] (20:50) is that [indiscernible] (20:52) million, and is it – there's the, the [indiscernible] (21:05) of 499,000 tonnes, so that means descent, 504,000 tonnes from the pit that went to the dump. ",39,0,0.0
+155,"And then – what do we say, 264,000 tonnes went to the dump leach. ",14,0,0.0
+156,What do we add there? ,5,0,0.0
+157,"264,000 tonnes? ",3,0,0.0
+158,"So, it would be, I reckon – [indiscernible] (21:47). ",9,0,0.0
+159,"Maybe 235,000 tonnes to the low-grade stockpiles. Okay?
+
+Okay. ",10,0,0.0
+160,And what's the balance here right now? ,8,0,0.0
+161,"So that we can model it for the dump leach, if that's what's going to the dump leach going forward?
+
+",22,0,0.0
+162,"No, it's not going to the dump leach. ",9,0,0.0
+163,It's going to the low-grade stockpile. ,7,0,0.0
+164,"To the dump leach was the 264,000 tonnes.
+
+Okay. Thank you.
+
+",12,0,0.0
+165,This now concludes our conference call. ,6,0,0.0
+166,Thank you for attending. ,4,0,0.0
+167,You may now disconnect your line.,6,1,0.166667

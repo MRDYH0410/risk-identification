@@ -1,0 +1,530 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"And today, I am pleased to present Andy Davidson. ",9,0,0.0
+1,"Please begin your meeting.
+
+",4,0,0.0
+2,"So, Q3 gold production was up 15% on the second quarter to 93,624 ounces. ",15,0,0.0
+3,And we saw in the quarter really three drivers. ,9,0,0.0
+4,"Firstly, both open pit and underground grades improving steadily through the quarter. ",12,0,0.0
+5,"And secondly, mining rates from both the open pit and underground as well setting another record on both fronts. ",19,0,0.0
+6,"And thirdly, the ramp up in the expanded plant continuing well with a record quarterly throughput and nameplate capacity achieved in September, and that was just four months after commissioning began in May.
+
+",33,1,0.030303
+7,"Of course, you would've seen last week subsequent to the quarter end, we've revised our full year 2014 production guidance to 370,000 to 380,000 ounces. ",29,0,0.0
+8,"Despite the strong exit rate from the third quarter, we saw lower than expected plant productivity in October and also in the areas of the underground mine that are currently underdeveloped and we encountered some locally complex structures which offset some of the high-grade ore mineralization so we're starting where that was coming through at the end of the third quarter.
+
+",62,0,0.0
+9,"As a result of that, we have reduced our expected fourth quarter grade from the development ore in those areas. ",20,0,0.0
+10,"However, despite those short-term impacts, I think it's important to note some significant positive development. ",16,0,0.0
+11,"Firstly, despite the reduced forecast, the Q4 expected productivity levels imply output at the full, the expansion, post-expansion rate, the target rate of 450,000 to 500,000 ounces per annum.
+
+",31,0,0.0
+12,"And as Josef noted today in the release, in his comments, [indiscernible] (02:33) have occurred so soon after commissioning activities started in the second quarter represents really a solid achievement for the operations. ",34,0,0.0
+13,"So I think that shouldn't be overlooked.
+
+",8,1,0.125
+14,"And secondly, on the exploration front, we've had further positive results from the Sukari underground drilling which I've noted on page 6 of today's result. ",28,0,0.0
+15,"And that follows on from the results that we announced from the first half drilling program in the interim results.
+
+",20,0,0.0
+16,And these results really continue to lend further support to our expectation of continued growth of the resource to reserve mine life and our confidence really in the underground mine – the ability of the mine to sustain higher-grade ore delivery to the plant over the medium and longer term. ,49,0,0.0
+17,"So I think that sort of points towards the stability of the operation over the medium and longer term.
+
+",19,0,0.0
+18,"Thirdly, I referred to the positive development recently and as foreshadowed really in previous announcements, the government approval was received recently for the required increase in ammonium nitrate usage for the open pit. ",33,0,0.0
+19,"And that allows us to scale up material movements from the open pit towards the planned levels for the expanded operation and, therefore, puts the operation as a whole on a secure footing going forward.
+
+",35,0,0.0
+20,"So, with that said, I'm getting back to the Q3 results. ",12,0,0.0
+21,And cash cost of production in Q3 was $771 an ounce which is down slightly on the second quarter. ,19,0,0.0
+22,The cost to-date and further expected productivity gains in the fourth quarter means we've been able to retain our $700 an ounce full-year cost guidance despite the downward revisions for the full-year production number. ,35,0,0.0
+23,"So, that's another positive we feel. ",7,0,0.0
+24,"Obviously, the fourth quarter cash cost will be substantially better than the third quarter.
+
+",14,2,0.142857
+25,The third quarter basic earnings per share were $1.,9,0,0.0
+26,"39, which is up 40% on the second quarter. ",9,0,0.0
+27,The cash flow generation remained strong. ,6,0,0.0
+28,"EBITDA, just under $38 million in the quarter which is up 16% on the second quarter, and cash from operations at $31 million, which is up from $20 million in the second quarter.
+
+",33,0,0.0
+29,"So, there remains strong potential for further growth in Sukari. ",10,0,0.0
+30,"And as it was noted in the second quarter, the capital-intensive phase of this growth has now largely been complete, and we're looking towards free cash flow generation commencing in the second half. ",34,0,0.0
+31,I think you're starting to see that come through. ,10,0,0.0
+32,"Obviously, we're expecting it to come through to a greater extent as we go forward. ",16,0,0.0
+33,"But in the third quarter, we had in an increase in our cash, and liquid assets total to $140 million at the end of September from $133 million at the end of June.
+
+",33,0,0.0
+34,"And also, really, in recognition of the transition out of the investment phase, the operation capital-intensive phase, and the move towards free cash flow, the board declared an interim result, as you recall, and made an interim dividend of $10 million or $0.87 a share. ",46,1,0.021739
+35,"And this was paid out in early October.
+
+",8,0,0.0
+36,"So, I think that will do as a wrap, a summary. ",11,0,0.0
+37,"And I'll hand that over now, operator, please, for any questions.
+
+Thank you. ",14,1,0.071429
+38,[Operator Instruction] Our first question comes from the line of Brock Salier from GMP Securities. ,15,0,0.0
+39,Please go ahead. ,3,0,0.0
+40,"Your line is now open.
+
+",5,0,0.0
+41,"Good morning, Andy. ",3,0,0.0
+42,The first question comes on those undergrounds drill results. ,9,0,0.0
+43,I saw there was sort of anywhere from 30 to 200 meters under the current development. ,16,0,0.0
+44,"How long do you expect the turnaround before areas that far from current development are actually coming out into the production?
+
+Hi, Brock. ",23,0,0.0
+45,Thanks for that. ,3,0,0.0
+46,"Maybe one for Andrew or definitely one for Andrew. Andrew?
+
+",10,0,0.0
+47,"<A – [07BDDB-E Andrew Pardey]: Look, some of those results are, I'd say, months away from where development will go through those areas. ",23,0,0.0
+48,"They vary in areas sort of three months out from development schedule out through to 18-plus months.
+
+Perfect. ",18,1,0.055556
+49,Thanks very much. ,3,0,0.0
+50,"And Andy, you've already mentioned the 4Q costs, obviously implicit to your guidance coming in under $700. ",18,0,0.0
+51,"Can you comment, now the expansion is splitting down, what is the potential for cash cost to be sustainably under $700 going forward in the medium to long term?
+
+",29,0,0.0
+52,"Well, maybe I'll make it a brief comment then maybe Pierre can elaborate. ",14,0,0.0
+53,"But I think our initial target is 450,000 ounces to 500,000 ounces per annum. ",16,0,0.0
+54,"Obviously, you know very well and you're very bullish on our production profile, our outlook beyond that as we continue to optimize the project going forward but that's sort of an objective for the medium term, really.
+
+",39,0,0.0
+55,"So, I think with the 450,000 to 500,000 ounces per annum in mind, $700 is a good number to use for the life of the operation looking forward [indiscernible] (08:09) the foreseeable as a sort of ballpark figure. ",41,0,0.0
+56,"Obviously, we're working through the budget process and the guidance process for next year. ",15,0,0.0
+57,"So, we'll have more to say on 2015 guidance in a few months' time. ",15,0,0.0
+58,"So, that's probably all we can say on that at the moment really.
+
+",14,0,0.0
+59,"But, Pierre, maybe there's something you can add to that?
+
+",11,0,0.0
+60,"I think, yes, just looking at the Stage 4 process plant [indiscernible] (08:35) down now and we're getting to understand the process plant and the cost associated with it, I think I'm more and more comfortable with [indiscernible] (08:43)
+
+Thank you very much.
+
+Yes. ",48,0,0.0
+61,"I think as well, Brock, look on a per-tonne basis, the Q3 versus Q4 and you're seeing some – I think when you work the numbers through, you're seeing some productivity where efficiency, cost efficiency increases on Q2. ",39,0,0.0
+62,The dollar per tonne costs on mining and processing both came down on the second quarter. ,16,0,0.0
+63,"So I think broadly with – that's the trend we'd expect to continue.
+
+Understood. ",15,0,0.0
+64,"Thanks very much.
+
+Thanks, Brock. ",5,0,0.0
+65,"Okay, any other further questions? ",5,0,0.0
+66,"Operator, are you there? Sorry. ",5,0,0.0
+67,"Operator, are you there? ",4,0,0.0
+68,"Call for any other questions, yes? Right. Okay.
+
+",8,1,0.125
+69,"Do I need to ask you a question, Andy?
+
+Yeah. ",10,0,0.0
+70,"Where's the operator for the questions? Okay, right. ",9,0,0.0
+71,"I'm guessing we either have a technical problem or there really are no further questions, so I guess we'll just sit and wait for a while.
+
+",28,2,0.071429
+72,"I'm just [ph] phoning the accounting (11:50) to see if there is a problem.
+
+",16,0,0.0
+73,"Apologies for the delay, everyone. ",5,1,0.2
+74,We have been disconnected. ,4,0,0.0
+75,"However, our next question comes from the line of Cailey Barker from Numis. ",13,1,0.076923
+76,Please go ahead with your question. ,6,0,0.0
+77,"Your line is now open.
+
+",5,0,0.0
+78,"Hi, Andy, about the wait.
+
+Hi, Cailey.
+
+",7,0,0.0
+79,Just a question – a couple questions. ,6,0,0.0
+80,One is just going back to the costs in – that we're going to expect in Q4. ,17,0,0.0
+81,"I mean, for you to get under the sort of $700, that would imply that the strip ratios are going to remain low. ",23,0,0.0
+82,"Is that a fair assumption and presume that, say, your stripping will increase more like next year than this quarter.
+
+Andrew?
+
+",21,3,0.142857
+83,"Yes, that is correct. ",4,0,0.0
+84,"The pit's down in the lower stages, as people would have seen from the site visit. ",17,0,0.0
+85,"So a very low strip ratio for the remainder of this year.
+
+Okay. Thanks. ",14,0,0.0
+86,"And Andrew, what could we expect for strip ratio-wise now for next year?
+
+",13,0,0.0
+87,"Next year, you're going – the next year strip ratio with the CapEx frequency, that strip ratio would be around 4.5:1 to 5.5:1.
+
+Lovely. Thank you. ",30,0,0.0
+88,"And then, just my sort of second question was on – in terms of the underground. ",15,2,0.133333
+89,"Obviously, grade, you hope to get back up to that sort of 8.",13,0,0.0
+90,5 grams per tonne level. ,5,0,0.0
+91,"What about throughput, I mean, productivity level. ",7,0,0.0
+92,"So are you hoping to sort of sustain this sort of 250,000-tonnes-a-quarter type level and through into next year?
+
+Underground production. Yes. ",23,0,0.0
+93,"We're expecting to maintain those sort of tonnages coming out from the underground.
+
+Great. Lovely. ",16,0,0.0
+94,That was all for me. ,5,0,0.0
+95,"Thanks very much.
+
+Thanks, Cailey.
+
+",5,0,0.0
+96,Our next question comes from the line of [ph] Vikas Chaudhary (14:43). ,13,1,0.076923
+97,Please go ahead with your question. ,6,0,0.0
+98,"Your line is now open.
+
+Morning, gentlemen. ",7,0,0.0
+99,"First of all, I'm really disappointed in the sense that EBIT guidance for production, as you may recall at the half-yearly conference, I did raise some questions, you know, how realistic it was. ",34,0,0.0
+100,"I mean, it is very positive that we are expanding, but I would actually hope the management is a bit more realistic with their ambitions. ",25,0,0.0
+101,"I mean, the way the share price is now is just a reflection of where the things are. ",18,0,0.0
+102,"And just to build on that, again, looking at this, this cost guidance is at $700. ",16,0,0.0
+103,"So far, that is roughly 10% above what the guidance is. ",11,0,0.0
+104,"So is there something the management would be actually looking at perhaps to revise?
+
+No. ",15,2,0.133333
+105,"Look, just to your first point, there's never a good time, obviously, to downgrade guidance. ",16,0,0.0
+106,"And really, the first point to make, I suppose in relation to the timing of this is we did have a strong exit rate from the third quarter. ",28,0,0.0
+107,"The productivity levels as we left the quarter in end of September beginning of October were strong on all fronts, as we've noticed. ",24,0,0.0
+108,"And you can see the average sort of numbers in the comments I made earlier.
+
+",15,0,0.0
+109,"So really, we felt at that time, that's four to six weeks ago, there's a good realistic chances of closing it on guidance. ",25,0,0.0
+110,"So that was the thought process then, obviously, things have changed through October and that's the reason for our change in expectation.
+
+",23,0,0.0
+111,"With regard to costs, obviously, we've got productivity gains in the fourth quarter. ",14,0,0.0
+112,We had a strong uptake implied in the fourth quarter and in terms of ounces produced. ,16,0,0.0
+113,And that's obviously going to translate through to the cost per ounce as well. ,15,0,0.0
+114,"And together with the efficiency gains, they are coming through, a part of the ramp-up in the operation, sort of the efficiencies of scale, if you like, then that's going to bring costs we expect back into line with the $700 an ounce for the full year. ",48,0,0.0
+115,"They're somewhat back-end weighted for the fourth quarter, but as is production and it should come out. ",18,0,0.0
+116,"And it says – as we say, there's no change to our $700 an ounce full-year expectation for those reasons.
+
+Right. ",21,0,0.0
+117,"Well, I mean, again, it remains to be seen. ",9,0,0.0
+118,"I mean, the lowest you have achieved in the year, it was in the first quarter, I believe, that was $693-odd. ",21,1,0.047619
+119,"But, as said, that remains to be seen. ",8,0,0.0
+120,"Well, my other quick question is looking at my notes, I believe at the half-yearly conference, that the whole force of the court case may be concluded by March or April next year. ",33,5,0.151515
+121,"But looking at the language now, I mean, are you envisaging it may take much longer than that now? ",19,1,0.052632
+122,"if you make a comment on that please?
+
+",8,0,0.0
+123,"I don't think we've already given a date such as that; March, April. ",15,0,0.0
+124,The fact of the matter is we've never had a time line. ,13,0,0.0
+125,"We've never had a timetable, I should say, for the court process. ",13,1,0.076923
+126,"And we've always alluded to the fact that there's potential for the court process to be lengthy, and we've done that since the start of the appeal process the beginning of last year.
+
+",36,1,0.027778
+127,It clearly is lengthy; it clearly is a bureaucratic process. ,10,3,0.3
+128,We remain of the view very strongly that we expect a positive outcome. ,13,0,0.0
+129,We continue to enjoy the full support of government. ,9,0,0.0
+130,We continue to operate. ,4,0,0.0
+131,We have done through the whole process. ,7,0,0.0
+132,We continue to believe that the court case is a distraction. ,11,1,0.090909
+133,I understand the effects on the share price and the headline risk to it. ,14,0,0.0
+134,"And we would like it resolved as well, as soon as possible. ",12,0,0.0
+135,"But as I've said, we've not been to give guidance on – specific guidance on timing of when the court process is likely to be resolved. ",27,1,0.037037
+136,"That remains the case.
+
+",4,0,0.0
+137,I appreciate that. ,3,0,0.0
+138,"I mean, one can never gives solutional guidance or solutional deadline in court matters. ",14,0,0.0
+139,But I recall very clearly the whole force that it may get concluded. ,13,0,0.0
+140,There may be a hearing in about March or April to conclude the matter. ,14,3,0.214286
+141,"But just looking at the language, I mean, are we expecting that it may take much longer in the foreseeable future? ",21,1,0.047619
+142,"That's all I'm trying to ask.
+
+",8,0,0.0
+143,"As I said, there's no change to our expectation of the fact that we haven't put a timetable, can't guide on timing. ",25,0,0.0
+144,"So there's been change to that.
+
+Okay. Thank you.
+
+Thank you.
+
+",12,0,0.0
+145,Our next question comes from the line of [indiscernible] (19:24) from Schroder. ,13,1,0.076923
+146,Please go ahead with your question. ,6,0,0.0
+147,"Your line is now open.
+
+Hi, Andy. ",7,0,0.0
+148,"Thank you for taking the call.
+
+Hi there.
+
+",8,0,0.0
+149,"I was wondering if you can give us briefly an outlook on gold prices, where do you think they should bottom and where is the marginal cost producer operating at right now?
+
+I'm sorry. ",35,0,0.0
+150,"I would love to give you an outlook on the gold price that you could depend on or hold anymore weight, versus any other forecast you might see but...
+
+",29,2,0.068966
+151,"Just maybe your thoughts would be appreciated.
+
+I'm sorry. ",10,0,0.0
+152,"I didn't catch that last bit.
+
+",7,0,0.0
+153,Just your thoughts would be appreciated. ,6,0,0.0
+154,"Just very briefly.
+
+",3,0,0.0
+155,"Well, very briefly on the long-term – very briefly, medium and long term; bullish. ",13,0,0.0
+156,"But I have no idea what it's going to do in the next few months.
+
+Thank you. ",18,0,0.0
+157,"And what about the marginal producer, where do you think is their gold price is assumed at?
+
+",17,0,0.0
+158,"Again, I don't think really it's our place to comment on – in this kind of forum on our peer group. ",22,0,0.0
+159,It's really a call for our results. ,8,0,0.0
+160,"So probably the question better directed, in any case, to some of the analysts out there that covered the peer groups. ",21,2,0.095238
+161,"But I think just generally...
+
+Okay.
+
+",6,0,0.0
+162,We are in a very competitive cost position. ,8,0,0.0
+163,We do focus very strongly on costs. ,7,0,0.0
+164,"We believe we're very much in the lower half of the peer group, and we'll remain there. ",19,0,0.0
+165,We have an expectation for $700 an ounce of cash operating cost going forward. ,14,0,0.0
+166,"And when you translate that to an all-in, sort of, basis, I'd say we're in ballpark of $900 an ounce to $950 an ounce in the worst-case scenario for that going forward.
+
+",34,0,0.0
+167,Essentially the worst-case scenario being base case production forecast noting that we have upside potential beyond that. ,17,0,0.0
+168,But if an ounce is produced and therefore on cost per ounce but that's all to be delivered in the future. ,22,0,0.0
+169,"But I think on the current forecast, we are in a very competitive cost position.
+
+Okay. ",16,0,0.0
+170,"Thank you so much.
+
+Thank you.
+
+",6,0,0.0
+171,Our next question comes from the line of Stephanie Bothwell from Bank of America Merrill Lynch. ,16,1,0.0625
+172,"Please go ahead.
+
+Yes. Hi. ",5,0,0.0
+173,"Good morning, everyone, and thanks for taking the call. ",9,0,0.0
+174,"Two very quick, hopefully, financial-related questions from me, in the third quarter, you made $4.",15,1,0.066667
+175,8 million in advance payment for the government. ,8,0,0.0
+176,"And can you give us an indication of what you expect for the rest of 2014?
+
+",16,0,0.0
+177,"And then secondly on the exploration expenditure, can you just confirm to us what you intend to spend on exploration for 2014? ",22,0,0.0
+178,"And in light of the current weakness in the gold price, on how you expect the exploration expenditure to sort of trend as we go into next year? Thanks.
+
+Hi, Stephanie. ",31,0,0.0
+179,"I'll just deal with that last bit, actually because it's more sort of longer term. ",17,0,0.0
+180,And Pierre can talk about the numbers in more detail. ,10,0,0.0
+181,"But I think just generally, there's no change to our exploration strategy going forward, either in Egypt with Sukari, which is very focused on the underground drilling, which is delivering significant returns to the exploration dollar spend in terms of further potential for high-grade additions to the resource reserve there – resource reserve base. Sorry.
+
+",55,0,0.0
+182,"And then also outside of Egypt, the main focus is Burkina Faso and we're pushing ahead there because we believe very strongly as we did when we acquired Ampella earlier this year. ",33,0,0.0
+183,There is significant geological potential there. ,6,0,0.0
+184,"And short-term changes in the gold price in the interim haven't changed that outlook or our strategy or reasons or ability to continue to fund that.
+
+",27,0,0.0
+185,"But Pierre, perhaps you could talk a bit more about the actual sort of expenditure levels this year and next.
+
+",20,0,0.0
+186,"I think we've always been looking at spending around – difficult to say this, around $20 million in a year, an exploration around that region depending on what we find. ",30,2,0.066667
+187,And I don't think we will change it at this point. ,12,0,0.0
+188,"We will keep being bullish on exploration and spend the money to see if we can extend ore bodies.
+
+Okay. Thanks. ",21,0,0.0
+189,"And then on the advanced payments, should we anticipate any further payments in the fourth quarter?
+
+",16,0,0.0
+190,"Go on, Pierre, sorry. ",4,0,0.0
+191,I was just going to say that no decision has been made in that respect. ,15,0,0.0
+192,"But Pierre, perhaps you...
+
+",4,0,0.0
+193,We haven't any – entered any discussion at this point with government at all. ,14,0,0.0
+194,"So, there's no question about that at the moment.
+
+Okay. Okay. Thank you. ",14,0,0.0
+195,And perhaps just one follow-up on I think the point that Andy made earlier. ,14,1,0.071429
+196,"So the $900 and $950 all-in, which I think that you talked about for base case production, just to confirm, is that on the 450,000 ounces to 500,000 ounces, that being the base case?
+
+Yes. ",37,0,0.0
+197,"Stephanie, that's just really working through our disclosure that we had for sometime in the presentations and looking forward. ",20,0,0.0
+198,"You'll recall in our presentations, we've had that forward-looking CapEx guidance of $80 million to $100 million per annum when we were in the sort of steady state for the next year onwards, i.e. ",37,0,0.0
+199,"once we got through all of the expansion CapEx, as we have done now, really.
+
+So, the 0.",18,0,0.0
+200,"5 million ounces, that translate to $160 million to $200 million an ounce, a bit more ahead of SG&A and you're up at around $900 an ounce on top of it, the $700 cash operating cost and including the royalty, of course, [indiscernible] (25:42) So, I think in the region of $900, slightly above, but $950 might be a bit high even. ",65,1,0.015385
+201,"But on that basis, yes, that's just working through the numbers that we can disclose. ",16,0,0.0
+202,"We don't disclose [indiscernible] (25:55)
+
+Okay. I'm sorry. ",11,0,0.0
+203,Just one very quick follow-up. ,5,0,0.0
+204,"Just remind me what percentage of your cost base is derived from oil, so energy cost.
+
+Pierre? ",17,0,0.0
+205,"Pierre, did you catch that question?
+
+Yes. ",7,0,0.0
+206,"I reckon we've been spending about 25% of our cost on energy.
+
+Okay. Perfect. ",15,0,0.0
+207,Thank you very much. ,4,0,0.0
+208,"[indiscernible]
+
+(26:23) Okay.
+
+Thanks, Stephanie.
+
+",6,0,0.0
+209,"Thanks a lot. Bye.
+
+",4,0,0.0
+210,Our next question comes from the line of Yen Voo from Nomura. ,12,1,0.083333
+211,"Please go ahead with your question.
+
+Hi. Good morning. ",9,0,0.0
+212,Just two questions. ,3,1,0.333333
+213,"First one is with now that Juneau Mine is suffering from current weakness in gold price and Centamin's free cash flow coming in next year, are you looking to more M&A opportunities? ",34,0,0.0
+214,"And secondly, on the current civil unrest at Burkina Faso, do you expect to see any difficulties in the licensing at the Batie West gold exploration? Thank you.
+
+Hi, Yen. ",30,2,0.066667
+215,"Just on – I mean on the M&A front, we're always looking at that. ",15,1,0.066667
+216,We're always reviewing. ,4,0,0.0
+217,We're always looking at potential opportunities. ,7,0,0.0
+218,We've got nothing imminent. ,5,0,0.0
+219,No sort of – nothing that we would point to as suggesting we might do anything in the very short term. ,20,1,0.05
+220,"But we continue to look and do due diligence where necessary.
+
+Okay.
+
+Yes. ",13,0,0.0
+221,"Andrew, maybe some comments on the Burkina Faso?
+
+",8,0,0.0
+222,"We've got ongoing exploration. Hello?
+
+Sorry. Go ahead.
+
+",9,0,0.0
+223,"Well, we can assess that we've got that big land holding there and we're systematically going through the process of exploring that. ",24,0,0.0
+224,"And we're also – we are on the outlook for other opportunities should the right thing to come up.
+
+",19,0,0.0
+225,You mentioned that there would be a resource update in due course. ,12,0,0.0
+226,"Is that in the matter of months or are we looking to end of first half next year?
+
+",18,0,0.0
+227,We're in no rush to do a resource update. ,10,0,0.0
+228,"We're focusing on the drilling and expanding on what we already have.
+
+Okay. ",14,0,0.0
+229,"And so back on my question on the civil unrest at Burkina, you wouldn't see something similar that has happened in Egypt for Batie West?
+
+",26,1,0.038462
+230,"Well, the small issue that happened in Burkina Faso, we saw no problems at all. ",15,2,0.133333
+231,"The operation, we kept drilling down on-site and field. ",9,0,0.0
+232,And all our usual supplies are still travelling to sites. ,10,0,0.0
+233,"And we saw no issues at all.
+
+",7,0,0.0
+234,And our next question comes from the line of Bart Jaworski from Davy. ,13,1,0.076923
+235,Please go ahead with your question. ,6,0,0.0
+236,"Your line is now open.
+
+Morning, guys.
+
+Morning, Bart.
+
+",9,0,0.0
+237,First question on the October throughput rates that were a little bit lower than expected. ,15,0,0.0
+238,"Can you just give us a color why that occurred and did that correct in what you've seen so far in November?
+
+",23,0,0.0
+239,"Look in October, we've made a decision early October, we're going to reline the new SAG mill with a different set of liners. ",25,0,0.0
+240,"And so, we went ahead and we did that reline. ",10,0,0.0
+241,And we didn't see the expected ramp-up that we were really hoping for with those liners. ,17,0,0.0
+242,That's really what it was. ,6,0,0.0
+243,"It took us longer to get them settled down than what we were expecting.
+
+Okay. Great. ",16,0,0.0
+244,"And I guess, given the Q3 lower underground grades than you guys were initially expecting, has that impacted your longer-term forecast for what you can get in terms of grades for the sort of medium to long term? ",38,0,0.0
+245,"And maybe if you can comment on the actual numbers you're expecting for, say, next year?
+
+No. ",18,0,0.0
+246,It's not going to really impact longer term what we've seen locally on the development levels [indiscernible] (30:20) We didn't see the grades that we expected from the drilling we've done in front. ,38,0,0.0
+247,"And it was basically, it's been a geologically complex area, more so than what we've seen in the other areas when we've gone through doing developments.
+
+Okay. ",30,0,0.0
+248,"So, no change to that?
+
+No.
+
+Okay. ",7,0,0.0
+249,"I guess, just getting back to the Q4 cost question. ",10,0,0.0
+250,"Just back calculating things, it looks like if you're assuming 120,000 ounces, say, for next quarter, your cash costs would have to be sort of sub-$600, and is that realistic? ",33,0,0.0
+251,"First, am I sort of on the right track there? ",10,0,0.0
+252,"And secondly, is that driven by just purely low strip?
+
+Yes. ",11,0,0.0
+253,"It's driven basically by the mining rates, yes, so the low stripping. ",13,0,0.0
+254,And you would be looking – you're right with your calculations. ,11,0,0.0
+255,"You will be looking at approximately $70 million cost for the quarter.
+
+",12,0,0.0
+256,"Sorry, I didn't hear the last part there.
+
+",9,0,0.0
+257,"You would be looking at around about $70 million for the quarter.
+
+Okay. Great. ",14,0,0.0
+258,"And Andy, the dividend in – the final dividend, when can we expect an announcement on that or is that still forthcoming?
+
+",21,0,0.0
+259,"Well, we hope to say more about that in the annual results.
+
+Okay. ",13,0,0.0
+260,"And then lastly on the October 7 date that kind of came and went on the court case because of the holidays, was there a new date set for the next court case or maybe I missed that?
+
+There was. ",40,5,0.125
+261,It's in February. ,4,0,0.0
+262,"But we don't make any – again, it's a process. ",11,0,0.0
+263,"It's another hearing in the process, and that's for next year, and we're not expecting a resolution on that date [indiscernible] (32:14)
+
+Okay. ",27,0,0.0
+264,"So February, do you have a date?
+
+25th. 25th.
+
+",9,0,0.0
+265,"February 25 as the next one and then you expect at least another one after that?
+
+",16,0,0.0
+266,"As I said, we haven't been – it hasn't been stated that our next hearing will be held for a judgment, so as we've been with the previous hearing.
+
+Yes. Got you. Okay. ",35,2,0.057143
+267,That's all for me. ,5,0,0.0
+268,"Thanks very much.
+
+",3,0,0.0
+269,"Thank you, Bart.
+
+",3,0,0.0
+270,"As there are no further questions, I will turn the conference back to you for the final comments.
+
+",18,1,0.055556
+271,"Thanks very much and thanks very much, everyone, for joining us on the call and for your questions. ",18,0,0.0
+272,And we look forward to speaking to you next time. ,10,0,0.0
+273,"Thanks a lot.
+
+",3,0,0.0
+274,This now concludes our conference call. ,6,0,0.0
+275,Thank you all for attending. ,5,0,0.0
+276,You may now disconnect your lines.,6,1,0.166667

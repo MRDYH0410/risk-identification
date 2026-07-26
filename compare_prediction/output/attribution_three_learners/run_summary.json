@@ -1,0 +1,16 @@
+{
+  "splits": 30,
+  "learners": [
+    "Logistic",
+    "Ensemble",
+    "FT-Transformer"
+  ],
+  "model": "Model_C",
+  "ensemble_weights": [
+    0.5,
+    0.5
+  ],
+  "ft_epochs_fixed": 10,
+  "method": "outer-validation permutation/occlusion",
+  "outer_label_tuning": false
+}

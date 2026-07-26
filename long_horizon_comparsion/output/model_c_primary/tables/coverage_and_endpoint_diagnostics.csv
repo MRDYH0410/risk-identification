@@ -1,0 +1,13 @@
+﻿event_time_band,target_lead_q,is_bankruptcy,companies,median_calls_available_to_date,event_date_sources
+0-4,2.0,0,36,34.5,"{""compustat_delisting_date"": 25, ""legacy_finance_reference_fallback"": 11}"
+0-4,2.0,1,14,29.0,"{""compustat_delisting_date"": 13, ""legacy_finance_reference_fallback"": 1}"
+4-8,6.0,0,47,33.0,"{""compustat_delisting_date"": 34, ""legacy_finance_reference_fallback"": 13}"
+4-8,6.0,1,35,23.0,"{""compustat_delisting_date"": 32, ""legacy_finance_reference_fallback"": 3}"
+8-12,10.0,0,47,31.0,"{""compustat_delisting_date"": 34, ""legacy_finance_reference_fallback"": 13}"
+8-12,10.0,1,35,14.0,"{""compustat_delisting_date"": 33, ""legacy_finance_reference_fallback"": 2}"
+12-16,14.0,0,53,27.0,"{""compustat_delisting_date"": 38, ""legacy_finance_reference_fallback"": 15}"
+12-16,14.0,1,41,10.0,"{""compustat_delisting_date"": 38, ""legacy_finance_reference_fallback"": 3}"
+16-20,18.0,0,50,24.5,"{""compustat_delisting_date"": 37, ""legacy_finance_reference_fallback"": 13}"
+16-20,18.0,1,43,7.0,"{""compustat_delisting_date"": 40, ""legacy_finance_reference_fallback"": 3}"
+20-24,22.0,0,51,20.0,"{""compustat_delisting_date"": 38, ""legacy_finance_reference_fallback"": 13}"
+20-24,22.0,1,35,8.0,"{""compustat_delisting_date"": 34, ""legacy_finance_reference_fallback"": 1}"

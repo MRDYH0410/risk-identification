@@ -1,0 +1,183 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Good day, and welcome to the Bsquare Corporation's First Quarter 2022 Earnings Call. ",14,0,0.0
+1,"Today's conference is being recorded.
+
+",6,0,0.0
+2,"At this time I would like to turn the conference over to Ralph Derrickson, President and CEO. ",17,0,0.0
+3,"Please go ahead, sir.
+
+Thank you. ",6,0,0.0
+4,"Good afternoon, investors and welcome to the Q1 2022 Bsquare Quarterly Earnings Call. ",13,0,0.0
+5,"Joining me on today's call is Bsquare's CFO and COO, Chris Wheaton. ",14,0,0.0
+6,"Chris and I appreciate your interest in Bsquare and thank you for taking the time to be with us this afternoon.
+
+",21,0,0.0
+7,"Okay, with that out of the way, let's turn our attention now to the first quarter of 2022. ",19,0,0.0
+8,Overall Q1 2022 was a better quarter for us than last quarter. ,12,0,0.0
+9,We saw improvements in the Partner Solutions revenue and gross profit. ,11,0,0.0
+10,We kept our losses from operations relatively flat and we cut our quarterly cash burn nearly in half. ,18,1,0.055556
+11,"Our Partner Solutions business segment continues to be an important source of cash and, as you will hear more about, a vital avenue to growing revenue for our connected device product offerings.
+
+",32,2,0.0625
+12,"On the call last quarter, I said we would be initiating the marketing of our connected device products, specifically Device Hardening and SquareOne, and that is what we've done. ",30,0,0.0
+13,These initial efforts have allowed us to gather important data and to establish a baseline for decision making regarding future marketing spending. ,22,0,0.0
+14,"These sales and marketing programs are well instrumented, allowing us to learn rapidly, adjust and iterate our messages and tactics. ",20,0,0.0
+15,"Bsquare is emerging from a long period of financially induced marketing silence, and the climb out of dormancy will require focused sales and marketing efforts to achieve our objectives. ",29,2,0.068966
+16,"I am pleased we've achieved these critical first marketing steps at a sustainable burn rate, and I believe these investments will in time help return us to break even and ultimately to profitability.
+
+",34,3,0.088235
+17,Let me leave it at that for now and have Chris take us through the details of the first quarter of 2022. ,22,0,0.0
+18,I'll get back to our plans for the future following Chris' remarks. ,13,0,0.0
+19,"Over to you, Chris.
+
+",4,0,0.0
+20,"Thank you, Ralph. ",3,0,0.0
+21,"And good afternoon, investors. ",4,0,0.0
+22,"As Ralph mentioned, the first quarter of 2022 marked the first full quarter of increased investment in building awareness for Bsquare's solutions for IoT device makers. ",27,0,0.0
+23,"Our marketing campaigns are designed not only to reach customers who are building connected devices, but also to re-establish our position as a source of valuable expertise in the increasingly complex world of IoT operations. ",35,0,0.0
+24,"We believe we've now reached the stage of Bsquare's turnaround where an investment in marketing stands a reasonable chance of delivering intended results of return to growth.
+
+",29,1,0.034483
+25,The first quarter of 2022 also marked a change in the recent trajectory of our revenue. ,16,0,0.0
+26,"While it's far too early to declare a cause and effect relationship between our marketing spend and revenue growth, we believe we now have products we're talking about, customers who are interested in what we're saying and selling, and a portfolio of technologies that can meet an increasingly broad spectrum of requirements. ",55,3,0.054545
+27,"Ralph will expand on our efforts to attract new customers after I provide a closer look at our Q1 2022 financial results.
+
+",22,0,0.0
+28,I'll start with a comparison of the quarter just ended to the fourth quarter of 2021. ,17,0,0.0
+29,"Total revenue for the first quarter of 2022 increased $700,000 or 7% over the fourth quarter of 2021. ",19,0,0.0
+30,"This rise in revenue was driven by relatively strong performance in our Partner Solutions segment, partially offset by temporary delays in Edge to Cloud revenue. ",25,2,0.08
+31,"Total gross profit shows a similar pattern with a $200,000 quarter-over-quarter increase, strength in Partner Solutions and timing based softness in Edge to Cloud.
+
+",25,0,0.0
+32,"To unpack these results, let's first take a closer look at the Partner Solutions segment where notably large one-time order and an encouraging uptick of orders in March provided a $1 million increase in first quarter revenue over the fourth quarter of 2021. ",44,0,0.0
+33,"We're hopeful that this is the beginning of a trend for 2022, and we're investing marketing dollars in a concerted effort to accelerate this growth as the pandemic recedes. ",31,0,0.0
+34,"That being said, and as we've noted before, our customer supply chains have been damaged, particularly by ongoing chip shortages, and their own production schedules are still choppy. ",29,0,0.0
+35,We're not forecasting their recovery to be linear and accordingly we anticipate continued revenue variability in the Partner Solutions segment. ,21,0,0.0
+36,"Nonetheless, for nearly three decades, Bsquare has been there for our OEM customers and we'll be ready when they are.
+
+",21,2,0.095238
+37,First quarter gross profit in the Partner Solutions segment was $1.,11,0,0.0
+38,"6 million, and the segment's gross margin rate was 17.",11,0,0.0
+39,"3%, both the dollars and rate were improvements over the fourth quarter of 2021 and were aided by product mix and the large one time sale I noted earlier, which carried above average margins Additionally, we recorded a quarterly increase in Microsoft product rebates, which we recognize as a reduction in our cost of goods sold for the segment.
+
+",59,0,0.0
+40,"Turning attention now to the Edge to Cloud segment, a $400,000 decrease in quarterly revenue stemmed primarily from timing issues related to one key customer, both the timing of our work with them and the timing of their deployment of our technologies to their customers. ",46,0,0.0
+41,"The circumstances have caused a delay in segment revenues, but the effects are known to be temporary. ",17,4,0.235294
+42,We believe that full year results for 2022 will be consistent with our expectations for the segment. ,17,0,0.0
+43,"As a result of the revenue shortfall for the quarter, gross profit dollars and gross margin rate both declined for Edge to Cloud. ",23,2,0.086957
+44,"Our cost of goods sold remained relatively constant in this segment, which means that the $400,000 revenue decrease has a direct and commensurate effect on margins. ",27,0,0.0
+45,"Gross profit decreased by $200,000, driving our gross margin rate temporarily negative.
+
+",13,0,0.0
+46,Moving on now to operating expenses. ,6,0,0.0
+47,"Compared to the prior quarter selling, general and administrative expenses increased while research and development expenses decreased. ",17,0,0.0
+48,"Part of both variances were related to reclass of personnel between these two categories, and as such, total operating expenses provides the most useful basis for quarter-over-quarter comparison. ",28,1,0.035714
+49,Total operating expenses in the first quarter were $2.,9,0,0.0
+50,"4 million, an increase of $200,000 compared to the fourth quarter. ",12,0,0.0
+51,"Much of this increase was due to marketing related expenditures, while the balance was due to a relatively large one-time vendor credit in Q4 that did not reoccur in Q1 and some incremental personnel related expenses in Q1 that were not present in Q4.
+
+",44,0,0.0
+52,"Overall, we expect our quarterly operating expenses to be relatively consistent with some incremental increases in marketing occurring throughout the year. ",21,0,0.0
+53,"We'll be monitoring our spending closely and adjusting as needed to ensure that we're on a path to achieve the needed return on these investments.
+
+",27,0,0.0
+54,"Throughout 2021 and into the first quarter of 2022, we invested in the development of the two new product offerings announced in late 2021, SquareOne, a secure device management SaaS solution and Device Hardening, a solution to configure operating systems for IoT deployments. ",43,0,0.0
+55,These products form the foundation of our plans for future growth. ,11,0,0.0
+56,"In the first quarter of 2022, our product development investment totaled $400,000, of which approximately $100,000 was capitalized on our balance sheet as internally developed software. ",28,0,0.0
+57,"The remaining $3,000, as shown on the income statement, is research and development expense. ",15,0,0.0
+58,"This investment is a direct reflection of our ongoing transformation to a product company.
+
+",14,0,0.0
+59,"Overall, loss from operations for the first quarter of 2022 was $900,000, flat to the fourth quarter's operating loss of roughly the same amount. ",26,0,0.0
+60,"Net loss for the quarter was also $900,000 or $0.",11,0,0.0
+61,"05 per diluted share, which compares to a net loss of $800,000 or $0.",15,1,0.066667
+62,04 per diluted share in the fourth quarter of 2021. ,10,0,0.0
+63,"As of March 31, 2022, our cash balance was $39.",10,0,0.0
+64,"4 million, a decrease of $600,000 compared to December 31, 2021. ",12,0,0.0
+65,This measured investment of cash is in line with the expectations we've been seeking to convey in prior calls. ,20,0,0.0
+66,"We have cash in the bank that we will seek to deploy intelligently to drive revenue.
+
+",16,3,0.1875
+67,"Some of the cash will be put toward continued product development, such as SquareOne and the Device Hardening solution mentioned earlier. ",21,1,0.047619
+68,Some of our cash will be invested in awareness building so that our device maker customers think of Bsquare when they and their customers are faced with the operational challenges inherent in IoT deployments. ,34,2,0.058824
+69,"While we will continue to manage our cash prudently, we will seek reasonable opportunities to invest in pursuit of growth.
+
+",20,2,0.1
+70,"I'll now turn it back to Ralph for some additional insight into our planned investments in Bsquare's future and the contributions our first quarter business activities have made towards those objectives.
+
+",33,0,0.0
+71,"Thank you, Chris. ",3,0,0.0
+72,"At the top of the call, I talked about launching our connected device products. ",14,0,0.0
+73,"Let's start with some context for that product strategy as it's critical to understanding our path to returning to profitability.
+
+",22,0,0.0
+74,"Since our founding, we have been known as the systems software people that get embedded devices to market. ",18,0,0.0
+75,That expertise is the most common reason people choose to work with us today. ,14,0,0.0
+76,"We're good at systems software, and we're a great business partner. ",13,0,0.0
+77,"As our customers' embedded products have become part of systems of devices, their hard problems have changed, and so we have changed in response. ",24,3,0.125
+78,"Today, we serve one market, device makers, with a suite of products that include OS licensing, Device Hardening, a solution to configure operating systems for IoT deployments and SquareOne, a secure system for remotely monitoring and managing connected devices. ",39,0,0.0
+79,"Our product suite allows us to engage and serve our customers throughout their lifecycle.
+
+",14,0,0.0
+80,"Last quarter, we shared that we would be shifting our marketing strategy from being product focused to customer centric with the concentration on device makers. ",25,0,0.0
+81,And it is exactly what we've done. ,8,0,0.0
+82,"As a reminder, we define device makers as equipment makers whose success and brand reputation relies on the quality, security, connectivity and operational integrity of their products. ",27,0,0.0
+83,"Device makers build and sell products that are increasingly deployed and operated as part of critical business systems and/or IoT environments.
+
+",22,0,0.0
+84,"Our first quarter marketing initiatives included the launch of an initial awareness campaign focused on device maker pain points and the corresponding Bsquare solutions, a digital search campaign intended to drive website activity and improve our product visibility, and the publication of a series of thought leadership content highlighting Bsquare's position on industry trends and topics including cybersecurity, IoT lifecycle management and cost saving for device makers. ",68,0,0.0
+85,These initiatives have laid the foundation on which to position Bsquare as a thought leader and solutions expert for connected device makers. ,22,0,0.0
+86,"We were pleased to see that our efforts yielded increases in web activity and website activity, awareness of our new product offerings and increased engagement with our existing customers.
+
+",29,0,0.0
+87,There are numerous conversations in-flight with existing OS licensing customers. ,10,0,0.0
+88,These conversations both validate our connected device business hypothesis and provide the opportunity for cross-selling our Device Hardening and SquareOne products. ,21,0,0.0
+89,We intend to build on Q1 efforts throughout 2022 with additional investments in sales and marketing as well as product development. ,21,0,0.0
+90,"I want to stress that while we intend to invest, we will continue to do so at a pace and level that is sustainable, guided by data and builds on success. ",31,0,0.0
+91,"But we are optimistic, it is not clear how quickly these efforts will bear fruit. ",15,1,0.066667
+92,For planning purposes we assume we would not see revenue from Device Hardening or SquareOne until the second half of 2022. ,21,2,0.095238
+93,"It doesn't mean we won't see revenue sooner, but expectations need to be tempered by the reality that we only just launched our marketing after a long period of quiet.
+
+",32,0,0.0
+94,"In addition to building connected device customer relationships, we are cultivating connected device partnerships. ",14,0,0.0
+95,"Business and technology partners are an essential mechanism for tapping into the full potential of the connected device market, and they are a key element of our customer acquisition and revenue growth strategies. ",33,0,0.0
+96,The partnership with Intel announced last quarter continues to evolve as we integrate their vPro technology into our SquareOne product. ,20,0,0.0
+97,"The inclusion of Intel vPro's active management technology makes SquareOne, one of the most comprehensive device management tools by providing customers with the ability to remotely power devices up and down, even in the event of OS failure and to isolate compromised devices.
+
+",44,1,0.022727
+98,We also know that some of our OS licensing customers will be strong partners and have initiated discussions with them regarding scenarios where their customers would benefit from our connected device product suite. ,33,0,0.0
+99,"We're exploring how to turn them into channel partners for accelerating growth.
+
+",13,0,0.0
+100,We are not alone in identifying the connected device opportunity and take note that the competitive environment is intensifying. ,19,0,0.0
+101,We view this changing environment as validation of the enormous potential of the connected device market. ,16,0,0.0
+102,"It's clear that the problems faced by device makers are real and persistent, and that other smart people working independently have arrived at the same conclusion; there's a big opportunity. ",32,5,0.15625
+103,"One huge advantage for Bsquare, we have been serving these customers with system software since our founding and in that time we have helped thousands of companies build and sell millions of embedded devices.
+
+Okay. ",35,0,0.0
+104,We've covered a lot of ground and I hope that I've helped you understand a bit more about the opportunity and our approach. ,25,0,0.0
+105,It is still very early and there is much more to come. ,12,0,0.0
+106,"As customers allow and partnerships develop, we will be sharing more. ",11,0,0.0
+107,"In the meantime, I hope our track record of prudent financial management will give you confidence that we're not going to spend wildly. ",24,2,0.083333
+108,"But when appropriate, we will spend on initiatives that will accelerate our return to profitability.
+
+",15,1,0.066667
+109,"Before we open up for questions, I want to cover one administrative matter that we addressed in our 10-Q filing today. ",21,1,0.047619
+110,"Our annual shareholder meeting will not be held in June, but will take place later this year. ",17,2,0.117647
+111,"Further details will be forthcoming as we finalize that date.
+
+",10,2,0.2
+112,"Chris and I, look forward to sharing more with you as we move forward. ",14,0,0.0
+113,Thank you for your time today. ,6,0,0.0
+114,"And, operator, please open the line for questions.
+
+Okay. ",9,1,0.111111
+115,Operator Thank you very much. ,5,0,0.0
+116,"Investors, thank you for your time today and your interest in Bsquare. ",12,0,0.0
+117,"If you would like to arrange a follow-up call, please email us at investorrelations@bsquare.com. ",16,0,0.0
+118,"Thank you and have a good afternoon.
+
+",7,0,0.0
+119,And this concludes today's call. ,6,0,0.0
+120,Thank you for your participation. ,5,0,0.0
+121,You may now disconnect.,4,1,0.25

@@ -1,0 +1,579 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Good afternoon. I'm Tom Fitzsimmons, Director of Investor Relations for Avid. ",12,0,0.0
+1,I'd like to welcome you to today's call. ,10,0,0.0
+2,"With me today are Louis Hernandez, Jr.",7,0,0.0
+3,", Avid's President and Chief Executive Officer; and John Frederick, Executive Vice President, Chief Financial and Administrative Officer.
+
+",18,0,0.0
+4,These statements are subject to risk and uncertainties that could cause actual results to differ materially from those expressed or implied by such statements. ,24,2,0.083333
+5,"Also, these statements are based on expectations as of today, October 21, 2014. ",13,0,0.0
+6,"And we expressly disclaim any obligation or undertaking to update or revise these statements whether as a result of new information, future events or otherwise. ",25,2,0.08
+7,"Please review the description of these statements and the risk factors described in our reports filed with the SEC.
+
+",19,2,0.105263
+8,"In addition, we have presented a number of non-GAAP financial measures that we use to monitor our business, including non-GAAP operating results, adjusted EBITDA and free cash flow, all of which are defined and reconciled to the comparable GAAP measure in tables accompanying the release of our results. ",48,0,0.0
+9,These non-GAAP measures reflect how Avid manages its businesses internally. ,10,0,0.0
+10,"Our non-GAAP measures may vary from how other companies present non-GAAP measures.
+
+",12,2,0.166667
+11,Non-GAAP financial measures are not based on a comprehensive set of accounting rules or principles. ,15,0,0.0
+12,"Our non-GAAP information supplements and is not intended to represent a measure or performance in accordance with, or disclosures required by Generally Accepted Accounting Principles. ",25,0,0.0
+13,"When analyzing Avid's operating performance, investors should not consider these non-GAAP financial measures as a substitute for net income or other measures prepared in accordance with GAAP.
+
+",28,0,0.0
+14,"We also reference bookings and backlog, operational metrics we use to measure our business. ",14,0,0.0
+15,Our definition of bookings and backlog are included in our SEC filings and financial press releases. ,16,0,0.0
+16,"You may replay this conference call by going to the Investor Relations page of our website and clicking on the Events & Presentations tab.
+
+",23,0,0.0
+17,"And now, I'd like to turn the call over to our President and Chief Executive Officer, Louis Hernandez, Jr.
+
+Thanks, Tom. ",22,0,0.0
+18,"Good afternoon, everyone, and welcome. ",5,0,0.0
+19,"We're very pleased to have accomplished yet another major step in our journey with the filing of our Q2 results, which now brings us current with our SEC filing requirements. ",31,0,0.0
+20,"As I mentioned in our last call, John and the team have done a tremendous job in driving this long process to a close in a timely and methodical manner. ",30,0,0.0
+21,"We've also filed our application for relisting with NASDAQ and believe we could be trading on NASDAQ later this quarter.
+
+",21,0,0.0
+22,"Since our current management team joined Avid less than two full years ago, not only have we been busy with this unexpected restatement, but we've also made a significant progress on our ambitious transformation strategy. ",36,0,0.0
+23,"As you recall, we completed an intense initial evaluation of the company, formulated a strategic vision and went immediately to work and executing this strategy.
+
+",25,1,0.04
+24,"During our last call, I reviewed our insights on the changing industry dynamics and those critical pain points that are impacting our business model for our customers. ",27,0,0.0
+25,I also discussed the sizable economic opportunity for Avid as we help solve those problems and reassert our role as the industry thought leader. ,24,3,0.125
+26,"I went into some detail about our strategic vision, our three-phase transformation designed to address the key industry pain points while driving improved growth and profitability here at Avid.
+
+",29,0,0.0
+27,"Well, today, I'd like to give you an update on how we're doing in executing that strategy and our growth plans. ",23,0,0.0
+28,"I'll start with sharing some key financial and operating metrics, which we believe will provide some insights into how our plan is working. ",24,1,0.041667
+29,"I'll touch on a few new product and service announcements that are designed specifically to leverage the power of our industry-defining platform and examples of our customers who are benefiting from the Avid Everywhere vision, enabling them to solve some of their most painful issues.
+
+",46,0,0.0
+30,"And finally, I'll talk a little more about the competitive landscape and how that impacts our plan specifically as it relates to our cloud and subscription offerings.
+
+",28,0,0.0
+31,I'd like to review some selected financial and operating information which offer some insights into how we're progressing with the execution of the strategic vision I talked about before. ,31,0,0.0
+32,"And John will be expanding on those in just a few minutes.
+
+",12,1,0.083333
+33,"Based upon the results that we've seen so far and our outlook, we're raising our 2014 guidance for adjusted EBITDA and providing a range for both bookings and free cash flow. ",33,0,0.0
+34,"The increase in adjusted EBITDA guidance is a result of better than expected conversion of bookings to revenue, an improved product mix and continued execution of our cost-saving initiatives.
+
+",29,0,0.0
+35,"During the first half of 2014, we observed an improvement in the rate of bookings that were converted to revenue, which we believe represents a trend that we'll continue to see for the remainder of the year. ",38,1,0.026316
+36,"The improved product mix is driven by an acceleration of bookings in our newer higher growth and higher profitable products and, conversely, lower bookings in the deemphasized or less profitable products.
+
+",31,0,0.0
+37,You may recall from our last call that we discussed how overall bookings have stabilized after a period of inconsistency and decline. ,22,0,0.0
+38,"We also described, soon after joining the company, how we completed a product rationalization analysis. ",15,1,0.066667
+39,"And to give you a little more detail, this included determining which parts of the value chain were growing, which parts we're participating in, which products led to higher cross-selling and what the profitability profile was for each of the related products and our service offering. ",47,0,0.0
+40,"And it was based on this analysis that we began to deemphasize lower growth and less profitable products and emphasize and also build products that were designed to generate higher growth and higher profitability.
+
+",34,0,0.0
+41,The success of this strategy has resulted in more profitable product mix that I described earlier. ,16,0,0.0
+42,"And if you give effect to those products that we've been deemphasizing, the bookings growth has increased well above industry growth rates. ",23,0,0.0
+43,"As a result, while overall bookings are muted by lower bookings from less profitable products, the mix provides greater comfort towards accelerated adjusted EBITDA.
+
+",24,0,0.0
+44,"On the cost side, we continue to see a positive impact from our cost savings initiative as our adjusted operating costs continue to decrease. ",24,0,0.0
+45,"In fact, non-GAAP operating expenses had decreased by $3 million over the last six months. ",15,0,0.0
+46,"We see an opportunity for additional cost savings as most of the efforts that we've done so far had been focused on non-personnel expenses, preserving our resources to execute on our strategy. ",33,0,0.0
+47,"And we think there is more of such expenses available to reduce.
+
+",12,0,0.0
+48,"Now, revenue visibility has also increased as backlog from transactions after 2010 have increased by about $34 million or 9% since the end of 2013. ",25,0,0.0
+49,"In addition, new platform sales of Avid Everywhere are more than double the comparable period and the newly launched subscription bookings have shown impressive initial adoption reflecting broad acceptance of our strategy. ",32,0,0.0
+50,"Now, you may recall that the Avid Everywhere product strategy allows us to deliver existing products more efficiently, add new products in higher-growth areas and makes it easier to cross-sell and up-sell.
+
+",32,0,0.0
+51,"Now, Avid Everywhere is ideally suited for our larger enterprise clients, but it also allows us to more aggressively price and package our solutions to the independent professional market. ",29,0,0.0
+52,"So, this flexible pricing structure for subscription in cloud-based delivery options will also increase our recurring revenue.
+
+",17,1,0.058824
+53,"Now, a good example of the Avid Everywhere related surge is the momentum in platform unit sales. ",17,0,0.0
+54,"Through June of this year, platform unit sales on a trailing 12-month basis have more than doubled the same period of last year, reaching nearly 1,000 units, all of which represent opportunities to expand our participation in our customers' technology spend. ",42,2,0.047619
+55,"And a significant portion of these sales are to some of the largest and most influential media organizations in the world, who seem to be adopting our platforms the soonest.
+
+",30,0,0.0
+56,"As you recall, we soft-launched our subscription offering for Media Composer just a few months ago. ",16,1,0.0625
+57,"And we've been pleased so far with the adoption even without the help of a formal marketing campaign.
+
+",19,0,0.0
+58,Our subscription cloud offerings allow us to address the need of the independent professional market in a way that can be priced and package more competitively to that market. ,29,0,0.0
+59,"Now, just imagine for a minute that somebody can use the same tools that are used for television shows such as Game of Thrones or movies such as the Life of Pi or Gravity for only $49 a month via the cloud.
+
+",42,0,0.0
+60,"Historically, we've seen independent professionals who felt abandoned by Apple with Final Cut Pro or maybe they turned Adobe as they were the only viable down-market option. ",28,2,0.071429
+61,Most in the industry appreciate that few can match the capabilities and breadth of Avid's offerings. ,17,0,0.0
+62,"But without a cloud or subscription option, they were largely priced out of using the best-in-class Avid product suite. ",19,0,0.0
+63,"Well, now, with Media Composer offered on a subscription basis, those same professionals have the ability to access the best tools with a pricing model that works for them.
+
+",29,0,0.0
+64,"So, we'll be more actively marketing the Media Composer towards the end of the year and more completely in early 2015 when additional modules of the Avid suite will be made available creating what we feel will be the most comprehensive cloud-based suite in the industry, well beyond the simple creative tools that some of our competitors offer.
+
+",59,1,0.016949
+65,"Now, you'll also note that the first of our cloud-based subscription offerings will be what we consider to be anchor products, such as Media Composer, because this will not only allow us to drive revenue for new markets, but will also create a platform for future cross-selling in these new market opportunities.
+
+",53,6,0.113208
+66,"As a reminder, we'll continue to offer flexible license alternatives in addition to the subscription cloud offerings, and we predict that larger enterprise clients will more carefully adopt the newer pricing models, while the independent professional market will likely be the early adopters of our cloud and subscription offerings. ",50,3,0.06
+67,"And, that's what we're seeing so far.
+
+",9,0,0.0
+68,"In addition to our expanded product suite, we're engaging more deeply with our community, which is an important part of our strategy to provide a better return on investment by having a clear view of the clients' needs, led by an impressive group of leaders in the industry such as Richard Friedel, who is the EVP and GM of Fox Networks; David Rabinowitz, the SVP of Technology for Univision; Barak Moffitt, who is the Head of Strategic Operations for Universal Music. ",82,0,0.0
+69,"A good measure of our community engagement is the membership in our Avid Customer Association or the ACA, which hopefully you've heard about by now. ",26,0,0.0
+70,It's been talked about quite a bit in the industry. ,11,0,0.0
+71,"And we're excited to report that we now have over 1,300 members compared to the 800 or so we had back in April when we first launched the ACA.
+
+",31,0,0.0
+72,"Let me move over now to product innovations, and I'd like to share just a few of our newer Avid Everywhere platform-enabled innovations that we announced last month and how these can drive growth while supporting a more efficient business model for our customers. ",45,0,0.0
+73,"Now, just to remind you, you may recall that sharing common services on a single platform that can run both our applications and third-party applications is what makes [ph] Everything (12:51) more efficient and more integrated, and this is what has really captured the excitement about the industry to have this shared common platform, the Avid MediaCentral Platform.
+
+",59,0,0.0
+74,And let me give you a couple of examples of why this is so powerful. ,15,0,0.0
+75,"So, let me take something that we recently announced called the Avid Resolution Independence. ",14,0,0.0
+76,It's an example of this strategy on full display. ,10,0,0.0
+77,"So, you probably know that the world is adopting higher and higher resolution to make the media experience richer. ",19,2,0.105263
+78,"So, imagine for a minute that a change as simple as 4K will require every vendor in the value chain to make investments. ",23,1,0.043478
+79,"So, from the camera manufacturer to the vendors involved in the entire production process, even the consumer electronic manufacturers, so you at home can enjoy that 4K experience.
+
+",28,0,0.0
+80,"In fact, just last month at IBC, almost every vendor had something to say about their proprietary approach to the 4K upgrade. ",22,0,0.0
+81,So every vendor has to address it in the value chain. ,11,0,0.0
+82,"And our customers, after making this significant investment, gets the look forward to the next [indiscernible] (13:58) upgrade when 8K comes around. ",23,0,0.0
+83,And they basically throw out everything they've invested in and they do it all again. ,16,0,0.0
+84,"And this is how our industry works and one reason why that business model is under so much pressure.
+
+",19,0,0.0
+85,"Well, with that Avid MediaCentral Platform that I discussed, this allows us to take a totally different approach to solving the problem at the platform layer. ",26,3,0.115385
+86,We can solve it once and allow it to be available for everyone. ,13,0,0.0
+87,"Now, Avid Resolution Independence is the foundational solution to this high-resolution problem. ",12,1,0.083333
+88,"Let me explain how it works.
+
+",6,0,0.0
+89,We basically address this at the architectural level. ,8,0,0.0
+90,"So if you think about your smartphone and the shared services that each of the apps have, this is underneath it all so that each app can take advantage of this shared service. ",33,0,0.0
+91,That's how we solve that at the architectural level. ,10,0,0.0
+92,It's a more – it scales fluidly with any resolution across the entire workflow. ,14,0,0.0
+93,"So that may mean 4K today, 8K tomorrow, and who knows, 64K, even hundred 128K, there is really no architectural limit. ",21,0,0.0
+94,"It recognizes where you are on that journey and it adapts to it either on proxy or native.
+
+",18,0,0.0
+95,"So, this is a pretty dramatic breakthrough on how to save the industry a lot of money much more efficiently and still solve this transition that we're in. ",29,0,0.0
+96,"So, remember, a fundamental part of Avid Everywhere is choice and flexibility, and this is what we're delivering with Avid Resolution Independence.
+
+",23,0,0.0
+97,"The MediaCentral Platform is agnostic to resolution, demonstrates we think a quantum leap forward in this age of rapidly accelerating resolution. ",21,0,0.0
+98,And it's – you probably begin to appreciate just much more cost efficient. ,13,0,0.0
+99,"It's a more sustainable option for our customers to keep pace with this accelerating technology, Now, I am not going to go over a long list, but another innovation that I thought you might be interested in that demonstrates the power of the platform is something we call the Connectivity Toolkit.
+
+",52,6,0.115385
+100,"Now, let me again remind you of the problem. ",9,0,0.0
+101,The problem is that this is such a fragmented industry with so much proprietary technology. ,15,0,0.0
+102,The industry is spending a disproportion amount of their budget just keeping everything connected. ,14,0,0.0
+103,"And with things such as 4K, it just exacerbates the problem. ",11,1,0.090909
+104,So we wanted to end this issue with a simple yet powerful set of tools. ,15,0,0.0
+105,So we launched a technology toolkit that allows anyone to connect to one of the most broadly used media technology platforms in the world simply and easily. ,27,0,0.0
+106,"The initial response had been overwhelming with hundreds of companies wanting to use this capability to connect to our platform and integrate more seamlessly.
+
+",24,0,0.0
+107,"Now, we've recently revealed the first set of certified partners who have leveraged this connectivity integration to seamlessly join the platform and make their products available in the Avid Marketplace using the Connectivity Toolkit. ",35,0,0.0
+108,"So now customers can make technology decisions knowing that these partners are already integrated with Avid's products and enjoying the benefits of that shared MediaCentral Platform without having to pay for expensive and cumbersome interfaces.
+
+",36,1,0.027778
+109,"In fact, the vendors that are connected to the platform can take advantage of that Avid Resolution Independence that I just described earlier. ",23,0,0.0
+110,"That's solving their own resolution issues, again, by sharing the capabilities of a common platform. ",16,0,0.0
+111,"And for Avid, it allows us to participate much more broadly across the workflow to clearly demonstrate the value proposition and to extend our product offerings to include those of our partners in a efficient and highly repeatable manner.
+
+",39,2,0.051282
+112,"So, we've made all kinds of other product announcements. ",10,0,0.0
+113,"They're too numerous to mention, but I did want to mention – touch on one last item, which is on our services side. ",23,0,0.0
+114,"Our Global Services organization unveiled the Avid Advantage, which is setting a new standard for services in our industry. ",19,0,0.0
+115,Digital media technology services is around a $21 billion market and growing. ,12,0,0.0
+116,"And in fact, we are seeing more and more clients proactively look to us to support them in maximizing their workflow productivity because we have such a comprehensive suite. ",29,0,0.0
+117,"And in some cases, they actually want us to manage their infrastructure for them.
+
+",14,0,0.0
+118,"So, with the strategic nature of Avid Everywhere vision, we're seeing larger and more complex discussions with clients who are looking for services that complement our product suite, and we see this as one more opportunity to deepen relationship with customers and better access a large and growing market.
+
+All right. ",52,0,0.0
+119,"So, let me give you just a couple of examples. ",10,0,0.0
+120,We think that value proposition is probably best told through examples of how our customers are using our products to solve their most painful issues while driving more meaningful participation across their workflow. ,33,0,0.0
+121,"And we're excited that the units that I talked about, the adoption is very broad and deep adoption in almost every part of the world, from Brazil to Qatar, to New Zealand, to Chad, to Korea, to Kurdistan. ",39,4,0.102564
+122,"And it's really across all segments, broadcast station groups, film, audio, et cetera. ",14,0,0.0
+123,"I mean, we're talking about customers like Al Jazeera, Sinclair Broadcast, ITV, Grupo Televisa down in Latin America, MBC, TV Globo, all of these clients have adopted major components of Avid Everywhere.
+
+",33,0,0.0
+124,"And so, let me give you a couple of examples real quick. ",12,0,0.0
+125,"So, let's take dock10. ",5,0,0.0
+126,"dock10 is a leading European media service provider of cutting-edge content creation, management, and distribution services. ",16,0,0.0
+127,"And they run what many consider the most technically advanced, high-definition production facility in Europe, that's why I mention them.
+
+",21,0,0.0
+128,"They've implemented a fully integrated end-to-end workflow, all focused on the MediaCentral Platform. ",14,0,0.0
+129,"The new Avid workflow covers the entire content lifecycle from studio to post-production, all the way to archive and distribution, just what we talked about with Avid Everywhere, because this enables dock10 to greatly extend the reach of their business by allowing collaboration with geographically dispersed teams via the cloud, all working in real time on projects that are housed in their highly resilient, secure and protected UK headquarters.
+
+",69,0,0.0
+130,Let me give you one more example. ,7,0,0.0
+131,"Closer to home here, CBS News, they're adopting Avid Everywhere to fuel their upcoming CBS Interactive project, a much talked about next-generation project, Web streaming channel that will produce original content and repurpose existing content to fill a 24-hour interactive news channel. ",43,2,0.046512
+132,"Now, CBS News has adopted the Avid MediaCentral Platform for ingest and playout news production, remote collaboration and content distribution across multiple social media and online video platforms such as Brightcove, YouTube, Twitter and Facebook, all using Avid Everywhere. ",39,0,0.0
+133,"These customer success stories demonstrate, we think, the opportunity for Avid as more and more media enterprise and professionals get on the platform.
+
+",23,0,0.0
+134,"Now, as many of you know, we service some of the largest media companies and most renowned creative professionals in the industry mostly for broadcast video and audio, but we also have a pretty strong client base in both government and education. ",42,0,0.0
+135,"Now, the Avid Everywhere approach allows each of these groups to tailor the offering for their unique needs in a much more efficient way. ",24,0,0.0
+136,"But I wanted to touch on some of the advantages Avid has.
+
+",12,0,0.0
+137,You see some of the major advantages that we offer include a comprehensive suite that extends well beyond linear editing. ,20,0,0.0
+138,"It includes creative tools for audio, for songwriting, for broadcast, for video, in addition, providing tools to help with distribution, asset management, production management and a wide range [ph] of storage (22:07) options. ",34,0,0.0
+139,"With our MediaCentral Platform and applications such as Media Composer and Pro Tools to be offered through both on-prem and out – and cloud basis, we think we're very well positioned to participate in that growth.
+
+All right. ",38,0,0.0
+140,"So, hopefully, you found this update helpful and share our excitement over the economic opportunity ahead of us. ",18,0,0.0
+141,We're very pleased to be current with the SEC reporting and look forward to trading on NASDAQ again here in the near future. ,24,0,0.0
+142,"You can see that we've been making progress on our transformation strategy and pleased that it's showing up in our results.
+
+",23,0,0.0
+143,The increasing guidance for adjusted EBITDA is a reflection of the acceptance of our strategy in the market. ,18,0,0.0
+144,"And despite the results so far, we are still very early in our journey in solving the industry's most important issues, leveraging our brand and distribution in a way that we think will create higher growth and higher profits.
+
+",40,1,0.025
+145,"Now, I'd like to thank again our investors for their patience and support. ",14,0,0.0
+146,"Since we had our first business update call about a month ago, we've had a chance to talk with many of you and are genuinely appreciative of the support and great feedback we have received. ",36,0,0.0
+147,We look forward to continuing these discussions in person in the coming months. ,13,0,0.0
+148,"And in fact, we're planning on embarking on a comprehensive and intensive schedule of one-on-one and small group meetings to make a more direct connection with you and share our vision for the industry and Avid's opportunity for value creation.
+
+All right. ",44,0,0.0
+149,"With that, I'd like to introduce John Frederick, our Executive Vice President, Chief Financial and Administrative Officer, to review more detailed financial results. John?
+
+",25,0,0.0
+150,"Thank you, Louis. ",3,0,0.0
+151,"As you can imagine, we're pleased to have filed our second quarter results and now be current with our ongoing SEC requirements. ",23,0,0.0
+152,The team has been working extremely hard to get to this significant milestone and we look forward to moving forward in a more normal cadence of financial reporting. ,28,0,0.0
+153,"I'd also like to echo Louis's comments and thank the investor community for their patience and support throughout this process.
+
+",22,0,0.0
+154,"So, before I discuss the results, I wanted to touch on the status of our NASDAQ listing. ",17,0,0.0
+155,"On October 8, we filed our application for relisting on the NASDAQ Stock Exchange. ",14,0,0.0
+156,"Since this is a NASDAQ process, we can't provide definitive time frames for conclusion, but we do believe that we could be relisted before the end of the year.
+
+",30,0,0.0
+157,"Turning to the business, we talked a lot about our strategic vision and about our three-phased operating transformation designed to create value through both growth and efficiency. ",27,0,0.0
+158,"Because there's so much happening in a relatively short period of time, it's important to identify the right metrics to accurately measure performance.
+
+",25,0,0.0
+159,"On our last call, we discussed how bookings, adjusted EBITDA and free cash flow were all effective measures to gauge our performance. ",22,0,0.0
+160,We believe that our Q2 results demonstrates a good progress. ,10,0,0.0
+161,"Bookings for the second quarter were $128 million, a 6% increase over the same quarter last year, and the fourth consecutive quarter of growth.
+
+",24,0,0.0
+162,"On a trailing 12-month basis, bookings increased about 4% annually. ",10,0,0.0
+163,"It's good to see that bookings have stabilized over the past few quarters and, in fact, we've seen above-market growth rates in these product lines that are central to the Avid Everywhere framework.
+
+",35,0,0.0
+164,This growth has been muted somewhat by a number of product lines which we've deemphasized as they were low in low-growth segments or low margin or not strategically relevant in the long term. ,34,0,0.0
+165,An example of strategically important product lines includes our platform products. ,11,0,0.0
+166,"On a unit basis, sales of our platform products in the last 12-month period are more than double the comparable period.
+
+",21,0,0.0
+167,Our solutions are designed to address some of the most intense industry pain points with platform sales are relatively small but an absolutely key anchor component of our overall solution sale. ,31,0,0.0
+168,"Outside of the platform, which is usually about 8% to 10% of our total deal value, the typical deal includes many of our other products like editors, media, ingest, playout servers and storage, the deal size can be comparatively large. ",40,0,0.0
+169,"In fact, the larger and larger portion of our overall bookings are generated from transactions that include the platform.
+
+",19,0,0.0
+170,"In Q2, about a third of our bookings came from deals that included the platform, which is up from about 16% in the preceding year. ",25,0,0.0
+171,"These platform sales not only help fuel current bookings growth, but also serves as an anchor for future cross-selling, which is the major component of our growth strategy. ",28,0,0.0
+172,"However, larger deal sizes have led to longer sales cycles that is more typical of an enterprise solution sales cycle. ",20,0,0.0
+173,"This longer sales cycle, coupled recently with the elongation of the restatement, has added to bookings variability.
+
+",17,0,0.0
+174,Adjusted EBITDA was $10.,4,0,0.0
+175,7 million for Q2 and about $30.,7,0,0.0
+176,7 million for the first half of 2014 and approximately $70.,11,0,0.0
+177,1 million on an LTM basis. ,6,0,0.0
+178,"As we see growth from higher-margin products and continued cost improvements, we've gained more confidence in our view of 2014 estimated adjusted EBITDA. ",24,0,0.0
+179,"We continue to believe that 2014 establishes an adjusted EBITDA floor from which we can expect to improve.
+
+",18,0,0.0
+180,Free cash flow was a positive $2.,7,0,0.0
+181,7 million as compared to a use of $2.,9,0,0.0
+182,7 million in the same quarter last year and up significantly from the first quarter 2014 free cash flow use of $14 million. ,23,0,0.0
+183,"Contributing to both positive adjusted EBITDA and free cash flow results was a continued decline in operating expenses.
+
+",18,0,0.0
+184,"As a demonstration of our operational efficiency, second quarter non-GAAP operating expense was down sequentially and year-over-year by about 2%. ",20,0,0.0
+185,"As Louis discussed, we also believe there are some key, additional key operational metrics that will translate directly into value creation, namely, platform unit sales, ACA member growth and subscription adoption.
+
+",31,1,0.032258
+186,We believe it's important for us to measure platform sales as it informs us about our ability to deeper penetrate our customers' wallet. ,24,0,0.0
+187,"While important, and it's still a little premature to disclose subscription metrics since we launched it late in Q2, and we anticipate sharing our progress on this once we have a few more data points behind us.
+
+",38,1,0.026316
+188,All of these financial and operational data points correlate to the success of our initiatives and reflect the hard work of the team over the past 18 months to move beyond this first phase of our operating transformation. ,38,0,0.0
+189,"So, I'll now shift to our operating results on both a GAAP and non-GAAP basis.
+
+",16,0,0.0
+190,"As a reminder, the tables in our press release provide a description and reconciliation of non-GAAP to GAAP results. ",19,0,0.0
+191,"As we discussed in some detail during our last call, the impact of the burn down of pre-2011 deferred revenue was meaningful. ",22,0,0.0
+192,"In the second quarter, we had approximately $24 million of revenue from pre-2011 transactions down from $31 million in the second quarter of 2013.
+
+",24,0,0.0
+193,"This $7 million decrease can obviously mask the underlying performance for revenue, gross margin as well as operating performance. ",19,0,0.0
+194,Revenue for the second quarter of 2014 was $124.,9,0,0.0
+195,6 million as compared to $141.,6,0,0.0
+196,3 million from the second quarter last year. ,8,0,0.0
+197,"This year-over-year decline is attributable to the pre-2011 revenue burn down and the timing of revenue recognition related to certain transactions that shifted to the third quarter.
+
+",27,0,0.0
+198,"For the second quarter of 2014, GAAP and non-GAAP gross margin were 59.5% and 59.",16,0,0.0
+199,"7%, respectively, compared to GAAP and non-GAAP gross margins of 61.2% and 61.",14,0,0.0
+200,"7%, respectively, in the same period last year. ",8,0,0.0
+201,"The decline primarily related to the lower pre-2011 revenue amortization, although we did see an improvement in our direct product margins on bookings on a year-over-year basis and expect that trend to continue as we experience higher growth in some of our more profitable product lines.
+
+",46,0,0.0
+202,GAAP operating expenses were $76.,5,0,0.0
+203,"6 million, essentially unchanged from the same period in 2013. ",10,0,0.0
+204,Second quarter GAAP operating expenses included approximately $6.,8,0,0.0
+205,"7 million of restatement-related expenses.
+
+",5,0,0.0
+206,Non-GAAP operating expenses were $67.,5,0,0.0
+207,"7 million in the second quarter of 2014, as compared to $69.",12,0,0.0
+208,1 million in 2013. ,4,0,0.0
+209,"This decline in non-GAAP operating expenses is attributable to savings resulting from operational initiatives primarily related to lower head count and personnel costs, as well as cost savings generated by our efforts on managing indirect procurement. ",36,0,0.0
+210,"So, as an example, our companywide travel and entertainment expenses were down about 12% for the second quarter as compared to the prior year.
+
+",24,0,0.0
+211,Partially offsetting this reduction was an increase in marketing costs related to the Avid Connect event just prior to NAB. ,20,0,0.0
+212,"If you remember, this was our first Avid Customer Association or ACA event at which we launched Avid Everywhere. ",19,0,0.0
+213,"As we've mentioned before, ACA is one of our strategic pillars and a key area for growth for us.
+
+",20,0,0.0
+214,"For the second quarter of 2014, non-GAAP operating profit was $6.",11,0,0.0
+215,7 million as compared to $18.,6,0,0.0
+216,2 million in the same period in 2013. ,8,0,0.0
+217,"On a year-to-date basis through June 30, 2014, non-GAAP operating profit was $22 million, as compared to $32 million in the first half of 2013. ",25,0,0.0
+218,"I note that the $10 million decline in the first half non-GAAP operating income includes $50 million less of pre-2011 deferred revenue amortization.
+
+",23,0,0.0
+219,"So, next, I'd like to turn to the balance sheet. ",11,0,0.0
+220,"At June 30, 2014, our cash balance was $23 million, with $5 million drawn on our credit facility for working capital purposes. ",22,0,0.0
+221,We expect to repay all amounts under our credit facility during the fourth quarter of 2014. ,16,0,0.0
+222,"Restatement-related payments continue to impact our cash balance and we expect about another $14 million to $16 million of these payments from June 30, 2014, forward. ",26,0,0.0
+223,"The majority of these payments will occur in 2014, but there could be some residual payments that carry over into the first quarter of 2015.
+
+",25,0,0.0
+224,"Accounts receivable as of June 30 was $49 million, representing a DSO of approximately 36 days, which compares to a DSO of 39 days in the first quarter. ",28,2,0.071429
+225,"It's important to note that until the amortization of pre-2011 revenue dissipates, changes in DSO may not be representative of working capital management effectiveness.
+
+",25,0,0.0
+226,"Inventory at the second quarter was $55 million, which reflects a reduction of over $5 million from the end of 2013 and approximately $8.",24,0,0.0
+227,5 million from the same point last year. ,8,0,0.0
+228,Our inventory continues to trend down as we improve our sales forecasting process and become more efficient with our supply chain. ,21,0,0.0
+229,Our annualized inventory turns for the second quarter were 3.,10,0,0.0
+230,7 turns as compared to 3.,6,0,0.0
+231,"4 turns in the same period last year.
+
+",8,0,0.0
+232,"Deferred revenue as of June 30, 2014, was $430 million, which compares to $467 million at the end of 2013 and $514 million at the end of June 30 last year. ",31,0,0.0
+233,"Deferred revenue was lower due to the amortization of pre-2011 transactions, masking growth for more recent sales activities. ",18,0,0.0
+234,"In fact, our deferred revenue balance at June 30 included $126 million related to pre-2011 revenue as compared to $150 million at March 30 and $176 million at December 31, 2013.
+
+",31,0,0.0
+235,"Backlog as of June 30, 2014, was $543 million as compared to $559 million at the end of 2013. ",19,0,0.0
+236,"After normalizing for the impact of the pre-2011 deferred revenue, backlog of $470 million increased by $34 million or 9% from the end of the 2013. ",26,0,0.0
+237,"In addition to the three metrics we discussed earlier, we believe the backlog is another positive indicator reflecting our improved revenue visibility.
+
+",22,0,0.0
+238,"So now that we've discussed our progress through Q2, I'll provide some updated guidance for the full-year 2014. ",20,0,0.0
+239,"Specifically, adjusted EBITDA is expected to be in a range of $64 million to $72 million or approximately 12% to 13% of revenue, up from $58 million to $65 million prior – which represents our prior guidance. ",36,1,0.027778
+240,"We continue to believe that this margin represents a floor from which we can continue to improve over time.
+
+",19,0,0.0
+241,Annual bookings are expected to grow between zero and 3% as compared to the point estimate of 3% growth we previously shared. ,22,0,0.0
+242,"And we expect free cash flow generation to be in a range of $15 million to $20 million as compared to the point estimate of $20 million in our last update.
+
+",31,0,0.0
+243,"The increase in guidance for adjusted EBITDA really is just a reflection of our improved expectations of bookings conversion to revenue and from higher product margins and continued cost reduction realization for the remainder of the year.
+
+",37,0,0.0
+244,These updates to our bookings and cash flow guidance reflect a few learnings. ,13,0,0.0
+245,"First, as Louis mentioned earlier, growth in our newer higher margin products is accelerating and contributing more to the bottom line. ",21,0,0.0
+246,"However, as we rationalize our product portfolio and deemphasize less profitable product, it's having a temporary drag on our overall bookings growth.
+
+",23,0,0.0
+247,"In fact, and as we become more strategically relevant to our customers by providing solutions that address some of the industry's most intense pain points, average deal sizes increase, and the selling cycle now is more like a traditional enterprise selling cycle, thus, longer and has more period-to-period variability. ",50,0,0.0
+248,"This combined with the elongation of the restatement began to have a more meaningful impact on certain deals as customers were deferring decisions until we either filed the restatement, became current with our filings or were successfully relisted on NASDAQ.
+
+",40,3,0.075
+249,"As we've successfully achieved two of these three milestones and expect to be trading on NASDAQ again by the end of the year, we therefore anticipate that this is a temporary phenomenon and won't impact our long-term growth outlook. ",41,1,0.02439
+250,It's also noteworthy that revenue on the larger deals often is deferred until certain milestones are achieved. ,18,0,0.0
+251,"So, it doesn't have as much of an effect on Q4 adjusted EBITDA. ",14,0,0.0
+252,"As we see a trend towards larger deals becoming more prevalent, we feel it's prudent to reflect some of this variability into our bookings and free cash flow guidance.
+
+",30,0,0.0
+253,I'll briefly touch on some other updates to guidance that support our three primary metrics. ,16,0,0.0
+254,"Due to improved bookings conversion to revenue, we now expect that 2014 revenue to be down 3% to 5% from last year compared to the 5% point estimate that we provided in our previous guidance. ",35,0,0.0
+255,"We also expect that non-GAAP gross margins to be between 59% and 60% due to accelerated growth in our higher-margin products.
+
+",21,0,0.0
+256,"Our non-GAAP operating expense guidance remains unchanged at $265 million to $275 million; however, we expect to be trending towards the lower end of that range. ",26,0,0.0
+257,"We expect our GAAP to non-GAAP adjustments to be approximately $26 million to $30 million, unchanged from our prior estimate. ",20,1,0.05
+258,"As a reminder, these items are associated with costs around the restatement, restructuring expenses, stock-based compensation and amortization of intangibles and related tax adjustments.
+
+",24,2,0.083333
+259,"As we approach 2015, we expect continued execution of our transformational strategy and further operational improvements to transfer into increased bookings and higher adjusted EBITDA margins. ",26,0,0.0
+260,"As I mentioned earlier, we've enjoyed talking with many of our investors and we really received some great feedback including the desire for more direct interaction with the management team.
+
+",31,0,0.0
+261,"And as you heard Louis say, we currently believe the most meaningful approach to engaging with the investment community is really through individual and small group meetings. ",27,1,0.037037
+262,"And as a result, we've decided to refocus our efforts on these sorts of meetings so our investors can get to know us more personally. ",26,0,0.0
+263,So we'll be setting out on the road later this fall. ,12,0,0.0
+264,"Consequently, we're going to defer plans to host an Investor Day until 2015.
+
+",14,1,0.071429
+265,"With that, I'll turn it back to Louis for some closing remarks.
+
+Great. Thanks, John. ",16,0,0.0
+266,"Well, as we enter the last quarter of 2014, we're pleased with the progress to date on executing our strategy, and we think that lays a solid foundation for future growth. ",32,0,0.0
+267,"We believe that our sharp focus on sustainable growth and efficient cost structure and disciplined investment in our businesses on those areas to provide the highest return on capital, combined with the company's transformational approach to succeed in the evolving competitive landscape, offer a unique and compelling value creation opportunity. ",51,4,0.078431
+268,You could imagine we're pretty happy to be current on the SEC filings and look forward to trading on NASDAQ in the near future. ,25,0,0.0
+269,"The increased guidance on adjusted EBITDA also represents what we believe to be a floor and provides strong value opportunities going forward.
+
+",22,1,0.045455
+270,"Our first question comes from Buzz Zaino with Royce & Associates.
+
+Good afternoon. ",12,0,0.0
+271,"Could you help us out a little bit with the recognition of revenue, especially as we're going to define bookings and backlog on the new ways that you reflect your revenue?
+
+",32,1,0.03125
+272,"So, really, the key change between historical accounting methods and the current accounting methods really ends up in the – it really ends up being that we're deferring revenue and recognizing it on an amortizing basis over the period of service that we're providing to our customers. ",48,0,0.0
+273,"It's a differently – there is roughly, say, 70% of our products that we recognize today like we did under the old model, and about 30% of our revenue is being deferred and amortized generally over a fairly extended period of time, say, anywhere between, say, 18 months as much as seven years.
+
+Okay. ",54,1,0.018519
+274,"Secondly, when would you be reporting third quarter numbers?
+
+",9,0,0.0
+275,So we anticipate that we're going to be filing our third quarter results on a current basis. ,18,0,0.0
+276,That basically means that we'll likely take advantage of the five-day automatic extension under 12b-25. ,16,0,0.0
+277,"So, essentially, we'll be on time and getting back to a normal reporting cadence.
+
+Okay. ",16,0,0.0
+278,"And as you look at your growth going forward, your cash is much diminished. ",14,0,0.0
+279,"How are you ranging your banking facilities?
+
+",7,0,0.0
+280,"So, as you may have heard me mention earlier, we expect to be fully paid off on our revolver before the end of the year. ",25,0,0.0
+281,"The real drag on cash over the past 18 months has been restatement-related costs, they've been pretty substantial. ",19,0,0.0
+282,"We expect that the total costs associated with the restatement to be, give or take, roughly around $45 million. ",19,2,0.105263
+283,"So you can imagine the impact on cash.
+
+Okay. ",9,0,0.0
+284,"Lastly, I may have understood or misunderstood your comment on your EBITDA for the year, you suggested that would be a floor and that would then for – you would deduct from that, that you would expect next year to be higher than that number?
+
+Yeah. ",45,2,0.044444
+285,So we expect that our EBITDA margins to really be a floor and really be something that we can grow on a – grow off that. ,25,0,0.0
+286,So that's kind of a 12% to 13% roughly EBITDA as a percentage of revenue floor. ,17,0,0.0
+287,"The good news is as we've been selling more the platform-related products, margins have been higher, and that really adds to our confidence on the go forward to be – to really set that EBITDA floor around that range.
+
+",39,0,0.0
+288,"But, yeah, Buzz, just more directly, you understood that correctly.
+
+Okay.
+
+",11,0,0.0
+289,"Expect that to be the floor, and based on what we've seen so far in the mix and the other things we've talked about, we think there is upside to that.
+
+Yeah. Thank you.
+
+",36,0,0.0
+290,"And next will be Russell Lynde with Park West.
+
+",9,0,0.0
+291,"Hi, can you hear me?
+
+Yes.
+
+",6,0,0.0
+292,"I'm clear, Russell.
+
+Hi. ",5,0,0.0
+293,"Hey, how are you? ",4,0,0.0
+294,"Just following on the previous line of questioning, so I think you've said you expect your EBITDA margin this year to be 13%, and that includes $92 million of basically 100% margin revenue from pre-2011. ",36,1,0.027778
+295,"Is that correct?
+
+Yes.
+
+",4,0,0.0
+296,"So, to keep margin flat, you need to at least keep up with the decline in that amortization, correct?
+
+",19,0,0.0
+297,That's correct. ,3,0,0.0
+298,"So, the burn down, the incremental burn down is, say, give or take $30 million. ",15,0,0.0
+299,"And we've been – as you've seen, we've improved bookings, and the bookings that we're – where we're seeing growth are in places where we have higher margins with prints and software.
+
+Right. Right. ",37,0,0.0
+300,"So, in other words, I think next year you have a $24 million headwind or something like that on a year-over-year basis from that burn down?
+
+Yes. ",27,0,0.0
+301,"It's a little bit higher, but it sounds – it's about right.
+
+Okay. ",14,0,0.0
+302,"So you have to – EBITDA has to grow by – well, yeah, I mean, EBITDA has to grow by at least that much for you to have flat margins essentially?
+
+Yeah. ",30,0,0.0
+303,"So, essentially, we'd expect through the end of this year revenue to be slightly down and our EBITDA margins as a percentage of revenue to be around 12% to 13%. ",31,0,0.0
+304,"We expect that to continue into 2015.
+
+",7,0,0.0
+305,"But EBITDA margins have to be a lot higher next year for EBTIDA to be flat, because revenue is going to be down?
+
+No. ",24,0,0.0
+306,"So we're saying that EBITDA margins set the floor.
+
+Okay.
+
+",11,0,0.0
+307,"Not EBITDA, not absolute. Yeah.
+
+Got you. ",7,0,0.0
+308,EBITDA margins [indiscernible] (46:03). Okay. ,6,0,0.0
+309,"And then my other question is you guys raised at the midpoint your EBITDA guidance for this year, $6.",19,1,0.052632
+310,"5 million, but lowered your cash flow at the midpoint by $2.5 million. ",14,0,0.0
+311,"Can you just help us bridge what's going on there?
+
+Sure. ",12,0,0.0
+312,It's a great question. ,5,0,0.0
+313,"So we're – first of all, we're pretty pleased to see the better conversion of bookings in the revenue and we're certainly happy with the higher margins related to the platform products and lower costs. ",37,0,0.0
+314,"So that's helped fuel our confidence around the EBITDA guidance.
+
+",11,0,0.0
+315,"But as you can imagine, one of the things that impacts cash is going to be bookings and the timing of bookings. ",22,0,0.0
+316,"And as the selling cycle has elongated and has – it's been impacted by the restatement, we've revised our bookings guidance to 0% to 3%. ",26,0,0.0
+317,"And so what you can reasonably expect is timing of bookings has an impact on cash flow, which is why EBITDA is higher and cash flow is slightly lower
+
+But better margins and faster revenue recognition should have an impact on cash flow as well, right?
+
+Yeah. ",47,0,0.0
+318,Also bear in mind that our revenue recognition model is impacted by the rolling of deferred revenue. ,17,0,0.0
+319,"So, at least as we sit here today, EBITDA isn't as direct of a cash flow predictor as bookings is.
+
+Got you. Okay. ",24,0,0.0
+320,"Thanks for taking my questions.
+
+",5,2,0.4
+321,"You're welcome.
+
+Thanks, Russell.
+
+Thank you. ",7,0,0.0
+322,That does conclude the question-and-answer session. ,6,0,0.0
+323,I'll now turn the conference back over to Mr. ,10,0,0.0
+324,"Fitzsimmons for any additional or closing remarks.
+
+",7,0,0.0
+325,"Well, thank you all for joining today's call and we look forward to speaking to you soon. Thank you.
+
+Thank you. ",22,0,0.0
+326,That does conclude today's conference. ,6,0,0.0
+327,We do thank you for your participation today.,8,0,0.0

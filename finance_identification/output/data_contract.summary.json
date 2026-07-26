@@ -1,0 +1,15 @@
+{
+  "cohort_rows": 150,
+  "primary_rows": 149,
+  "exact_event_rows": 124,
+  "primary_outcome_counts": {
+    "1": 60,
+    "2": 77,
+    "3": 12
+  },
+  "forecast_horizon_days": 365,
+  "sentence_source": "C:\\MRDYH\\paper\\risk identification\\code\\pythonProject\\identification\\output\\sentences_scored_llm_ctx_finbert.csv",
+  "excluded_no_valid_cutoff": [
+    "CAWLF-USA"
+  ]
+}

@@ -1,0 +1,366 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Good day, everyone, and welcome to the BSQUARE Corporation's Fourth Quarter and Full-Year 2015 Financial Results Conference Call. ",19,0,0.0
+1,"Today's conference is being recorded.
+
+",6,0,0.0
+2,"At this time, I'd like to turn the conference over to Mr. ",13,0,0.0
+3,"Jerry Chase, BSQUARE's Chief Executive Officer. ",7,0,0.0
+4,"Please go ahead.
+
+",3,0,0.0
+5,"Throughout 2015, our primary focus was on execution within our core businesses, while at the same time, laying the groundwork for DataV, our new Internet of Things software offering. ",29,0,0.0
+6,"As a result, we were able to deliver profits in each quarter and more than double our year-over-year earnings per share. ",21,0,0.0
+7,"Our results during the fourth quarter were solid, if slightly lower than Q3.
+
+",13,0,0.0
+8,Net income was $1.,4,0,0.0
+9,1 million or $0.,4,0,0.0
+10,"09 per share, compared to $1.",6,0,0.0
+11,4 million or $0.,4,0,0.0
+12,12 per share for the year-earlier period. ,7,0,0.0
+13,"However, as compared to the year-earlier period, we increased gross profits by $152,000, achieved a $260,000 increase in adjusted EBITDA and increased cash in equivalent balances by over $3.3 million.
+
+",33,0,0.0
+14,"For the full year 2015, we increased revenue by $10.",10,0,0.0
+15,7 million or 11% compared to the prior year. ,9,0,0.0
+16,Net income for 2015 was $6.,6,0,0.0
+17,1 million or $0.,4,0,0.0
+18,49 per share compared with $2.,6,0,0.0
+19,3 million or $0.,4,0,0.0
+20,20 per share for the prior year. ,7,0,0.0
+21,"We believe growing revenue and more than doubling earnings reflects our success implementing the strategy we adapted in 2013 to return BSQUARE to sustain profitability.
+
+",25,1,0.04
+22,"With regard to DataV, we are fully committed to this product initiative and are encouraged by the level of activity we see in our sales channel. ",26,2,0.076923
+23,"Toward that end, during the fourth quarter, we engaged in multiple paid commercial trials of DataV. ",16,0,0.0
+24,"Today, these trials have been successful and represent a required first step in almost all commercial IoT deployments. ",18,2,0.111111
+25,"We are also encouraged by the breadth of industry verticals and business use cases in which DataV can be applied.
+
+",20,0,0.0
+26,I'd also like to point out that our professional engineering services gives us an important competitive differentiator in the IoT market. ,22,0,0.0
+27,"As we addressed IoT opportunity, there is invariably a requirement to provide systems integration capabilities in addition to license software, an area in which BSQUARE has a long and successful track record.
+
+",32,1,0.03125
+28,Our view is that the IoT market is potentially large yet still in its infancy. ,15,0,0.0
+29,"We continue to monitor the market closely both with our customers and with industry analysts and feel that we are very well-positioned both from the standpoint of solution differentiation and market timing.
+
+",32,0,0.0
+30,"Moving on to third-party software sales under the leadership of Scott Caldwell, this business generated 76% of our Q4 revenue at 15% gross margin. ",24,0,0.0
+31,"For all of 2015, third-party software sales were very strong, up $9 million or 12%.
+
+",15,0,0.0
+32,"As we reported on our third quarter call, Microsoft has implemented significant pricing changes for its embedded products effective January 1, 2016. ",22,0,0.0
+33,"To help ameliorate this impact, during 2015, we entered into transition agreements with Microsoft and a majority of our customers through 2016 under substantially the same terms.
+
+",27,0,0.0
+34,I am confident that we will continue to remain competitive and serve our customers with the same skill we have demonstrated in the past. ,24,1,0.041667
+35,We continue to believe that many organizations within our large embedded software customer base are well-suited to adopt DataV. ,19,3,0.157895
+36,"During 2016, we will attempt to further tap into our embedded software customer base for DataV opportunities.
+
+",17,0,0.0
+37,"Next, I'd like to move to engineering services under the leadership of Mark Whiteside, which drove 22% of our top-line in Q4 at 29% gross margin. ",27,0,0.0
+38,"As a reminder, this line of business provides engineering support to Fortune 500 customers such as Google, Coca-Cola, Hewlett Packard, and Ford. ",22,0,0.0
+39,We expect gross margins for engineering services will continue in the mid-20s for the near term. ,16,1,0.0625
+40,"Finally, our proprietary software product revenue was $558,000 in Q4 at 80% gross margin.
+
+",15,0,0.0
+41,"Next, Marty Heimbigner, our CFO, will address our financial performance in the fourth quarter and 2015.
+
+Thanks, Jerry. ",18,2,0.111111
+42,"With that business overview, let me recap our financial results reflecting the continued hard work and talents of the entire BSQUARE team. ",22,0,0.0
+43,We've reported total revenue this quarter of $25.,9,0,0.0
+44,"0 million, down 2% from $25.",6,0,0.0
+45,6 million in the fourth quarter of 2014 and down 5% sequentially from $26.,14,0,0.0
+46,"4 million in the third quarter of 2015, primarily due to lower third-party software sales.
+
+",15,0,0.0
+47,"For the year 2015, total revenue was $106.",8,0,0.0
+48,"6 million, up 11% compared to $95.",7,0,0.0
+49,"9 million for the year 2014, primarily due to strong third-party software sales and proprietary software sales in the first half of 2015. ",23,0,0.0
+50,Third-party software sales were $19.,5,0,0.0
+51,"0 million this quarter, down 5% year-over-year from $20.1 million. ",11,0,0.0
+52,"Compared with the prior year quarter, our Microsoft licensing revenues were essentially flat, and the overall third-party software decrease was primarily attributable to $1.",24,0,0.0
+53,"0 million Mobile V sales in the fourth quarter of 2014 that did not occur in Q4 2015.
+
+",18,0,0.0
+54,Third-party software sales were down 9% sequentially from $20.,9,0,0.0
+55,"8 million in the third quarter of 2015 as the fourth quarter, contrary to typical seasonal patterns, was the lowest of the four quarters in 2015. ",26,0,0.0
+56,This was in part due to strong sales to our largest Microsoft licensing customer in Q1 and Q2 that were lower in both Q3 and Q4. ,26,0,0.0
+57,Third-party software sales were $82.,5,0,0.0
+58,"9 million for the full-year 2015, up 12% as compared to $73.",12,0,0.0
+59,"9 million in 2014, primarily due to increased Windows Mobile sales to our largest Microsoft licensing customer.
+
+",17,0,0.0
+60,Service revenue was $5.,4,0,0.0
+61,"5 million this quarter, up 10% year-over-year from $5.",9,0,0.0
+62,"0 million, and up 5% sequentially from $5.2 million. ",10,0,0.0
+63,"Service revenue was up year-over-year primarily due to stronger service revenue in North America as a result of the addition of Hewlett-Packard as a key Global 100 customer, partially offset by lower revenue in Japan as a result of a nonrecurring, large handset project completed in the 2014 period.
+
+",49,0,0.0
+64,Service revenue was up 4% to $20.,7,0,0.0
+65,4 million for the full year 2015 compared to $19.,10,0,0.0
+66,7 million in 2014. ,4,0,0.0
+67,"Proprietary software revenue was $558,000 this quarter, essentially flat year-over-year and up 31% from $425,000 quarter-over-quarter. ",18,0,0.0
+68,Proprietary software revenue was $3.,5,0,0.0
+69,"3 million for the full year 2015, up 44% as compared to $2.",13,0,0.0
+70,"3 million in 2014 due to larger-than-expected sales that occurred in Q1.
+
+",12,0,0.0
+71,"As we have previously noted, revenue and gross margin from our proprietary software products can fluctuate significantly from one quarter to the next and investors should not extrapolate individual quarterly results for future periods.
+
+",34,1,0.029412
+72,"Next, I'll turn to our gross profit and margins. ",10,0,0.0
+73,"Overall, gross profit was $4.",5,0,0.0
+74,"9 million this quarter, or 20% of total revenue compared to $4.",12,0,0.0
+75,8 million or 19% of revenue in the year-ago quarter and $4.,12,0,0.0
+76,9 million or 18% of revenue in Q3 2015. ,9,0,0.0
+77,"Overall, gross profit was $20.",5,0,0.0
+78,5 million or 19% for 2015 compared to $16.,9,0,0.0
+79,5 million or 17% for 2014. ,6,0,0.0
+80,"This substantial increase in gross profit was due to: One, a $9 million or 12% increase of third-party licensing revenue at an overall gross margin 1% higher than the prior year. ",31,0,0.0
+81,"Two, $1 million higher proprietary software revenue at an 85% gross margin; and three, $700,000 increase in engineering services with higher utilization of our engineering resources. ",27,0,0.0
+82,"All three of these factors contributed to the increased profitability in 2015.
+
+",12,0,0.0
+83,"Third-party software gross margin was 15% this quarter compared to 14% in the year-ago quarter, and 15% in Q3 2015. ",20,0,0.0
+84,"The improvement year-over-year was driven primarily by changes in product and customer mix, operational efficiencies this quarter compared to the prior-year period, and stronger sales to our largest customer with extended payment terms.
+
+",33,0,0.0
+85,Third-party software gross margin was 15% for 2015 compared to 14% in 2014 for the same reasons as the quarter-over-quarter changes. ,21,0,0.0
+86,"The improvement in third-party software margin during the past year is not expected to continue in 2016 due to recently-announced changes regarding pricing and distribution for embedded Microsoft Windows products.
+
+",30,0,0.0
+87,"Although, we have entered into transition agreements with Microsoft and the majority of our customers under substantially same terms until December 2016, there can be no assurances that our third-party software gross margins will remain at the level achieved in 2015.
+
+",41,2,0.04878
+88,"Service gross margin was 29% this quarter, 29% in the year-ago quarter, and 26% in Q3 2015. ",17,0,0.0
+89,"Year-over-year was essentially flat as a result of the completion of a Japanese handset project and the recognition of $598,000 of profit on that contract in Q4 2014 that was a one-time impact in the prior-year period.
+
+",38,2,0.052632
+90,The quarter-over-quarter increase was due to improved utilization of engineering resources. ,11,0,0.0
+91,"For the annual period, service gross margin improved to 25% in 2015 from 24% in 2014. ",16,0,0.0
+92,"The change was again driven by improved utilization of engineering resources due to strong customer demand primarily after the first quarter of 2015.
+
+",23,0,0.0
+93,Proprietary gross margin was 80% this quarter as compared to 85% the year-ago quarter and up from 74% in Q3 2015. ,21,0,0.0
+94,Proprietary software gross margin was 85% in 2015 as compared to 75% in 2014. ,14,0,0.0
+95,"This increase was due primarily to larger-than-expected sales of proprietary software in the first quarter of 2015.
+
+",17,0,0.0
+96,Fluctuations in proprietary software gross margin are generally driven by changes in revenue as the cost of sales is relatively fixed. ,21,0,0.0
+97,"Revenue and gross margin from our proprietary software, [ph] price (12:54) can fluctuate significantly from one quarter to the next, and investors should not extrapolate quarterly or year-to-date results for future periods.
+
+",33,0,0.0
+98,Moving down the income statement to operating expenses. ,8,0,0.0
+99,Total operating expenses were $3.,5,0,0.0
+100,"6 million this quarter, up approximately 4% year-over-year and quarter-over-quarter from $3.5 million. ",14,0,0.0
+101,"Operating expenses were 14 million in 2015, essentially flat from 2014. ",11,0,0.0
+102,"Note that noncash expenses or stock-based compensation was approximately $137,000 and $263,000 higher in Q4 and for the year, respectively.
+
+",22,0,0.0
+103,"The quarter-over-quarter and year-over-year increases were primarily as a result of seasonal timing of expenses as well as increased spending in support of DataV both in product development and marketing.
+
+",30,0,0.0
+104,"Now, I'll speak to our bottom-line results. ",8,0,0.0
+105,Net income for the fourth quarter was $1.,8,0,0.0
+106,"1 million, or $0.",4,0,0.0
+107,09 per share compared to net income of $1.,9,0,0.0
+108,4 million or $0.,4,0,0.0
+109,12 per share in the year-ago quarter and net income of $1.,12,0,0.0
+110,2 million or $0.,4,0,0.0
+111,"10 per share in Q3 2015.
+
+",6,0,0.0
+112,"The year-over-year chain was driven primarily by the timing of revenues in our third-party software business and the profit recognition of $598,000 from a large handset project in Japan that was not repeated in Q4 2015. ",37,0,0.0
+113,"We believe that our solid results in Q4 reflect our continued focus on increasing the efficiency of our core business and commitment to sustain profitability through focused expense control.
+
+",29,3,0.103448
+114,Net income for the full year 2015 was $6.,9,0,0.0
+115,1 million or $0.,4,0,0.0
+116,49 per share compared to $2.,6,0,0.0
+117,3 million or $0.,4,0,0.0
+118,20 per share in 2014. ,5,0,0.0
+119,Our performance in 2015 reflect a substantial revenue growth in our third-party software business. ,14,0,0.0
+120,"Over $1 million of additional proprietary software sales, improved utilization of our engineering resources and focused expense control while laying the ground work for our DataV technology.
+
+",27,0,0.0
+121,We generated adjusted EBITDA of $1.,6,0,0.0
+122,"9 million this quarter, up 13% compared to $1.",9,0,0.0
+123,"7 million in the year-ago quarter and down 2%, compared to $2 million in Q3 2015. ",16,0,0.0
+124,"Adjusted EBITDA, this is a non-GAAP measure, defined as operating income before depreciation, amortization and stock-based compensation.
+
+",17,0,0.0
+125,The reconciliation to the comparable GAAP financial measure can be found in our press release and on our website at bsquare.com. ,22,0,0.0
+126,"We use this non-GAAP measure to monitor our ability to generate cash from the operations of our business, and it demonstrated consistency in all four quarters.
+
+",26,0,0.0
+127,"For the full year, we generated $8.",7,0,0.0
+128,"5 million in adjusted EBITDA, up 108% from $4.",9,0,0.0
+129,1 million in 2014. ,4,0,0.0
+130,"Cash in investments increased to $30 million at December 31, an increase of $3.",14,0,0.0
+131,4 million from $26.,4,0,0.0
+132,"6 million at December 31, 2014. ",6,0,0.0
+133,"Generally, adjusted EBITDA, which was $8.",6,0,0.0
+134,"5 million in 2015, has been a proxy for cash flow from our business. ",14,0,0.0
+135,"However, working capital changes impact the change in cash in investments as well.
+
+",13,0,0.0
+136,"During 2015, due to the extended payment terms we provided to a highly credit-worthy customer, our accounts receivable balance grew by $5.",22,0,0.0
+137,"4 million, which was a working capital change that had a negative effect on our cash balance as of the year-end. ",21,1,0.047619
+138,"As we indicated last quarter, our accounts receivable balance is expected to continue to increase into early 2016. ",18,0,0.0
+139,"At the end of the first quarter of 2016, we expect that the working capital changes will begin to reverse and make a positive contribution to the growth of our cash balance.
+
+",32,0,0.0
+140,"I will now turn the call back to Jerry to provide our outlook for the first quarter, and also closing remarks.
+
+",21,0,0.0
+141,"Thank you, Marty. ",3,0,0.0
+142,We currently have the following expectations for Q1 2016. ,9,0,0.0
+143,Total revenue will be in the range of $23 million to $25 million. ,13,0,0.0
+144,Gross margin per services will continue in the mid-20% range. ,10,1,0.1
+145,"Increased bookings and revenue from DataV, continued GAAP profitability, and as previously noted, we expect our accounts receivable balance will continue to increase during the first few months of 2016 due to extended payment terms granted to a highly credit worthy customer.
+
+",42,2,0.047619
+146,"Robbie, please open the call for questions.
+
+",7,2,0.285714
+147,"Good afternoon, gentlemen. How are you?
+
+Good.
+
+Good, Jim. Thank you.
+
+",11,0,0.0
+148,"Just looking at the $106 million this year or I guess last year, I guess, now we're done with that right? ",22,0,0.0
+149,"So, can you – what has to happen for you guys to grow that $106-million-and-change number? ",15,0,0.0
+150,"I mean, what has to go right for you and where do you see your opportunity on the growth side?
+
+",20,0,0.0
+151,"So, we see the opportunity on the growth side in our IoT DataV product. ",14,0,0.0
+152,"So, what you'll be seeing is that we'll be looking to grow that. ",15,0,0.0
+153,We've not offered guidance. ,5,0,0.0
+154,"But as a portion of our business, we would expect that to increase and we would expect that would be at higher gross margins than our traditional businesses.
+
+",28,0,0.0
+155,"And the IoT, can you expand on that a little more? ",11,0,0.0
+156,"Did you give a number on what you did last year on IoT then?
+
+Okay. ",15,0,0.0
+157,Is this something that will be weighted more towards the backend towards the backend of the year just because of the nature of getting these sale cycle or I know – I think you already said about the lumpiness. ,38,1,0.026316
+158,I understand that. ,3,0,0.0
+159,"But can you give us any more kind of, I guess, a little bit of guidance as to how that grows out?
+
+",22,0,0.0
+160,"I think, that's fair, Jim. ",6,0,0.0
+161,I think you can expect that we will be – we're on a curve and we haven't offered guidance specifically about what that will look like. ,27,0,0.0
+162,"But I think your comment is fair that as the year unfolds, we would expect to be growing in subsequent quarters.
+
+",21,0,0.0
+163,"And just the deal size that we're talking about in general, are these – I think before you said that some of these are going to be subscriptions and some of these will still be the old premise-based licensing. ",39,0,0.0
+164,"Can you just talk to that a little bit about deal size and just how you – how the clients are going to take this offer?
+
+Yeah. ",26,0,0.0
+165,"We haven't given any guidance on deal size, but you're exactly right. ",14,0,0.0
+166,"The way the product, DataV, is offered, it's tailored to what the customer needs. ",15,0,0.0
+167,"We can offer it in terms of a perpetual license, which means that we would have a larger sale upfront, and then support and warranty going forward. ",27,0,0.0
+168,"And what you're also remembering correctly is that we're offering it as a subscription which potentially could mean a monthly fee per piece of equipment for the customer.
+
+",30,0,0.0
+169,But it is going to fairly large enterprises. ,8,0,0.0
+170,"Isn't that your target market, the same people you kind of deal with?
+
+",14,0,0.0
+171,A – [01DPX7-M Marty Heimbigner]>: Yes. ,5,0,0.0
+172,That's correct. ,3,0,0.0
+173,That is our target. ,4,0,0.0
+174,"We're seeing initial discussions with either makers or operators, large capital-intensive equipment. ",13,0,0.0
+175,That's very painful for them when the equipment goes down. ,11,0,0.0
+176,"So, uptime, warranty improvement, supply chain engagement, those sorts of things, but certainly when we say that we're pleased with the POCs and the visibility that we have on the pipeline and engaging with our traditional portfolio of customers, you're exactly correct. ",44,0,0.0
+177,"That is who we were targeting.
+
+",6,0,0.0
+178,"And I think I may have asked this before, but just who is selling this? ",15,2,0.133333
+179,"Is it the same sales force or have you greatly changed that?
+
+",12,0,0.0
+180,"We are selling it through our existing sales force, and we have started to hire additional people whose sole responsibility is or selling DataV.
+
+Okay. Okay. ",26,0,0.0
+181,"So, a couple of more questions if I can or I can get back in queue? ",16,2,0.125
+182,"What do you prefer?
+
+No. ",5,0,0.0
+183,"Go ahead, Jim.
+
+Okay. ",4,0,0.0
+184,"Just on the service side, you grew a little bit year-over-year on an annual basis but you also had like 10% growth in the service side. ",26,0,0.0
+185,Where can we kind of expect that to go? ,9,0,0.0
+186,"Is that 10%-a-year growth or is that – what should be kind of expectations there?
+
+",15,0,0.0
+187,"So, what we're pursuing there under Mark Whiteside's leadership is land and expand. ",15,0,0.0
+188,"So, we're very pleased with the customers that we have there, Google, Coca-Cola being two obvious noteworthy examples. ",19,0,0.0
+189,"So, we'll be looking to expand within existing customers. ",10,0,0.0
+190,We feel like that fits our business model. ,8,0,0.0
+191,"But uniquely, we'll also be looking to wrap our engineering services around our DataV product. ",16,0,0.0
+192,"We believe that that's a competitive differentiator, and we believe that we'll be able to ask for and receive higher gross margins as a result of those types of engagements.
+
+Yes. ",33,0,0.0
+193,You're correct. ,3,0,0.0
+194,"We grew from 14% to 15% from last year to this year.
+
+",12,0,0.0
+195,"On an annual basis, right?
+
+",5,0,0.0
+196,We improved the gross margin percentage by 1 percentage point. ,10,0,0.0
+197,"And that was due to our product mix, our customer mix, operational efficiency and our largest customer. ",17,0,0.0
+198,"All of those things, added to that 1% improvement in margins...
+
+",11,0,0.0
+199,"But you're not...
+
+",4,0,0.0
+200,"[ph] that would make it... (24:26).
+
+Go ahead. I'm sorry.
+
+",12,0,0.0
+201,"So, what we're saying is that we're not expecting that type of growth in 2016, given the changes that Microsoft has done to the embedded distribution model.
+
+",29,0,0.0
+202,"But you don't necessarily – you're not meaning to say is there's going to be a lot of degradation either though?
+
+",23,0,0.0
+203,"We are saying that the business model is being impacted by the changes that Microsoft has put in place, that we don't know exactly how they're going to play out in 2015. ",34,0,0.0
+204,"That was the guidance that we provided in the third quarter and we're reiterating that guidance here.
+
+",18,0,0.0
+205,"And Jim, our assumptions there are embedded in our guidance for Q1; it's $23 million to $25 million and certainly the remarks or the question that you asked earlier about what we're expecting with DataV is also embedded in that guidance.
+
+Okay. ",44,3,0.068182
+206,"And then just one final question then, given your hirings, it looks like you guys done a wonderful job on the operating expense line and your SG&A did creep up by about $170,000 year-over-year this quarter. ",38,2,0.052632
+207,Is this a decent run rate even though you're going after this DataV market? ,15,0,0.0
+208,"But I mean, is there something or should we see that those – that SG&A line, the selling expenses especially, should we see that tick up as you continue to go after this?
+
+",33,0,0.0
+209,"Our commitment to you and to the rest of the investor base is that we're just going to invest, whether it's in sales or R&D, at the rate that we see activity in the market. ",38,0,0.0
+210,"Clearly, we're enthusiastic about the market opportunity. ",8,0,0.0
+211,We believe it's in its infancy. ,7,0,0.0
+212,"We believe that we're investing appropriately and again, our commitment to you and the investor base is we will invest prudently as we see opportunity and that's why we're growing our dedicated sales people, as you asked about a few moments ago, and why we're adding selectively to our R&D group.
+
+",56,2,0.035714
+213,"All right, thanks. ",3,0,0.0
+214,"I'll let somebody else jump in.
+
+",7,0,0.0
+215,"Thanks for your questions, Jim.
+
+Thanks, Robbie. ",7,0,0.0
+216,"Before concluding the call, on behalf of the entire BSQUARE team, I'd like to thank our investors and our customers for your interest and for your business. ",28,0,0.0
+217,We look forward to reporting back to you next quarter. ,10,0,0.0
+218,"Thank you for joining us.
+
+",5,0,0.0
+219,That does conclude today's call. ,6,0,0.0
+220,Thank you for your participation.,5,0,0.0

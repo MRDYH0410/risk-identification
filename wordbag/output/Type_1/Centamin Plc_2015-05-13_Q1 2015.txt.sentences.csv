@@ -1,0 +1,288 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"And today, I am pleased to present Andy Davidson. ",9,0,0.0
+1,"Please begin your meeting, sir.
+
+Hi, there. Thanks, operator. ",9,0,0.0
+2,"Thanks, everyone for joining us, and welcome to the call. ",10,0,0.0
+3,And Andrew Pardey is traveling at the moment. ,8,0,0.0
+4,He's in the field. ,5,0,0.0
+5,"So, he sends his apologies. ",5,0,0.0
+6,"I've got myself, and Pierre Louw, our CFO. ",9,0,0.0
+7,"So, between us, I'm sure we can answer your questions.
+
+",11,1,0.090909
+8,"The production rates are expected to pick up again in the second half to reach and stabilize at the 450,000 ounce per annum to 500,000 ounce per annum range as those open pit grades return towards the reserve average. ",41,0,0.0
+9,"So, 2015 production guidance is therefore maintained at 420,000 ounces. ",11,0,0.0
+10,The process plant performance in Q1 was good. ,8,0,0.0
+11,"Right, it was right to the nameplate, 10 million tonnes per annum capacity.
+
+",13,0,0.0
+12,"We completed a SAG mill reline in the quarter that was brought forward, and that also allowed us to install redesigned lifters and grates, which are expected as part of the ongoing optimization process to help lift overall productivity. ",39,0,0.0
+13,"Against the scheduled drop in grades, the open pit mining rates continued to improve, and we reached the target annualized rate to 66 million tonnes per annum in the month of March. ",32,2,0.0625
+14,"And we expect to maintain at least that level of productivity going forward in order to make the planned mine schedule.
+
+",21,0,0.0
+15,Underground mining rates were down slightly on Q4 although still slightly ahead of our expectation for the full year of 1 million tonnes. ,23,0,0.0
+16,The mine grades were up from around 5.,8,0,0.0
+17,5 grams a tonne in Q4 to 6 grams a tonne in Q1. ,13,0,0.0
+18,And we expect grades to remain in the 6 grams per tonne to 6.,14,0,0.0
+19,"5 grams per tonne range for the remainder of the year.
+
+",11,0,0.0
+20,"We continue to get positive results from the underground drilling program, which is ongoing, and they're highlighted in the release. ",21,0,0.0
+21,"And we anticipate releasing a resource and reserve update for Sukari in the third quarter of this year.
+
+",18,2,0.111111
+22,"With regard to the financials, the Q1 cash cost of production of $717 per ounce was marginally above the $700 an ounce guidance. ",23,0,0.0
+23,"And with grade driven production increases expected in the second half of the year, we're well placed to meet that $700 full year target, which we maintain again.
+
+",29,0,0.0
+24,"All-in sustaining costs were $858 an ounce, which is well below the $950 an ounce guidance, albeit with expenditure on sustaining capital expected to increase during the remainder of the year. ",31,0,0.0
+25,"So, we therefore also maintain our $950 an ounce guidance for the full year.
+
+",14,0,0.0
+26,"So while the gold price remained weak, the solid production rate and low costs were reflected in the financial results, with cash from operations of $56 million and EBITDA of $53 million, earnings per share of US$0.",38,1,0.026316
+27,"025 was down 16% on Q4, which was in line with the production rate.
+
+",14,0,0.0
+28,"The cash flow is clearly positive and reflecting this is the strong increase in the cash balance with a more than $30 million increase in the three – over the three months to end March at $196 million of cash, bullion, gold receivables and liquid financial assets.
+
+",46,1,0.021739
+29,"So, it's a clear demonstration of the potential for Sukari to generate significant free cash flow, now that the main CapEx phase of the project is complete. ",28,0,0.0
+30,"We look forward to the AGM on Monday for our shareholders to approve the proposed final dividend payout, the full year payout equating to a yield that we believe is well in excess or in excess of all our direct peers. ",41,0,0.0
+31,"So, with further production increases ahead of us in Sukari and with the commitment to an exploration linked growth strategy, together with a strong balance sheet and significant capital returns to our shareholders, we believe Centamin remains in a strong position for the future even in the currently depressed gold price environment.
+
+",52,1,0.019231
+32,"So, with that summary, I would like to hand over, operator, please for any questions. Thank you.
+
+Morning, Andy. ",19,2,0.105263
+33,Could you give us some guidance on the underground grade going into next year? ,14,1,0.071429
+34,You've been clear on the 6 grams per tonne to 6.,12,0,0.0
+35,"5 grams per tonne now, but you've got some new development going in now. ",15,0,0.0
+36,"What's that looking like in the medium term?
+
+Hi, Brock. Yeah. ",12,0,0.0
+37,"We're forecasting 6 grams a tonne, 6.",8,0,0.0
+38,5 grams a tonne going forward. ,6,0,0.0
+39,"We are [ph] confident (5:54) and in fact, we've delivered grades higher than that in the past, exploration drill results are indicating there are high grade zones continuing as we go along with the exploration program. ",38,0,0.0
+40,"But I think, the expanded throughput rate, output rate of 1 million tonnes per annum, we're happy with that 6 grams a tonne, 6.",25,0,0.0
+41,5 grams a tonne guidance for the time being. ,9,0,0.0
+42,"Obviously, as I said, we've had – we have a reserve update during Q3, so we'll modify our outlook again at that time once we've completed that process.
+
+",30,0,0.0
+43,But I think any potential which is certainly there to deliver higher grades in the 6.,16,0,0.0
+44,"5 grams a tonne in periods will sort of be reflected probably more in an average more like, 6 grams a tonne, 6.",23,1,0.043478
+45,"5 grams a tonne for the time being, and when we look at sort of yearly averages, sort of, may go up above that from time to time, but I think, we're comfortable, as I say, with the 6 grams a tonne, 6.",44,1,0.022727
+46,"5 grams a tonne in average.
+
+Understood. ",7,0,0.0
+47,"And just on your exploration portfolio at the moment, do you see again in the medium term future anything shaping up to be a new mine or should we look at that as an exploration cost rather than development for the time – for medium term?
+
+",45,0,0.0
+48,"That's – no, like I say, it's exploration at the moment, so we haven't got anywhere to making a decision on development side of Sukari, and for example, Burkina Faso, they're our most advanced projects. ",38,0,0.0
+49,"So that hopefully will be a decision point for next year as we work through the exploration process.
+
+",18,1,0.055556
+50,"Thanks very much.
+
+Thanks, Brock. Cheers.
+
+",6,0,0.0
+51,The next question comes from the line of Cailey Barker from Numis. ,12,1,0.083333
+52,Please go ahead. ,3,0,0.0
+53,"Your line is now open.
+
+Morning, Andy. ",7,0,0.0
+54,"Just had a question on the cash costs, do – are we expecting a jump in or a ticking up in Q2 given that you're going to hit the higher rates on the open pit and yet strip rates are still pretty high?
+
+Hi, Cailey. ",45,2,0.044444
+55,"I'll let Pierre answer that one.
+
+Hi, Cailey. ",9,0,0.0
+56,"I think just with our operating costs, I believe, at the moment, our cost per tonne, I don't see that we will see any increases there. ",27,0,0.0
+57,"Obviously, the cost per ounce would be coming down as we go into the higher grade areas.
+
+",17,0,0.0
+58,"I think, the biggest cost driver or change in cost drivers we have at the moment is the fuel price, which we see coming through. ",25,0,0.0
+59,"At the moment, we've got quite significant savings compared to last year. Yeah. ",14,0,0.0
+60,"And but it still remains within the guidance which we calculated in our $700 an ounce number and $950 an ounce all-in sustain.
+
+Okay. ",24,0,0.0
+61,So there the profile through this year should be a fairly smooth decrease. ,13,0,0.0
+62,"Is that a good assumption?
+
+",5,0,0.0
+63,What – you're talking about cash operating costs rather than all-in sustaining. ,12,0,0.0
+64,That – it depends obviously on the production in Q2 whether it's similar or slightly below. ,16,0,0.0
+65,"If it's slightly below Q1, then it will be a bump up. ",13,0,0.0
+66,"But as Pierre said, the unit cost per tonne is the measure that's flat through the year – expected to be flat through the year relatively.
+
+Okay. Thanks. ",28,0,0.0
+67,"And then, just on CapEx, obviously, it's lower this quarter and you said it was going to come up. ",20,0,0.0
+68,"Is the sort of $80 million you previously indicated, is that still a good number or are we looking a bit lower than that?
+
+Yeah. ",25,0,0.0
+69,We're looking at around – between $70 million and $80 million on our last discussions with the guys on site. ,20,0,0.0
+70,"They had a slow start to the year on the CapEx front, which is good for cash, I guess, but we will catch up a bit later in the year.
+
+Great. ",31,2,0.064516
+71,And just a final question. ,5,0,0.0
+72,"Just given the production in Q1, the 420,000 number looks a little bit light here, if you're going to keep ounces coming up with grade. ",27,0,0.0
+73,"Do you expect that 420,000 to be quite a conservative number?
+
+",12,0,0.0
+74,"Look, if we're talking about a range, it's probably, you could say it's at the lower end – towards the lower end of the range, but in so far as we have potential to do better. ",38,0,0.0
+75,"But I think, the forecast that we've got on grade, a realistic grade from the open pit realistic and in line with the schedule, then the mining rates and processing rates slowly ticking up as we've guided towards that – to the 11 million tonnes per annum rate by the fourth quarter, which is sort of the number going forward in our estimates. ",64,0,0.0
+76,"There's potential for the processing plant to do better than that, but we're not factoring that into our forward-looking estimates at the moment.
+
+",25,0,0.0
+77,"The underground grade, as I said, we have sort of relatively flat 6 grams a tonne, 6.",17,0,0.0
+78,5 grams a tonne. ,4,0,0.0
+79,"We could potentially do better than that, which would mean a beat, if we do on the 420,000 ounces. ",20,0,0.0
+80,It will be a good key driver of that. ,9,0,0.0
+81,"But that was the same, if you're looking averages going forward, 6 grams a tonne, 6.",17,0,0.0
+82,5 grams a tonne is the average. ,7,0,0.0
+83,"So, I think, we're comfortable with the assumptions behind the guidance.
+
+Okay. ",13,1,0.076923
+84,That's great. ,3,0,0.0
+85,"Thanks very much, guys.
+
+Thanks, Cailey.
+
+",6,0,0.0
+86,The next question comes from the line of Patrick Morton from Macquarie. ,12,1,0.083333
+87,Please go ahead. ,3,0,0.0
+88,"Your line is now open.
+
+Hi, guys. ",7,0,0.0
+89,"Sorry to dwell on the grade issue here, but more from stopes in the underground, 4.",16,0,0.0
+90,"9 grams a tonne there in the quarter, any specific reason for that kind of slightly lower than estimated grade?
+
+No. Patrick, hi. ",23,0,0.0
+91,"No, it's – no, that's some scheduling of stoping. ",10,0,0.0
+92,"These ores are not taken in development, the orphan development. ",10,0,0.0
+93,You get that from time to time some variation. ,9,2,0.222222
+94,"I mean, a lot of development is within the ore body, of course, and the grades reflected from the development are reflected on this sort of on average basis on a longer term period are reflective of the overall average of those higher grade zones that we're mining underground. ",50,0,0.0
+95,"So, no, it's normal scheduling...
+
+Okay.
+
+...",7,0,0.0
+96,"and normal variation.
+
+Okay. Sure. Thanks. ",6,0,0.0
+97,"And then on the exploration, I mean, continue to see some pretty substantial high-grade results in those two zones, Amun and Ptah. ",22,0,0.0
+98,I would've thought there's upside to the underground grade of this mine considering this high grades you're reporting in exploration. ,23,0,0.0
+99,"Can you give us any guidance on that?
+
+",8,0,0.0
+100,"Well, there certainly are some good high-grade zones down there, but in terms of forecasting an impact on the average grade for the reserve, I can't – obviously can't say anything at the moment. ",35,0,0.0
+101,"We're working through the resource and reserve update process at the moment, and we'll have more on that later in the year. ",24,0,0.0
+102,"But there is grade variation in some significantly high-grade areas.
+
+",10,1,0.1
+103,"I think generally the more of those higher grade areas that we're able to unlock over time, with development affords us greater flexibility in managing the underground operation and sustaining grades around the average. ",35,0,0.0
+104,"So, I think that's the sort of positive that we can expect over time from those high grades. ",19,0,0.0
+105,"But you'll see what the impact is on the reserve, I think, when we release those numbers.
+
+Thanks, guys.
+
+",20,0,0.0
+106,"Thank you, Patrick.
+
+",3,0,0.0
+107,The following question comes from the line of Alexandra Slattery from RBC. ,12,0,0.0
+108,Please go ahead. ,3,0,0.0
+109,"Your line is now open.
+
+",5,0,0.0
+110,"Good morning, Andy. ",3,0,0.0
+111,I just had a question about the profit share. ,9,0,0.0
+112,I was wondering if you could tell me what the accumulated loss was at the end of the quarter. ,19,0,0.0
+113,"And you mentioned you expect payments in the fiscal year ending June 2017, but I was wondering if you could just give any more color on when you expect to be making these payments.
+
+Hi, Alexandra. ",36,0,0.0
+114,I'm not sure what you mean by accumulated loss. ,10,2,0.2
+115,"I presume you mean the balance of costs yet to be recovered.
+
+Yeah.
+
+",13,0,0.0
+116,"Look, I'm talking – well, maybe I'll talk off the top of my head. ",15,0,0.0
+117,"The number at the end of last year was about $50 million, but we have costs to add to that balance in terms of stage 4 this year and next year in terms of unrecovered portions of that CapEx stage 4. ",41,0,0.0
+118,"So, that's behind the assumptions that go into the timing of the profit share. ",15,2,0.133333
+119,"But Pierre has got a little bit more.
+
+Yeah. ",9,0,0.0
+120,"I think just as a baseline, the way that the cost recovery works, we've done investment over the period of time until stage 4 capitalization last year. ",28,0,0.0
+121,"As soon as we capitalize, we can then recover those amounts in first of our total investment in Egypt, so about $1.",22,0,0.0
+122,"2 billion, so we've been recovering those at various stages, but obviously there's not enough money. ",18,0,0.0
+123,So some of the money gets carried over. ,8,0,0.0
+124,"That process is the process that we manage with our partner, EMRA.
+
+",12,0,0.0
+125,So I'm not quite sure what I can – how I can put it at the moment. ,17,0,0.0
+126,"It's – yeah, it's not something we've disclosed before but we would get into a position with our current gold prices and our current ounces that we'll producing to be in a position to profit share in 2017. ",41,1,0.02439
+127,"And I'll predict that on $1,250 an ounce at about between 420,000 and 470,000 ounces, as we look forward.
+
+",23,0,0.0
+128,The following question comes from the line of Alison Turner from Panmure Gordon. ,13,0,0.0
+129,"Please go ahead.
+
+Morning gentlemen. ",5,0,0.0
+130,"I just wanted to ask you about as you go forward increasing the stripping, the extent to which that might be capitalized versus expensed, so I'm just trying to get a feel for how much of that as you could do go forward into the rest of this year and then next year, if any will come through in CapEx rather than OpEx?
+
+",64,6,0.09375
+131,"At this point, our average life of mine strip ratio is around about or probably just at the top of my head, I think, 5.7, 5.8. ",28,1,0.035714
+132,"So, the last time we've done the 43-101 I think that was sort of the number that we had. ",20,0,0.0
+133,We're running at the moment below those and we have not got anything in capital at this point. ,19,0,0.0
+134,"Once we start over stripping, if the quality we have in place is [indiscernible] (17:40) capitalization, which as soon as we start over stripping, we would start putting money on to the balance sheet. ",35,0,0.0
+135,"The last numbers we've been running just our short-term planning, I haven't seen any strip ratios above – averages for the year above this number in the next two years, three years, so I don't see anything going on to the balance sheet in the short-term.
+
+Sorry. ",49,0,0.0
+136,"Just to clarify, you're not expecting the stripping to be above 5.",13,0,0.0
+137,"8 in 2016 or 2017 because I think, that does represent a change from where you were previously saying stripping might get to in those years?
+
+",26,0,0.0
+138,That's right. ,3,0,0.0
+139,"What we are seeing as we're working through the numbers at the moment with the new scheduling and the new reserve that we are working on, is that possibly would push out in the future.
+
+",36,1,0.027778
+140,"Alison, this is not – it's just current work-in-progress, okay? ",10,0,0.0
+141,"So with regard to capitalized costs, we can't give any guidance on actual strip ratios at this time. ",19,0,0.0
+142,"We have a Capital Markets Day on Monday, and we're working through what we're going to talk about there at the moment. ",24,0,0.0
+143,"So, there's various numbers sort of that are being discussed at the moment.
+
+",14,0,0.0
+144,"And there's an ongoing scheduling process as well with the open pit area, the existing reserves. ",17,0,0.0
+145,And we continue to optimize and revise the mining schedule going forward as we produce. ,15,0,0.0
+146,That's normal for a large open pit mining operation such as we've got at Sukari. ,17,0,0.0
+147,It's a continued process of refinement and optimization. ,9,0,0.0
+148,"So now we're talking about an update.
+
+",8,0,0.0
+149,"But the numbers you are discussing, I think, probably date back some time and are possibly outdated, yeah, outdated at the moment.
+
+Okay. Perfect. ",24,0,0.0
+150,"I mean, let's talk more on Monday.
+
+",8,0,0.0
+151,"So we'll talk more about this at the next Capital Markets Day, yeah.
+
+Okay. Super. Thanks.
+
+",17,0,0.0
+152,"Thank you, Alison.
+
+",3,0,0.0
+153,"As there are no further questions registered, I will return the conference back to you.
+
+",15,1,0.066667
+154,"Thanks very much, operator. ",4,0,0.0
+155,"And thanks, everyone, for being on the call and for your questions and speak to you soon. Cheers. Bye.
+
+",19,2,0.105263
+156,"Ladies and gentlemen, this concludes today's conference call. ",9,0,0.0
+157,Thank you all for attending. ,5,0,0.0
+158,You may now disconnect your lines.,6,1,0.166667

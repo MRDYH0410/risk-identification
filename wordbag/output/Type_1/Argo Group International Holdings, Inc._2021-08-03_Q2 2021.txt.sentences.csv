@@ -1,0 +1,497 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"I would now like to turn the conference over to Brett Shirreffs, Head of Investor Relations. ",16,0,0.0
+1,"Please go ahead.
+
+",3,0,0.0
+2,Thanks and good morning. ,4,0,0.0
+3,Welcome to the Argo Group's conference call for the second quarter of 2021. ,14,0,0.0
+4,"After the market closed last night, we issued a press release on our earnings, which is available in the Investors section of our website at www.argogroup.",27,0,0.0
+5,com and was filed with the SEC. ,7,0,0.0
+6,"Presenting on today's call is Kevin Rehnberg, Chief Executive Officer; and Scott Kirk, Chief Financial Officer. ",17,0,0.0
+7,"As the operator mentioned, this call is being recorded.
+
+",9,0,0.0
+8,Also note that we will be referencing certain non-GAAP financial information. ,11,1,0.090909
+9,"More information regarding these non-GAAP measures are provided in our earnings release.
+
+",12,0,0.0
+10,"I will now turn the call over to Kevin Rehnberg, Chief Executive Officer of Argo Group.
+
+Good morning. ",18,0,0.0
+11,"Thank you for the introduction, Brett. ",6,0,0.0
+12,Welcome to everyone on the call. ,6,0,0.0
+13,I'm happy to be able to speak to everyone today about a strong quarter on many fronts. ,18,0,0.0
+14,"The key areas I will focus on during the call are our strong earnings, accelerating growth results, attractive market conditions and our progress on reducing volatility. ",26,2,0.076923
+15,"As we dive into these areas a little deeper, we will describe how we are delivering on objectives we laid out earlier this year. ",24,2,0.083333
+16,"All of this is with a focus on our long-term financial objectives and creating value for shareholders.
+
+",17,0,0.0
+17,"From an earnings perspective, we reported our best quarterly operating income in more than 10 years. ",16,0,0.0
+18,I'm pleased that we had strong contributions from both underwriting and investment results. ,14,0,0.0
+19,Our loss ratio of 57.,5,1,0.2
+20,"7% for the second quarter reflects lower catastrophe losses, favorable reserve development, and an improved underlying loss ratio.
+
+",18,1,0.055556
+21,"The underlying loss ratio improved modestly from the second quarter of 2020, even though prior year was a particularly tough comparison since, like many in the industry, we benefited from a significant reduction in claims frequency at the beginning of the pandemic. ",42,2,0.047619
+22,"If you look back to the second quarter of 2019, before the pandemic, our underlying loss ratio improved 370 basis points relative to that period, so I am very pleased with the quarter's results and the overall progress.
+
+",39,1,0.025641
+23,"On the investment side, we reported very strong results with a significant contribution from our alternative investments. ",17,0,0.0
+24,"Overall, we ended the quarter with 13% [indiscernible] (00:03:34) a positive year-over-year change in gross and net premiums. ",20,0,0.0
+25,"Our gross premiums were up approximately 14% in the second quarter after adjusting for businesses sold or placed into run-off over the last 12 months, including Ariel Re.
+
+",28,0,0.0
+26,"In the US, we continue to see solid rate increases in the mid- to high single digits on average. ",19,0,0.0
+27,"This is a bit less than the increase we experienced over the last couple of quarters, but we feel very good about the rates we're getting and direction of our margins. ",32,0,0.0
+28,"Over the last three years, our cumulative rate change on renewals is about 25% in the US.
+
+",17,0,0.0
+29,"In the US, gross premiums were up 7% in the second quarter. ",12,0,0.0
+30,There was a meaningful top line impact from our decisions to reduce property exposure in a couple of our underperforming business units. ,22,0,0.0
+31,"On a year-to-date basis, these actions have been a headwind of more than $50 million to our top line. ",19,0,0.0
+32,"Performance across our remaining US businesses was strong, and the six business units we highlighted at our Investor Update, Argo Pro, Casualty, Construction, Environmental, Inland Marine, and Surety, were up 25% collectively during the second quarter. ",36,1,0.027778
+33,"These businesses now represent almost two-thirds of our US premium base, and most importantly, remain highly profitable with a combined ratio comfortably in the 80s, with minimal catastrophe losses.
+
+",29,1,0.034483
+34,"In terms of submissions, we have continued to see positive trends in submission flow, particularly in our focused business units. ",20,0,0.0
+35,"Excluding businesses where we have been consciously reducing our exposure, submissions in the US were up 8%.
+
+",17,1,0.058824
+36,"Over the past month, we've announced new leaders in three of our US business units: Argo Pro, Construction and Inland Marine. ",22,0,0.0
+37,These individuals included internal promotions and an external hire. ,9,0,0.0
+38,They all have strong underwriting backgrounds and have brought diverse perspectives and new energy to the business. ,17,0,0.0
+39,"We are confident they will be able to take advantage of our platform and market conditions to continue our growth and profit plans.
+
+",23,1,0.043478
+40,"Turning to International, gross premiums would have been up approximately 23% after adjusting for businesses we have exited over the last [indiscernible] (00:05:45) quarters. ",26,2,0.076923
+41,The growth [indiscernible] (00:05:47). ,6,0,0.0
+42,"Reported gross premiums were down about 5% in the second quarter due to the impact of businesses sold or placed into runoff over the last 12 months.
+
+",27,0,0.0
+43,Pricing continued to be strong in the quarter with rate increases averaging just above 10% in International and remain broad-based. ,20,0,0.0
+44,"Over the past three years, cumulative rate change for Syndicate 1200 has been 30% and approximately 90% for Bermuda insurance. ",20,0,0.0
+45,These businesses are well positioned to continue to generate attractive underlying margins. ,12,0,0.0
+46,"[indiscernible] (00:06:26) very attractive market conditions across most of our platform, and we're taking actions or deemphasizing business where we're not getting returns we want.
+
+",29,0,0.0
+47,"Across the group, we have achieved 30% compound renewal rate increases over the last three years. ",16,0,0.0
+48,"At the end of the day and of greater significance, we continue to execute on limit reduction efforts to bring down gross and net lines. ",25,1,0.04
+49,"For example, in Argo Pro's commercial book, we have been able to reduce the average limit by more than 12% over the last 18 months. ",26,1,0.038462
+50,"More than 90% of the portfolio now has limits of $5 million or less.
+
+",14,2,0.142857
+51,"In our excess casualty portfolio, we have continued to increase attachment points and reduce limits. ",15,1,0.066667
+52,"During the first six months of 2021, average attachment points are up 10%, while limits are down 10% in our US excess casualty business. ",24,1,0.041667
+53,"In the Bermuda excess casualty book, attachment points are up 15% and limits are down 8% during the first half of the year.
+
+",23,2,0.086957
+54,"Not only is this continued prudent risk management for our balance sheet, but limit reduction protects us from potential spikes in social inflation and we expect it will help reduce volatility in our underwriting results going forward. ",37,5,0.135135
+55,"The market has allowed us to take these actions while still growing our business, and we have capitalized of these opportunities.
+
+",21,0,0.0
+56,"On the property side, we are also ahead of plan in terms of net exposure reduction. ",16,0,0.0
+57,"As we outlined at our Investor Update in March, we have been focused on bringing down our average annual loss, AAL, and probable maximum loss, PMLs. ",26,1,0.038462
+58,"This work has been through a combination of lower gross exposure and some changes to our ceded reinsurance program.
+
+",19,0,0.0
+59,"Back in March, we outlined a plan to reduce our AAL by 40% by the end of 2022. ",18,0,0.0
+60,"Through our gross property reductions and some additional reinsurance purchases, we have already completed this reduction as of July 1, more than a year ahead of schedule.
+
+",27,0,0.0
+61,"Since the beginning of the year, we have also reduced our peak 1-in-250 year PML to less than 4% of our common equity. ",23,0,0.0
+62,"This is ahead of the schedule we laid out a few months ago and gives us comfort as we head further into wind season, particularly in light of all the other natural catastrophes occurring and the inflation already associated with those events.
+
+",42,3,0.071429
+63,"In total, I'm very pleased with our results for the quarter and the progress we've been able to make on our strategic objectives.
+
+",25,0,0.0
+64,"I will now turn the call over to Scott to discuss our results in more detail.
+
+",16,0,0.0
+65,"Thank you, Kevin, and good morning, everybody. ",7,0,0.0
+66,"As Kevin touched on, we reported strong earnings during the second quarter of 2021, driven by continued improvement in our now combined ratio, in addition to a strong contribution from alternative investments. ",32,0,0.0
+67,Our operating EPS was $1.,5,0,0.0
+68,"60 for the second quarter and marks the highest quarterly operating income in more than a decade, with both underwriting and investments contributing to the results. ",26,2,0.076923
+69,"Argo's annualized operating return on common equity was 13.1%.
+
+",11,0,0.0
+70,"Turning to our consolidated operating results, gross written premiums increased 2% in the second quarter of 2021. ",17,0,0.0
+71,"However, allowing for the impact of the sale of Ariel Re in 2020 and the exits of our Italian, Malta and US grocery businesses announced over the last few quarters, premiums are up approximately 14% during the second quarter of 2021. ",41,0,0.0
+72,"Now, while gross premiums increased 2%, growth in net written and net earned premiums was higher at approximately 8% in the quarter.
+
+",22,0,0.0
+73,"And as we discussed previously, there are a couple of key drivers of net premium growth. ",16,0,0.0
+74,"First, we retained very little of Ariel Re's business on a net basis, so this exit has a relatively small impact on our net written and net earned premiums. ",30,0,0.0
+75,"And second, in 2021, we are taking a largest share of Syndicate 1200 results where we retain a higher portion of that business net. ",24,0,0.0
+76,"And we would expect net premium growth to continue to outpace the change in gross written premiums for the balance of this year.
+
+",23,0,0.0
+77,"In the second quarter of 2021, we reported a loss ratio of 57.7%, down 5.",16,1,0.0625
+78,3 points from 63% during the prior year period. ,9,0,0.0
+79,"The improvement reflected lower CAT losses, favorable reserve development and an improved ex-CAT current accident year loss ratio. ",18,1,0.055556
+80,Our CAT losses totaled $11 million or 2.,8,1,0.125
+81,"4 points of the combined ratio in the second quarter of 2021, of which $6 million related to natural catastrophes and $5 million related to the impact from COVID. ",29,0,0.0
+82,This result compares favorably to catastrophe losses of $28 million or 6.,12,1,0.083333
+83,"4 points in the prior year quarter, which included $17 million related to the COVID-19 pandemic.
+
+",16,0,0.0
+84,Favorable reserve development totaled $1 million or 0.,8,0,0.0
+85,"3 points in the second quarter of 2021, with modest favorable development in both our US and International segments. ",19,0,0.0
+86,The prior year quarter included $2 million or 0.,9,0,0.0
+87,4 points of adverse reserve development. ,6,2,0.333333
+88,The ex-CAT current accident year loss ratio came in at 55.,11,1,0.090909
+89,"6% in the second quarter, which represents a 60 basis point improvement from the prior year quarter. ",17,0,0.0
+90,"The improvements reflect the impact of continued rate increases as well as the benefits from our underwriting actions.
+
+",18,0,0.0
+91,"Turning now to expenses, our expense ratio was 37.",9,0,0.0
+92,"7% in the second quarter of 2021 and was up 80 basis points from the prior year quarter, but a slight improvement on the first quarter of this year. ",29,0,0.0
+93,The main driver of the increase in our expense ratio was an increase in our acquisition expenses. ,17,0,0.0
+94,Our acquisition ratio increased by 130 basis points to 17.,10,0,0.0
+95,"4%, which was driven primarily by changes in business mix. ",10,0,0.0
+96,"Conversely, the general and administrative expense ratio of 20.",9,0,0.0
+97,"3% improved when compared to both Q2 2020 and the first quarter of this year, as we continue to focus on managing expenses.
+
+",23,0,0.0
+98,"As we said previously, we expect to drive the expense ratio lower through a combination of higher earned premium and identified expense savings. ",23,0,0.0
+99,"As expected, earned premium growth is driving the better G&A ratio at the early stages of our program. ",19,0,0.0
+100,"We are making good progress against reducing future G&A expenses, and we should start to see some of the benefits emerge in the coming quarters.
+
+",26,1,0.038462
+101,"We have said this improvement was not going to be linear and we remain committed to the 36% expense ratio target in 2022.
+
+",23,0,0.0
+102,You will notice that we also incurred $11 million of non-operating expenses in the second quarter of 2021. ,18,0,0.0
+103,And these costs primarily related to certain initiatives that are aimed at reducing our expense base longer term. ,18,0,0.0
+104,"As an example, during the second quarter, we took action to proactively reduce our real estate footprint, and we expect the benefits to begin to materialize in 2022.
+
+",28,0,0.0
+105,"Turning to our segment results, in the US, gross written premiums were up 7% compared with the second quarter of 2020. ",21,0,0.0
+106,"Growth was primarily driven by liability and professional lines, while premiums in property lines declined. ",15,0,0.0
+107,"Adjusting for the impact of exiting the grocery business and targeted underwriting actions to reduce property-focused and certain underperforming businesses, gross written premiums were up 20% during the second quarter.
+
+",30,0,0.0
+108,The US segment reported underwriting income of $25 million on a combined ratio of 92% in the second quarter of 2021. ,21,0,0.0
+109,The loss ratio was 58.,5,1,0.2
+110,3% compared with 56.,4,0,0.0
+111,8% in the prior year's second quarter. ,8,0,0.0
+112,"It is worth noting that the loss ratio in Q2 2020 benefited from a reduction in claims frequency due to the broader economic slowdown, whilst the current quarter claim activity was more in line with our expectations. ",37,5,0.135135
+113,The expense ratio of 33.,5,0,0.0
+114,7% was up 2 points from the prior year quarter. ,10,0,0.0
+115,"This was primarily driven by a higher acquisition ratio, while the G&A ratio was broadly flat. ",17,0,0.0
+116,"The increase in the acquisition ratio was primarily driven by changes in business mix.
+
+",14,0,0.0
+117,"Turning now to our International segment, gross written premiums declined 5% in the second quarter of 2021 due to the previously announced business exits, with the largest decrease in property lines. ",31,0,0.0
+118,"Excluding the impact of these actions, gross written premiums would have increased approximately 23% in the second quarter of 2021. ",20,1,0.05
+119,"The increase was largely driven by our increased participation in Syndicate 1200 results in addition to rate increases.
+
+",18,0,0.0
+120,"The net written premiums increased 15% versus the prior year quarter due mainly to the sale of Ariel Re, as we historically retained only a small portion of this premium on a net basis. ",34,0,0.0
+121,"As we continue through the year, we expect the net-to-gross retention in International will continue to increase relative to the prior year period. ",23,0,0.0
+122,"In the second quarter of 2021, net premium retention was up at 58% compared with 48% in the prior year quarter
+
+International reported underwriting income of $8 million in the second quarter of 2021 compared to an underwriting loss of $27 million in the prior year quarter. ",47,0,0.0
+123,The reported combined ratio was 95.,6,0,0.0
+124,"1% and reflects a significantly improved ex-CAT accident year loss ratio, reduced CAT losses, favorable development and a lower expense ratio.
+
+",21,1,0.047619
+125,"The current accident year ex-CAT loss ratio was 51%, which decreased 830 basis points from the prior year quarter. ",19,1,0.052632
+126,"The improvement was largely due to improved rates earning through the results and a reduction in large loss frequency compared to the second quarter of 2020.
+
+",26,0,0.0
+127,The CAT losses during the second quarter of 2021 were $9 million or 6 points of the combined ratio. ,19,1,0.052632
+128,These losses did include some strengthening to our loss estimates related to Winter Storm Uri as well as losses related to COVID-19 on our event cancellation exposures. ,27,2,0.074074
+129,The expense ratio of 39.,5,0,0.0
+130,4% was down 4% from the prior year quarter with improvements in both the acquisition ratio and the G&A ratio. ,21,0,0.0
+131,The acquisition expense ratio of 20.,6,0,0.0
+132,"1% was down 50 basis points compared to the second quarter of 2020.
+
+",13,0,0.0
+133,We've previously spoken about exiting business with higher acquisition costs and the benefit of these actions continue to earn through. ,21,0,0.0
+134,The G&A expense ratio decreased just under 4 points from the prior year quarter to 19.3%. ,18,0,0.0
+135,"And this was largely attributable to growth in earned premiums.
+
+",10,0,0.0
+136,"Moving on to investments, we reported net investment income of $53 million in the quarter. ",15,0,0.0
+137,"The results included $30 million of income from alternative investments, principally mark-to-market gains and our private equity and hedge fund investments. ",21,0,0.0
+138,"Although we're certainly pleased with this result, I would caution that the last four quarters have included elevated returns from these investments.
+
+",23,1,0.043478
+139,"Now, net investment income from the remainder of our portfolio was $23 million in the quarter, which was down 8% from the prior year quarter. ",25,0,0.0
+140,"This decline reflects the de-risking actions over the last 18 to 24 months as well as lower overall yields available in the market.
+
+",23,0,0.0
+141,"And finally, our book value per share of $50.",9,0,0.0
+142,"34 at June 30 increased 5%, including dividends from the end of the first quarter 2021. ",16,0,0.0
+143,"The increase was driven by strong retained earnings and modest net unrealized gains on our fixed income securities.
+
+",18,0,0.0
+144,"Now, this quarter provided some nice growth in our balance sheet and capital position. ",14,0,0.0
+145,"We continue to see attractive uses for that capital in the business today, as evidenced by a targeted growth and solid underwriting margins.
+
+",23,0,0.0
+146,"Now, while this remains our top priority in terms of deploying capital, we currently have approximately $50 million remaining in our share repurchase authority under the 2016 share repurchase program. ",30,2,0.066667
+147,"Now, subject to market conditions and other factors, we may begin repurchasing shares prior to year-end.
+
+Yeah. Yeah, hi. Good morning. ",21,1,0.047619
+148,"My question is related to the expense ratio were already answered, but just one question for Kevin. ",17,0,0.0
+149,"In the segment of the business where you discussed the – increasing the attachment point and lowering the limit, what's happening to rate inside that business? ",26,2,0.076923
+150,"Because if rate is staying the same while you're increasing the attachment point and lowering the limit, it sort of works as a de facto price increase, even though you're not getting an increase in rate, if I understand that correctly.
+
+Yeah. ",44,3,0.068182
+151,"Good morning, Casey. ",3,0,0.0
+152,That is [indiscernible] (00:20:33) right. ,7,0,0.0
+153,"However, the rate [indiscernible] (00:20:35). ",7,0,0.0
+154,"So, in the commercial [indiscernible] (00:20:40-00:20:58) on some of them in the US. ",17,0,0.0
+155,"And then International, it is – just bear with me a minute because you're asking [indiscernible] (00:21:05-00:21:19)
+
+I hate to say to this, Kevin, but you're completely breaking up on us. ",36,0,0.0
+156,"I can't really understand any part of your answer.
+
+",10,0,0.0
+157,[indiscernible] (00:21:27). ,4,0,0.0
+158,Can you hear it? ,4,0,0.0
+159,"Can you hear me now?
+
+",5,0,0.0
+160,"You're still breaking up quite a bit.
+
+",8,0,0.0
+161,"[indiscernible] (00:21:40)
+
+I'd tell you what, you guys can come back to me offline with the answer. ",20,0,0.0
+162,"That's the last of my questions. Thanks.
+
+Yeah. Great. Thank you.
+
+Thanks, Casey.
+
+",14,1,0.071429
+163,And our next question will come from Greg Peters with Raymond James. ,12,2,0.166667
+164,"Please go ahead.
+
+Yeah. Good morning. ",6,0,0.0
+165,"So, just to pile on, Kevin, if you're calling in on a cell phone or wherever you're calling from, you're definitely fading in and out. ",28,1,0.035714
+166,It's virtually impossible to understand how you're answering. ,10,0,0.0
+167,"So, maybe you can pivot the answer to someone else here. ",11,0,0.0
+168,But the question for – the only question I will have today would be focused on just the legacy accident years where there have been prior period reserve development. ,28,4,0.142857
+169,"And of course, I'm speaking to the London, the Bermuda, the professional liability within domestic.
+
+",16,0,0.0
+170,"And I guess what I'm looking for is any color around new claims, closed claims, open claims and resolved claims, where we are in that spectrum, because, clearly, the stock is – there's concerns out there that there might be some more legacy charges at some point. ",48,0,0.0
+171,"So, maybe you can help us to understand that. Thank you.
+
+",11,0,0.0
+172,"Scott, since I'm breaking up, do you want to take this? ",12,0,0.0
+173,"I'm going to try and dial in back in. Thanks.
+
+Yeah, yeah. Thanks. ",14,0,0.0
+174,"And thanks, Greg. ",3,0,0.0
+175,"Look, I mean, I'll go back to the fact that we have a robust reserving process. ",17,0,0.0
+176,"Clearly, we look back at all of the trends that are there. ",12,1,0.083333
+177,"I mean, yes, there are always going to be ups and downs across various lines and across various years. ",19,1,0.052632
+178,But the reality is that I think we remain very comfortable with our reserving position as it stands. ,18,0,0.0
+179,"I mean, I think that's the best way to answer that question.
+
+",13,0,0.0
+180,"Well, I mean, honestly, you didn't answer the question because we're just – the legacy reserves that – the legacy accident years that resulted in all of the reserve charges, it's been several quarters since we've seen anything like that. ",42,3,0.071429
+181,"But if we could have some – and maybe you don't have the information available right now, but if we could have some information about just where we are with those legacy claims. ",33,1,0.030303
+182,Are we 90% of the way through the opening claims? ,10,0,0.0
+183,Are there no new claims on those accident years? ,9,0,0.0
+184,Things like that would be very helpful. ,7,0,0.0
+185,"And I understand if you're not prepared to answer it right now, but in the context of just gaining confidence on the go-forward picture, that would be very helpful. ",30,0,0.0
+186,"And so – and that was my only point.
+
+Yeah. Okay, Greg. ",11,0,0.0
+187,"Look, I get your point there. ",6,0,0.0
+188,"I mean, clearly, obviously, we have the RITC that was in there that we completed last year. ",17,0,0.0
+189,I think that's for 2017 and prior years. ,9,0,0.0
+190,"So there's greater certainty or – certainly around those from our International business, but, look, leave it with us, and we'll come back to you for some greater clarity around those. ",32,0,0.0
+191,"[indiscernible] (00:25:12)
+
+Yeah. Thank you. ",7,0,0.0
+192,"And on the RITC, I mean, you raised a good point. ",11,0,0.0
+193,That's in there. ,4,0,0.0
+194,But is it capped out? ,5,0,0.0
+195,"I mean, one of the risks when we see things like that, as you flow through the top of it on legacy and then it comes back to bite. ",29,0,0.0
+196,"I'm not sure if those accident years are completely closed out through the RITC or – or maybe I'm misunderstanding it altogether.
+
+Yeah. ",24,1,0.041667
+197,"Look, we can get you some details on that for sure and come back.
+
+Got it. ",16,0,0.0
+198,Thanks so much for the time. ,6,0,0.0
+199,"Congratulations on the quarter.
+
+Yeah. No problem. Yeah. Thanks, Greg. Appreciate it.
+
+",12,0,0.0
+200,And our next question will come from Jeff Schmitt with William Blair. ,12,2,0.166667
+201,"Please go ahead.
+
+Hi. ",4,0,0.0
+202,"Good morning, everyone. ",3,0,0.0
+203,Could you talk about the COVID losses in the International book? ,11,0,0.0
+204,They're around $5 million in the quarter. ,8,0,0.0
+205,Are you seeing claims sort of continue to roll in from the pandemic or has that stopped and you're really just settling past claims at this point? ,28,3,0.107143
+206,Or is this sort of Delta emergence kind of resulting in some new claims? ,14,0,0.0
+207,"I mean, there's been restrictions put back on in various places. ",12,0,0.0
+208,"So, can you just help me think about – think through that?
+
+Yeah. It's Kevin. ",15,0,0.0
+209,"Can you hear me all right now?
+
+Yeah.
+
+Yeah. ",9,0,0.0
+210,"I got you, Kevin. Yeah.
+
+Yeah. Okay. ",7,0,0.0
+211,"So, I apologize for that before. ",6,0,0.0
+212,I'm now on a cell phone. ,7,0,0.0
+213,I was not on a cell phone before. ,8,0,0.0
+214,"So, as we did mention when we first started going through the COVID losses that we expected that they would decline by quarter, and the last two quarters have been relatively flat, which isn't surprising since the pandemic has taken longer. ",42,3,0.071429
+215,"These are things that are associated with our contingent liability book.
+
+",11,1,0.090909
+216,"And as an example, the – things around the Olympics or concert festivals that were moved out and moved on. ",19,0,0.0
+217,Some have been moved on and been canceled. ,8,1,0.125
+218,"Some have moved on and people, unfortunately, died. ",8,2,0.25
+219,There's a number of things that have happened. ,9,0,0.0
+220,"So, we'll continue to see probably some very small numbers there. ",12,1,0.083333
+221,"But like we said in the beginning, we expected it to decline and it's only the further extent of the pandemic related to that book that we're seeing at this point.
+
+Okay. ",34,0,0.0
+222,"And then the underlying loss ratio in International, obviously, down quite a bit, 51%. ",14,1,0.071429
+223,It hasn't been that low in a long time. ,10,0,0.0
+224,Can you help us sort of quantify the drivers of that? ,11,0,0.0
+225,"I mean, how much of that's driven by the business mix changing? ",13,0,0.0
+226,How much is really rate in excess of loss costs? ,10,0,0.0
+227,"And I guess why not just play it safer there at this at point, until we get a little farther past the pandemic?
+
+Yeah. ",24,0,0.0
+228,Those are – that's a good question. ,7,1,0.142857
+229,"We've been re-underwriting that book since 2018 in some circumstances, right. ",12,0,0.0
+230,So you're into the fourth year of underwriting actions and removal from completely getting out of certain lines. ,19,0,0.0
+231,"So, when it comes to playing it safer, we've got to be realistic about what the actual losses look like and what they are and the ratios range, depending on the product lines. ",34,2,0.058824
+232,But we have gotten out of things that were significantly problematic for us and we've reduced our overall exposure. ,20,1,0.05
+233,So we started highlighting the underlying loss ratio and the improvement there in that book going back to the second half of last year where it started to get on an adjusted basis for what we were remaining in into the low-50s. ,42,1,0.02381
+234,"So, it's just in line with what we've been saying and we're happy to see it continue.
+
+Okay. ",21,0,0.0
+235,"Thanks for the answers.
+
+",4,0,0.0
+236,And our next question will come from Matt Carletti with JMP. ,11,2,0.181818
+237,"Please go ahead.
+
+Yeah. Thanks. Good morning. ",7,0,0.0
+238,The larger picture question I was going to ask have been answered. ,12,1,0.083333
+239,I just have a couple kind of more specific questions relating to Syndicate 1200. ,14,1,0.071429
+240,"And those are, one, I was hoping you could tell us what the funds at Lloyd's requirements are? ",19,1,0.052632
+241,I'm just trying to sort through kind of the moving pieces there in terms of the moving mix of business as well as the increased retention. ,27,0,0.0
+242,"And then, also, where has that been running on a combined ratio basis, either Q1, Q2 or six months, whatever kind of metric you might have?
+
+All right. ",28,0,0.0
+243,"Matt, so on 1200, we are – as we mentioned, we took a larger retention last year, so we kept more the business with less third-party, and we are effectively keeping that business flat and expect to do so as we go forward. ",42,0,0.0
+244,"But the underwriting results are improving as we continue to get rate through various lines, and the market conditions remain favorable. ",21,0,0.0
+245,And we are exiting the businesses that we wanted to exit. ,11,0,0.0
+246,"So, we feel good about where that's going at the moment.
+
+Okay. Thank you.
+
+Hi. ",16,0,0.0
+247,Thanks a lot. ,3,0,0.0
+248,"A good report and welcome to the call, Kevin. ",9,0,0.0
+249,"It's good to hear you, the back portion.
+
+Thanks, Ron.
+
+Thanks. ",12,0,0.0
+250,"So, you didn't really explicitly answer Matt's – the last question about, is 1200 profitable from an underwriting perspective, either on the half year or second quarter?
+
+",28,0,0.0
+251,"Yeah, it is on both. ",5,0,0.0
+252,Sorry about that. ,3,0,0.0
+253,"It is in both.
+
+Okay. Okay. And...
+
+",7,0,0.0
+254,"So, hang on, hang on, hang on, ex-Uri, right? ",9,0,0.0
+255,"The underlying stuff, right? ",4,0,0.0
+256,"So, from a CAT standpoint, Uri was costly there. ",9,0,0.0
+257,"But the underlying business ex-CAT, we feel really good about.
+
+Okay. All righty. ",13,0,0.0
+258,And then I had a question about the US insurance business. ,11,0,0.0
+259,"What portion of that, I guess, from a GWP perspective is – comes by way of a program manager or underwriting manager?
+
+",21,0,0.0
+260,"The percentage of total?
+
+Yeah, roughly. ",6,0,0.0
+261,"What percentage of the book is coming through sort of some degree of delegated authority, whether it's a program manager or a...
+
+Yeah. All right. ",26,0,0.0
+262,"So, we highlighted that in the Investor Update and I don't remember off the top of my head right now. ",21,0,0.0
+263,But what looks like it – where it looks like it has grown in the last year is because Trident moved from in-house to a program manager. ,26,0,0.0
+264,"So, that would have been the large increase. ",8,0,0.0
+265,And those are folks that worked here for years. ,9,0,0.0
+266,"So, we'll get you the exact numbers, but I believe it would be in line with what it was for – where we highlighted it as a percentage from the Investor Update.
+
+Okay. ",33,0,0.0
+267,"[ph] And then actually – (00:32:33) I'm sorry.
+
+",10,0,0.0
+268,"It would be under what we call specialty programs.
+
+Okay. ",10,0,0.0
+269,I'll circle back afterwards to get a ballpark on that. ,11,0,0.0
+270,"And do you have funds at Lloyd's figure for 1200?
+
+Yeah. ",12,0,0.0
+271,"Kevin, let me -
+
+I don't have. ",8,0,0.0
+272,"Scott, do you have that?
+
+",5,0,0.0
+273,"Yeah, yeah, yeah. ",3,0,0.0
+274,"And Ron, there's a couple of pieces to this, right? ",11,0,0.0
+275,"Because there's like 100% for the Syndicate or there's our share of the Syndicate, and you have to be careful of that because we don't have 100% ownership. ",31,0,0.0
+276,"But, look, I'll give you a ballpark. ",8,0,0.0
+277,It's not going to be hugely different. ,8,0,0.0
+278,"It's around the £300 million to £350 million mark.
+
+Okay. ",11,0,0.0
+279,"But you're at 90% of the Syndicate now, right? ",10,0,0.0
+280,"Isn't that the [indiscernible] (00:33:20)
+
+Yeah. ",9,0,0.0
+281,"For the 2021 year, yes, but you do have a blend of ownership levels across the various years. ",18,0,0.0
+282,"So, I would point you, if you ever want to go and have a look at the Syndicate results, I think they're – we can – if they're not – well, I'll have to check whether they're out there, but I think it's around the £350 million.
+
+Okay. ",50,0,0.0
+283,"No, I read the Lloyd's report, but I didn't see the FAL number in there. ",17,0,0.0
+284,"And then the £300 million to £350 million ballpark, that's the amount that covers really 2018, 2019, 2020 and year-to-date 2021. ",22,0,0.0
+285,"It's sort of supporting all of those years, right?
+
+",10,0,0.0
+286,That is correct. ,3,0,0.0
+287,"Yeah, it does support all of those years.
+
+",8,0,0.0
+288,"Okay, got you. All right. ",5,0,0.0
+289,"Thanks for the help. I'm done. Thanks, guys.
+
+",9,0,0.0
+290,And this will conclude our question-and-answer session. ,7,1,0.142857
+291,"I'd like to turn the conference back over to Kevin Rehnberg for any closing remarks.
+
+Yeah. ",17,0,0.0
+292,"Thanks, everybody, for your interest and support. ",7,0,0.0
+293,Thanks to our employees and producers for continuing to do what we've been doing. ,15,0,0.0
+294,And I would also welcome anyone to call back for any pieces where I broke up earlier in the call. ,20,0,0.0
+295,I apologize for that and look forward to connecting with you soon. Thank you.,14,0,0.0

@@ -1,0 +1,19 @@
+{
+  "status": "DEVELOPMENTAL_CALIBRATED_SENSITIVITY",
+  "outer_splits": 30,
+  "calibration_share": 0.25,
+  "target_fpr": 0.05,
+  "threshold_rule": "Strictly above the higher empirical negative-score quantile; guarantees calibration empirical FPR <= target and is often zero when fewer than 20 calibration negatives are available.",
+  "models": [
+    "Model_A",
+    "Model_B",
+    "Model_C"
+  ],
+  "learners": [
+    "Logistic",
+    "LightGBM",
+    "XGBoost"
+  ],
+  "prediction_rows": 23706,
+  "primary_history_result_replaced": false
+}

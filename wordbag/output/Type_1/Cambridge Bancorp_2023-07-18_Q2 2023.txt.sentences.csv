@@ -1,0 +1,426 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,I would now like to turn the conference over to Mr. ,11,0,0.0
+1,"Denis Sheahan, Chairman, President and Chief Executive Officer. ",8,0,0.0
+2,"Please go ahead, sir.
+
+",4,0,0.0
+3,"Thank you, Marlise. ",3,0,0.0
+4,"And good morning, everybody, and thank you for joining our earnings conference call today. ",14,0,0.0
+5,"I'm joined by our Chief Credit Officer, Pete Halberstadt; our Interim Chief Financial Officer, Joe Sapienza; our Vice President of Finance, Joe Lombardi; and our Chief Marketing Officer, Danielle Remis Hackel. ",32,0,0.0
+6,"In a moment, I will speak to earnings for the second quarter and our current thinking on the outlook.
+
+",19,1,0.052632
+7,"From a macro perspective, we see continued uncertainty regarding interest rates and recession, in addition to equity market volatility. ",19,2,0.105263
+8,"At Cambridge Bancorp, deposit levels have stabilized and pricing pressure, while not as elevated, still exists. ",16,0,0.0
+9,Growth in deposits remains a priority and is very challenging due to the pricing pressure in the market. ,18,1,0.055556
+10,"However, we are beginning to see green shoots, and I'm hopeful of deposit growth in the second half of this year. ",22,0,0.0
+11,"Beyond deposit levels, capital is strong and continues to grow. ",10,0,0.0
+12,"Liquidity is robust at approximately 2 times the level of uninsured deposits, and asset quality remains excellent.
+
+",17,1,0.058824
+13,"From a lending perspective, activity during the quarter was modest as expected. ",12,0,0.0
+14,"Total balances were essentially flat as a result of slowing market activity and the continued disconnect between buyer and seller expectations in commercial real estate, combined with the reduction in consumer mortgage activity due to the level of interest rates and ongoing lack of housing supply. ",46,2,0.043478
+15,"The one bright spot was in commercial and industrial lending, which achieved growth of 7% in the quarter in both the renewable energy and Innovation Banking sectors.
+
+",27,0,0.0
+16,I expect we will continue to see solid growth in the Innovation Banking segment in the second half of the year as the opportunities are many. ,26,1,0.038462
+17,"In commercial real estate lending, it is clearly slow. ",9,1,0.111111
+18,"There is activity, but we are not attracted to either the loan structures or pricing offered in the market at this time. ",22,0,0.0
+19,"We are known for our credit discipline, and that will not waver just to achieve growth. ",16,0,0.0
+20,"In summary, aside from C&I lending, we would not expect significant loan growth in the second half of this year.
+
+",21,0,0.0
+21,"Following the industry turmoil earlier this year, we are focused on benefiting from the disruption in the markets by acquiring new clients and talent. ",24,2,0.083333
+22,"Specifically, we have hired four skilled relationship bankers to focus on acquiring deposits in Massachusetts and New Hampshire. ",18,0,0.0
+23,"Additionally, we hired a new Head of Wealth Management, Jeff Smith, who brings decades of experience in growing wealth management business, as our new Head of Wealth Management, replacing Jennifer Pline, who retired last month. ",35,0,0.0
+24,"I look forward to Jeff digging in and building a wealth management growth story in the coming months and years.
+
+",20,0,0.0
+25,A few highlights in the quarter. ,6,0,0.0
+26,"Deposits, excluding wholesale funds, totaled $4.",6,0,0.0
+27,09 billion as compared to $4.,6,0,0.0
+28,13 billion at March 31 and have been remarkably stable since the middle of March when comparing week-over-week changes during this period. ,22,0,0.0
+29,Interest and non-interest-bearing checking balances combined were also stable at $2.,11,0,0.0
+30,23 billion at June 30 as compared to $2.,9,0,0.0
+31,24 billion at March 31. ,5,0,0.0
+32,"Of note, approximately $50 million moved to interest-bearing deposits via our Insured Cash Sweep, which has been a focal point for clients during the backdrop of recent bank stress and failures.
+
+",31,4,0.129032
+33,The tangible common equity ratio ended June at 8.,9,0,0.0
+34,41% as compared to the March level of 8.,9,0,0.0
+35,"32%, and tangible book value per share increased to just over $58 at June 30. ",15,0,0.0
+36,Loan asset quality remains superb. ,5,0,0.0
+37,Delinquencies are well-managed and we are not seeing any significant issues to-date. ,12,0,0.0
+38,Pete Halberstadt will join in a minute to speak to our commercial loan portfolio in detail and provide an update on the office environment. ,24,1,0.041667
+39,"Wealth management assets increased primarily due to market appreciation during the quarter, and client assets under management and administration totaled $4.",21,0,0.0
+40,4 billion as of June 30. ,6,0,0.0
+41,The total amount of available liquidity was $2.,8,0,0.0
+42,"6 billion, remaining roughly 2 times the level of uninsured deposits at the end of the quarter.
+
+",17,1,0.058824
+43,"Moving to earnings, net income, profitability ratios and earnings per share are all negatively affected by the weight of higher interest rates and negative deposit flows in the latter part of 2022 and beginning of 2023. ",36,0,0.0
+44,GAAP diluted earnings per share were $0.,7,0,0.0
+45,91 and diluted operating earnings per share were $1.,9,0,0.0
+46,23 for the second quarter. ,5,0,0.0
+47,"The adjusted net interest margin, which excludes the impact of merger-related loan accretion, decreased by 37 basis points to 2.",20,0,0.0
+48,21% from the previous quarter. ,5,0,0.0
+49,"The cost of deposits, excluding wholesale deposits, for the quarter, increased by 51 basis points to 1.",17,0,0.0
+50,"52%, bringing the cumulative total non-wholesale deposit beta to 27%.
+
+",10,0,0.0
+51,The company had a return on average assets of 0.,10,0,0.0
+52,70% and return on tangible common equity of 8.,9,0,0.0
+53,"51%, both on an operating basis for the quarter. ",9,0,0.0
+54,"Regarding the outlook, the expectations of the Fed continued to change during the quarter, given uncertainty about inflation and economic conditions. ",21,5,0.238095
+55,"As a result, wholesale funding costs and deposit costs were elevated during the quarter, both as a continuation of client rate requests during the month of April and higher borrowing expenses in June.
+
+",33,0,0.0
+56,"As it relates to client rate change requests, the level of activity has certainly diminished from the activity seen in March and April, and the spot cost of deposits at the end of the quarter was 1.66%. ",38,1,0.026316
+57,"We believe based on the current forward yield curve and consistent with our previous guidance, the net interest margin will likely continue to decline into the low-2s toward the end of this year and could be further reduced if rates continue to move higher. ",44,1,0.022727
+58,"Recently, we've been adding more derivatives to reduce the impact of higher interest rate increases.
+
+",16,0,0.0
+59,The remainder of the outlook also remains similar to last quarter. ,11,0,0.0
+60,"Consistent with prior guidance, we are expecting a reasonably flat year in terms of loan growth. ",16,0,0.0
+61,"And while we are focused on deposit growth, we expect modest growth for the remainder of the year as we're looking to avoid the race to the top in interest rates and instead focus on relationship-based core deposits.
+
+",39,0,0.0
+62,We expect to monitor operating expenses closely for the remainder of the year and a growth rate of 0% to 3% from the prior year remains appropriate. ,27,0,0.0
+63,"Within noninterest income, a reduction of between 0% and 5% from the prior year remains appropriate. ",16,0,0.0
+64,"For the allowance for credit loss ratio, we still expect that to remain between 0.",15,2,0.133333
+65,"9% and 1% for 2023, barring changes in unemployment or other macro-level items. ",13,0,0.0
+66,The effective tax rate for the year is expected to be between 24.,13,0,0.0
+67,"5% and 25% for the full year.
+
+",7,0,0.0
+68,"I'll now ask our Chief Credit Officer, Pete Halberstadt, to make a few comments on his observations regarding loan asset quality, and in particular, the commercial real estate loan portfolio. Pete?
+
+Thanks, Denis. ",34,0,0.0
+69,"Good morning, everyone. ",3,0,0.0
+70,"Overall, asset quality remains steady. ",5,0,0.0
+71,Non-performing assets ended the quarter at 0.,7,0,0.0
+72,"13% of total assets, largely unchanged from March 31, 2023 and year-end 2022. ",13,0,0.0
+73,"We are not seeing significant movement in risk rating changes, and early-stage delinquency levels remain low relative to the size of the portfolio. ",23,0,0.0
+74,"Through the first six months, performance has remained strong within the consumer lending portfolio, and we continue to see a shortage of housing supply throughout our markets.
+
+",27,3,0.111111
+75,"On the commercial side, we've maintained a diversified commercial real estate loan portfolio overall, with a focus on multifamily as compared to other property types. ",26,0,0.0
+76,"Multifamily remains an attractive asset class for us, with a seasoned portfolio that is well dispersed throughout our New England market. ",21,0,0.0
+77,"Even with the potential for slowing year-over-year rental growth, we believe multifamily fundamentals remain sound within our markets, strengthened by a diverse workforce and continued pressure on housing supply that yields stable demand.
+
+",33,2,0.060606
+78,"As it relates to investment office properties nationally and within our own footprint, we are keeping a sharp eye on both sales activity and rental rates. ",26,0,0.0
+79,"While we recognize that we will not be immune to office trends nationally, we feel optimistic that our long history of conservative underwriting will help limit downside exposure. ",28,1,0.035714
+80,"As a reminder, the weighted average loan-to-value on the total investment office portfolio remains strong at 56%, typically based on originated values and excluding any appreciation since loan inception.
+
+",29,0,0.0
+81,"The office market is something that will need constant monitoring, and as such, we continue to dissect our portfolio at the loan level. ",23,1,0.043478
+82,"Our lending teams have maintained close contact with our borrowers surrounding leasing activity, and as expected, more pressure is being seen within Boston as compared to the suburban office market. ",30,0,0.0
+83,"As noted in the past, our exposure to urban office is nominal at less than 3% of total loans.
+
+",19,0,0.0
+84,"Moving to the provision for credit loss, in the second quarter, the provision consisted of two primary items, the first being the calculated reduction of the reserve due to slightly lower unemployment expectations. ",33,3,0.090909
+85,"This reduction was offset by a slight increase in loan balances, as well as prudent increases in qualitative factors given the environment, resulting in a small net provision overall. ",29,0,0.0
+86,These items kept the ACL ratio at 0.95%. ,9,0,0.0
+87,"We continue to expect the strong asset quality that you have seen from Cambridge Bancorp historically, and the ending unemployment rate forecast within the CECL model for the fourth quarter of 2023 is estimated to be 4.08%.
+
+",38,1,0.026316
+88,"I will now turn the call back to Denis for the conclusion.
+
+Thanks, Pete. ",14,1,0.071429
+89,"As I end my comments, I'd like to emphasize that while this has been a challenging period, we are optimistic about the opportunity ahead. ",25,2,0.08
+90,"We're investing in new talent acquisition and will benefit from the opportunity posed by the takeovers of SVB, Boston Private and First Republic. ",24,0,0.0
+91,"Finally, an observation of Cambridge Trust brand in New England. ",10,0,0.0
+92,"Recently, we brought on a commercial client whose offices are not located in our immediate footprint. ",16,0,0.0
+93,"What compelled them to make the change to Cambridge Trust from the previous bank was the safety and soundness of our institution, the expertise of our team, the exceptional personal attention they received, and the personalized solutions they needed and we delivered. ",42,0,0.0
+94,"This is our value proposition to our clients.
+
+",8,0,0.0
+95,"And we will now open the line for questions.
+
+",9,1,0.111111
+96,"Thank you, and good morning, guys. ",6,0,0.0
+97,"Denis, I wonder if you could share with us where did those four relationship bankers you brought onboard this quarter come from and how big was their book of business at their prior institutions?
+
+",34,1,0.029412
+98,"They came from a variety of different institutions, First Republic, Silicon Valley, and then two smaller organizations. ",17,0,0.0
+99,"And I don't know the size of their book, but they certainly – we were attracted to their capability and the contacts that they had in our marketplace and already seeing some of the benefit roll in from them. ",39,0,0.0
+100,"And we think in the coming months, it'll have a really nice benefit. ",14,0,0.0
+101,And we're not done yet in terms of picking up talent. ,12,0,0.0
+102,I've actually been disappointed in our inability to pick up talent on the Innovation Banking side. ,17,0,0.0
+103,"But we have been able to do more on the traditional relationship banking team.
+
+Okay. ",15,0,0.0
+104,"And then, do you have a sense for the timing when you'll have a new CFO onboard?
+
+Yeah. ",19,0,0.0
+105,The recruiting process is underway. ,5,0,0.0
+106,"I would expect, over the next – certainly the next three to six months, we'll have a new CFO. ",19,0,0.0
+107,"My interview process starts in the next week.
+
+Okay. ",9,0,0.0
+108,"And then, since we've got Pete on the call, Pete, I wondered if you could share with us what caused that 30 to 89-day delinquency bucket to pick up a bit this quarter? ",34,1,0.029412
+109,"Was it any particular category or kind of spread across things?
+
+",11,0,0.0
+110,"No, it was fairly isolated to one loan. ",8,0,0.0
+111,"Actually, not office. ",3,0,0.0
+112,"It's another CRE, an assisted living facility. ",8,0,0.0
+113,The borrower has been struggling a little bit with cash flow. ,11,0,0.0
+114,"It's early stages now, but it just crossed over. ",10,0,0.0
+115,"So, one loan fairly isolated.
+
+Okay. ",6,0,0.0
+116,"And then, maybe just if we could spend a minute on the office book, I know you guys have talked in the past about Downtown Boston struggling a little bit with vacancy rates. ",33,0,0.0
+117,And I know you don't have a big book there. ,11,0,0.0
+118,But are you seeing any signs of distress in your portfolio in that market? ,14,2,0.142857
+119,"And also, I wondered if you could share with us, where do you think values have gone on those office loans in the Greater Boston market?
+
+",26,1,0.038462
+120,"So, Boston in particular, we probably updated a few of the ones in Downtown Boston. ",15,0,0.0
+121,"Again, it's a very limited pool. ",7,0,0.0
+122,We're seeing in that 20% to 25% decline since loan inception. ,12,0,0.0
+123,That seems to align with what the market has seen. ,10,1,0.1
+124,"I wouldn't say there's material changes within the portfolio, not a lot of movement within risk ratings. ",19,1,0.052632
+125,We have a pretty low overall criticized ratio in office. ,10,0,0.0
+126,"It's really just one loan.
+
+Okay. ",7,0,0.0
+127,"And then, last question, Denis, is assuming the Fed follows the forward curve – and I know you think the margin is going to sort of get into the low-2s by the fourth quarter. ",33,0,0.0
+128,Do you think that's sort of the low? ,9,0,0.0
+129,"Does the margin start to stabilize, do you think, in early 2024?
+
+",12,0,0.0
+130,"So, the rate of reduction will decline for the rest of this year. ",13,0,0.0
+131,"So, you know we've had two tough quarters in terms of margin reduction or I think roughly 40 basis points a quarter. ",23,0,0.0
+132,"So, we're – the margin's at, what, 2.26% GAAP. ",11,0,0.0
+133,We're pointing towards the lower 2s. ,7,0,0.0
+134,"So, the rate of decline will slow. ",7,0,0.0
+135,"Looking into next year, I think we would continue to see margin compression unless we're successful in growing deposits, obviously, at a rate that is less than wholesale funding or that lending picks up and we can achieve higher yield on loans. ",43,0,0.0
+136,That's a challenge at the moment particularly on the commercial real estate side. ,14,0,0.0
+137,"But yeah, I mean, Mark, it's conceivable it could tip below the 2% range, but we're working hard to try and avoid that.
+
+Thank you.
+
+",27,0,0.0
+138,Our next question comes from Steve Moss from Raymond James. ,10,1,0.1
+139,"Steve, please go ahead.
+
+Good morning.
+
+",6,0,0.0
+140,"Good morning, Steve.
+
+",3,0,0.0
+141,"Denis, maybe just following up in terms of the competitive and pricing environment on loans, if you could just give a little more color as to what rates you're seeing competitors price different loans at.
+
+",36,0,0.0
+142,"So, it's not just pricing. ",6,0,0.0
+143,"Specific to commercial real estate, from our perspective, it isn't just pricing. ",13,0,0.0
+144,It's also structure. ,4,0,0.0
+145,"We're seeing amortization lengthen, loan-to-values go up. ",8,0,0.0
+146,"I mean, there's less equity being put into the opportunities. ",11,0,0.0
+147,"So, that's problematic for us. ",6,0,0.0
+148,"And then, when you add to that pricing, in some case, Pete, in the 5s in commercial real estate...
+
+",19,0,0.0
+149,"[indiscernible] (00:19:12).
+
+...",4,0,0.0
+150,"that's tough.
+
+",3,0,0.0
+151,"[indiscernible] (00:19:18).
+
+",4,0,0.0
+152,You're dealing with that. ,5,0,0.0
+153,"So, we're not attracted to that kind of growth. ",10,0,0.0
+154,"And one would hope that more logic prevails in the market, but this happens from time to time. ",18,0,0.0
+155,"So, that's the one that specifically is problematic. ",9,0,0.0
+156,"In the C&I space, there's better pricing. ",9,0,0.0
+157,"Pete, you agree with that?
+
+Yes.
+
+",6,0,0.0
+158,And we're having some nice success in the Innovation Banking category. ,12,0,0.0
+159,I think that will continue here through the rest of the year. ,12,0,0.0
+160,We're having a lot of conversations in that area. ,10,0,0.0
+161,"And for obvious reasons, with some of the bank failures that's happened, we think that we can pick up some nice client business in that category, and that's nicely yielding.
+
+Okay. ",33,3,0.090909
+162,That's helpful. ,3,0,0.0
+163,"And in terms of just the – on the Innovation Banking side, you've mentioned growth is likely to continue here. ",20,0,0.0
+164,"Just kind of curious, the dynamics you're seeing there that's driving the growth and just where loan pricing is for that portfolio.
+
+",24,0,0.0
+165,"So, some of it, I'd put it in two categories. ",11,0,0.0
+166,"And Pete, you jump in here if you have other opinions, please. ",12,0,0.0
+167,One is what's happening – there's less VC money in the space today than there was a year ago or two years ago. ,24,0,0.0
+168,"So, companies may be inclined to borrow more to help from a cash flow perspective. ",15,1,0.066667
+169,One would hope that the VC funding comes back in time. ,11,0,0.0
+170,"And then, the second reason is clearly there's been some disruption in the marketplace with the unfortunate demise of Silicon Valley Bank, and that organization is gone. ",28,5,0.178571
+171,"So, clients are looking for other options.
+
+",7,0,0.0
+172,Some of the talent went to larger institutions. ,8,0,0.0
+173,"And so, we are an option. ",6,0,0.0
+174,"We've been in the space for now seven years, and we're building credibility day-by-day, borrower by borrower, private equity firm by private equity firm. ",26,0,0.0
+175,And it's an area that we're definitely interested and intrigued in for future growth. ,16,2,0.125
+176,"It's right here in our home territory, and we believe we got a lot to offer in the space, not just on the banking side, but also on the wealth management side. ",33,1,0.030303
+177,"So, we're excited about the potential there and really looking forward to further growth. ",15,0,0.0
+178,"Pete, would you add anything to that?
+
+",7,0,0.0
+179,"No, I think that's a fair representation. ",8,0,0.0
+180,I'd say the investment itself is paying off now seven years in the space to have a bigger market presence. ,21,0,0.0
+181,"So, we're seeing a lot more activity even predating the March just in terms of borrowers reaching out and that market presence.
+
+Okay. ",24,0,0.0
+182,That's helpful. ,3,0,0.0
+183,"And one last question for me, Denis, I believe you mentioned that you're using derivatives to adjust the balance sheet here a bit. ",24,0,0.0
+184,"Maybe just a little more color as to how you're making your adjustments and the notional value of any adjustment.
+
+Yeah. ",22,0,0.0
+185,"I think the notional was – I don't have that in front of me, Steve, but it – it's somewhere around $500 million we have in derivatives here, and we'll continue to add where appropriate. ",36,0,0.0
+186,That is protecting against the up. ,6,1,0.166667
+187,It's essentially – they're pay-fixed swaps that are helping to protect against the up. ,15,2,0.133333
+188,"It doesn't eliminate all of the upward rate sensitivity, but it certainly protects to a degree. ",17,0,0.0
+189,"So, we've been adding those over time and did some more here in the second quarter.
+
+Okay. Great. ",19,0,0.0
+190,Appreciate all the color. ,4,0,0.0
+191,"Thank you very much.
+
+Sure. Thanks, Steve. Sure.
+
+Good morning.
+
+Hi, Chris.
+
+",12,0,0.0
+192,I was hoping to start off on the deposit side. ,10,0,0.0
+193,"Obviously, a tough environment. ",4,0,0.0
+194,It seems like you still had some mix shift out of the non-interest-bearing here into the second quarter. ,18,0,0.0
+195,How are you thinking about those flows? ,7,0,0.0
+196,Do they continue to outflow or mix out of non-interest-bearing in – so far in July? ,15,0,0.0
+197,"And do you think that that mix shift is slowing down to stopping or is it something that's going to persist in the back half of the year?
+
+",29,2,0.068966
+198,"It's definitely slowing, Chris. ",5,0,0.0
+199,"But look, safety is definitely an element of a conversation with clients today in a way that it wasn't a year ago. ",23,0,0.0
+200,"So, it's one of the sort of elements of the arsenal of things that you talk to clients about. ",20,0,0.0
+201,"And for some clients, they want an insured product. ",9,0,0.0
+202,"And so, we are facilitating that for them, acting in their best interest. ",13,2,0.153846
+203,"But just as the level of discussion around rates has slowed somewhat, the level of discussion around safety and stability in the industry, I would pose, has slowed and certainly for us. ",32,1,0.03125
+204,"So, I would expect that mix shift to slow.
+
+Okay, got it. ",12,1,0.083333
+205,"And as far as your strategy on a go-forward basis regarding the use of wholesale or brokered CDs versus wholesale borrowings, I noticed you kind of shifted more to the borrowing side and let some of those higher cost CDs run off this quarter. ",44,0,0.0
+206,"How are you thinking about the trade-off in using each of those products or funding going forward?
+
+",17,0,0.0
+207,"It comes down really to cost, which is the best – the better economic decision between the two. ",17,1,0.058824
+208,That's really what it comes down to. ,8,0,0.0
+209,"And from time to time – and Joe, you correct me if you feel differently – but the brokered market can get out ahead of the Federal Home Loan Bank curve and vice versa. ",32,0,0.0
+210,"So, it's really looking at the best economic solution. ",10,2,0.2
+211,"Do you agree, Joe?
+
+",4,0,0.0
+212,"Absolutely, Denis, yes.
+
+Yeah.
+
+Got it. ",6,0,0.0
+213,"And then, I don't know if you've mentioned earlier. ",11,0,0.0
+214,"But for the Innovation Banking space, on those new loan originations, where are you seeing that pricing at?
+
+",18,0,0.0
+215,"Pete, do you know? It's...
+
+",6,0,0.0
+216,"It's fairly competitive.
+
+",4,0,0.0
+217,"It's in the 7s, yeah.
+
+Yeah, 7s-plus.
+
+7s-plus. ",9,0,0.0
+218,"Some in the 8s.
+
+",4,0,0.0
+219,"Depending on the credit.
+
+Great. ",5,0,0.0
+220,"And as far as what you're seeing over the course of the back half of 2023, into 2024 on the loan side that is maturing, where are those yields in general coming off at?
+
+",35,0,0.0
+221,"I don't know specifically, Chris. ",6,0,0.0
+222,"I mean, we could follow up with you. ",8,0,0.0
+223,"But do you have a sense, Pete, from just what you're seeing?
+
+Yeah. ",14,0,0.0
+224,"I mean, similar to what we posted on office, we actually don't have that much of the portfolio maturing in the next two years. ",25,0,0.0
+225,"So, it's a small subset that's maturing in the next two years.
+
+Yeah. ",15,0,0.0
+226,"But we can follow up with you with a sense of what the amortization [indiscernible] (00:27:29).
+
+Yeah. ",19,0,0.0
+227,"Just trying to get a sense of – for the CRE, obviously, that you guys have on the books already, that is coming due. ",23,0,0.0
+228,"Obviously, it sounds like you guys aren't looking to put on some of the new CRE at the 5% range here. ",22,0,0.0
+229,"But for the credits that are refinancing or maturing and that you already have within the portfolio, where is the pricing, I guess, that you can get on those credits if you choose to refi them?
+
+",36,0,0.0
+230,"So, what would be rolling off is probably in the 3s, the mid-3s. ",13,0,0.0
+231,"And for smaller opportunities, you could be achieving in the mid-6s.
+
+Yes.
+
+",12,0,0.0
+232,"Pete, you agree with that?
+
+Yes.
+
+Got it. ",8,0,0.0
+233,And appreciate the guidance and the color on the expense side here. ,12,0,0.0
+234,"And with the conversion being done this past quarter, is it fair to say that next quarter, you still have expenses down even with some of these new hires and that kind of puts you into the guidance range as things flatten out into the fourth quarter?
+
+",47,0,0.0
+235,"So, excluding the non-operating, right – you're excluding the merger charges?
+
+Yeah, correct.
+
+",13,0,0.0
+236,"That's pretty flat – down modestly, I think, but pretty flat for the rest of the year compared to the second quarter. ",22,0,0.0
+237,"And that should get us into that range.
+
+",8,0,0.0
+238,"And was there any like true-ups or accruals happening in the FDIC line this quarter or is that a good run rate?
+
+",22,0,0.0
+239,"Current quarter should be a good run rate.
+
+Okay. Thanks. ",10,0,0.0
+240,"And then, as you guys are well-capitalized here and there's not too much balance sheet growth it seems like in the near future, I mean, how do you guys think about the capital management from here? ",37,0,0.0
+241,"And specifically, is there any opportunity to be doing a buyback over the next couple of quarters?
+
+",17,0,0.0
+242,I think the likelihood is low certainly over the next quarter. ,11,1,0.090909
+243,Maybe we'll get a greater clarity around outlook for recession and that sort of thing as we head through the rest of this year. ,25,1,0.04
+244,But I think we want to be prudent here and retain capital until there's greater certainty. ,17,0,0.0
+245,"And then, yes, I would absolutely welcome, perhaps heading into next year, buying back stock.
+
+Great. All right. ",18,1,0.055556
+246,That's all I had for now. ,7,0,0.0
+247,"Thanks for taking my questions.
+
+Thanks, Chris.
+
+",7,2,0.285714
+248,And this concludes our question-and-answer session. ,6,0,0.0
+249,"I would like to turn the conference back over to Denis Sheahan for any closing remarks.
+
+Thanks, everybody. ",18,0,0.0
+250,We look forward to talking to you again after our next quarterly report.,13,0,0.0

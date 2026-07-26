@@ -1,0 +1,196 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Good day, ladies and gentlemen, and welcome to the BSQUARE Corporation Second Quarter 2019 Financial Results Conference Call. ",18,0,0.0
+1,"Today's conference is being recorded.
+
+",6,0,0.0
+2,"At this time, I'd like to turn the call over to Ms. ",13,0,0.0
+3,"Leslie Phillips, Investor Relations. ",4,0,0.0
+4,"Please go ahead.
+
+",3,0,0.0
+5,"Now, I'd like to turn the call over to Ralph Derrickson, BSQUARE President and CEO.
+
+",16,0,0.0
+6,"Thank you Leslie, it's a pleasure to speak with you today and participate in this, my second earnings call, since joining BSQUARE. ",23,0,0.0
+7,"When I joined the company in March of 2019 we initiated an assessment of our product and service offering, the market landscape, and our experience with industrial Internet of Things or IIoT customers and legacy smart device customers. ",38,0,0.0
+8,Since our founding in 1994 our business has largely focused on providing software solutions and services to businesses that develop market and sell dedicated purpose standalone smart devices. ,28,0,0.0
+9,"Our solutions include reselling software from Microsoft.
+
+",7,0,0.0
+10,"Examples of these smart devices include connecting computing devices such as smart phones, set-top boxes, point of sale terminals, kiosks, tablets, and handheld data collection devices as well as smart vending machines, ATMs, and digital signs, and in-vehicle telematics and entertainment devices. ",42,0,0.0
+11,"These smart devices utilize various versions of Microsoft Windows Embedded, Android, Linux, or QNX Operating Systems and are typically connected to a network via a wired or wireless connection. ",29,0,0.0
+12,"Our customers for these smart devices include world-class equipment manufacturers, original design manufacturers, corporate enterprises, silicon vendors, and peripheral vendors. ",20,0,0.0
+13,"The majority of our revenue continues to derive from the reselling of Microsoft Windows operating system software to these customers.
+
+",20,0,0.0
+14,"In early 2014, the company initiated development of a proprietary software platform to address the then emerging IIoT market. ",19,0,0.0
+15,"This business initiative referred to as DataV included software, products, applications and services designed to allow IIoT devices to generate meaningful and actual data for our customers. ",27,0,0.0
+16,The intention of the DataV initiative was to enter a new market with a software-as-a-service business model with higher margins and recurring revenue. ,23,0,0.0
+17,"At the time the Internet of Things and IIoT market were identified as high growth opportunities by industry analysts and venture investors poured millions of dollars into IoT and IIoT startup companies.
+
+",32,0,0.0
+18,BSQUARE initiated sales and marketing of DataV late in the first quarter of 2016 becoming an early player in the IIoT market. ,22,0,0.0
+19,"The company believed that revenue from reselling Microsoft Windows Operating System software would decline quickly and the DataV program became the primary focus of our sales and marketing efforts.
+
+",29,4,0.137931
+20,We continued to market DataV in 2017 and 2018. ,9,0,0.0
+21,Most of the DataV were for proof of concept prototypes or pilot projects that did not proceed to operational deployment. ,20,0,0.0
+22,"However, four large industrial customers did proceed beyond pilot projects into deployment, and we continue to serve those customers today. ",20,0,0.0
+23,"The IoT and IIoT markets which I'll refer to collectively as IoT continue to represent a significant growth opportunity for BSQUARE and are the focus of leading technology companies including Microsoft, Amazon Web Services, Google, and Intel. ",38,0,0.0
+24,"We believe the promise of IoT will be realized through development of intelligent devices and intelligent systems that are cloud enabled, contribute data, facilitate distributed control and decision making, and operate securely at scale.
+
+",34,3,0.088235
+25,In May of 2019 we announced a series of initiatives we call One BSQUARE that recognize and build on the connection between the emerging IoT opportunity and our historic smart device business that includes the resale of third party software including Microsoft's Embedded OS. ,45,0,0.0
+26,"Our expertise in embedded operating system, smart devices, and our early experience with IIoT from our DataV efforts uniquely position BSQUARE to help customers transform their business and operations.
+
+",29,0,0.0
+27,"As part of our One BSQUARE initiatives we are going to market with an edge-to-cloud software and service suite that connects our customers' devices edge to the cloud creating an intelligent system that allows the devices and systems to operate securely at scale, sharing critical operating and performance data, empowering AI and machine learning that lowers operating costs and creates the potential for new business models.
+
+",66,0,0.0
+28,BSQUARE's software and services will allow customers to upgrade and enhance existing devices and systems or to build the capability into new devices and systems. ,26,2,0.076923
+29,Our solution will include embedded OS software and services as well as IoT software components and services that we harvested that from our DataV platform. ,25,0,0.0
+30,"These – excuse me these data and services enhance the capabilities of cloud platforms offered by Microsoft and Amazon Web Services.
+
+",20,0,0.0
+31,"Our solutions take customers from the hardware and operating system on the edge to the cloud at scale with service and support to help them manage their business in the cloud and very importantly our software and service offering allows to partner naturally with our cloud offerings from Microsoft and AWS,
+
+and their technology partners. ",55,0,0.0
+32,"Technology partnerships dating back to Microsoft Win CE in the early 1990s are a hallmark of BSQUARE's history and reputation.
+
+",21,0,0.0
+33,"Moving forward, our revenue is expected to be a mix of revenue from the resale of third-party software including Microsoft Embedded OS, revenue from the licensing of BSQUARE software and professional services including software development, DevOps services, and cloud management.
+
+",40,0,0.0
+34,Let's talk about the One BSQUARE implementation. ,8,0,0.0
+35,In May we began implementation of the One BSQUARE initiative that we announced on our last earnings call. ,18,1,0.055556
+36,"Recall we announced the following five initiatives, one, revising our go-to-market strategy; two, strengthening our strategic partnerships; three, offering customers an edge-to-cloud software and services offering; four, retooling sales and marketing; and five focusing on operating excellence.
+
+",37,2,0.054054
+37,"Starting with operating excellence, we began the process of restructuring our executive leadership team, adding entrepreneurial leaders and flattening the organization. ",21,1,0.047619
+38,"I'd like to highlight the addition of Mary Haggard, VP of Strategic Partnerships to build on our existing relationship with Microsoft and Amazon and develop new ones. ",28,0,0.0
+39,"More on partnerships in a moment.
+
+",6,0,0.0
+40,We also downsized our software development organization to better align capacity and utilization. ,13,2,0.153846
+41,We are implementing a common approach for managing projects throughout all regions building on best practices and the processes developed in our UK operation. ,24,2,0.083333
+42,We have revised our corporate messaging and will be rolling out changes to our marketing material and website in Q3 that reflect our edge-to-cloud focus. ,25,1,0.04
+43,We have consolidated our sales efforts creating one sales team selling all products and services. ,15,0,0.0
+44,"And in June, we announced the new customer in the facilities management space, Arcus FM, that we believe is representative of the type of business and customers we will be selling to moving forward.
+
+",34,0,0.0
+45,"We are also investing heavily in partnerships with the formation of a team dedicated to building and maintaining strategic partnerships with hardware, software, and cloud partners.
+
+",26,0,0.0
+46,We have a long history of partnership with Microsoft in the embedded OS space that we intend to build on. ,20,0,0.0
+47,"We have new relationships such as Amazon Web Services that will evolve and mature and we are forging new relationships that we'll be announcing in the second half of this year.
+
+",32,0,0.0
+48,"Looking at our operations progress, our revenue was near the high end of our guidance and our One BSQUARE efforts to manage expense are starting to impact our financials, excluding restructuring costs our expenses were at the lowest level since Q4 2016 when we started ramping expense to invest in DataV. ",51,0,0.0
+49,"While I'm pleased with these results, it will likely take another two or three quarters before the full impact of our rebuilding efforts is consistently evident in our operating results. ",31,0,0.0
+50,"As I mentioned on our last call, until we have improved visibility we will not provide guidance at the timing of profitability. ",22,0,0.0
+51,"I would expect by year end we will have a much better sense of our progress.
+
+",16,1,0.0625
+52,"Now let me turn it over to Peter Biere, our Chief Financial Officer to discuss the second quarter of 2019 financial results.
+
+",22,0,0.0
+53,"Thank you, Ralph. ",3,0,0.0
+54,"First, let's look at our revenue for the second quarter. ",11,0,0.0
+55,Total revenue was $14.,4,0,0.0
+56,2 million near the high end of the $12.,9,0,0.0
+57,5 million to $14.,4,0,0.0
+58,5 million guidance range announced in our Q1 2019 earnings call. ,11,0,0.0
+59,"Compared to the prior-year quarter total revenue was down 26% and down 6% sequentially.
+
+",14,0,0.0
+60,"Reviewing results by revenue grouping, third party software revenue was $11.",11,0,0.0
+61,7 million lower year-over-year and sequentially. ,6,0,0.0
+62,The year-over-year decline resulted from software buying across the portfolio with the biggest impact coming from the loss of Honeywell's EMEA business which we previously announced in our Q1 2018 earnings call. ,33,0,0.0
+63,"Both year-over-year and sequential declines are attributable to the quarterly variability we've experienced over the past two years.
+
+",19,1,0.052632
+64,"Proprietary software revenue was $300,000, down 8% year-over-year, but up 3% sequentially. ",13,0,0.0
+65,Professional engineering services revenue which totaled $2.,7,0,0.0
+66,2 million was up 16% year-over-year and 28% sequentially. ,9,0,0.0
+67,"The year-over-year and sequential increases were primarily the result of completion of an existing DataV project in North America during the current quarter.
+
+",23,0,0.0
+68,Next I'll discuss gross profit and margins in the second quarter. ,12,0,0.0
+69,Gross profit totaled $22.,4,0,0.0
+70,4 million during the quarter or 17% of revenue. ,9,0,0.0
+71,Second quarter gross profit was down year-over-year and flat sequentially with gross margin at the upper end of our guidance of 15% to 17% announced in our Q1 2019 earnings call. ,31,0,0.0
+72,"Third party software gross margin was 15%, flat when compared with the prior year quarter and last quarter. ",18,0,0.0
+73,"Professional engineering services gross margin was 22% compared to 29% in the prior year quarter and 23% last quarter driven primarily by a lower margin on the DataV project completed in the current quarter.
+
+",34,0,0.0
+74,Turning to operating expenses and our bottom line results in the second quarter. ,13,0,0.0
+75,Total operating expense for the second quarter were $6.,9,0,0.0
+76,4 million including a $1.,5,0,0.0
+77,4 million charge for restructuring costs. ,6,0,0.0
+78,"The restructuring charge reflects approximately $1 million of severance costs associated with previously announced head count reductions and just under $400,000 associated with the non-cash write down of previously capitalized software development costs. ",34,0,0.0
+79,"Excluding the charge for restructuring costs operating
+
+expenses were $5 million, an improvement of $2 million from the prior year quarter, reflecting the cost reductions we've made over the past several quarters. ",33,1,0.030303
+80,"Sequentially, operating costs excluding the charge for restructuring costs improved by $300,000.
+
+",13,1,0.076923
+81,We've recorded a net loss of approximately $3.,9,0,0.0
+82,8 million or negative $0.,5,1,0.2
+83,30 per share for the second quarter of 2019. ,9,0,0.0
+84,Excluding the $1.,3,0,0.0
+85,"4 million charge for restructuring costs, net loss for the second quarter of 2019 was $2.",16,0,0.0
+86,5 million or negative $0.,5,1,0.2
+87,"19 per share, compared to a net loss of $3.",10,0,0.0
+88,7 million or negative $0.,5,1,0.2
+89,"29 per share in the year ago quarter, and a net loss of $2.",14,0,0.0
+90,8 million or negative $0.,5,1,0.2
+91,"22 per share in the first quarter of 2019.
+
+",9,0,0.0
+92,"Adjusted EBITDAS is a non-GAAP financial measure defined as operating income before depreciation, amortization, stock based compensation, restructuring costs and goodwill impairment. ",22,0,0.0
+93,Our adjusted EBITDAS was negative $2.,6,0,0.0
+94,"2 million in the second quarter of 2019, compared to a negative $3.",13,0,0.0
+95,"6 million in the year ago quarter, primarily due to lower revenue year-over-year and partially offset by lower operating expenses from the cost reductions we took in 2018 and 2019.
+
+",30,0,0.0
+96,Please refer to the reconciliation to the comparable GAAP financial measures in our earnings release issued today and posted on our website at bsquare.,24,0,0.0
+97,"com under Investors.
+
+",3,0,0.0
+98,"Moving to the balance sheet, cash, restricted cash and investments totaled $12.",12,0,0.0
+99,"6 million as of June 30, 2019; down $2.",9,0,0.0
+100,"7 million from March 31, 2019. ",6,0,0.0
+101,"In spite of lower expense levels, cash usage for the period was higher as a result of the timing of receivables collections and lower revenues. ",25,0,0.0
+102,"We continue to expect an easing in cash utilization in the second quarter of 2019.
+
+",15,0,0.0
+103,"Our accounts receivable balance totaled approximately $9 million at June 30, 2019 about $2 million of which is from Honeywell. ",20,0,0.0
+104,We extend 270-day terms to Honeywell and pay Microsoft for these products in 45 days. ,15,0,0.0
+105,So approximately $1.,3,0,0.0
+106,"7 million of this receivable will convert to cash.
+
+",9,0,0.0
+107,"Moving to guidance for the third quarter of 2019, as noted in today's press release we currently have the following expectations for the third quarter of 2019. ",28,0,0.0
+108,We expect revenue in the range of $12.,8,0,0.0
+109,5 million to $14.,4,0,0.0
+110,"5 million, and we anticipate blended gross margin to be in the 15% to 17% range.
+
+",16,0,0.0
+111,"I will now turn the call back to Ralph for his closing remarks.
+
+",13,0,0.0
+112,"Thank you, Peter. ",3,0,0.0
+113,"While I'm pleased with the progress of our One BSQUARE initiatives today, there is much work to do. ",19,0,0.0
+114,"I look forward to sharing our progress as we continue to building a future based on integrity, innovation, collaboration with our customers and our partners and fiscal responsibility that builds value for you, our shareholders.
+
+",35,0,0.0
+115,"Moderator, please open the call for questions.
+
+Thank you. ",9,2,0.222222
+116,"Before concluding the call on behalf of the entire BSQUARE team I would like to thank our investors, our customers, our business partners for your interest and for your business. ",30,0,0.0
+117,We look forward to reporting back to you in next quarter. ,11,0,0.0
+118,"Thank you again for joining us today.
+
+",7,0,0.0
+119,Ladies and gentlemen this concludes today's conference. ,8,0,0.0
+120,We appreciate your participation.,4,0,0.0

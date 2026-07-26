@@ -1,0 +1,487 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,And I would now like to turn the conference over to Mr. ,12,0,0.0
+1,"Fred Callon, Chairman and CEO. ",5,0,0.0
+2,"Please go ahead, Mr. Callon.
+
+",5,0,0.0
+3,"We may also discuss the non-GAAP financial measure, PV-10 value. ",10,0,0.0
+4,"We believe PV-10 value to be an important measure for evaluating the relative significance of our oil and gas properties because it excludes income taxes, which may vary materially among companies. ",31,1,0.032258
+5,"PV-10 is not, however, a substitute for standardized measure.
+
+",9,0,0.0
+6,"Finally, today, we will be discussing cash flow for the third quarter and first nine months of 2011, which is considered a non-GAAP financial measure. ",25,1,0.04
+7,Reconciliation and calculation schedules for the non-GAAP financial measure were stated in our third quarter 2011 results news release and can be referenced there on our website at www.callon.,30,0,0.0
+8,"com for subsequent review. Fred?
+
+",5,0,0.0
+9,"Thank you, Terry. ",3,0,0.0
+10,"We're excited to report to you today that Callon's third quarter results continued to demonstrate our success in executing the company's strategic growth plan, reinvesting our cash flow generated from our deepwater, offshore fields in the Gulf of Mexico into our low-risk onshore Wolfberry oil play in the Permian Basin. ",53,0,0.0
+11,Like to highlight a few of the key accomplishments during the first quarter. ,13,0,0.0
+12,"Oil production increased 29% during the third quarter compared to the same quarter in 2010, primarily as a result of the progress we've made increasing our onshore production in the Permian Basin and as a result of the successful second quarter recomplete at our Medusa A6 well, which Gary will discuss later.
+
+",53,1,0.018868
+13,"In addition to this production growth, favorable pricing contributed to an increase in oil revenues of 75% or $11.",19,0,0.0
+14,4 million to $26.,4,0,0.0
+15,5 million for the quarter as compared to last year. ,10,0,0.0
+16,Gas revenues of $7 million for the three months ended September 30 increased 31% or $1.,16,0,0.0
+17,6 million compared to gas revenues of $5.,8,0,0.0
+18,"4 million for the same period in 2010, due to both a 16% growth in production and a 13% increase in average realized sales price.
+
+",25,0,0.0
+19,"Our balance sheet remained strong with $93 million of liquidity, including $48 million of cash on hand and a fully available $45 million borrowing base under our credit facility with Regions Bank. ",32,0,0.0
+20,"With this liquidity and our strong cash flows from operations including our legacy deepwater properties, we remain well positioned to fund the continued development of our Permian Basin properties and to pursue attractive acquisition opportunities in our core areas.
+
+",39,0,0.0
+21,"I'd like to ask Gary Newberry, our Senior Vice President of Operations, to discuss our operations including ongoing development of our own Permian Basin assets. ",26,0,0.0
+22,"Following Gary's remarks, Bob Weatherly, our Chief Financial Officer, will review our financial results for the same period. Gary?
+
+",20,0,0.0
+23,"Thank you, Fred, and good morning. ",6,0,0.0
+24,I will begin with a recap of our activities in the Gulf of Mexico. ,14,2,0.142857
+25,"The Medusa A6 well produced approximately 5,000 gross barrels oil per day and 7,000 Mcf per day from the date of the recompletion in late March through the month of August. ",33,0,0.0
+26,"In September, the well precipitously declined to approximately 2,800 gross barrels oil per day and 3,000 Mcf per day. ",21,1,0.047619
+27,"We believe that the mechanical plug which isolated the lower T4-C zone unset, and is acting as a downhole choke, partially restricting flow from the T4-B zone. ",27,2,0.074074
+28,"The well seems to have stabilized at the current rate, so we plan to continue to produce the well and monitor performance as we work with the operator of Medusa to identify options to enter the well to reset the downhole plug.
+
+",42,0,0.0
+29,"During the third quarter, our deepwater assets, Medusa and Habanero, experienced downtime related to tropical storm Lee, resulting in deferred production of approximately 13,000 net barrels oil equivalent.
+
+",29,0,0.0
+30,"In addition to the downtime associated with tropical storm Lee, production from Medusa was restricted due to out-of-spec pipeline quality gas in the Medusa pipeline system. ",26,0,0.0
+31,The out-of-spec condition was caused by operations from a facility delivering gas into the Medusa pipeline system downstream of the Medusa facility. ,22,0,0.0
+32,"The production rate from Medusa was restricted until the out-of-spec condition was cleared from the Medusa pipeline system, resulting in deferred production of approximately 12,000 net barrels oil equivalent. ",30,0,0.0
+33,"Without these two events, our third quarter production would have been near the midpoint of our guidance for the quarter.
+
+",20,0,0.0
+34,"The deepwater assets continued to deliver strong cash flow to Callon with Medusa and Habanero currently producing approximately 1,700 net barrels oil equivalent per day and 550 net barrels oil equivalent per day, respectively. ",35,0,0.0
+35,The Gulf of Mexico shelf is producing 10.,8,0,0.0
+36,"3 million cubic feet per day net.
+
+",7,0,0.0
+37,"Turning to the Permian, through September 30th we've drilled 25 wells and fracture-stimulated 29 wells. ",16,0,0.0
+38,"Total production from the Permian has increased from 550 net barrels oil equivalent per day at the beginning of the year to the current rate of 1,300 net barrels oil equivalent per day. ",34,0,0.0
+39,"Updating results from Permian wells drilled deeper to assess potential from the Atoka and Strawn formations, production from the Atoka completion declined to a point that we are no longer drilling through the Atoka formation. ",35,1,0.028571
+40,"We are encouraged with the early results from the Strawn, and most new completions now include a fracture-stimulation in the Strawn.
+
+",21,0,0.0
+41,We continue to experience increasing cost pressures in the Permian Basin due to increased activity. ,15,0,0.0
+42,We have changed out and upgraded our drilling rigs and have moved from doubles to triples to improve overall efficiency. ,20,0,0.0
+43,We are beginning to see positive indications of improved cycle time with upgraded rigs and improved crew continuity. ,18,0,0.0
+44,Our average well costs are $2.,6,0,0.0
+45,"2 million for a Wolfberry well.
+
+",6,0,0.0
+46,"This week, we spud our first well in our recently acquired Pecan Acres field in Midland County. ",17,0,0.0
+47,"This area has estimated EURs of 150,000 barrels oil equivalent. ",11,0,0.0
+48,"We look forward to sharing the results of these wells in the second quarter 2012.
+
+",15,0,0.0
+49,We currently operate three drilling rigs in the Permian Basin and are drilling on average four wells per month. ,19,0,0.0
+50,"We are targeting 36 total drilled wells and 40 fracture stimulations for 2011.
+
+",13,0,0.0
+51,"Now turning to our quarterly comparison, our net production averaged 5,261 barrels oil equivalent per day in the third quarter of 2011 comprised of 1.",26,0,0.0
+52,"3 Bcf of natural gas and 270,000 barrels of oil, which was approximately 2.",15,0,0.0
+53,"5% short of our third quarter guidance of 5,400 to 5,800 barrels oil equivalent per day, due primarily to the deferred production associated with Tropical Storm Lee and the restricted production from Medusa due to the out-of-spec gas in the Medusa pipeline system as mentioned previously.
+
+",48,0,0.0
+54,"Production in second quarter of 2011 averaged 5,564 barrels oil equivalent per day comprised of 1.",17,0,0.0
+55,"4 Bcf of natural gas and 274,000 barrels of oil. ",11,0,0.0
+56,The negative variance in the third quarter 2011 is due to the deferred production from the Gulf of Mexico deepwater assets. ,21,0,0.0
+57,"Production in the third quarter of 2010 was 4,274 barrels oil equivalent per day comprised of 1.",18,0,0.0
+58,"1 Bcf of gas and 209,000 barrels of oil. ",10,0,0.0
+59,"The increase in 2011 production was due to our planned growth in the Permian, the Medusa A6 recompletion and the restart of production from East Cam 2.
+
+",27,0,0.0
+60,"Production during the first nine months of 2011 averaged 5,182 barrels oil equivalent per day comprised of 4 Bcf of natural gas and 746,000 barrels of oil. ",29,0,0.0
+61,"This compares to the first nine months of 2010, which averaged 4,417 barrels oil equivalent per day comprised of 3.",21,0,0.0
+62,"4 Bcf of natural gas and 646,000 barrels of oil. ",11,0,0.0
+63,"The positive variance in 2011 is again due to the growth in the Permian, the Medusa A6 recompletion and the restart of production from East Cam 2.
+
+",27,0,0.0
+64,"On the expense side, LOE, including severance taxes, for the third quarter of 2011 was $6 million or $12.35 per Boe. ",22,1,0.045455
+65,LOE for the second quarter of 2011 was $5.,9,0,0.0
+66,3 million or $10.47 per Boe. ,7,0,0.0
+67,The higher expense in the third quarter 2011 is the result of added wells in the Permian Basin and the increased workover and maintenance cost on the Gulf of Mexico shelf assets. ,32,0,0.0
+68,LOE for the third quarter 2010 was $4.,8,0,0.0
+69,3 million or $11 per Boe. ,6,0,0.0
+70,"The higher expense in the third quarter of 2011 was the result of added wells in the Permian and restart of production at East Cam 2.
+
+",26,0,0.0
+71,"LOE, including severance taxes, for the first nine months of 2011 was $16.",13,0,0.0
+72,3 million or $11.54 per BOE. ,7,0,0.0
+73,This compares to the first nine months of 2010 of $13 million or $10.79 per BOE. ,17,0,0.0
+74,"The higher expense in the first nine months of 2011 is attributed to added wells in the Permian and Haynesville, increased maintenance cost for the Medusa Spar facility, increased processing fees at Medusa associated with increased production and the restart of production at East Cam 2.
+
+",46,0,0.0
+75,"Now, turning to our 2011 guidance; our estimate of full-year production from our current properties is expected to range between 5,100 and 5,400 net barrels oil equivalent per day, with oil comprising approximately 55% of full-year production. ",39,0,0.0
+76,"Our estimate for LOE is expected to range between $21 million to $23 million for the full year.
+
+",18,0,0.0
+77,"I will now turn the call over to Bob Weatherly, our Executive Vice President and CFO.
+
+",16,1,0.0625
+78,"Thank you, Gary. ",3,0,0.0
+79,"Before I review our third quarter 2011 results of operations and provide guidance for the full year, I'd like to mention a couple of points. ",26,0,0.0
+80,"As Fred noted earlier, as of September 30, our cash on hand of approximately $48 million combined with the company's $45 million borrowing base under its secured credit facility with Regions Bank provides us total liquidity of approximately $93 million This strong liquidity position gives us meaningful flexibility as we continue our expansion and development of our Permian Basin assets. ",61,1,0.016393
+81,"Of course our cash on hand benefit from the successful public offering of common shares earlier this year.
+
+",18,0,0.0
+82,This offering of 10.,4,0,0.0
+83,1 million shares of common stock raised a net $73.,10,0,0.0
+84,8 million of new capital. ,5,0,0.0
+85,This allowed us to redeem $31 million principal amount of our 2016 notes and reduces our full-year cash basis interest expense by over $4 million. ,25,0,0.0
+86,"Principal outstanding of our long-term debt is now $107 million and is not due until September 2016.
+
+",17,0,0.0
+87,"The remaining equity offering proceeds, combined with our cash flow from operations, will be used primarily to fund our remaining 2011 CapEx budget and a portion of our 2012 CapEx budget as we continue to develop our onshore Permian assets.
+
+",40,1,0.025
+88,"In summary, we believe we have the financial resources, liquidity, prospective assets and technical team to continue to pursue our business strategy of reinvesting the significant cash flow generated from our Gulf of Mexico properties into lower risk, longer life, onshore assets in a key oil basin.
+
+",47,2,0.042553
+89,"As Gary discussed earlier, we are making profits in expanding the development of our Permian Basin assets. ",17,0,0.0
+90,"Our investment in these assets represents approximately 80% of our total 2011 capital expenditures budget.
+
+",15,0,0.0
+91,"Our current year CapEx budget plans for up to 36 Permian oil wells, 32 wells net, the remaining 20% of our $107 million capital expenditure budget includes funding for leasehold acquisitions, asset retirement, maintenance of our legacy Gulf of Mexico properties and capitalized interest and G&A under full-cost accounting rules.
+
+",51,0,0.0
+92,"Now, let me discuss third quarter results of operations as we reported in our earnings release. ",16,0,0.0
+93,"For the quarter ended September 30, 2011, oil and gas revenue totaled approximately $33.",14,0,0.0
+94,6 million with net income of $8.,7,0,0.0
+95,4 million or $0.,4,0,0.0
+96,21 per diluted share. ,4,0,0.0
+97,"This compares to the third quarter 2010 revenue, net income and diluted earnings per share of $20.5 million, $1.",20,0,0.0
+98,"6 million and $0.05 respectively.
+
+",6,0,0.0
+99,The realized average price per barrel of oil received during the third quarter of 2011 increased 36% to $98.,19,0,0.0
+100,27 compared to $72.,4,0,0.0
+101,47 for the same period of 2010. ,7,0,0.0
+102,Our pricing contributed approximately 60% of the $13.,8,0,0.0
+103,"1 million increase in period-over-period revenue with higher production contributing the remaining 40%.
+
+",13,0,0.0
+104,Crude prices for production from our two deep water fields are adjusted based upon Mars/WTI differential for Medusa production and [ph] Argus Bonita/ (17:27) WTI differential for Habanero production. ,31,0,0.0
+105,"Both of these differentials were higher in the second and third quarters of 2011 than in the first quarter of 2011 and the third quarter of 2010.
+
+",27,0,0.0
+106,"Similarly, the average price per 1,000 cubic feet of natural gas realized during the third quarter of 2011 increased 13% to $5.",23,0,0.0
+107,46 compared to $4.,4,0,0.0
+108,84 for the same period 2010. ,6,0,0.0
+109,"Combined, and on a BOE basis, the average price realized increased 33% over period to period.
+
+",16,0,0.0
+110,"Other highlights for the period are as follows: Our third quarter 2011 results include the net receipt of approximately $92,000 from our hedging counterparty as NYMEX pricing fell largely within the price range of our established collars. ",38,0,0.0
+111,"Based on NYMEX pricing at September 30, 2011, we have recorded a net hedge-related asset of approximately $10.",18,0,0.0
+112,8 million related to future production that is hedged. ,9,0,0.0
+113,"For the remainder of 2011, we have approximately 45% of our estimated oil production hedged with a weighted average ceiling and floor of approximately $107.60 and $81.25 respectively.
+
+",30,3,0.1
+114,"Additionally, we have hedged approximately 55% of our 2012 oil production with a weighted average ceiling and floor of approximately $123.50 and $92.50 respectively. ",26,4,0.153846
+115,"Presently, we have no natural gas hedges in place for either 2011 or 2012. ",14,0,0.0
+116,"We continue to monitor available hedging positions, and as has been our practice in the past, we have a target of hedging approximately 50% to 60% of our anticipated proven production.
+
+",31,1,0.032258
+117,"Depreciation, depletion and amortization, or DD&A, was $13 million in the third quarter of 2011 compared to $7.",19,1,0.052632
+118,4 million in the third quarter 2010. ,7,0,0.0
+119,"As we began developing our onshore properties and in line with our expectations, per-unit DD&A rate has begun to normalize itself and increase in comparison to prior-period DD&A rates, which were effectively reduced by the impact of a $486 million 2008 impairment charge following the annual ceiling test. ",50,0,0.0
+120,This significant impairment charge resulted in a lower prospected DD&A rate for the then existing reserves. ,17,1,0.058824
+121,"Also contributing to the current rate increase, as previously discussed that our Permian Basin asset has continued to experience cost pressures.
+
+",21,0,0.0
+122,"Regarding G&A expense, which you may recall declined by 17% last quarter as compared to the second quarter of 2010 due to lower personnel-related and legal costs. ",28,0,0.0
+123,"For the third quarter 2011, G&A expense remained relatively flat at approximately $3.",14,1,0.071429
+124,"4 million compared to the third quarter 2010.
+
+",8,0,0.0
+125,Interest expense also fell 13% period-over-period to $2.,8,0,0.0
+126,7 million compared to $3.,5,0,0.0
+127,1 million in the third quarter of 2010 primarily as a result of reduced debt principal outstanding following the previously discussed $31 million redemption of our 13% senior notes during the first quarter of 2011. ,35,0,0.0
+128,"Please review our earnings release for further results of operations details for the third quarter of 2011.
+
+",17,0,0.0
+129,Now I'll take a minute to discuss guidance for the full-year 2011. ,13,0,0.0
+130,"Gary has already covered production and LOE, so I'll cover the remaining categories. ",14,0,0.0
+131,"As previously discussed, we have in place hedges for approximately 45% of our crude production for 2011. ",17,0,0.0
+132,We do not yet have any hedges in place for anticipated natural gas production. ,14,0,0.0
+133,"Please refer to our press release for more detail.
+
+",9,0,0.0
+134,We are projecting general and administrative expenses to be in a range of $15.,14,0,0.0
+135,2 million to $16.,4,0,0.0
+136,7 million for the full year. ,6,0,0.0
+137,Interest expense is forecast to be approximately $11 million to $12 million for the full year. ,16,0,0.0
+138,"Amortization of the deferred credit, which is recorded as a reduction of interest expense, is expected to be approximately $3.",20,0,0.0
+139,"2 million for the full-year 2011.
+
+",6,0,0.0
+140,We are projecting the full-year DD&A rate to fall within the range of $24.,15,0,0.0
+141,50 to $27 per Boe. ,5,0,0.0
+142,"Please refer to our guidance press release which provides additional details regarding guidance for the full-year 2011.
+
+",17,0,0.0
+143,"Now I'll turn the call back over to Fred for any final comments he may have.
+
+",17,0,0.0
+144,"Thank you, Bob. ",3,0,0.0
+145,"With that, I think we'll open the call to questions.
+
+",11,2,0.181818
+146,"Good morning, guys. How are you?
+
+Good morning.
+
+Hi, Don.
+
+",10,0,0.0
+147,"Starting with the Gulf, the Medusa well, the packer that came loose or whatever, is there a schedule for actually going in there and cleaning that up? ",27,2,0.074074
+148,And is that just acting as a choke? ,8,0,0.0
+149,"I mean it's not really – it's curtailing production, but it's not really a problem as in well damage or anything like that?
+
+",25,1,0.04
+150,"Yeah, Don, this is Gary Newberry. ",6,0,0.0
+151,"But we're in conversations with Murphy, who is the operator of Medusa, talking about some low-risk ways to go in and repair that well. ",25,0,0.0
+152,We're pretty confident the plug just came loose. ,9,0,0.0
+153,"And it is acting as a choke, a downhole choke. ",10,0,0.0
+154,"We don't believe there's any risk to the well, any risk to the reserves. ",16,0,0.0
+155,"And, but the good thing is, it seems like it's stabilized, seems like it's still a very good well right now. ",23,0,0.0
+156,"So, we're saying do we risk it, do we don't? ",12,0,0.0
+157,But we're working on some plans to actually see what we can do to repair it. ,17,0,0.0
+158,But we don't have a schedule set right now. ,10,0,0.0
+159,"We don't have agreement amongst the parties to go in and fix it yet, but we're just continuing to monitor it.
+
+Okay. ",24,0,0.0
+160,"And moving over to the Permian, can you talk about the Strawn and what you're seeing there? ",18,0,0.0
+161,"I know you've gone away from the Atoka on your new wells now, but can you talk about the Strawn and what kind of uplift and what you're seeing there? ",32,0,0.0
+162,"And is that going to ultimately affect your EURs going forward?
+
+Yeah. ",12,0,0.0
+163,"Don, the Strawn well that we have completed by itself, because we had one of our fracture stimulations just in the Strawn so we could assess that zone by itself, actually IP'd about 15 barrels oil equivalent per day, declined to 10 and held in there. ",47,2,0.042553
+164,"So, it's still producing 10 barrels a day. ",9,0,0.0
+165,"So, we're confident that that would probably add over the life of the well around up to 10,000 gross barrels oil equivalent EUR. ",25,0,0.0
+166,"But at the end of the day, we'd like to have more time. ",14,0,0.0
+167,"We'd like to see at least some uplift to our other wells that we're completing the Strawn in, before we actually upgrade our overall EUR outlook for our assets.
+
+Okay. ",32,0,0.0
+168,"And can you just remind me how much of your acreage position out there you think is prospective for the Strawn as well as the other formations?
+
+Yeah. ",28,0,0.0
+169,"All of Carpe Diem, which is four contiguous sections and all of Bloxom, which is six contiguous sections. ",18,0,0.0
+170,"It's not prospective at Kayleigh, which is only one section. ",11,0,0.0
+171,"And we believe it will be present at Pecan Acres.
+
+Okay. ",11,2,0.181818
+172,"So, 90 plus percent give or take?
+
+Yes sir.
+
+80% to 90%? Okay. ",13,0,0.0
+173,"And one for Bob real quick, on the LLS differential right now in the Gulf of Mexico, looking forward, are you going to hedge any of your production towards Brent like a lot of other companies are doing, or is this hedge just a regular WTI hedge that you put in place?
+
+",52,0,0.0
+174,"Yeah, it's a regular WTI hedge. ",7,0,0.0
+175,"We're considering looking at additional hedges, but we've executed nothing so far.
+
+Okay. ",15,0,0.0
+176,"And then one for Fred, can you talk just broadly about the acquisition market? ",14,0,0.0
+177,I know you've picked up a couple 320 acres in Pecan Acres. ,13,0,0.0
+178,"What does the overall market look like right now out there?
+
+",11,0,0.0
+179,"Yeah, a couple of comments at the risk of sounding like a broken record from last call. ",17,1,0.058824
+180,We are continuing to be very active evaluating both some of the producing property packages that come through as well as continue to look for some acreage opportunities. ,28,0,0.0
+181,"I mean as far as the overall market, I mean clearly, opportunities to lease acreage in the primary areas of the Wolfberry is certainly, for the most part, leased up. ",30,0,0.0
+182,"As you point out, we have had some success in some smaller blocks where we've been able to pick up a section here and there. ",26,0,0.0
+183,"I think we'll continue to be able to do that.
+
+",11,0,0.0
+184,"Those are sort of one-off opportunities, but if we can get several of those done, it certainly can be material to us, like Pecan Acres which is also in a very good area. ",33,0,0.0
+185,We continue to look for those opportunities. ,7,0,0.0
+186,"There are a smaller number of, if you will, hold-outs in terms of acreage out in the Permian Wolfberry that we continue to focus on, with hopes of being able to build, pick up a more significant block of acreage. ",40,1,0.025
+187,"And until there are some of those, in addition obviously, with the horizontal activity going on out in the Permian and in the Midland Basin, and in the Wolfcamp. ",29,0,0.0
+188,"I think, present some additional opportunities, if you will, to perhaps put together some acreage that is prospective for the horizontal Wolfcamp.
+
+Okay, thanks. ",24,3,0.125
+189,"I'll turn it back.
+
+",5,0,0.0
+190,Our next question is from the line of Jeb Bachmann with Howard Weil. ,13,3,0.230769
+191,"Please go ahead, Mr. Bachmann.
+
+",5,0,0.0
+192,"Good morning, guys.
+
+Good morning.
+
+",5,0,0.0
+193,Just to add a few questions. ,6,1,0.166667
+194,"First, looking at the exit rate for this year, what kind of number are you guys thinking about at this point in time?
+
+",23,0,0.0
+195,I don't think I have that number in my head. ,11,0,0.0
+196,"But it's – do you remember?
+
+",6,0,0.0
+197,"I think we are 30 now, and obviously will continue to drill and complete.
+
+",14,2,0.142857
+198,"Is it exit rate for the whole company or for the Permian, Jeb?
+
+",13,0,0.0
+199,"For the whole company, sorry.
+
+",5,0,0.0
+200,"Yeah, – our current capacity is around 5400 gross – 5400 net barrels oil equivalent per day, so we'll be around that rate. ",22,0,0.0
+201,That's an exit rate for the company. ,8,0,0.0
+202,"That's just not a number I had in my head, but sorry about that.
+
+",15,0,0.0
+203,"No, no, just in terms of product mix, I'm assuming that you guys are getting oilier as you drill up the Permian, although, I guess, with that Medusa well coming in a little bit, is that affecting that mix?
+
+",40,0,0.0
+204,"Well, the Medusa well was pretty oily of course, but we're projecting that we'll be 55% to 60% oil, certainly, in our current mix and going forward into 2012.
+
+Okay. ",32,0,0.0
+205,"And just sticking with Medusa, would the BOE consider that a safety issue with the plug or do you guys – and force you guys to kind of recomplete that well or fix that issue or is it something that you don't think you'll have a problem with the BOE on?
+
+",52,0,0.0
+206,We don't anticipate a problem with the BOE. ,9,1,0.111111
+207,It's not a safety issue in itself. ,8,0,0.0
+208,And what we like to do though is get good isolation from a zone that's been relatively depleted before we opened up an upper zone. ,26,3,0.115385
+209,"But that zone by itself, it would be probably more risk to reserves and to the well to go in and do a significant workover on the well today. ",29,0,0.0
+210,At the request of the BOEs and the [indiscernible] (31:52) continue to produce as is. ,16,0,0.0
+211,"So, I don't anticipate a risk at all associated with having to shut that in and do anything from a BOE perspective because it's just not a safety issue.
+
+Okay. ",32,3,0.09375
+212,"And then switching to the Permian, on the well completions per month, have you guys hit the targeted 5, are you still on the four range at this point?
+
+",29,0,0.0
+213,"We did four – on average, four per month in the third quarter. ",12,0,0.0
+214,"We did a total of 12 with – we are disappointed I think with August because we only had three, but we got 5 in September. ",25,0,0.0
+215,We're significantly disappointed again in October. ,7,0,0.0
+216,"What happened in October was our client rep from Halliburton got moved to a – got promoted, actually, to a higher level job. ",22,0,0.0
+217,"And our new client rep really didn't get in and fight for us for frac dates, and in October, we only did two. ",24,0,0.0
+218,"We have scheduled, we have firm schedules for the month of November of 5. ",14,0,0.0
+219,"So, I think it's going to us a while, just to be honest, to get this thing leveled out at where we want to be to catch up on our current inventory of eight wells waiting on completion. ",39,0,0.0
+220,"But it will be four to five wells a month over the next several months, just trying to get that whole relationship leveled out over the next several months.
+
+Okay. ",30,0,0.0
+221,"And then in terms of the well costs, you had mentioned the $2.",13,0,0.0
+222,"2 million, and just wondering if that includes drilling to the Strawn formation.
+
+It does. ",15,0,0.0
+223,"I think I told you when we went to the Strawn, we were going down an additional 500 feet. ",19,0,0.0
+224,"And since we 'e stopped – when we went to the Atoka, we were going down an additional 500 feet. ",19,0,0.0
+225,We've now cut that in half. ,7,0,0.0
+226,"So, we've cut a little bit of cost off, but the $2.",13,0,0.0
+227,"2 billion does include the Strawn completion, the additional completion as well as the additional 250 feet we've got to drill to get through the Strawn.
+
+Okay. ",28,0,0.0
+228,"And are you guys telling people how much that additional cost is related to a regular Wolfberry well?
+
+",18,0,0.0
+229,"It's about $150,000.
+
+Okay. ",6,0,0.0
+230,"And last one from me, just trying to get a total acreage position in the Permian as of today?
+
+",19,0,0.0
+231,"I think we're right around 9,300 net acres which includes all our Permian position, legacy position as well as, I think, it was 480 net acres in the Pecan Acres that we got with the new acquisition, about 9,300 net acres.
+
+",44,0,0.0
+232,"All right, great. Thanks, guys.
+
+Thank you.
+
+",7,0,0.0
+233,Our next question is from the line of Neal Dingmann with SunTrust. ,12,1,0.083333
+234,"Please go ahead.
+
+",3,0,0.0
+235,"Good morning, fellows.
+
+",3,0,0.0
+236,"Good morning, Neal.
+
+",3,0,0.0
+237,"Gary, what did you say on the Pecan and the Midland Basin? ",12,0,0.0
+238,"What sort of the plans that – you drilled the one, and how many wells will you likely drill next year or how many rigs will you run on that area?
+
+",30,0,0.0
+239,"Yeah, we just started the Pecan Acres this week. ",9,0,0.0
+240,Just moved the rig to it. ,6,0,0.0
+241,And so we're actually drilling on our first well. ,10,0,0.0
+242,"We have plans to drill up to 10 back-to-back wells in that area throughout those two contiguous sections, and then we'll likely move back to Bloxom, but right now, we'll drill 10 wells in a row.
+
+Okay. ",39,0,0.0
+243,"And any – I would assume not – but any takeaway issues there or as you the ramp up the rest of your Perm?
+
+",22,1,0.045455
+244,"No, I don't think so. ",6,0,0.0
+245,"We've been told we've got plenty of capacity to move our product out of the basin, and we got pipeline systems right next to Pecan Acres. ",28,0,0.0
+246,"In fact, they go right across the northern part of the lease. ",12,0,0.0
+247,We've already worked with the pipeline company for a hook up to that line. ,15,0,0.0
+248,"So I don't see any takeaway issues.
+
+Okay. ",9,0,0.0
+249,"And last question maybe for Fred or Bob, just wondering, you're saying sort of now that oil is back up on hedges and then I know you haven't put out the budget for next year, but just wondering on spending is it likely to stay within cash flow or what's kind of the plans as you look for next year on the hedges and the capital spending?
+
+",70,0,0.0
+250,"Yeah, I think the hedges was, as Bob mentioned earlier, we continue to look at that, plus we've already got small hedges in place for 2012. ",27,0,0.0
+251,"And that, combined with our current cash position, hopefully will help us with our 2012 budget. ",16,0,0.0
+252,"But actually we've got board meeting coming up next month, and we'll be taking a look at that and coming out with a budget some time, I guess, into the year or early January.
+
+Okay. ",37,0,0.0
+253,"And then lastly, you might have hit this, just on, Gary, for you, you mentioned with the HAL with the new rep, cost-wise I know you've already locked in a lot of things. ",34,1,0.029412
+254,"As you see that play out next year, any thought? ",10,0,0.0
+255,"I mean is it easier now for rigs in completion or what's your thought just as you see the environment out there?
+
+",23,0,0.0
+256,"Well, I guess the sense I have is that we're getting calls now and we're having very positive discussions with other pumping services companies now saying that they'd be interested in at least having part of our business. ",41,0,0.0
+257,"So, I guess it seems like either they anticipate some companies slowing down because of the cost issue or they're looking to actually utilize the capacity they've already built or about to get into the basin.
+
+",38,1,0.026316
+258,So with that I'm getting a sense that perhaps cost pressures may diminish a little bit. ,17,0,0.0
+259,"But I guess I got to tell you, I think they'll still be there some, I just don't know to what extent. ",24,0,0.0
+260,"And again when we look at a drill curve, at least the rig rates or the rig activity level in and around Midland, I don't see that tipping over quite yet either. ",33,0,0.0
+261,So it's difficult to say. ,6,0,0.0
+262,"We're seeing positive indications that perhaps there might be some softening, but difficult to say at this point.
+
+Perfect, perfect. Thanks, guys. Great color.
+
+",25,0,0.0
+263,"Hi, good morning, guys.
+
+Good morning.
+
+",6,0,0.0
+264,Just had a question on the Medusa. ,7,0,0.0
+265,"I guess with the issues here in the third quarter, looking out into 2012, I know you guys were planning on Medusa Number 5 recomplete, I guess are you still planning on doing this, has there been any disruption there in terms of, I'm just thinking planning?
+
+",48,0,0.0
+266,"An update on --
+
+Yeah, I guess any disruption this quarter, has that changed any thinking going into 2012?
+
+",19,0,0.0
+267,"It doesn't really, but just to give an update on the timing for the Number 5, Bill, we're actually going to go ahead and try to put some gas lift in the riser for that well, which will probably stabilize it at a bit higher rate. ",48,0,0.0
+268,"So, I think we were kind of telling you that, that well might be in the middle of the year, but that will probably push that well toward the end of the year. ",33,1,0.030303
+269,"And depending on how good that works, we can get significantly more reserves out of the zone that it's in and a little bit higher production from it. ",29,1,0.034483
+270,"But that Number 5 recompletion may be delayed a few months.
+
+Okay. ",12,1,0.083333
+271,"All right, that's all I had. Thanks, guys.
+
+And, Mr. ",11,0,0.0
+272,"Callon, we have no more questions on the phone lines at the moment.
+
+",13,2,0.153846
+273,"Once again, thank you for taking time to call in. ",10,0,0.0
+274,"And as always, if you have any questions in the meantime, do not hesitate to give any of us a call. Thank you.
+
+",23,2,0.086957
+275,"Ladies and gentlemen, that does conclude our conference call for today. ",11,0,0.0
+276,We thank you all for your participation and ask that you please disconnect your lines. ,15,0,0.0
+277,"Have a great day, everyone.",5,0,0.0

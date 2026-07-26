@@ -1,0 +1,76 @@
+{
+  "status": "DEVELOPMENTAL_SENSITIVITY_ONLY",
+  "primary_history_result_replaced": false,
+  "information_scope": "current_only",
+  "auc_by_band": {
+    "12-16": {
+      "Model_A": 0.6352968246663597,
+      "Model_B": 0.6118269673262771,
+      "Model_C": 0.6523239760699494,
+      "Model_C_Late": 0.6698113207547169,
+      "Model_C_Hybrid": 0.6585365853658537
+    },
+    "16-20": {
+      "Model_A": 0.6986046511627907,
+      "Model_B": 0.6411627906976745,
+      "Model_C": 0.8153488372093024,
+      "Model_C_Late": 0.7409302325581395,
+      "Model_C_Hybrid": 0.7886046511627907
+    },
+    "20-24": {
+      "Model_A": 0.7030812324929973,
+      "Model_B": 0.5899159663865546,
+      "Model_C": 0.7518207282913165,
+      "Model_C_Late": 0.6834733893557423,
+      "Model_C_Hybrid": 0.7246498599439776
+    },
+    "4-8": {
+      "Model_A": 0.8650455927051672,
+      "Model_B": 0.6662613981762917,
+      "Model_C": 0.8531914893617021,
+      "Model_C_Late": 0.8349544072948328,
+      "Model_C_Hybrid": 0.8556231003039514
+    },
+    "8-12": {
+      "Model_A": 0.847112462006079,
+      "Model_B": 0.5598784194528875,
+      "Model_C": 0.8340425531914893,
+      "Model_C_Late": 0.778419452887538,
+      "Model_C_Hybrid": 0.8182370820668693
+    }
+  },
+  "supportive_early_concat_cells": [
+    {
+      "event_time_band": "16-20",
+      "target_lead_q": 18.0,
+      "auc": {
+        "Model_A": 0.6986046511627907,
+        "Model_B": 0.6411627906976745,
+        "Model_C": 0.8153488372093024,
+        "Model_C_Late": 0.7409302325581395,
+        "Model_C_Hybrid": 0.7886046511627907
+      },
+      "joint_iut_p": 0.010599470026498675,
+      "minimum_auc_gain": 0.11674418604651171,
+      "paired_comparisons": [
+        {
+          "comparison": "Model_C-Model_A",
+          "auc_difference": 0.11674418604651171,
+          "ci95_low": 0.020000000000000018,
+          "ci95_high": 0.2160465116279069,
+          "one_sided_p": 0.010599470026498675
+        },
+        {
+          "comparison": "Model_C-Model_B",
+          "auc_difference": 0.17418604651162795,
+          "ci95_low": 0.08232558139534885,
+          "ci95_high": 0.2723255813953488,
+          "one_sided_p": 9.99950002499875e-05
+        }
+      ]
+    }
+  ],
+  "bootstrap_iterations": 20000,
+  "p_value_method": "paired company score-swap permutation",
+  "guardrail": "These results were computed after the frozen history-block primary test and cannot replace it."
+}

@@ -1,0 +1,564 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,Good day and welcome to the Avid Technology Third Quarter Earnings Call. ,12,0,0.0
+1,Today's call is being recorded. ,6,0,0.0
+2,"At this time, I would like to turn the call over to Whit Rappole. ",14,0,0.0
+3,"Please go ahead, sir.
+
+",4,0,0.0
+4,"With that, let me turn the call over to our CEO and President, Jeff Rosica, for his remarks.
+
+",18,0,0.0
+5,"Thanks, Whit, and thanks everyone for joining us today. ",9,0,0.0
+6,"As I highlighted in our preliminary earnings announcement last week, during the third quarter, we saw the clear strength of Avid's recurring revenue subscription and maintenance business, as well as significant execution challenges related to our supply chain transition.
+
+",40,2,0.05
+7,"While we are disappointed in our Q3 final results, which showed that we encountered stronger than anticipated headwinds within the quarter, we remain enthusiastic in the long-term trajectory and the opportunity for improving growth and profitability. ",36,1,0.027778
+8,"Q3 performance impacted our outlook for our full year 2019 performance and is reflected in our guidance we provided last week.
+
+",21,0,0.0
+9,"Today, along with our CFO, Ken Gayron, we'll discuss the two primary factors in our underperforming Q3, as well as the several strong indications that underscore our execute – our executive team's confidence in Avid's strategic plans and business execution. ",42,1,0.02381
+10,"We'll also review progress on our major operational initiatives and momentum with customers and partners.
+
+",16,0,0.0
+11,"Before we get underway, I would like to note that Avid was pleased last week to welcome Christian Asmar as a new director on our board of directors. ",28,0,0.0
+12,Christian is a Managing Partner of one of Avid's new and larger shareholders impacted capital. ,16,0,0.0
+13,"This is a positive step in further diversifying the expertise and the ability of our board to help guide the company forward and to continue to our goal of having strong shareholder representation on our board of directors.
+
+",38,0,0.0
+14,"Now, I'll begin with my Q3 observations. ",8,0,0.0
+15,Two primary factors leading to our underperforming were our supply chain transition and weaker than expected product sales to our smaller enterprise clients. ,23,1,0.043478
+16,"As we have been discussing throughout 2019, we are in the midst of a major supply chain transition. ",18,0,0.0
+17,The greater-than-expected challenges during Q3 resulted in approximately 8.,9,0,0.0
+18,1 million of hardware orders that were unfilled at the end of the third quarter. ,15,0,0.0
+19,"While progress was slower than expected during the quarter, we're making progress and we remain confident that the transition to the new outsourced manufacturing partner will deliver the cost structure improvements and reductions in inventory that we previously disclosed. ",40,2,0.05
+20,"I'll discuss these in more detail in a moment.
+
+",10,0,0.0
+21,The balance of the Q3 revenue shortfall was due to product sales to enterprise clients that just fell short of our expectations. ,22,1,0.045455
+22,Due to software demand from our smaller enterprise customers and that mainly impacted revenue in the storage and media management product categories. ,22,0,0.0
+23,"While the both factors were significant headwinds in our business during Q3, we also delivered positive results in several strategic areas of our business. ",24,0,0.0
+24,"These include software subscriptions reached 170,000 unique subscribers to-date, which was up 43% year-over-year, and subscription billings grew 49% year-over-year.
+
+",21,0,0.0
+25,"Maintenance revenue, while down year-over-year, was up sequentially, resulting from the participation of headwinds experienced earlier this year, price increases, improving renewal rates, and the reemergence of the underlying trend from generally stronger product sales over the past year-and-a-half. ",39,0,0.0
+26,"I'll discuss both of these points in more detail also in a moment.
+
+",14,0,0.0
+27,"I discussed last quarter, we've achieved $13 million OpEx savings from our Smart Savings initiative. ",16,0,0.0
+28,We expect to fully realize the remaining $7 million from our supply chain transition. ,14,0,0.0
+29,"However, due to the factors impacting Q3 performance, these benefits are still to come. ",14,0,0.0
+30,"During Q3, Walt Disney Studios and Avid's strategic cloud partner, Microsoft, made news when they began to discuss publicly their collaboration to create, produce, and distribute content in the cloud, utilizing many of Avid's cloud solutions.
+
+",38,0,0.0
+31,"Avid was very pleased to host both these companies at our annual press event during the IBC trade show a couple of months ago, where they described their initiatives. ",29,0,0.0
+32,We believe having secured one of the world's largest media companies with the most demanding workflows establishes an early proof point in our cloud strategy and signals to the entire M&A industry the readiness of the cloud. ,39,1,0.025641
+33,"In fact, as stated earlier this year, we are engaged with other large media companies that are preparing to embrace cloud technologies for their own content operations.
+
+",27,0,0.0
+34,"As of September 30th, Avid has 50 active long-term agreements. ",10,0,0.0
+35,"During Q3, we added two new strategic purchasing agreements with channel partners, and we also renewed or extended several other active agreements. ",22,0,0.0
+36,"Irrespective of the headwinds in Q3, we feel confident in the long-term trajectory of the business to deliver more profitable recurring revenue.
+
+",22,0,0.0
+37,"Turning over to Q3 business performance, we believe Avid continues to demonstrate that our improved plans and strategic changes are making a meaningful impact on our profitability and cash flow. ",30,1,0.033333
+38,"Revenue was down year-over-year in the third quarter, although it benefited from continued growth in our creative software subscriptions business and stabilization in our maintenance business. ",26,0,0.0
+39,"However, as discussed earlier, product revenue was negatively impacted by our temporary supply chain constraints and lower than expected sales to enterprise customers during the quarter.
+
+",26,1,0.038462
+40,Gross margin improved to 62.,5,0,0.0
+41,"1% from higher gross margin in our software products, and maintenance and favorable impact in the product mix in the quarter. ",21,0,0.0
+42,"Adjusted EBITDA was down 12% year-over-year, primarily due to lower revenue in the quarter, but EBITDA has benefited by the improved gross margin as well as lower operating expenses due to our Smart Savings initiative.
+
+",35,0,0.0
+43,"Finally, free cash flow negative in the quarter, was $1.",10,0,0.0
+44,"8 million better year-over-year, due primarily to lower operating expenses. ",10,0,0.0
+45,"Ken will provide additional detail on the quarter in his discussion.
+
+",11,1,0.090909
+46,"Given the magnitude of the effects of the complex supply chain transition on our Q3 results, we want to provide you with further detail of what happened in Q3, how we're making progress to deliver on our plan in Q4 and then remind you of the operating and financial benefits that we ultimately expect to receive from the transition of the supply chain. ",64,0,0.0
+47,"I want to note that Q3 was the first quarter of shipping the affected products including the new S4 audio consoles exclusively from our new manufacturing partner.
+
+",27,0,0.0
+48,During the quarter there were several greater than expected difficulties that impacted the quarter. ,14,0,0.0
+49,"First, we underestimated the time and resources required to ensure that the product, process, and test documentation was sufficient to enable the new manufacturing partner was able to qualify and start producing in volume, impacting the timing of qualifying production at the new partner. ",44,1,0.022727
+50,"Second, given the lower or slower than expected qualification of products of the new partner, our ability to move to volume ramp was impacted, affecting our ability to meet desired volumes at the end of the quarter.
+
+",37,1,0.027027
+51,"Third, the introduction of the new S4 audio console during the third quarter exasperated the challenges at the new partner. ",20,1,0.05
+52,"While we did ship the first several S4 consoles for revenue during Q3, we did not ship as many as we had planned. ",23,0,0.0
+53,"Finally, we had planned for a range of product mix during the quarter of course, but we experienced unexpected higher demand for certain products that we were transferring to the new manufacturing partner exceeding our production capacity for those products.
+
+",40,1,0.025
+54,All of these factors contributed to the approximately $8.,9,0,0.0
+55,1 million of hardware orders that were unfilled at the end of the third quarter. ,15,0,0.0
+56,We're continuing to bring the new partner online and we have shipped $3.,14,0,0.0
+57,9 million of the Q3 backlog as of November 6. ,10,0,0.0
+58,We are optimistic that we are now in a position with the new manufacturing partner to meet our plan for the fourth quarter. ,23,0,0.0
+59,We've completed all the major product qualifications and the remaining smaller products needed are scheduled to be qualified during Q4. ,21,0,0.0
+60,"We've learned from Q3 and have rapidly adapted the production lines in order to support expected demand in Q4 and going forward.
+
+",23,0,0.0
+61,"Finally, our new S1 audio console is on target for Q4 volume production in order to meet the strong preorder demand we've already seen from our channel partners globally and higher expected demand in time for the holiday season.
+
+",40,0,0.0
+62,"Now, while our supply chain transition has been painful for the company in the short-term, we're starting to see improved manufacturing performance and we fully anticipate realizing the financial benefits over the coming quarters after we complete the full transition by the end of 2019. ",46,0,0.0
+63,"We expect these benefits to be significant both from a cost perspective as well as reduced inventory and working capital resulting from a lean manufacturing flow.
+
+",26,0,0.0
+64,"Now turning to a consistent strong performer, Avid's software subscription business delivered solid results in Q3. ",17,0,0.0
+65,"I stated obviously – previously, creative software subscriptions were 46% up year-over-year in Q3 to over 170,000 subscriptions for our creative products including Pro Tools, Media Composer and Sibelius. ",29,0,0.0
+66,"We instituted a series of price increases on July 1 and despite those increases, Q3 saw Avid's largest ever subscriptions increase with over 22,500 net new subscriptions.
+
+",29,0,0.0
+67,"This demonstrates that the significant value our customers place in our subscription products, as well as our ability to monetize that value over time. ",24,0,0.0
+68,"We saw subscriptions growth across all of our creative software products, Media Composer made a particularly strong contribution, which was driven by the June release of the completely reimagined Media Composer 2019, which has been well-received by individuals and enterprises alike.
+
+",41,0,0.0
+69,"Pro Tools also showed strong growth and surpassed 100,000 subscriptions in the quarter. ",14,0,0.0
+70,Our subscription billings were up overall by 49% year-over-year in Q3. ,11,0,0.0
+71,This growth in billings continues to attract subscriptions. ,8,0,0.0
+72,The billings result also reflects the price increase that we implemented at the start of Q3. ,16,0,0.0
+73,"Well this is significantly ahead of our revenue growth over the long-term subscription revenue should track with billings growth.
+
+",19,0,0.0
+74,"We also want to provide you with more insight into our maintenance revenue, which is Avid's largest revenue line and which generates revenue related to both our hardware and software product sales. ",33,0,0.0
+75,"While maintenance revenue was down year-over-year in Q3, it was sequentially up as several of the factors that have negatively impacted it during 2019 are starting to dissipate, and the benefits of generally stronger product revenue in the recent quarters and the health of our large installed base of hardware and software products begin to reemerge.
+
+",56,0,0.0
+76,"Maintenance revenue from hardware products such as storage, audio consoles, and graphics products represented about 45% of total maintenance in Q3. ",21,0,0.0
+77,The primary negative impact on overall maintenance revenue in 2019 was due to our ending sales of maintenance contracts on certain legacy storage systems at the end of 2018. ,29,1,0.034483
+78,"Aside from this issue, we are seeing positive underlying trend in maintenance from improving renewal rates and selective price increases and from generally stronger product sales recently.
+
+",27,0,0.0
+79,Maintenance revenue from softer products such as MediaCentral for our creative tools – and our creative tools represented about 55% of total maintenance revenue in Q3. ,25,0,0.0
+80,"We have a healthy maintenance revenue stream from our customers for all of our software products including MediaCentral, Media Composer and Pro Tools. ",23,0,0.0
+81,"In the quarter, there was a negative impact from the ongoing transition of a portion of creative tools customers to a subscription model.
+
+",23,1,0.043478
+82,"Looking beyond our Q3 performance, I would say that we've isolated the primary factors to the supply chain and sales to enterprise clients. ",24,0,0.0
+83,"As we've discussed, the supply chain challenges were greater than they expected, they are temporary, and we are optimistic that we have made changes so that will meet our Q4 production goals and achieve the expected financial benefits. ",39,3,0.076923
+84,"On the weaker sales to enterprise customers during the third quarter, we have a strong pipeline of potential business and expect to improve performance in Q4. ",26,1,0.038462
+85,"Overall, we remain confident in our positioning for the opportunities ahead of us, as well as our ability to meet future expectations.
+
+",22,0,0.0
+86,"We're making rapid progress and fully expect that in Q4 we will achieve a number of milestones in products delivered from our new supplier, including our new audio products that have generated significant market excitement. ",36,2,0.055556
+87,"We're pleased that our software subscription business continues to trend upward and increase its contribution with significant year-over-year growth in total subscriptions, billings, and revenue, driven in particular by our creative tools Media Composer and Pro Tools.
+
+",38,0,0.0
+88,"Throughout this year, we've been consistent in announcing and delivering new product innovations across our video and audio tools, and solutions, portfolios that contribute to our growth. ",28,0,0.0
+89,"Looking at all of these indications combined, Avid's executive management team remains confident in our trajectory toward delivering consistently profitable and predictable financial model built on more and more growing recurring revenue.
+
+",33,0,0.0
+90,"So, thank you. ",3,0,0.0
+91,"And let me turn it over to Ken.
+
+",8,0,0.0
+92,"Thank you, Jeff, and good afternoon, everyone. ",7,0,0.0
+93,"As noted above, Jeff and I are referring to non-GAAP figures unless noted. ",13,0,0.0
+94,"As Jeff outlined earlier, the shortfall in our third quarter revenue was related to $8.",15,1,0.066667
+95,1 million of hardware orders that did not ship in the quarter with the remaining portion of the variance related to softness in sales to our smaller enterprise customers. ,29,0,0.0
+96,"Beyond our third quarter results, we remain optimistic in our model giving our improved software subscriptions, recovery in our maintenance revenue and improving gross margin.
+
+",25,0,0.0
+97,The continued mix shift to higher margin software subscriptions and maintenance resulted in improvement in our gross margin to 62.,20,0,0.0
+98,"1% in the third quarter, up 190 basis points year-over-year, despite a significant headwind from lower hardware margins in the quarter due to the supply chain.
+
+",26,0,0.0
+99,We also continue to see benefits in our operating expenses from our $20 million Smart Savings plan as we have already achieved most the expected operating expense savings in the plan through Q3. ,33,0,0.0
+100,"Looking forward, we anticipate improvement in revenue, adjusted EBITDA and free cash flow in the fourth quarter with our continued year-over-year progress in our forward-looking metrics consisting of annual contract value and recurring revenue.
+
+",34,0,0.0
+101,Let's now get into the details. ,7,0,0.0
+102,GAAP revenue of $93.,4,0,0.0
+103,5 million during the quarter was in line with our preliminary results. ,12,0,0.0
+104,The positive news today is that $3.,7,0,0.0
+105,9 million of the unshipped backlog at the beginning of the quarter has shipped as of November 6 and the remainder is expected to shift by November 15. ,28,0,0.0
+106,"Also, our new manufacturing partner has qualified all major production lines and has a much better rate of production in the beginning of the third quarter.
+
+",26,0,0.0
+107,"During the third quarter, we also experienced lower revenue in our storage and media management products, which contributed to our lower than expected revenue. ",24,0,0.0
+108,"Our enterprise business including storage did well in the first half of the year, but it was softer in the third quarter. ",22,0,0.0
+109,"We continue to focus on entering into more long term agreements with both enterprise customers and channel partners to lock in more predictable revenue streams for this portion of the business.
+
+",31,0,0.0
+110,"During the quarter, we continued to make strong progress in our high margin software and subscription business. ",17,0,0.0
+111,"We had a record number of new subscriptions for our creative software solutions with our total subscription count now exceeding 170,000 total subscriptions. ",24,0,0.0
+112,"We saw exceptional growth of over 50% year-over-year in the number of subscriptions for both Pro Tools and Media Composer.
+
+",20,0,0.0
+113,"In addition, we increased prices on many of our subscription products by an average of about 15% during the third quarter. ",21,0,0.0
+114,"Importantly, we have seen no reduction in the growth rate of our subscriptions following these price increases, demonstrating Avid's value to our customers in embedded pricing power.
+
+",28,0,0.0
+115,We are also pleased with the recovery in the maintenance revenues during the third quarter. ,15,0,0.0
+116,Due to the decreasing headwinds from the legacy storage end-of service issue that Jeff discussed as well as improved pricing and renewal rates on maintenance contracts. ,26,0,0.0
+117,"We expect maintenance revenue to stabilize as these headwinds continue to dissipate coupled with improving renewal rates in an increasing installed base of products reemerges.
+
+",25,0,0.0
+118,Gross margin was 62.,4,0,0.0
+119,"1% for the quarter, up 190 basis points year-over-year. ",9,0,0.0
+120,"The increase was due to a 160-basis-point improvement in software license and maintenance gross margin that benefited from increased subscription and maintenance pricing and an improvement in professional services gross margin, coupled with a more favorable revenue mix. ",38,0,0.0
+121,"The improvement in software maintenance and professional services gross margin more than offset the decline in hardware gross margin, resulting from lower production volumes.
+
+",24,2,0.083333
+122,Operating expenses for the quarter were $47.,7,0,0.0
+123,"3 million, an improvement of $3.",6,0,0.0
+124,5 million from Q3 2018. ,5,0,0.0
+125,The improvement in operating expenses resulted primarily from the realization of our Smart Savings as well as a $3 million bonus accrual reversal in the quarter. ,26,0,0.0
+126,"Year-to-date through September, our operating expenses are down $9.",9,0,0.0
+127,"3 million year-over-year as we have largely realized our Smart Savings targets and operating expenses in the year.
+
+",18,0,0.0
+128,Adjusted EBITDA of $12.,4,0,0.0
+129,8 million for the quarter was in line with our preliminary results. ,12,0,0.0
+130,The impact on adjusted EBITDA from lower revenues for the quarter was offset in part by year-over-year improvements in gross margin and operating expenses. ,24,0,0.0
+131,Our year-to-date adjusted EBITDA through September 2019 of $34.,9,0,0.0
+132,"8 million is up 33% over the same period in 2018, showing the favorable progress the team has made improving profitability during 2019.
+
+",23,0,0.0
+133,Non-GAAP net income per share was $0.,7,0,0.0
+134,10 cents for the third quarter down $0.,8,0,0.0
+135,"03 cents year-over-year due to the impact of lower revenue, offset by the improvement in gross margin and operating expenses. ",20,0,0.0
+136,Free cash flow is negative $4.,6,0,0.0
+137,6 million in the third quarter of 2019 compared to negative $6.,12,0,0.0
+138,"4 million in the third quarter of 2018, an improvement of $1.8 million.
+
+",14,0,0.0
+139,Now moving to the composition of our revenues. ,8,0,0.0
+140,In the third quarter of 2019 revenue from software subscriptions was $10.,12,0,0.0
+141,"3 million, up 17% year-over-year. ",5,0,0.0
+142,Revenue growth in software subscriptions on a year-over-year basis has been impacted by higher reserves taken against certain subscription revenues starting at the end of 2018. ,26,1,0.038462
+143,"Over time, subscription revenue growth should more closely track the growth in the number of subscriptions moving forward.
+
+",18,0,0.0
+144,"From a cash perspective, billings or subscriptions increased 49% year-over-year in the third quarter, above the growth in subscriptions due in part to the price increases in the third quarter and the increase in customers who are selecting annual paid upfront contracts. ",42,0,0.0
+145,"The pricing increases in the third quarter were designed in part to influence customers to select annual paid upfront contracts, which we believe are higher quality revenue stream for Avid when compared to monthly paid subscriptions.
+
+",36,0,0.0
+146,While subscription revenues continues to grow professional license revenue was down $1.,12,0,0.0
+147,1 million year-over-year and flat sequentially. ,6,0,0.0
+148,Due to the challenges with sales to smaller enterprise customers into a portion of customers selecting subscriptions rather than perpetual licenses for our creative software products. ,26,3,0.115385
+149,"With that said, we expect high margin perpetual software licenses and the associated maintenance to be a relatively stable piece of Avid's revenue stream with growth in our overall software business centered on subscription revenue moving forward.
+
+",38,0,0.0
+150,Maintenance revenue was $33.,4,0,0.0
+151,"4 million during the third quarter, down 4.",8,0,0.0
+152,"7% year-over-year, but up 5.6% sequentially. ",7,0,0.0
+153,"While we continue to see the impacts of the end of support for our legacy storage solutions as discussed earlier and the slowly declining non-cash revenue that comes through the maintenance line, we are starting to see the reemergence of underlying trends of increased installed base of hardware and software products, as well as selective price increases that took effect in July to build our maintenance revenue.
+
+",67,1,0.014925
+154,"Excluding non-cash revenue and the legacy storage maintenance revenue discussed above, maintenance revenue grew 2% year-over-year in the third quarter. ",20,0,0.0
+155,The total software licenses and maintenance revenues in the third quarter was $52.,13,0,0.0
+156,"3 million, down 2.",4,0,0.0
+157,4% year-over-year and up 4.7% sequentially. ,7,0,0.0
+158,"This revenue stream represents 56% of revenue in the quarter, up 500 basis points year-over-year due to lower mix of hardware product revenues during the third quarter. ",27,0,0.0
+159,"If we exclude maintenance on hardware products, total software licenses and software maintenance was flat year-over-year during a period of transition from perpetual to subscription, which we believe demonstrates the strength of Avid's software business.
+
+",36,1,0.027778
+160,"Typically, many companies see a revenue decline during their transition to subscription and we believe the stability seen to-date in our software business demonstrates that we are expanding category, taking new users and growing our share in the market. ",39,2,0.051282
+161,Gross margin from software licenses and maintenance was 86.,9,0,0.0
+162,"7% during Q3, up 160 basis points from Q3 2018, due in part to price increases.
+
+",16,0,0.0
+163,"The revenue challenges during the third quarter can be seen in the company's hardware and integrated software revenue, which was $34.",22,0,0.0
+164,"2 million in the quarter, down $8.",7,0,0.0
+165,2 million year-on-year or 19%. ,5,0,0.0
+166,"This revenue line was directly impacted by the challenges discussed earlier in ramping up the new manufacturing partner and by softer sales to smaller enterprise clients.
+
+",26,2,0.076923
+167,We expect strong sequential improvement in hardware and integrated software revenue in our seasonally strong fourth quarter and expect to see continued improvement in hardware margin and hardware maintenance. ,29,0,0.0
+168,Gross margin from hardware products and integrated software was 34.,10,0,0.0
+169,"2% in the third quarter, down 610 basis points due to the impact of lower production volumes and the higher cost during the transition to the new manufacturing partner.
+
+",29,0,0.0
+170,Hardware margins are expected to recover in the fourth quarter as production volume increases. ,14,0,0.0
+171,"The balance of our revenue comes from professional services business, which is the smallest portion of our revenue. ",18,0,0.0
+172,Professional services revenue was $6.,5,0,0.0
+173,"9 million in the third quarter, down 15% year-over-year as we are being more strategic and selective in PS business moving forward. ",22,0,0.0
+174,"Gross margin on professional services, however, was 14.",8,0,0.0
+175,"5% in the quarter, a strong improvement from breakeven in the year-over-year period.
+
+",13,0,0.0
+176,Now moving to recurring revenue and annual contract value. ,9,0,0.0
+177,The percentage of recurring revenue has steadily increased over the periods. ,11,0,0.0
+178,"For the 12 months ending September 30, 2019, 59% of our total revenue was recurring, up from 54% in the 12 months ending September 30, 2018. ",26,0,0.0
+179,"We expect recurring revenue as a percent of sales to continue increasing over time given the growth we are seeing in subscriptions and our focus on adding new long-term agreements.
+
+",30,0,0.0
+180,"Annual contract value was $258 million at the end of the third quarter, up 4% year-over-year, benefiting from our strategy to focus on higher margin software subscriptions in long-term agreements and from stabilizing maintenance revenue.
+
+",35,0,0.0
+181,"Now, moving to the balance sheet. ",6,0,0.0
+182,"At September 30, 2019, we had a healthy cash balance of $52.",12,0,0.0
+183,"3 million, up from $50.",5,0,0.0
+184,5 million at the end of Q3 2018. ,8,0,0.0
+185,We ended the third quarter with $53.,7,0,0.0
+186,"7 million of accounts receivable, up $2.",7,0,0.0
+187,"7 million from September 30, 2018. ",6,0,0.0
+188,Inventory was $32.,3,0,0.0
+189,"2 million at the end of the third quarter, down $1.",11,0,0.0
+190,"9 million over June 30, 2019 and flat with the prior year. ",12,0,0.0
+191,"Inventory levels are expected to move down over the next few quarters as our new manufacturing partner reaches volume production and we take advantage of the new lean supply chain.
+
+",30,0,0.0
+192,"Deferred revenue was $85 million at September 30, 2019, down $3.",11,0,0.0
+193,"2 million from September 30, 2018. ",6,0,0.0
+194,Due to a decrease of $4.,6,0,0.0
+195,9 million in IPCS non-cash deferred revenue and $4.,9,0,0.0
+196,"3 million in professional services deferred revenue, offset in part by an increase of $3.",15,0,0.0
+197,"8 million in maintenance deferred revenue, $1.",7,0,0.0
+198,"1 million in subscription deferred revenue, and $900,000 in products deferred revenue.
+
+",13,0,0.0
+199,"Total revenue backlog, which includes deferred revenue and contractually committed backlog was $443.",13,0,0.0
+200,"6 million at September 30, 2019, down $1.",8,0,0.0
+201,"2 million from June 30, 2019. ",6,0,0.0
+202,The decline was primarily due to lower deferred revenue and the timing of certain long-term agreements. ,16,0,0.0
+203,"We are confident we should see revenue backlog increase in Q4 2019 given our expectations for signing new long-term agreement in a seasonally stronger maintenance billings that occur during the fourth quarter that will increase deferred revenue.
+
+",37,0,0.0
+204,"At the end of the third quarter, long-term debt was $199.",11,0,0.0
+205,"6 million, down $30 million from September 30, 2018 due to reclassification of $28 million and remaining convertible notes to current liabilities. ",22,0,0.0
+206,"We plan to retire the remaining convertible notes at or prior to June 15, 2020 maturity from cash on hand or borrowings under the senior credit facility. ",27,0,0.0
+207,We are confident that we will have sufficient liquidity with our existing cash balance plus $22.,16,1,0.0625
+208,5 million of undrawn revolver as well as our expected free cash flow generation to meet this obligation. ,18,0,0.0
+209,"We are compliant with our leverage ratio at the end of the third quarter and have significant cushion with our covenants.
+
+",21,0,0.0
+210,"Now, looking at the business over the last 12 months. ",10,0,0.0
+211,Our main non-GAAP profitability metrics and free cash flow are all showing improvement from a year ago. ,17,0,0.0
+212,"Our trailing LTM revenue of $408 million through September 30, 2019 is flat to the prior LTM period reflecting the challenges faced during the third quarter. ",26,2,0.076923
+213,"However, our trailing LTM EBITDA of $56 million through September 30, 2019 is up 36% from the LTM period ended September 30, 2018, reflecting the improvements in gross margin and lower operating expenses during the past year. ",37,0,0.0
+214,Our LTM free cash flow of $13.,7,0,0.0
+215,"2 million through June – through September 30, 2019, is up $23.",11,0,0.0
+216,"9 million from the 12 months ended September 30, 2018, reflecting our improved adjusted EBITDA and reduced cash restructuring cost plus improvements in working capital.
+
+",25,0,0.0
+217,Let's now turn to guidance. ,6,0,0.0
+218,We believe we are well-positioned to have a strong fourth quarter given the progress we are making in ramping up production with our new manufacturing partner coupled with the initial hardware orders totaling $8 million that will shift in Q4. ,40,1,0.025
+219,"At this time, we are reaffirming our 2019 annual guidance that we provided with our preliminary results last week.
+
+",19,0,0.0
+220,Our 2019 revenue guidance remains $405 million to $415 million. ,10,0,0.0
+221,Our 2019 adjusted EBITDA guidance remains $55 million to $60 million. ,11,0,0.0
+222,Our 2019 free cash flow guidance remains $12 million to $17 million. ,12,0,0.0
+223,"And finally, our 2019 non-GAAP net income per share guidance is $0.50 to $0.",15,0,0.0
+224,60 per share assuming 43.,5,0,0.0
+225,7 million shares outstanding. ,4,0,0.0
+226,"Lastly, I wanted to invite you to attend our 2019 Investor Day that is scheduled for Tuesday, November 19 at the Nasdaq headquarters in New York. ",26,0,0.0
+227,"Jeff, myself, and other leaders from Avid will be doing a deep dive into our business strategy, our products, and go-to-market initiatives. ",22,1,0.045455
+228,"We will also have a product demonstration.
+
+",7,0,0.0
+229,"Finally, we'll be providing our 2020 guidance in high-level expectations for our long-term operating model. ",16,0,0.0
+230,"We believe all this information will provide you a better transparency into our business and show you how Avid is a compelling investment in today's market.
+
+",27,3,0.111111
+231,"If you'd like to attend, please RSVP to our VP of Investor Relations, Whit Rappole, whose contact information is included in the press release. ",25,0,0.0
+232,"We look forward to hopefully seeing all of you in the next few weeks.
+
+",14,0,0.0
+233,"With that, I'd like to turn the call over to Whit.
+
+Oh, yeah. Thank you. ",16,0,0.0
+234,So I just want to drill into the enterprise softness that was the smaller part of the 3Q 2019 miss. ,20,0,0.0
+235,"But I want to make sure – what gives you confidence that the enterprise softness is not competition related?
+
+",18,0,0.0
+236,"Hi, Nehal, this is Jeff. ",5,0,0.0
+237,I'll answer that. ,4,0,0.0
+238,"Well, the confidence is really because of a majority of our business in enterprise is tracked by us in our CRM systems. ",22,0,0.0
+239,So we know what we've won or lost and/or what's deferred or what's changed over the period. ,21,2,0.095238
+240,So we can track that pretty closely and we see no change in trends in the quarter different than any prior quarter. ,22,0,0.0
+241,So there was nothing it gave an indication of that. ,10,0,0.0
+242,I would say that the one thing to remember is that we had always planned for a growth or an improvement in enterprise in the second half and it did improve in the second half versus the prior year. ,39,2,0.051282
+243,We just thought a bit of softness from what our expectations were for the quarter. ,15,0,0.0
+244,"But it's important to note that they did improve from our prior year.
+
+",14,0,0.0
+245,"So, have you been able to track down what was the driver of that softness then?
+
+Well, yeah. ",18,0,0.0
+246,I just – I think that what we saw Nehal is that the – we had a bit of greater softness in the small to medium-sized enterprises that we experienced this quarter. ,30,0,0.0
+247,"A lot of that comes through our channel partners, but we saw a little softness in there and that offset, what we saw was a relative strength in our larger media enterprise customers in the quarter. ",36,0,0.0
+248,"So, I think it's, at this point, in one quarter and I wouldn't say that we would talk about a specific trend that I would point to, but there was a bit more softness on the – from the smaller to medium-sized businesses this quarter.
+
+",46,0,0.0
+249,"And why do you think there was a softness in the SME sector?
+
+",13,0,0.0
+250,"Well, I think – a little bit, I think there's a bit of bifurcation in the market going on. ",19,0,0.0
+251,"I think some of the business from the Tier 2 – we call our Tier 2 or kind of the middle segment, middle sector, some of the smaller and medium businesses, some of that businesses are starting to bifurcate up into Tier 1. ",42,0,0.0
+252,"As we're able to see some of that business start to show up in the Tier 1 space about larger media enterprises and we are seeing a little bit of it go down into Tier 3, where those customer types are really becoming more and more capable. ",48,0,0.0
+253,"But, it's only one quarter, we've seen this. ",10,0,0.0
+254,"So, I wouldn't want to speculate beyond that trend. ",10,0,0.0
+255,"I would say in general, again, the business was up for us year-on-year, just wasn't as much as we'd expected in our plans. ",25,0,0.0
+256,"And, again, that's probably the best way of [indiscernible] (00:35:20).
+
+Okay. ",14,0,0.0
+257,"And I wanted to get an understanding as why EBITDA guidance goes down for the full year, but not free cash flow guidance?
+
+Yeah. ",24,0,0.0
+258,I would say first we feel good about the guidance range. ,11,0,0.0
+259,We feel it's appropriate at this time. ,8,0,0.0
+260,"With respect to our free cash flow guidance, we had a very strong fourth quarter last year and where we started the year, the LTM at $13 million. ",28,0,0.0
+261,"We expect a similar position in free cash flow in Q4, so we feel like it, we will hit the $12 million to $17 million of guidance, if not at the higher end. ",33,0,0.0
+262,"That said, we did take down revenue and EBITDA given the comments with respect to the challenges we had in the supply chain.
+
+",23,2,0.086957
+263,"I would say that on the free cash flow, we have good visibility in terms of moving that forward and we believe we'll come into the guidance range. ",29,1,0.034483
+264,"I would say, we were probably a little more conservative in free cash flow when we set the original guidance earlier in the year as well because of the supply chain transition. ",32,0,0.0
+265,"So, now that that's kind of we're moving forward on that point, we believe we'll be able to come in on the original guidance of the $12 million to $17 million.
+
+Got it. Understood. ",37,0,0.0
+266,"My last question is on the subscriptions, which was very impressive, especially the strong net ads and subscription users yet you have noted a 15% average pricing increase. ",28,0,0.0
+267,"That's incredibly impressive and you did note that's a test to the value that you're providing, but it's still surprising that you saw such strength despite the increase in the price. ",35,0,0.0
+268,"So, any further color as far as why you're seeing such strong user ads here?
+
+",16,0,0.0
+269,"Well, I think – hey, Nehal. ",5,0,0.0
+270,It's Jeff again. ,4,0,0.0
+271,"I would say that – I mean, one is yes, like I said before, is that obviously the market sees value in what we're doing. ",25,0,0.0
+272,"And as we've been adding features of functionality into the products performance, that has helped us. ",17,0,0.0
+273,"I think the Media Composer 2019 announcement in that new product, which if you remember, that started delivery, literally like the last few days of June. ",26,0,0.0
+274,"So, most of the benefit of that product rolled into Q3, and that was very well received by the market. ",20,0,0.0
+275,And there's obviously price increases also do help from our rate billings and eventually revenue standpoint. ,17,0,0.0
+276,"But I'd say that our go-to-market machine performed very, very well during the quarter and we were pleased. ",19,0,0.0
+277,"We're going to continue to lean in aggressively in this area of the business and continue to push hard and drive us hard.
+
+",24,0,0.0
+278,"Is there some sort of a change in the competitive environment that has enabled this increased rate of user ads?
+
+",20,0,0.0
+279,"I would say – my belief right now is that I would say that it was really largely in response to the product improvements we were making in that and the fact that our marketing teams and sales engines and our channel and web store have been performing very well over the summer.
+
+Okay, great. ",54,0,0.0
+280,Thank you very much. ,4,0,0.0
+281,"[indiscernible]
+
+(00:39:03) Nehal, we indicated we were putting a little more effort on the marketing spend for direct digital and I think those are some of the things that you're seeing from that return on that spend.
+
+",40,0,0.0
+282,"Yeah, it's a good margin.
+
+All right. All right. ",10,0,0.0
+283,"That's great. Thank you.
+
+Thanks, Nehal.
+
+Thank you. ",9,0,0.0
+284,"Our next question comes from Steve Frankel with Dougherty & Company.
+
+Good afternoon. ",12,1,0.083333
+285,"I'd like to go back to that enterprise storage weakness a little bit and maybe ask how the Tier 1 traditional big broadcast, regional station groups how that's performed in Q3 and what your expectations are for Q4?
+
+Hi, Steve. ",42,0,0.0
+286,This is Jeff. ,3,0,0.0
+287,"Like I was saying – I think what I was saying to Nehal before is exactly kind of what your question is, we did see relative growth and decent growth in what we call and you know, we call Tier 1, which are the large media enterprises, the big broadcasters, the big networks, the studios and the large station groups. ",59,1,0.016949
+288,Some broadcasters – a lot of smaller broadcasters are in the Tier 2. ,12,0,0.0
+289,But a lot of the larger one performed well. ,9,0,0.0
+290,"We saw growth year-over-year, wasn't quite the growth we had planned for, but we are we are happy with the trend that we're seeing in the large media enterprises in Q3 and it was really under pressure more from the smaller side. ",44,0,0.0
+291,So I'd say we're happy with the progress we've made in the quarter. ,16,0,0.0
+292,"Would have liked a little more, but it did do well.
+
+",11,0,0.0
+293,And does the slower growth make you question what the storage cycle looks like relative to what you thought it was going to be at the beginning or is this an economic pause? ,33,0,0.0
+294,"Why do you think that business is not hitting your targets?
+
+",11,0,0.0
+295,"As far as the trend, we know that there are macroeconomic forces out there, and we have to obviously navigate those to the company, but I think we're very well-positioned to navigate those forces because of our platform story, because of we're really driving efficiencies and what we're doing, we're helping enterprises drive efficiencies in their business, which is clearly what they're looking for from media enterprise. ",72,2,0.027778
+296,"I think our cloud strategy and what we're going after there is an important thing.
+
+",16,0,0.0
+297,"I mean, obviously, there is a transition going on with some people between on-prem and cloud, but we think the work we've been doing is proving to be very successful as the Disney and Microsoft – Walt Disney Studio and Microsoft announcement was a great testament to that. ",48,0,0.0
+298,"So, I think it's a market that's in transition. ",11,0,0.0
+299,It's got a lot of macro trends going on. ,10,0,0.0
+300,"But again, I think we're really well-positioned to that. ",10,0,0.0
+301,"And even if we may see differences quarter-to-quarter than we originally expected, I like the trajectory that we're on like what we're doing there.
+
+Okay. ",27,1,0.037037
+302,"And what's the volume of long-term agreements that are up for renewal in the fourth quarter?
+
+",17,0,0.0
+303,"I don't have that data point in front of me, Steve. ",12,0,0.0
+304,"There are a lot of them are in Q4, and we're in the process of resigning, extending, or even putting new contracts in place. ",25,2,0.08
+305,"Both – maintenance agreements and long-term agreements both are heavy in the Q4, but it's not like half the business is there, it's just it's probably the heaviest quarter of those agreements, but it's not a majority of the agreements.
+
+Okay. ",44,0,0.0
+306,"Ken as you re-signed these long-term agreements, do you – would you expect the gross margin profile of those agreements to be the same upon renewal, higher or lower?
+
+I would – oh. Yeah. ",32,0,0.0
+307,"Ken, go ahead.
+
+Yeah. ",4,0,0.0
+308,"I would say as we've signed long-term agreements looking at our model, our gross margins have improved. ",18,0,0.0
+309,We think we get better wallet share and that helps cover overheads. ,12,0,0.0
+310,We think that in general the margin profile would be the same if not improved as we expand the agreements. ,20,0,0.0
+311,And we're also positioning more software in the agreements and that provides better margins and we protect ourselves in the agreements from a mix standpoint. ,26,0,0.0
+312,We don't want to have partners just buying all low margin products. ,13,0,0.0
+313,"So, we protect ourselves on the downside there.
+
+Okay. ",9,0,0.0
+314,And the price increase is pretty impressive. ,7,0,0.0
+315,"Is it too soon to have any data on what that might do to churn on your month-to-month accounts?
+
+",19,0,0.0
+316,"In general, we don't talk publicly [ph] by metrics (00:44:36) on churn, but we're actually – when I look at the user base that went up [ph] 170,000 overheads of (00:44:41) 22,000, and when we look at where we're heading this quarter, we don't expect any dramatic changes in the churn number.
+
+",61,0,0.0
+317,"Additionally, we're moving more people to annual paid annual given the strategy of the price increases and that's a much better churn for Avid. ",26,0,0.0
+318,"So, we think over time that – as we move people annual paid annual, we'll get higher quality recurrent revenue for the company. ",23,0,0.0
+319,"And as we said, that's really going to be benefiting our gross margins moving forward with the strength in this business.
+
+",22,0,0.0
+320,"And, Steve, I would also say, if you said monthly, on a month-to-month, the price increase when we do month to month our goal too is to try and move them over to more – at least an annual monthly, if not annual pay – paid annually.
+
+Okay. Great. ",47,0,0.0
+321,And then I missed a couple of items. ,8,0,0.0
+322,I was late to the call. ,6,0,0.0
+323,"How large was the bonus accrual reversal?
+
+$3 million.
+
+Okay. ",10,0,0.0
+324,"And is there anything non-traditional in the Q4 free cash flow guidance, like any payments moving from one quarter to another that would impact that or it should be apples to apples with last year?
+
+",35,0,0.0
+325,"No, I mean we – our LTM pre-cash is $13.",9,0,0.0
+326,2 million through September. ,4,0,0.0
+327,The guidance is $12 million to $17 million and we have good visibility in our plan in that cash flow guidance. ,21,0,0.0
+328,"So there's nothing unusual at all.
+
+Okay. Great. Thank you.
+
+Thanks Steve.
+
+Thank you. ",15,0,0.0
+329,"Our next question comes from the Nehal Chokshi with Maxim Group.
+
+Hey, Nehal.
+
+And Mr. ",15,1,0.066667
+330,"Chokshi, your line is open.
+
+",5,0,0.0
+331,Operator that may have been a mistake. ,7,0,0.0
+332,"He was already on for questions.
+
+",6,1,0.166667
+333,"And at this time, we have no further questions. ",9,0,0.0
+334,"I would now like to turn the conference back to management for any closing remarks.
+
+",15,0,0.0
+335,"This expected improvement, combined with a strong growth in subscription software fuels our enthusiasm about Avid's long-term trajectory and potential for significantly improved profitability and growth. ",27,0,0.0
+336,"In Q4, Avid is sharply focused on closing the year strong, bringing new revenue generating products to market and accelerating new product innovation that will contribute to the growth in 2020 and beyond.
+
+",33,4,0.121212
+337,"So, thanks again, everyone, for joining us today. ",8,0,0.0
+338,"We encourage you to register on our website for the live stream of Avid's 2019 Investor Day, which will take place on November 19 from 10:00 AM Eastern Time to 3:00 PM Eastern Time. ",37,1,0.027027
+339,"Until then, I hope you would – enjoy the rest of your day or evening. Thanks, everyone.
+
+",16,0,0.0
+340,"Ladies and gentlemen, this concludes today's call. ",8,0,0.0
+341,We thank you for your attendance and participation. ,8,0,0.0
+342,You may now disconnect.,4,1,0.25

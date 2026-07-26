@@ -1,0 +1,677 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Good afternoon, ladies and gentlemen, and welcome to Avid Technology's Second Quarter 2022 Earnings Conference Call for the period ended June 30, 2022. ",24,0,0.0
+1,"My name is Whit Rappole, Avid's Vice President, Corporate Development and Investor Relations. ",14,0,0.0
+2,"Please note that this call is being recorded today, August 2, 2022, at 5:30 PM Eastern Time.
+
+",18,0,0.0
+3,"With that, let me turn the call over to our CEO and President, Jeff Rosica, for his remarks.
+
+",18,0,0.0
+4,"Thanks, Whit, and my thanks to everyone joining us today to review Avid's second quarter results. ",17,0,0.0
+5,"So, let me delve right in. ",6,0,0.0
+6,Let's start with the three main takeaways for Avid's performance during the quarter. ,15,0,0.0
+7,"First, we delivered strong subscription growth, including another good quarter for enterprise adoption where we added 3,800 [ph] media central flex (00:02:47) subscriptions in Q2, and we continued to deliver sustained growth with another solid quarterly performance from our creative tools subscriptions.
+
+",45,0,0.0
+8,"Next, we continued to experience strong overall market conditions and healthy customer demand for our software and integrated solutions. ",19,0,0.0
+9,"However, as expected, the global supply chain constraints that impacted our first quarter continued through the second quarter and we were not able to ship a significant portion of the customer orders that we received for integrated solutions in the first half.
+
+",42,3,0.071429
+10,"And finally, even with these limitations, we still delivered year-over-year total revenue growth and expanding gross margin and adjusted EBITDA margin, which together drove continued year-over-year improvement in profitability. ",29,2,0.068966
+11,"Overall, we ended the quarter seeing continued strong market demand for our solutions and we have a higher than normal level of unshipped orders for integrated solutions, which together give us confidence in our trajectory as we enter the second half.
+
+",41,0,0.0
+12,"Now, let me dig in a bit more and provide some specifics on each of these areas. ",17,0,0.0
+13,"With sustained growth – with sustained strong adoption of our subscriptions by both new and existing customers for both our creative tools and enterprise offerings, we saw strong growth in our overall subscription business in the second quarter. ",37,0,0.0
+14,"We realized net adds of 18,500 subscriptions and delivered year-over-year growth of 22% in the number of overall subscriptions.
+
+",20,0,0.0
+15,"We continued to expand our portfolio of higher value enterprise subscription offerings, which are contributing to revenue growth. ",18,0,0.0
+16,We launched NEXIS Flex with our virtual file system software as a subscription and saw initial success with dozens of customers in the second quarter. ,25,0,0.0
+17,"The NEXIS virtual files system is a software solution that runs on either our NEXIS storage appliances or on our NEXIS cloud storage to deliver the same media storage performance whether using on-premises or cloud-based storage or both.
+
+",38,0,0.0
+18,We also launched the F-series upgrade to our NEXIS appliances in July. ,12,0,0.0
+19,And our per seat pricing continues to improve as the higher priced enterprise subscriptions becomes a larger portion of the business. ,21,0,0.0
+20,"Our creative tools remain an essential piece of our subscription growth, and during the second quarter, which is historically our seasonally weakest quarter for this part of our business, we had good net adds across all three of the creative tool product lines.
+
+",43,1,0.023256
+21,We continued to innovate and further grow this business to attract more next-generation creatives. ,14,0,0.0
+22,"In late April, we introduced Pro Tools Artist, a new lower priced tier directed at the music creation community. ",19,0,0.0
+23,The initial results from Pro Tools Artists are encouraging and we look forward to continuing growth from this new tier. ,20,0,0.0
+24,"Together, these factors all resulted in 58.",7,0,0.0
+25,"7% year-over-year subscription revenue growth.
+
+",5,0,0.0
+26,"During the second quarter, healthy demand from our customers and strong commercial activity continued across our businesses, resulting in year-over-year revenue growth in the quarter. ",25,0,0.0
+27,Business activity with our enterprise customers remained strong and we continued to see healthy uplift when we convert customers to subscription. ,21,0,0.0
+28,"We closed 19 new enterprise subscription agreements, including with such notable brands as ITV News and Warner Brothers Discovery.
+
+",19,0,0.0
+29,"Due to the ongoing global supply chain constraints that I mentioned earlier and as we discussed on our previous earnings call, we realized year-over-year 10.",25,2,0.08
+30,6% decline in integrated solutions revenue in Q2 as we continued to face challenges in delivering customer orders for certain parts of our integrated solutions portfolio. ,26,4,0.153846
+31,"While we continue to see strong demand for our products, the expected supply chain constraints that we're facing are impacting production levels and our ability to meet this healthy demand.
+
+",31,1,0.032258
+32,"As a result of the lower shipments in the first half of the year due to these constraints, unfulfilled, contractually committed orders for integrated solutions were more than $20 million above typical levels of unfulfilled orders at the end of the second quarter. ",43,0,0.0
+33,We are making progress in working to resolve these issues. ,10,0,0.0
+34,"And based on what we're seeing today from suppliers, combined with the great work of our teams, we anticipate the impacts of the global supply challenges on our business will be gradually resolved over the next several quarters, starting during the second half of 2022.
+
+",46,2,0.043478
+35,Our third takeaway is our business fundamentals and profitability remains strong. ,11,0,0.0
+36,Our subscription and maintenance revenue grew 19% year-over-year in the quarter to $62 million based on strong subscription growth across our businesses. ,22,0,0.0
+37,"As expected and as we have previously discussed, our success in converting enterprise customers to subscription is resulting in a reduction in maintenance revenue.
+
+",24,0,0.0
+38,"However, the significant growth in our total subscription revenue continue to drive double-digit subscription and maintenance revenue growth, and also resulted in strong 14% year-over-year growth in ARR and 46% year-over-year growth in subscription ARR.
+
+",35,0,0.0
+39,"We continued our focus on proactively managing our costs, while also investing in technology innovation and digital transformation to fuel our strategic growth plan. ",24,0,0.0
+40,"The revenue growth combined with year-over-year improvement in gross margin and sequentially stable operating expenses enabled us to deliver adjusted EBITDA margin of 17% for the quarter and we delivered non-GAAP EPS growth of 4% year-over-year.
+
+",36,0,0.0
+41,"Now, let's talk about where we see things going forward from a business perspective. ",15,0,0.0
+42,We're seeing the healthy demand for our products and solutions continue into the third quarter and we expect for this trend to continue based on the market signals we're seeing. ,32,0,0.0
+43,"We had several customer events recently that have reinforced this view.
+
+",11,0,0.0
+44,"In July, we had an additional Voice of the Customer event in the UK with dozens of European members of the Avid Community Association. ",24,0,0.0
+45,"These discussions help us inform us on our customers' priorities and ensure that our product roadmaps will meet our customers' needs and investment priorities.
+
+",24,1,0.041667
+46,"In addition, during these recent meetings, we were happy to hear from our customers that they expect to continue to invest in the technology and solutions that they need to help deliver the increasing volume of high-quality content that consumers are expecting and to drive their own strategic priorities, including greater content supply chain efficiencies, which our solutions help clients address.
+
+",61,0,0.0
+47,"Earlier today, we announced an important agreement between Amazon Studios and Avid to help advance Amazon's content production in the cloud and to enable their editors and other content contributor to use Media Composer, NEXIS storage and the MediaCentral platform in a globally scalable studio in the cloud solution running on AWS. ",53,0,0.0
+48,"In a news release, Amazon Studios' spokesperson stated that they see Avid as a central component of their studio in the cloud vision to provide a fully cloud-based toolset to their creative teams across the globe. ",36,0,0.0
+49,"We're really excited about this new agreement with Amazon Studios as we believe that it further demonstrates our unique position and market leadership in helping move the media and entertainment industry to the cloud.
+
+",35,1,0.028571
+50,"We will continue to innovate with new technologies, develop new solutions and forge partnerships that will contribute towards our growth plan. ",21,2,0.095238
+51,I'm encouraged by the additional new products and key product enhancements in our development pipeline to meet the market and customer demands that we see and to help drive our growth. ,32,0,0.0
+52,"As always, we will continue our efforts to improve efficiency and maintain the cost discipline that we have been so focused on the past few years, while also continuing to make strategic investments in new, innovative solutions as well as our digital transformation in support of our long-term growth plan.
+
+",50,0,0.0
+53,"As I said earlier, we currently expect that the global supply chain conditions that have been impacting our integrated solution shipment will moderate over time. ",25,1,0.04
+54,"And in fact, we are expecting to significantly increase production and shipments of integrated solutions in the second half compared to the first half. ",24,0,0.0
+55,"However, based on the current healthy demand overall for our solutions, we don't expect to fully catch up this year and we expect to end the year with some elevated amount of unfulfilled orders. ",35,0,0.0
+56,"That said, this expectation is fully factored into our 2022 guidance.
+
+",11,0,0.0
+57,"Our experienced supply chain, operations and hardware design teams continue to work to mitigate the effects of the global supply chain situation on our business and will continue to be diligent in managing ongoing risk present from the macro supply chain environment and to maximize our business performance in 2022. ",50,1,0.02
+58,"Through all of this, for the full year 2022, we expect to deliver continued revenue growth and healthy profitability.
+
+",19,0,0.0
+59,"We expect continued strong performance from our growing subscription business and, as such, we are maintaining our full year 2022 guidance targets for subscription and maintenance revenue. ",27,0,0.0
+60,"However, while on the one hand, we are also seeing healthy market conditions and strong overall demand for integrated solutions, the impact from the global supply chain challenges on our integrated solutions business and the expected timing of the recovery from these challenges are adding variability to our full-year 2022 business plans.
+
+",52,1,0.019231
+61,"As a result, we are prudently widening our range for our full year 2022 revenue guidance, while keeping the same midpoint to better reflect the range of possible outcomes for the year. ",32,1,0.03125
+62,"We are adjusting our full year guidance for adjusted EBITDA and non-GAAP EPS to reflect this wider revenue range.
+
+",19,0,0.0
+63,We are also adjusting our free cash flow guidance for full year 2022 as a result of several factors. ,19,0,0.0
+64,"First, we're seeing more rapid adoption of enterprise subscriptions globally, which are strategically important for the company and are positive for our long-term model, but they have different near-term cash conversion characteristics than our individual creatives subscription business.
+
+",39,0,0.0
+65,"Second, the expected timing of the integrated solutions manufacturing recovery happened later in the second half will likely lead us to some cash collections from these shipment falling into early 2023.
+
+",31,1,0.032258
+66,"And third, to the extent we can, our plan is to temporarily build up our inventories to a level that will provide us sufficient buffer and greater flexibility to better navigate the variability in anticipated supply chain conditions over the next several quarters, and most importantly, to better meet the stronger demand that we're seeing.
+
+",56,4,0.071429
+67,"With that, let me now turn the call over to Ken to review more of the financial details. ",18,0,0.0
+68,"Take it away, Ken.
+
+",4,0,0.0
+69,"Thank you, Jeff, and good afternoon, everyone. ",7,0,0.0
+70,"In the second quarter, we continued our profitable growth, driven by robust performance in our subscription business and our growing ARR. ",21,0,0.0
+71,Our focus for the second half of 2022 will be to further build our high-margin subscription revenue and continue to stay on track with our long-term model. ,27,0,0.0
+72,"We expect these efforts to result in continued improvement in our key financial metrics.
+
+",14,0,0.0
+73,"With that, let us now turn to the details of our second quarter financial results. ",15,0,0.0
+74,We are encouraged by the continued growth of our paid subscription base. ,12,0,0.0
+75,"Our total subscription count reached approximately 450,000 at the end of the second quarter, an increase of 22% year-over-year. ",20,0,0.0
+76,"Growth in both enterprise subscriptions and creative tools continued to be healthy and solid.
+
+",14,0,0.0
+77,"MediaCentral subscriptions grew to approximately 23,100, an increase of about 3,800 during the second quarter, representing a year-over-year growth rate of 209%. ",24,1,0.041667
+78,The increase in enterprise subscriptions furthers our confidence in the transition in our existing customer base to subscription. ,18,0,0.0
+79,"Subscriptions for our creative tools performed as expected in a traditionally seasonally weaker second quarter, increasing by approximately 14,600. ",20,1,0.05
+80,"Subscription growth was solid for our creative tools with year-over-year growth of 18%.
+
+",13,0,0.0
+81,"Now moving to the composition of our revenues, the consistent growth in the number of paid subscriptions drove continued growth in subscription revenue during the second quarter, which reached $34.",30,0,0.0
+82,"1 million, an increase of 59% year-over-year. ",7,0,0.0
+83,"The shift to enterprise subscription customers continues to increase our per seat revenue, a trend we expect to continue. ",19,0,0.0
+84,"In addition, the launch of the new NEXIS Flex subscription that Jeff discussed contributed a small portion of the subscription revenue growth.
+
+",22,0,0.0
+85,Maintenance continues to be a solid part of the business. ,10,0,0.0
+86,"During the second quarter, maintenance revenue was $27.",8,0,0.0
+87,"8 million, down 9% year-over-year. ",5,0,0.0
+88,"As we continue to successfully convert our enterprise customers to subscription offerings at a healthy uplift in excess of 140%, we are seeing a reduction in the related software maintenance revenue from those customers.
+
+",34,0,0.0
+89,"In addition, hardware maintenance was up 4% year-over-year, mainly due to price increases, even as the lower integrated solutions revenue in the first half also reduced the associated first year maintenance revenue. ",32,0,0.0
+90,Total subscription and maintenance revenue increased year-over-year by 19% in the second quarter. ,13,0,0.0
+91,"Subscription and maintenance saw 15% growth for the first half of the year, in line with our 2022 financial model and long-term plan.
+
+",23,0,0.0
+92,"Total combined integrated solutions, perpetual and professional services revenue was $35.",11,0,0.0
+93,"8 million in the second quarter, driven by lower integrated solutions and a continued transition away from perpetual software licenses. ",20,0,0.0
+94,"Integrated solutions revenue was $28 million in the second quarter, a decrease of 11% year-over-year. ",15,0,0.0
+95,"As was the case in the first quarter, despite continued robust market demand, several integrated solutions products were impacted by the global supply chain challenges, limiting our production capacity and our ability to meet customer demand at the end of the quarter.
+
+",42,0,0.0
+96,We ended the second quarter with approximately $20 million more than normal of unfilled contractually committed orders for integrated solutions. ,20,1,0.05
+97,"The unfilled orders are primarily related to availability of certain ships and power supplies for Pro Tools hardware, audio control surfaces and live sound consoles. ",25,0,0.0
+98,"We expect to deliver significantly more integrated solutions revenue in the second half, but given the strong demand we're seeing, we don't expect to fully catch up on the production and shipments before the end of the year. ",40,0,0.0
+99,"And as a result, we expect to have an elevated level of contractually committed orders at the end of 2022.
+
+",20,1,0.05
+100,"As we also indicated during our first quarter earnings call, risk remain for macro supply chain headwinds, so the recovery could be uneven and we have factored these risks as we understand them today into our Q3 and full year 2022 guidance.
+
+",42,1,0.02381
+101,Perpetual licenses revenue was $2.,5,0,0.0
+102,"7 million, a decrease of 53% year-over-year, as we continued to de-emphasize perpetual licenses and focus on strategic subscription revenue. ",20,0,0.0
+103,"Even with a declining perpetual revenue, total software revenue from subscription and perpetual licenses increased year-over-year by 35% in the second quarter, as the subscription revenue growth significantly exceeded the perpetual revenue decline.
+
+",33,3,0.090909
+104,"Now move into annual recurring revenue, LTM recurring revenue and annual contract value from long-term agreements. ",16,0,0.0
+105,"As our business model continues to rapidly move towards subscription, we introduced annual recurring revenue as a new key metric at our Investor Day in May. ",26,0,0.0
+106,"Annual recurring revenue, based on the annualization of subscription and maintenance bookings, was $231 million in the second quarter, an increase of $28.",23,0,0.0
+107,4 million or 14.1% year-over-year. ,6,0,0.0
+108,"Growth in ARR was due to subscription ARR growth of 46% as we continued to drive a favorable conversion of maintenance revenue to subscription revenue, plus adding new customers to our subscription business.
+
+",33,0,0.0
+109,"As expected, subscription revenue growth is not always going to track subscription ARR growth based on a few factors. ",19,0,0.0
+110,"First, subscription revenue growth for a quarter can vary based on the size and number of enterprise subscription deals and we had a favorable comparison this quarter as the second quarter of 2021 had weaker subscription revenue on the enterprise segment.
+
+",41,3,0.073171
+111,"Second, as we discussed at our recent Investor Day, the revenue recognition of multi-year enterprise subscription deals under ASC 606 impacts the timing of the subscription revenue and creates some unevenness that affects comparison with ARR. ",36,0,0.0
+112,"Also, the lower integrated solutions shipment in the first half negatively impacted the maintenance ARR at June 30, as the unshipped orders would have contributed about $2 million to maintenance ARR from the first year of maintenance that is bundled with the product sale, impacting 100 basis points of the ARR growth.
+
+",52,0,0.0
+113,Our focus on growing our recurring revenue continues to drive healthier gross margin and greater predictability in our business. ,19,1,0.052632
+114,"As of the second quarter, LTM recurring revenue was 80% of total revenue, up from 76% a year ago and in line with our long term model. ",27,0,0.0
+115,"The annual contract value from our long term agreement was $96 million at the end of the second quarter, up 13% year-over-year, excluding the subscription and maintenance portion which is already captured in ARR. ",34,0,0.0
+116,This growth is a result of increased ACV from strategic purchasing agreements with our channel partners. ,16,0,0.0
+117,"With the addition of ARR, we are going to de-emphasize the total ACV metric moving forward, but we have included it and in the appendix for reference.
+
+",27,0,0.0
+118,"Now, let's look at the operating results for the second quarter of 2022. ",14,0,0.0
+119,Total revenue in the second quarter was $97.,8,0,0.0
+120,"7 million, up 3% year-over-year. ",5,0,0.0
+121,"We saw continued robust market demand, but total revenue was constrained during the quarter as we ended the quarter with unfilled contractually committed orders for integrated solutions that were approximately $20 million more than normal. ",35,1,0.028571
+122,"If we had shipped all of these integrated solution orders, total revenue would have been in excess of $115 million for the second quarter.
+
+",24,0,0.0
+123,Non-GAAP gross margin was 65.,5,0,0.0
+124,"5% for the second quarter, up 160 basis points year-over-year. ",10,0,0.0
+125,"Our high margin subscription business made up a large share of revenue, resulting in the improved gross margin. ",18,0,0.0
+126,We expect improving gross margin in our long term model as we continue to drive robust growth in our subscription business. ,21,0,0.0
+127,Non-GAAP operating expense were $49.,5,0,0.0
+128,"6 million in the second quarter, a $2.",8,0,0.0
+129,"5 million increase year-over-year due mainly to investments to support product innovation to drive our long term business.
+
+",18,0,0.0
+130,Adjust EBITDA was $16.,4,0,0.0
+131,"5 million in the second quarter, up 4% or $700,000 year-over-year, driven by the improvement in both revenue and non-GAAP gross margin. ",23,0,0.0
+132,Adjusted EBITDA margin was 16.,5,0,0.0
+133,"9% in the second quarter, an increase of 20 basis points compared to the prior year period. ",17,0,0.0
+134,"Finally, non-GAAP earnings per share was $0.",7,0,0.0
+135,"26 for the first quarter, up $0.01 year-over-year.
+
+",9,0,0.0
+136,"Now, let us look at the rest of our results for the second quarter of 2022. ",16,0,0.0
+137,"Our strategy of investing in innovation to drive higher quality of recurring revenue, together with the effective cost controls and reduced interest expense has resulted in a sustained trend of continued profitable growth. ",33,0,0.0
+138,Free cash flow was $3.,5,0,0.0
+139,"2 million in the quarter, down $2.",7,0,0.0
+140,"4 million year-over-year, due to a $3.",7,0,0.0
+141,"1 million increase in capital expenditures associated with our digital transformation and innovation investments as well as the pressure of lower product deliveries which resulted in lower collections.
+
+",28,0,0.0
+142,"During the second quarter, we repurchased approximately 560,000 shares for $14.",12,0,0.0
+143,"1 million, bringing total repurchases to 1.",7,0,0.0
+144,8 million shares for $50 million under the $115 million authorization announced in September 2021. ,15,0,0.0
+145,We will continue to deploy capital prudently in a most responsible way to drive long term shareholder value. ,18,3,0.166667
+146,We ended the quarter with a strong financial position with net debt to EBITDA of 1.,16,0,0.0
+147,"8 times and a healthy liquidity profile of $95 million, consisting of our cash balances and unused borrowings under our revolving credit facility.
+
+",23,0,0.0
+148,"Finally, let's now turn to guidance. ",7,0,0.0
+149,"As Jeff said, we are confident in the underlying strength in our business, including the healthy market conditions and strong market demand for our solutions that we are seeing. ",29,0,0.0
+150,We expect continued growth in subscription revenue from expected strong performance in enterprise price subscription and solid performance from our creative tools. ,22,0,0.0
+151,"We expect contribution from recent new subscription product introductions, including the first full quarter of Pro Tools Artist, plus our new NEXIS subscription offerings.
+
+",24,0,0.0
+152,"For the third quarter of 2022, our total revenue guidance is $100 million to $112 million, a similar size range as was provided for our second quarter of 2022, solely related to the supply chain risk to integrated solutions revenue we just discussed earlier. ",44,0,0.0
+153,"Our guidance for third quarter 2022 subscription and maintenance revenue is $67 million to $70 million, representing at the midpoint 16.",21,0,0.0
+154,7% year-over-year growth in the third quarter. ,7,0,0.0
+155,Our guidance for third quarter 2022 non-GAAP earnings per share is $0.27 to $0.,15,0,0.0
+156,"39, assuming 45 million shares outstanding. ",6,0,0.0
+157,Our guidance for third quarter 2022 adjusted EBITDA is $17.,10,0,0.0
+158,"5 million to $23.5 million.
+
+",6,0,0.0
+159,"At this time, we are also reaffirming our full year 2022 guidance for subscription and maintenance revenue based on the strong demand we are seeing for these solutions. ",28,0,0.0
+160,"While we are seeing – also seeing healthy demand, healthy market conditions and strong demand for our integrated solutions, the impact from the global supply chain challenges on our integrated solutions business and the expected timing of the recovery from these challenges are adding variability to our full year 2022 business plans.
+
+",51,1,0.019608
+161,"As a result, we are keeping the same midpoint, but widening the range for our full year 2022 revenue guidance to better reflect the range of possible outcomes for the year. ",31,1,0.032258
+162,Our guidance for 2022 total revenue is now $425 million to $455 million. ,13,0,0.0
+163,"Our guidance for 2022 subscription and maintenance revenue remains $266 million to $274 million, a range which represents year-over-year growth of 17% at the midpoint. ",25,0,0.0
+164,Our guidance for 2022 non-GAAP earnings per share is now a $1.37 to a $1.,16,0,0.0
+165,"53, assuming 45.",3,0,0.0
+166,"2 million shares outstanding, reflecting the wider revenue range. ",9,0,0.0
+167,"Our guidance for 2022 adjusted EBITDA is now $83 million to $95 million, reflecting the wider revenue range.
+
+",18,0,0.0
+168,"We are adjusting our guidance for 2022 free cash flow to $45 million to $59 million, due to the factors that Jeff mentioned previously, which include, first, we're seeing more rapid adoption of enterprise subscriptions across our global customer base. ",41,0,0.0
+169,"While enterprise subscription is strategically important for the company and is a positive for our long-term model, it does have different near-term cash conversion characteristics than our individual creative subscription business.
+
+",31,0,0.0
+170,"Next, given that we expect a recovery in our integrated solutions to be later in the second half, we currently expect that some of the cash collections from these shipments to fall into early 2023. ",35,0,0.0
+171,"And third, where we can, we plan to temporarily build up inventories to add buffer stock and provide us greater flexibility to better navigate the variability in anticipated supply chain conditions over the next several quarters and most importantly to better meet the strong demand that we're seeing for our products.
+
+",52,2,0.038462
+172,"With that, I would like to turn the call back to Whit.
+
+",12,0,0.0
+173,"Our first question is from Jack Vander Aarde from Maxim, to be followed by Josh Nichols. ",16,0,0.0
+174,"Jack, please go ahead. Hold on. ",6,0,0.0
+175,"Hang on, Jack, we'll come back to you. ",9,0,0.0
+176,Our next question will be from Josh Nichols from B. ,10,1,0.1
+177,"Riley, to be followed by Jack, if we can get him. ",11,0,0.0
+178,"Nick – Josh, please go ahead.
+
+Yeah. Thanks. ",7,0,0.0
+179,How's it going? ,4,0,0.0
+180,"You can hear me okay?
+
+Yes, we can. Thanks, Josh.
+
+Perfect.
+
+",11,0,0.0
+181,"Look, it seems like the subscription business is doing as good or better than people kind of thought, right, to some lingering headwinds on the supply chain side. ",28,2,0.071429
+182,"But before we dive into that, I just wanted to know if you could provide a little bit more color on the company's SaaS business? ",26,1,0.038462
+183,"I know it's relatively small, but it's been growing. ",11,0,0.0
+184,"I think you said at the Investor Day, it was around like $7 million on a trailing 12-month basis. ",19,0,0.0
+185,"How is that growing so far and what's the opportunity to build that up over the next 12 months as like the third leg of growth for the subscription SaaS piece?
+
+Hi, Josh. ",34,0,0.0
+186,This is Jeff. Good question. ,5,1,0.2
+187,I don't think we're going to unveil any more numbers than Ken already estimated at the Investor Day. ,20,0,0.0
+188,"But I'll say this, if you saw today's announcement, you saw [indiscernible] (00:29:51) came out earlier today that we've signed a multiyear agreement with Amazon Studios. ",31,0,0.0
+189,That is not in our numbers yet. ,7,0,0.0
+190,We won't be turning that system on until late this year. ,12,0,0.0
+191,"But so I think we're still, as you know, we're on the early cusp of this third leg of growth for us. ",24,0,0.0
+192,We see some pretty robust growth in this part of our business over the next three years. ,17,0,0.0
+193,"And so we're very happy with where it's going, and we're pretty excited about the agreement with Amazon Studios today, because that's going to be a pretty – I think it's a pretty big deal in the eyes of Hollywood and the entertainment community.
+
+Yeah. ",49,0,0.0
+194,"And just to add to that, obviously, the growth algorithm we put up publicly related to our cloud business as well as our subscription business, the growth algorithm for our creative business, our enterprise business and our cloud businesses still holds. ",41,0,0.0
+195,"And as Jeff pointed out, the Amazon announcement will likely accelerate the cloud evolution. ",14,3,0.214286
+196,"So, we're obviously pleased with the performance of that high margin subscription business.
+
+",14,0,0.0
+197,And I was going to follow up about the Amazon deal. Congratulations. ,12,0,0.0
+198,"Great to see a win like that, multifaceted. ",8,0,0.0
+199,"Are you able to provide any bit more detail or color as far as, like, the sizing, the breakdown, right, of the revenue of that, or if not, do you think the deal is really more a [indiscernible] (00:31:17) of opportunities to grow across other platforms, given how dominant it's become over the last few years as far as a media and entertainment company and a production company?
+
+",71,0,0.0
+200,"Yeah, it's a good question. ",6,1,0.166667
+201,"I think, look, we were not revealing with Amazon the size of the project or the size of the deal. ",20,0,0.0
+202,I would say it's substantial. ,6,0,0.0
+203,It's not just symbolic. ,5,0,0.0
+204,"It actually is a meaningful agreement that we have with them directly, because what we're doing is actually helping them outfit their own production capabilities to be deployed globally for a lot of their productions they're doing for Prime $video. ",42,0,0.0
+205,"It is going to be, I think, a fuel to help – fuel the Hollywood transition, because it's a big piece of news that Amazon Studios has made. ",28,0,0.0
+206,"It also – obviously, it's Amazon, so we are going to deploy it on the AWS environment. ",17,0,0.0
+207,We're working together with Amazon to do that deployment. ,10,0,0.0
+208,"They actually are helping invest in that cost of that deployment, so we're in the midst of working on that now. ",22,0,0.0
+209,"That development has been going on for several months and – but now, we've publicly announced that this has been going on and later this year, as I said and this release said, our plan is just to start to bring that system live for Amazon Studios. ",47,0,0.0
+210,"But it is a multi – it's a sizable multi-year agreement that we've signed with them.
+
+Thanks. ",18,0,0.0
+211,"And then last question, honing in on the guidance a little bit, again, wider range, understandable given what's going on on the supply chain for the hardware piece of the business, at least, could you help quantify like what's the delta as far as that you're kind of factoring in for potential hardware range for the third quarter? ",61,1,0.016393
+212,"And do you have a lot of visibility into how long it'll take to get this right-sized or at least largely right-sized, because historically, you've done a lot more hardware business like late in the fourth quarter and is that kind of still the expectation for this year? ",50,0,0.0
+213,"It's likely going to be even more heavily fourth quarter weighted?
+
+",12,0,0.0
+214,"I would say that, at this time, our seasonal pattern of the fourth quarter strongest for the company will continue. ",20,0,0.0
+215,We also will have much stronger integrated solutions and hardware revenue in that quarter just given the seasonal pattern. ,19,1,0.052632
+216,"We did widen the range on revenue, given the current supply chain conditions. ",13,0,0.0
+217,"We do expect a gradual recovery and I would say that the recovery is more weighted towards the second half of the year, hence the change in the guidance.
+
+",29,0,0.0
+218,"We still feel strong about the market demand for our solutions, but we need to temporarily bring up some momentum, if we can, to meet that demand, which along with the timing of the recovery on integrated solutions plus the growth that we're seeing in enterprise, which has certainly different shorter characteristics is the reason why we're changing the cash flow guidance. ",64,0,0.0
+219,"Again, we feel good about the long-term – our long term model, where we want to be in terms of our subscription and maintenance business and we feel good about the long-term cash flow of the company in terms of the conversion rate.
+
+",42,0,0.0
+220,"Maybe if I can just add, Josh, you asked a question about the timing. ",14,0,0.0
+221,We are always fourth quarter loaded for a lot of reasons. ,11,0,0.0
+222,"We will see that this year, for sure. ",8,0,0.0
+223,"And we're not necessarily laying out exact actually what the numbers are, the variability we see. ",17,0,0.0
+224,I think you can see by the implied change in guidance what the variability is that we see in the business. ,21,0,0.0
+225,You can kind of see that in the number is pretty clearly. ,12,0,0.0
+226,The team is making good progress. ,6,0,0.0
+227,We are seeing some great results and we're seeing some good plans for the second half. ,17,0,0.0
+228,But we're going to be careful. ,7,0,0.0
+229,"Again, this is not – I want to say, this is not about our suppliers and our factories, our factory production capacities are there what we need, it really is about getting the ample chip supply and other component supply that we need to meet the demand we're seeing, and we are – to be clear, we are seeing healthier demand than we originally expected this year.
+
+",66,0,0.0
+230,"And it does provide – just to maybe simplify my question, if you have a $20 million backlog, right, or above normal at the end of 2Q, is your expectation that at the end of the year that's more like a $5 million backlog or a $10 million backlog or any type of estimate that you had built into your guidance for here, just to get an idea for how much that may flow through?
+
+",75,0,0.0
+231,"Well, I wouldn't say that we would necessarily give that number, Josh, because it really depends on bookings. ",19,1,0.052632
+232,"I mean, our commercial team can book more than we expected and we could take an even bigger backlog into 2023. ",21,0,0.0
+233,What we have modeled is our expectation for increased production is going to happen in the second half. ,18,0,0.0
+234,That increased production will be a lot more closer to our normal levels of production. ,15,0,0.0
+235,"It will be heavily weighted to Q4, but there will be improvements in the second half from a total production at the end of the semester. ",26,1,0.038462
+236,"But the combination of just catching up to what our normal production levels are is not enough, we've got to try to go beyond that because supply or the demand is running even hotter than our original expectation for supply requirements.
+
+Thanks, team. ",44,3,0.068182
+237,"I'll hop back in the queue.
+
+Okay. All right. ",10,0,0.0
+238,"Next we have Nehal Chokshi from Northland Securities, to be followed by Paul Chung. ",14,0,0.0
+239,"Nehal, please go ahead.
+
+",4,0,0.0
+240,"Thank you, guys, and nice strong subscription revenue growth as well as ARR growth. ",14,0,0.0
+241,"Both of them accelerated, that's awesome. ",7,0,0.0
+242,It sounds like enterprise subscription is driving that. ,8,0,0.0
+243,"And that's a little bit surprising, given what you guys have subscribed in the past typically seasonally weak conversions from maintenance subscription [indiscernible] (00:37:32) enterprise and then also a weakening macro backdrop. ",35,1,0.028571
+244,"So given these negative tailwinds, what's driving these really strong enterprise results?
+
+Yeah. ",14,2,0.142857
+245,"Well, I think, first of all, I think the offering we've put together – and by the way, hi Nehal, this is Jeff. ",23,0,0.0
+246,The offering we've put together is very competitive and I think it's really helping solve a lot of business problems and operational problems that our customers have. ,29,1,0.034483
+247,"When you say the macro, obviously, we can all read the news and see the opinions on the macroeconomic conditions.
+
+",20,0,0.0
+248,We're not seeing anything yet ourselves in the customers' buying patterns that is weakening across the enterprise customers. ,19,2,0.105263
+249,"We're seeing still continued strength with them and I think the offering that we've put forth on our enterprise subscription offering is very attractive for enterprise customers because they've got their own challenges of trying to be more efficient with their content supply chains, how they're going to produce more content for basically not the same amount of money, for sometimes less their same amount of money.
+
+",71,0,0.0
+250,So they've got their own strategic priorities that they're dealing with in the – as the markets are shifting. ,20,0,0.0
+251,I think we have a very attractive toolset that has got a very attractive offering for them. ,17,0,0.0
+252,And our commercial team is – I would say that our commercial team has built a really great engine on how to take customers to a subscription. ,26,0,0.0
+253,And I think it's all shown up to be great success for us. ,14,0,0.0
+254,"And you're right, typically, maintenance to subscription conversions are best in Q4 and Q1 period. ",16,1,0.0625
+255,"But I think for all the reasons that I just said, we are seeing strength throughout the year lately and that's, again, for all the reasons I laid out for you.
+
+Great. Okay. ",34,0,0.0
+256,"Separate question, does supply chain disruptions extend to different product lines with your integrated solutions?
+
+",15,0,0.0
+257,"Well, it's – so the situation has been heating across the board. ",12,0,0.0
+258,I can't say that there isn't. ,8,0,0.0
+259,But our team is dealing with issues across almost every product we make. ,13,2,0.153846
+260,Some of those issues are able to be mitigated quickly and resolved quickly. ,13,0,0.0
+261,Others are tougher to solve for. ,6,0,0.0
+262,"So I don't want to leave you with that – our team is dealing with issues across the board, but again, some are slower to recover from or more difficult to recover from.
+
+I see. ",35,2,0.057143
+263,"And what was actually the unfilled order level above normal levels for the March quarter?
+
+",15,0,0.0
+264,"Well, if you remember, we said it was in excess of $10 million when we left Q1 and we left Q2, we're making clear that it's well over $20 million today.
+
+Great. ",34,0,0.0
+265,"Thank you very much.
+
+Yeah.
+
+All right. ",7,0,0.0
+266,"Thank you, Nehal. ",3,0,0.0
+267,"Our next question is from Paul Chung at JPMorgan, to be followed by Steve Frankel. ",15,2,0.133333
+268,"Paul, please go ahead.
+
+Hi. ",5,0,0.0
+269,Thanks for taking my questions. ,5,2,0.4
+270,"So just on the enterprise adds, is there any kind of seasonality that impacts adds here? ",16,0,0.0
+271,"I see they can be lumpy at times, but how do we think about that pace of adds through second half of 2022 and kind of respective impact on pricing, I know it's still a small percentage today, but any insight on enterprise trends as we move into 2023?
+
+Yeah. ",51,0,0.0
+272,"Paul, good question. ",3,1,0.333333
+273,"I think I would say from a business perspective, I'll let Ken maybe speak to more the financial element. ",20,1,0.05
+274,"But from a business perspective, traditionally, for customers we're converting from maintenance to subscription, Q4 and Q1 are traditionally the strongest quarters that we – that seasonally have to convert them to that model. ",34,0,0.0
+275,"What the team is finding is that because customers are looking at their business and looking at their strategic priorities, we're finding that we're getting customers to move anywhere in the year and our team's been very, very good at coming to them with offers that can expand our footprint in these customers.
+
+",56,0,0.0
+276,"So there'll always be seasonal strength in Q4 and Q1, but I think we're seeing some goodness across the year. ",22,0,0.0
+277,"I mean, Q2 was great, we saw great conversion. ",9,0,0.0
+278,"I think as we look forward, we see strength in this part of our business for sure. ",17,0,0.0
+279,"And Paul, we're also expanding the offering. ",8,0,0.0
+280,"It originally started with just MediaCentral, we have expanded to now – we can add to that MediaCentral subscription around NEXIS, we're going to be soon adding graphics products into that offering, so we're continuing to expand that offering as we go.
+
+",43,0,0.0
+281,"And then can you expand on the cash impact, what kind determines the different cash timing, I guess, do certain enterprises pay during certain quarters and how does that evolve as that pace...
+
+Yeah. ",34,0,0.0
+282,"So we typically – obviously bill if it's a, let's say, a two-year deal, one year – we billed the first year and there'll be a second on the second year, so, for example, on a two-year deal. ",39,0,0.0
+283,So we're getting the cash over two years versus a creative which may be billed on an annual basis where they're paying upfront annually. ,26,0,0.0
+284,"So, strategically we move to the enterprise which is important from a strategic element because it's stickier revenue, higher ARPU, as we build the business, there's the near-term cash characteristics are longer than a creative individual that is signed in a year and then typically it's paid upfront in the year. ",54,0,0.0
+285,"So that's what we're seeing in the cash.
+
+",10,0,0.0
+286,"And then once you start to get some visibility into the multiyear agreement with Amazon, I mean, the impact on revenues and margin, it sounds pretty material and provides some nice upside to sales and margins and cash flows I assume. ",41,0,0.0
+287,"So, does it start to accelerate in Q4 or early next year?
+
+",12,0,0.0
+288,I wouldn't say that. ,5,0,0.0
+289,"I mean, obviously, Q4 is always a strong quarter for us. ",11,0,0.0
+290,"But it's – when you say material, I mean, look, it's a sizable contract. ",15,0,0.0
+291,"I think like many of our enterprise customers, they're sizable contracts. ",12,0,0.0
+292,It's similar to some of the other bigger agreements that we have for the enterprise subscription business. ,18,0,0.0
+293,This will be a similar to that. ,7,0,0.0
+294,"Again, we're not saying numbers, but it's an important contract. ",12,1,0.083333
+295,I think also it's another example that I think it's going to help move the industry – help more motivate the industry to move faster. ,26,0,0.0
+296,"From what I've seen just today, from the responses I'm getting myself even on email or text from customers, it resonated in a big way today across the entertainment business.
+
+",32,0,0.0
+297,That's awesome. ,3,0,0.0
+298,"And lastly, any FX impact during the quarter and for the year? Thank you.
+
+Yeah. ",15,0,0.0
+299,So FX was a headwind of $1.,7,0,0.0
+300,5 million in the quarter for this quarter in terms of revenue. ,12,0,0.0
+301,"And at this point, it is impacting us negatively in Q3 as well. ",13,0,0.0
+302,So it is a headwind on revenue. ,7,0,0.0
+303,I would say we do get the benefit on OpEx on FX. ,12,0,0.0
+304,"But from an EBITDA and net income perspective, it is negative.
+
+Thank you.
+
+",13,0,0.0
+305,"You're welcome.
+
+All right. ",5,0,0.0
+306,"Our next question is from Steve Frankel at Rosenblatt Securities, to be followed by Samad Samana. ",16,1,0.0625
+307,"Steve, please go ahead.
+
+Hi. Good afternoon. Thank you. ",9,0,0.0
+308,"Jeff, on the hardware backlog, are you missing or losing some opportunities or market share from customers that need this equipment around events?
+
+",23,0,0.0
+309,"No, not yet, Steve. ",4,0,0.0
+310,I think it's a good question. ,7,1,0.142857
+311,The team's done a great job. ,7,0,0.0
+312,"First of all, this problem is hitting a lot of – if you're talking about the event business, if you're talking about like live sound and some of the event business, all of the suppliers are facing issues across the board on this. ",44,0,0.0
+313,So I think it's kind of an even situation with the big suppliers. ,14,0,0.0
+314,I'd say that we are starting to see some movement of production on the live sound as an example for events business for this summer and so we're starting to move some of that. ,36,0,0.0
+315,We see more that moving in Q3. ,7,0,0.0
+316,"But so far, I'd say, we've seen really strong demand, the demand continues, we're building a pretty significant contractually contracted backlog for immediate delivery as soon as we can build. ",33,1,0.030303
+317,"So, so far, we're comfortable with it. ",8,0,0.0
+318,"And as I've talked to our Head of Commercial, if they're losing business, it's minuscule. ",18,1,0.055556
+319,"There's nothing major they're losing at this point.
+
+Okay. ",11,0,0.0
+320,"And then on the perpetual business which dropped much faster than at least I had modeled...
+
+Yeah.
+
+...",17,1,0.058824
+321,"is that the new normal and that reflects these enterprise convergence or was there something else going on in the quarter that caused the significant sequential drop in perpetual?
+
+Yeah. ",30,0,0.0
+322,"So I would say that on the perpetual business, in terms of moving forward, I would say that the level that we have there is probably likely in that range, within $1 million per quarter, $0.",36,0,0.0
+323,"5 million per quarter, in terms of that range. ",9,0,0.0
+324,We will be looking to optimize price and perpetual to subscription. ,11,1,0.090909
+325,"There was one, I would say, product area that we did end the perpetual that had a little bit of the headwind this quarter. ",24,0,0.0
+326,We don't expect any big end of life for the perpetual in the next couple of quarters. ,18,0,0.0
+327,"So that's why I think this area, you're going to see within a $0.",16,0,0.0
+328,"5 million to $1 million.
+
+Okay. ",6,0,0.0
+329,And then to just drill down on the – the creative net adds were the smallest number in quite a while. ,20,0,0.0
+330,"Are you confident that that's the bottom and do you have marketing programs and other things in the works to help make sure that snaps back in Q3 and Q4?
+
+Yeah. ",32,0,0.0
+331,"So first, I think on the creative net adds there, if you go back several years, I'm going back to even 2019, Q2 is typically a downturn in terms of the net adds versus Q1 and that relates to the education cycle. ",43,2,0.046512
+332,We actually saw in Q2 the lowest sequential drop when you look back three years. ,15,1,0.066667
+333,And so I just want to put that in perspective. ,10,0,0.0
+334,"That said, we are looking at driving, I would say – we did a re-tiering on Pro Tools that we mentioned. ",20,0,0.0
+335,We're optimizing our go to market to drive better performance. ,11,0,0.0
+336,"And I do expect that the creative net adds will improve in the second half of the year versus the Q2 performance.
+
+Okay. Great. Thank you.
+
+",26,1,0.038462
+337,You're welcome. ,3,0,0.0
+338,"Thank you, Steve.
+
+",3,0,0.0
+339,"Next we have Samad Samana from Jefferies, to be followed by Jack Vander Aarde. ",14,0,0.0
+340,"Samad, please go ahead.
+
+Great. ",5,0,0.0
+341,"Thank you, Whit, and it's good to hear from you, Jeff and Ken. ",14,0,0.0
+342,Hope you're doing well. ,5,0,0.0
+343,"Maybe first on the Amazon deal, I totally hear you on the timing as far as how it impacts your business. ",21,0,0.0
+344,But maybe is there anything else under the hood there in terms of will Avid be using AWS for your own hosting? ,22,2,0.090909
+345,Are you already using it? ,5,0,0.0
+346,Is there potential gross margin tailwind that we could see as part of this? ,14,1,0.071429
+347,"I don't know if there's anything else involved beyond just the Amazon Studios side of the deal.
+
+Yeah. ",20,0,0.0
+348,"No, this is just a deal between Amazon Studios and Avid. ",11,0,0.0
+349,We are deploying the Avid Technology stack in the AWS environment. ,11,0,0.0
+350,"As you know, today, Microsoft Azure is our strategic partner. ",10,0,0.0
+351,They continue to be our partner – our preferred partner. ,9,0,0.0
+352,"They're our partner for all of our SaaS offerings, like on demand run from the Azure environment. ",18,0,0.0
+353,But certain customers are going to want to deploy in an AWS environment. ,13,0,0.0
+354,"Obviously, the Amazon Studios wants to deploy in an AWS environment. ",11,0,0.0
+355,"No question there.
+
+",3,1,0.333333
+356,"So, we're working with them to get these systems that they want to deploy, which are basically our core production environment, whether it's Media Composer, MediaCentral, NEXIS that's all being – as you know, NEXIS was being – is running – NEXIS File System is running in the Azure system. ",50,0,0.0
+357,"When we're done here with Amazon Studios, then NEXIS File System and the MediaCentral platform will be running natively in the AWS environment for Amazon Studios. ",27,1,0.037037
+358,"There'll be other customers that want to deploy in AWS environment, but no, it doesn't change our strategic partnership with Azure – which Azure is who host of our enterprise environment runs in Azure.
+
+Great. ",36,0,0.0
+359,"And then maybe, Ken, I wanted to double click on the FX question. ",13,0,0.0
+360,I know you gave the consolidated amount. ,7,0,0.0
+361,"Can you just – for – our focus tends to be on subscription line most and so as I think about where that FX has started to actually hits you, how much of that is maybe isolated to subscription, like, maybe that's the genomics there versus the overall revenue [indiscernible] (00:50:58)?
+
+Yeah. So, $1.",55,0,0.0
+362,"5 million is the total, subscription is likely in the $400,000 range of that $1.",16,0,0.0
+363,"5 million, $350,000 to $400,000 range.
+
+Okay. Okay, great. ",11,0,0.0
+364,And then maybe just one more and then I'll pass the baton. ,13,0,0.0
+365,"But just, Jeff, when I think about the changes to the freemium model and I'm curious what you're seeing, now we've had enough time, is there a change to maybe the top of the funnel that's worth calling out, is there a change in maybe the retention of who you are converting, just anything that you can share now that we've had enough time to maybe see some patterns there?
+
+",75,1,0.013333
+366,I'd say convert numbers – the conversion numbers are still looking very good for us and they're quite good. ,20,0,0.0
+367,And I'd say retention is still what we expect in the business. ,13,0,0.0
+368,"On the freemium model, it is an acquisition tool and we have been leaning into trial. ",16,0,0.0
+369,"I would say, Samad, what I can say publicly is we're looking at all that very carefully to understand what our strategy is on the freemium level. ",28,0,0.0
+370,"I would just say stay tuned, maybe some more news coming on that.
+
+Understood. ",14,0,0.0
+371,"I will stay tuned. Thanks, gentlemen.
+
+Thanks, Samad.
+
+All right. ",10,0,0.0
+372,"And next, we will come back to Jack Vander Aarde. ",10,1,0.1
+373,"Jack, are you there?
+
+Hey, Whit. Jack here. ",8,0,0.0
+374,"Can you hear me okay?
+
+We can. Thank you.
+
+All right. Great. Sorry. ",13,0,0.0
+375,"Sorry for fudging the microphone earlier, but [indiscernible] (00:52:31). ",11,0,0.0
+376,"So, maybe just a quick question for clarity on integrated solutions, those are about I guess $20 million at the end of the quarter and I think I recall similar dynamic last quarter, I think it was about $10 million of backlog.
+
+Yes.
+
+",43,0,0.0
+377,"Is this an apples to apples comparison, did this accumulate, did you recognize that $10 million during the second quarter or is this – was that $10 million is building up?
+
+",30,0,0.0
+378,"Yeah, it's building up, but it's – remember, it's kind of like a bucket where you've got water coming in one side and water going out the other. ",31,0,0.0
+379,"Obviously, a lot of what we carried over from Q1, some of that was resolved during Q2. ",17,0,0.0
+380,But we also got a lot of new orders in Q2. ,11,0,0.0
+381,"So the demand, the best way to think about it is the demand is moving faster than our ability to move the supply up. ",24,0,0.0
+382,That's why it went from $10 million aggregate to $20 million. ,12,0,0.0
+383,"It built over the course of Q2, because the demand for the products was coming in faster than we could ship. ",21,0,0.0
+384,And so that's good news in that demand is very high. ,12,0,0.0
+385,"Obviously, we don't like carrying over $20 million in unfulfilled contractually obligated orders that – these are customers who want immediate delivery. ",22,1,0.045455
+386,This is not backlog for future deliveries. ,7,0,0.0
+387,"This is stuff that traditionally, Jack, we carry about $1 million or $2 million that we can't fulfill in one quarter to another, that's about our traditional pattern. ",30,0,0.0
+388,"This is obviously significantly more than that because of the production levels.
+
+Okay. Got you. ",15,0,0.0
+389,That's helpful. ,3,0,0.0
+390,"You know what, since I fudged the microphone at the start, a lot of my questions were already asked, so I'm going to try more of a fun question or bigger picture topic. ",34,2,0.058824
+391,"Given your creative focus, so NFTs, Blockchain, Web3, not sure if you've given any idea, any meaningful thought or seen the obvious compelling opportunities that would make sense, but just I'd like to hear your perspective, because in a vacuum or at least on paper, I think the idea has led to a considering the core competencies of the Avid Technology and product offerings and your targeting customer bases are creative. ",73,2,0.027397
+392,Is there a place for NFTs or Web 3.,9,0,0.0
+393,"0 design with your business and given [indiscernible] (00:54:51) Pro Tools users, maybe they want to create an NFT to market themselves, just wondering if that is a place in you product portfolio.
+
+",35,0,0.0
+394,"Well, I wouldn't say – I wouldn't necessarily address that directly. I'd say this. ",16,0,0.0
+395,"Our teams are looking at all of these things, including – I mean, the [indiscernible] (00:55:08) AI, I mean there's so many subjects we're working on including things like Web 3.0, et cetera. ",37,0,0.0
+396,"But I think that that's – those are innovation plans our team's looking at, what our role is and what – how we can leverage those technologies. ",27,0,0.0
+397,But I think a lot of those workflows are still being kind of figured out as an industry. ,18,0,0.0
+398,We're in that looking at what our role is. ,10,0,0.0
+399,"I wouldn't give you a direct answer today, but I would say it's an interesting space in that there's so many developments technologically that give us some opportunity out there.
+
+Got it. ",35,0,0.0
+400,"And then just maybe one more, just to be crystal clear, the long-term plan from your May Investor Day recently, that is completely unchanged. ",24,0,0.0
+401,You're still on track. ,5,0,0.0
+402,And this Amazon announcement has – is not baked into that at all. ,12,0,0.0
+403,"Is that correct?
+
+",3,0,0.0
+404,"No, the Amazon thing is not baked into it. ",9,0,0.0
+405,We consider a lot of things when we look at the forecast of where the business is going. ,18,0,0.0
+406,Amazon and a lot of members are considered in our forecasting of things. ,13,0,0.0
+407,"Look, we've known about Amazon as a company for several months. ",12,0,0.0
+408,We've been doing the R&D with them for over six months. ,13,0,0.0
+409,So we've known about this a while. ,8,0,0.0
+410,"This is really just more public information that is now finally coming out.
+
+Okay. Got it. ",16,0,0.0
+411,That's helpful. ,3,0,0.0
+412,"Well, I appreciate the time. ",5,0,0.0
+413,"I'll hop back into queue.
+
+Thanks, Jack.
+
+",8,0,0.0
+414,"All right, Whit. ",3,0,0.0
+415,Thank you for your participation and your questions. ,8,1,0.125
+416,"In closing, I do want to reiterate that we believe we'll continue to see strong demand across the end markets of our solutions, including our growing subscription business. ",29,1,0.034483
+417,And we are managing through this temporary supply chain headwinds to enable Avid to continue to achieve our company strategy and our long-term growth plan and profitability targets as we move forward through 2022 and beyond. ,36,0,0.0
+418,"And with that, I just want to say hope everyone a nice evening. Thanks again.
+
+Thank you. ",17,0,0.0
+419,You may all now disconnect.,5,0,0.0

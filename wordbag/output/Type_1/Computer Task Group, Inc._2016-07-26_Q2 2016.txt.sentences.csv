@@ -1,0 +1,371 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"Thank you, Daniel. ",3,0,0.0
+1,"And good morning, everyone. ",4,0,0.0
+2,"With me on today's call are CTG's recently appointed Chief Executive Officer, Bud Crumlish, and Brendan Harrington, Chief Financial Officer. ",22,0,0.0
+3,Bud will begin the call with some opening remarks and an overview of the quarter with selective market commentary and Brendan will follow with detail on our financial results. ,29,2,0.068966
+4,"We will then open the call for questions.
+
+",8,2,0.25
+5,"If you don't have a copy of the earnings results press release distributed early this morning, you can access it in the IR section of the company's website at ctg.com.
+
+Thanks, Jim. ",35,0,0.0
+6,"Good morning, everyone. ",3,0,0.0
+7,"I'm honored to be speaking to our investors, employees and other stakeholders today as CTG's Chief Executive Officer. ",20,0,0.0
+8,"I would first like to take this opportunity to thank the board of directors for entrusting me with the leadership of this great company and to my fellow CTG employees for the support they've shown since my recent appointment.
+
+",40,0,0.0
+9,"Since joining CTG in 1990, I've seen this company enjoy many good times and also weather a few tougher periods, like that which we're experiencing today. ",28,0,0.0
+10,One thing I've learned is that it takes hard work and resourcefulness to get through the difficult periods. ,19,0,0.0
+11,"With the help of a strong management team and our proud and loyal employees, I'm absolutely confident that together we will not only overcome our current challenges, but also return CTG to growth.
+
+",34,1,0.029412
+12,"During the next month or two, I, with the help of the management team, will carefully assess our current goals, objectives and strategies. ",23,1,0.043478
+13,"My sense is that our existing business plans are generally suitable to achieving our long-term growth objectives and that our future success will depend largely on execution.
+
+",27,2,0.074074
+14,"Although I'll be in a better position to update you on any adjustments to our go-forward plans and strategy as part of our third quarter financial results conference call, I'd like to provide you with a brief overview of the results and progress made by our team during this second quarter. ",53,0,0.0
+15,"Then I'll turn the call over to Brendan to provide some additional financial information.
+
+",15,0,0.0
+16,Revenue in the second quarter was $83.,7,0,0.0
+17,"5 million, which was below our prior expectations, primarily as a result of weakness at multiple staffing clients. ",18,0,0.0
+18,Second quarter earnings at $0.,5,0,0.0
+19,08 per share exceeded the guidance provided at the start of the second quarter. ,14,0,0.0
+20,"Excluding the benefit of foreign payroll tax credits recognized during the quarter, we still achieved the high-end of our EPS guidance range. ",22,0,0.0
+21,"Despite the headwinds to revenue, we continue to gain new business traction during the quarter by securing new clients in each of our four business units. ",26,0,0.0
+22,"This marked the second consecutive quarter in which we secured new clients in all our units.
+
+",16,0,0.0
+23,"In addition to securing new client accounts, our team was also been focused on expanding the scope of services and amount of business at existing accounts. ",26,0,0.0
+24,"During the second quarter, we successfully secured various new projects and contract extensions from these established client relationships. ",18,0,0.0
+25,"These expanded and renewed engagements complement the new client accounts that we've also secured, demonstrated from our early results of investments made in our sales team.
+
+",27,0,0.0
+26,"Also notable during the quarter, we established a subsidiary in India to provide offshore recruiting and sourcing solutions to clients in the U.S. ",24,0,0.0
+27,as well as the UK. ,5,0,0.0
+28,CTG's presence in India serves as a new strategic platform that we can leverage to offer alternative cost structures for various staffing solutions. ,24,0,0.0
+29,Our India Fulfillment Center operates 24 hours a day with sourcers monitoring for new candidates around the clock. ,18,0,0.0
+30,The sourcers then feed candidates to our recruiters in both India and the U.S. ,15,0,0.0
+31,"This 24-hour recruiting impacts the speed and quantity of qualified candidate submittals.
+
+",12,0,0.0
+32,We're now actively hiring recruiters and sourcers in India. ,10,0,0.0
+33,"It's important to note that our plan is to continue to increase recruiter head count in the United States as well, but not at the same pace as our operation in India.
+
+",33,0,0.0
+34,"Now, I'd like to provide a few selective highlights and general market commentary specific to our four business units; staffing, healthcare solution, diversified industrials and Europe.
+
+",27,0,0.0
+35,"In our staffing business, revenue in the quarter was generally in line with expectations, excluding the weakness at a couple of our larger clients. ",24,3,0.125
+36,"Otherwise, activity in the quarter remained healthy as the job market continues to be strong for qualified candidates. ",18,0,0.0
+37,"Over the last year and this past quarter, we've also taken actions to strengthen our staffing leadership, while simultaneously formalizing the process for identifying opportunities that could be transitioned into managed services and also convert existing solutions client into potential staffing clients. ",43,0,0.0
+38,"Although this initiative is in its early stage, we believe that it will ultimately prove to be a meaningful contributor to our growth.
+
+",23,2,0.086957
+39,"Turning now to healthcare solutions and life sciences, revenue decreased both sequentially and year-over-year as the broader healthcare market remained relatively soft and we have continued to experience the expected trail-off in revenue from our EMR implementations.
+
+",37,0,0.0
+40,"On a positive note, industry trends, including the ongoing consolidation across hospital, providers and payers, continue to lead to an increased adoption of managed service provider programs, in which we can leverage our staffing capabilities. ",35,0,0.0
+41,"In addition, application management services opportunities have been on the rise, as organizations look for reliable solutions to manage their legacy applications while implementing new systems with their existing IT resources.
+
+",31,0,0.0
+42,Also the current absence of any major pending healthcare mandates as well as the upcoming Presidential Election in the U.S. ,21,3,0.142857
+43,seem to be encouraging a wait-and-see approach on most large project opportunities. ,12,0,0.0
+44,"Nevertheless, we believe the longer term growth outlook for healthcare and related IT services continues to be attractive. ",18,1,0.055556
+45,"The healthcare market will continue to be a strong area of focus and an important element of CTG's long-term strategy.
+
+",21,0,0.0
+46,"We also want to mention that Al Hamilton, Vice President and General Manager of CTG Health Solutions and Life Sciences resigned from CTG last Friday. ",25,0,0.0
+47,We are currently evaluating the structure of this business unit and expect to complete that process relatively soon. ,18,0,0.0
+48,The evaluation will include consideration to supplement our organization with additional capability and resources from the outside. ,17,4,0.235294
+49,"However, the remaining health solutions sales and delivery team has deep expertise and experience and we believe in the near term there will be no disruption in this business unit.
+
+",30,0,0.0
+50,"Touching briefly on our diversified industrials group, which consists of offerings in energy, logistics, mining, telecommunications and government, revenue was lower during the second quarter largely due to the ongoing volatility in the energy sector related to the low price of oil, resulting in dramatic budget cuts across the industry. ",50,1,0.02
+51,"Our team has continued to be resilient despite this challenging market environment.
+
+",12,0,0.0
+52,One of the most distinctive advantages that we have within this group is our talented consultants with deep industry expertise. ,20,0,0.0
+53,"During the quarter, our diversified industrials team secured a two-year contract extension with a high-profile international energy conglomerate. ",18,0,0.0
+54,"We're also making strong progress towards further diversifying outside of energy with multiple new opportunities to secure accounts in telecom, industrial logistics, as well as potential new state and local government business. ",33,0,0.0
+55,"We remain committed to further scaling our strong diversified industrials platform by penetrating adjacent end markets and geographies.
+
+",18,0,0.0
+56,"In Europe, CTG's diverse offerings span staffing, financial services, healthcare, life sciences, industrials, telecommunications and government clients. ",18,0,0.0
+57,"Collectively, our European business unit performed well in the second quarter with revenue growing sequentially, as well as year-over-year. ",19,0,0.0
+58,"This is particularly impressive given our concentrated presence in Belgium and Luxembourg, both of which had exposure to factors that negatively influenced the overall business environment in the region.
+
+",29,2,0.068966
+59,"Despite the difficult business climate, our European team added new clients in the quarter, including the first EMR implementation with a partner hospital in a four-year contract with a prominent government health agency to provide IT development and maintenance solutions.
+
+",40,3,0.075
+60,"Looking forward, we have recently begun to see multiple indications that business activity is slowing, most notably in Belgium, where recently it's become unusually difficult to convert associates that historically have been relatively easy to place. ",37,2,0.054054
+61,"Note, to-date, we have not seen any immediate or meaningful impact from Brexit because it's appropriate that we maintain a more cautious outlook for the region in the near-term.
+
+",30,1,0.033333
+62,"Finally, we continue to believe that tuck-in acquisitions can complement an organic growth strategy by accelerating CTG's entry into new markets and geographies, while also rapidly adding to our existing capabilities and offerings. ",34,1,0.029412
+63,"However, we are committed to a disciplined approach with our primary focus of generating organic growth through selective investments in our existing business with our new Fulfillment Center in India being just one example.
+
+",34,2,0.058824
+64,"I'll now turn the call over to Brendan to provide additional insight into the quarter. Brendan?
+
+Thanks Bud. ",19,0,0.0
+65,"Good morning, everyone. ",3,0,0.0
+66,I'll now supplement some of the financial information available in today's news release. ,15,0,0.0
+67,"The positive currency translation increased second quarter revenue by approximately $300,000. ",12,1,0.083333
+68,"There were 64 billing days in the 2016 second quarter versus 65 days in the first quarter and compared with 63 days in the second quarter of 2015.
+
+",28,0,0.0
+69,Staffing revenue was $58.,4,0,0.0
+70,"9 million, a decrease of $1.",6,0,0.0
+71,2 million from the first quarter or 2% and a decline of $3.,13,0,0.0
+72,7 million or 5.9% year-over-year. ,6,0,0.0
+73,Revenue from our solutions business totaled $24.,7,0,0.0
+74,"6 million, reflecting a decline of $1.",7,0,0.0
+75,2 million or 4.,4,0,0.0
+76,5% sequentially and $7.,4,0,0.0
+77,5 million or 23.,4,0,0.0
+78,"4% compared to the year-ago quarter.
+
+",6,0,0.0
+79,Quarterly revenue from IBM was $25.,6,0,0.0
+80,1 million or 30.,4,0,0.0
+81,1% of total revenue compared with $25 million or 26.,10,0,0.0
+82,4% of revenue in the second quarter of 2015. ,9,0,0.0
+83,Quarterly revenue from Lenovo was $8.,6,0,0.0
+84,3 million or 10% of revenue compared with $11.,9,0,0.0
+85,4 million or 12.,4,0,0.0
+86,1% of revenue in the year-ago quarter. ,7,0,0.0
+87,"Consistent with the prior expectations, our business with Lenovo appears to have stabilized over the past few quarters. ",18,0,0.0
+88,"However, the year-over-year comparison reflects the lower demand.
+
+",8,0,0.0
+89,"Direct costs, as a percentage of revenue, were 80.",9,0,0.0
+90,9% in the second quarter compared with 83% in the first quarter and 83.,14,0,0.0
+91,5% of revenue in the year-ago quarter. ,7,0,0.0
+92,"The company's direct costs, as a percentage of revenue, decreased in the 2016 second quarter and year-to-date periods as compared with the corresponding 2015 periods due to two charges taken in 2015 second quarter, which increased direct costs in 2015 by $2.1 million. ",45,0,0.0
+93,"Additionally, the company's European operations recorded a payroll tax refund in the 2016 second quarter, totaling approximately $700,000 which reduced direct costs in Q2 2016.
+
+",27,1,0.037037
+94,SG&A expenses were 16.,5,0,0.0
+95,8% of revenue in the second quarter compared with 15.,10,0,0.0
+96,7% of revenue in the first quarter and 15.,9,0,0.0
+97,3% in the second quarter of 2015. ,7,0,0.0
+98,"The increase reflects investments in sales, recruiting and delivery resources that are in support of generating long-term growth.
+
+",18,0,0.0
+99,The effective tax rate for the second was 29.,9,0,0.0
+100,6% which benefited from certain U.S. ,7,0,0.0
+101,federal tax credits that had not been reinstated as of the end of last year's second quarter. ,18,0,0.0
+102,"Note that for modeling purposes, we believe that an effective tax rate range of approximately 30% to 35% is appropriate for the second half of 2016.
+
+",26,0,0.0
+103,"Our head count at the end of the second quarter was approximately 3,500, effectively unchanged compared with 3,500 at the end of the prior quarter and 3,800 at the end of the second quarter of 2015. ",39,1,0.025641
+104,The lower head count compared to the year-ago second quarter primarily reflects the lower level of business activity with one of our largest staffing customers. ,25,0,0.0
+105,"Approximately 90% of our second-quarter employees were billable resources.
+
+",9,0,0.0
+106,Cash at the end of Q2 was $10.,8,0,0.0
+107,9 million and long-term debt was $4.6 million. ,9,0,0.0
+108,"Consistent with last quarter, the changes in other assets on the balance sheet compared to July 3, 2015 reflect the pay-down of $23 million in higher cost loans against the company-owned life insurance policies. ",34,1,0.029412
+109,The cash surrender value of life insurance policies at the end of the second quarter 2016 was $29.3 million. ,20,0,0.0
+110,"Days sales outstanding were 81 days in the second quarter of 2016 compared with 61 days in the year-ago second quarter, primarily reflecting the cessation of an early payment discount with a significant customer in the third quarter of 2015 and the lengthening in contractual payment terms by a few larger customers.
+
+",52,0,0.0
+111,"CTG's corporate headquarters building, which has a net book value of $1.",13,0,0.0
+112,"3 million continues to be on the market at an asking price of $3.9 million.
+
+",16,0,0.0
+113,"And finally, the revised full-year revenue and EPS guidance provided in today's news release generally reflects weaker-than-previously expected revenues starting in the second quarter, primarily related to business with legacy accounts and then also adjusting for the above-guidance EPS that we reported for the second quarter. ",47,3,0.06383
+114,"Given our respective third quarter and updated full-year guidance, our expectation is that the second half results will be weighted more toward the fourth quarter.
+
+Yeah. ",26,1,0.038462
+115,"Brendan, why did the payment cycles deteriorate with a number of large clients, what was behind that?
+
+Yeah. ",18,1,0.055556
+116,"We're just seeing, generally speaking, clients coming to us and looking to push out the payment terms; for example, going from 60-day payment terms to 65 days as one example. ",31,0,0.0
+117,"And that seems to be a trend that's occurring and negatively impacting the DSO.
+
+",15,1,0.066667
+118,"So that's not going to be a transitory thing, it's going to...
+
+",14,0,0.0
+119,"I think it's more of a trend toward lengthening the payment cycles, especially by the larger customers. ",18,0,0.0
+120,"So, no, I don't think it's a transitional type of thing. ",13,0,0.0
+121,"We're working hard to try and maintain the length of the terms, but sometimes in contract negotiations that's something that clients are looking to push out a little bit.
+
+",31,3,0.096774
+122,"And, Bud, did I hear you correctly, did you mention that you did an EMR project in Europe? ",18,0,0.0
+123,And I was just curious to what were your thoughts around the EMR opportunity. ,14,0,0.0
+124,"I know that used to be something that the company was excited about longer term.
+
+Yeah, absolutely. ",17,0,0.0
+125,"No, we did – I did say that. ",7,0,0.0
+126,And it's our first one we are doing over there; expect more in the future. ,16,0,0.0
+127,And it's too early to say what the volume would be. ,12,0,0.0
+128,"And there's still business in the United States in the EMR implementation, either – not as many, obviously, as it's kind of peaked out in 2012 and 2013, but certainly there is even supplemental staff between some of the types of application we deal [indiscernible] (17:50) that are still out there. ",53,0,0.0
+129,"So it's still something that we're looking at closely.
+
+",11,0,0.0
+130,"And then some of the application outsourcing work you're doing on the healthcare side, isn't that kind of transitory or are the clients sort of moving towards more cloud or SaaS-based solutions? ",34,0,0.0
+131,"And so, won't they be phasing out some of those other projects you're working on?
+
+",17,0,0.0
+132,"Well, some of the things as we've actually – we would do the transitional application management outsourcing for someone that's putting in a new system, but we know it's going to be sunset. ",35,0,0.0
+133,"So that's a fixed period of time, maybe it's a couple of years. ",15,0,0.0
+134,But we're still approaching other clients about taking over their existing applications as well because it's the same skill set. ,22,0,0.0
+135,"And, yeah, you're absolutely right, I mean cloud is a big deal and software-as-a-service as well. ",17,0,0.0
+136,"And we may even see opportunities to help large groups, hospital groups, actually get into the cloud and help them transition and integrate what they have today to take it there. ",31,1,0.032258
+137,"I mean that's another area that we're looking at.
+
+Okay. ",12,0,0.0
+138,I'll go back to the queue. ,7,0,0.0
+139,"Thank you, guys.
+
+Thank you.
+
+Thanks, Vince.
+
+",7,0,0.0
+140,Our next question comes from Zach Cummins with B. Riley. ,10,1,0.1
+141,"Please go ahead.
+
+Hi. Good morning. ",6,0,0.0
+142,"Hi, I'm on the call for Kevin Liu today. ",10,0,0.0
+143,But I'll just start off. ,6,0,0.0
+144,It was a positive news to see that the Lenovo revenues are beginning to stabilize. ,15,0,0.0
+145,"Are you confident that you can kind of sustain this going forward into the second half?
+
+Yeah. ",17,0,0.0
+146,"I think it's – they are certainly – Lenovo, they did a number of things in 2014 with the acquisitions they made for the Motorola and also the x86 business from IBM. ",31,0,0.0
+147,"And I think with the transition over the past year – let's say, almost a year-and-a-half in that, but I think I feel very good about what they're doing going forward. ",32,0,0.0
+148,And they're a very close client to us. ,9,0,0.0
+149,"And I think that things will be positive in the future from there.
+
+",13,1,0.076923
+150,"Okay, thank you. ",3,0,0.0
+151,And where do you stand at this point on your healthcare sales team? ,13,0,0.0
+152,"I know over the past few quarters, you've really been focused on ramping up that sales team. ",18,0,0.0
+153,Do you have all the necessary parts in place? ,9,0,0.0
+154,"Or do you still need some additional changes going forward?
+
+",10,0,0.0
+155,"Yeah, it's a normal course. ",6,0,0.0
+156,We're going to evaluate all this. ,7,0,0.0
+157,I mean we hired a number of new people in December and in the first quarter and it takes time. ,20,0,0.0
+158,These are relationship sales. ,4,0,0.0
+159,"It takes time for people to get ramped up, it starts small and it goes from there. ",17,0,0.0
+160,"You've got to prove yourself first, so to speak. ",10,0,0.0
+161,And so that all takes time. ,6,0,0.0
+162,"As far as we can tell, they're on track, but we're certainly going to evaluate that on a going-forward basis.
+
+",22,0,0.0
+163,"And, I guess, one follow-up to that. ",7,0,0.0
+164,"Kind of, what are your expectations for a ramping period for a new salesman coming on the staff in the healthcare sector?
+
+",22,0,0.0
+165,"Healthcare, it's really a consulting sale. ",7,0,0.0
+166,"It's something that typically takes 6 months, 9 months, sometimes 12 months. ",13,1,0.076923
+167,It all depends on the market and the complexity of the accounts. ,12,2,0.166667
+168,"If it's a very large hospital group, it may be much more complex. ",14,0,0.0
+169,"So it's not something that you see, you hire someone and in two months, they're where they should be. ",21,0,0.0
+170,"It takes time.
+
+",3,0,0.0
+171,"Our next question comes from the line of Bill Sutherland with Emerging Growth.
+
+Hello. Thanks. ",15,1,0.066667
+172,"Good morning, everybody.
+
+Good morning.
+
+",5,0,0.0
+173,"While we're thinking about the sales expansion, so based on the data of the sales group expansion that I have here, in my notes, I see, at least through the first quarter, it had been doubled. ",37,0,0.0
+174,"And also, I think of expansion in the industrial group. ",10,0,0.0
+175,"Are those folks kind of ramping as expected and has there been any churn that's notable?
+
+",17,0,0.0
+176,"I would say, they're ramping as expected, Bill, and there really hasn't been any notable churn. ",18,0,0.0
+177,Did they all make it? No. ,6,0,0.0
+178,"As you would expect, when you hire a group of people that not everybody is going to make it. ",19,0,0.0
+179,"But, certainly, the significant majority made it and they're going forward and we're starting to see some of those benefits now. ",23,0,0.0
+180,We're trying to get our clients move a little quicker. ,11,0,0.0
+181,"They never move as fast as we want, but we're making progress.
+
+",13,0,0.0
+182,"Do you think you'll be continuing to add to those groups or you just want to see how this initial expansion performs?
+
+",23,0,0.0
+183,"I would say yeah, and especially we might be more specific in certain areas that we want to go after, where we want to get into some different capabilities, and that's really a part of this whole evaluation that we've got going on right now. ",47,2,0.042553
+184,"There might be some things in the ERP space, for example, for healthcare. ",13,1,0.076923
+185,"There's been a lot of effort put on the electronic medical records, the clinical side, but there's the whole financial revenue cycle side to run a large hospital. ",30,0,0.0
+186,"And that's an area that we see it as a potential opportunity, but again it's in the evaluation stage.
+
+",21,0,0.0
+187,"I think, Bud, you mentioned converting one potential approach going forward, taking staffing assignments into solutions. ",16,0,0.0
+188,Maybe I didn't quite hear that correctly. ,8,0,0.0
+189,"I wonder if you could elaborate on that.
+
+Yeah. Absolutely. ",10,0,0.0
+190,"No, you heard it correctly. We are. ",7,0,0.0
+191,We actually have a Managing Director that we hired this past year and experienced from PwC. ,16,0,0.0
+192,And what he is doing is – we do a lot of things for clients. ,14,0,0.0
+193,"And, frankly, we help our clients develop their solutions, so they can, in turn, sell those solutions to their [ph] end of (23:50) clients. ",25,0,0.0
+194,"And in a number of ways, it's turning from staffing to manage staffing, so potentially it could be statement of work and something that we could replicate in our other clients. ",32,0,0.0
+195,"So that's really what we're doing there.
+
+",9,0,0.0
+196,"And, conversely, some of the – say the healthcare accounts or diversified industrial accounts, we were focused healthcare very heavily on EMR implementations, but there's a lot of other IT work that are done in these organizations. ",37,0,0.0
+197,"And with the capacity that we have supplemented by our India operation even further, that we can go after some of these large MSP programs, managed service provider programs to try and take more of the – basically the IT budget for some of these large institutions.
+
+",46,0,0.0
+198,"Including the big hospitals?
+
+Yeah. Exactly.
+
+",6,0,0.0
+199,"Brendan, in your adjusted revenue guidance, kind of what are you thinking as far as staffing and solutions growth?
+
+",19,0,0.0
+200,"Staffing growth is approximately down about 5% for the full year and solutions growth in total is about negative 21%, with the vast majority of that being in the healthcare space. ",31,1,0.032258
+201,"Total healthcare solution is projected to be down about 35%, given especially the ramp down that we've been seeing in the EMR business.
+
+",24,0,0.0
+202,"So just look like it's kind of the point of the biggest headwind for that group?
+
+Yes. ",18,0,0.0
+203,"And we would expect that to – as we get easier comps later in the year, especially in the fourth quarter, that that should be a more favorable trend. ",28,0,0.0
+204,"It will still be negative, but won't be much of a headwind.
+
+Right, okay. ",15,1,0.066667
+205,"Thank you all.
+
+",3,0,0.0
+206,"Thank you, Bill.
+
+Thanks Bill.
+
+",5,0,0.0
+207,There are no further questions in queue. ,7,0,0.0
+208,"At this time, I'll turn it back over to you.
+
+",11,0,0.0
+209,"Thank you, Daniel. ",3,0,0.0
+210,"CTG is a business with a 50-year legacy, built in large part on a track record of providing our clients in North America and Europe with IT services and solutions to help them succeed. ",34,0,0.0
+211,"I sincerely believe that by leveraging this strong foundation and executing on our business plans, we will achieve our goals, create value for our shareholders, and maintain a challenging and rewarding work environment for our employees.
+
+",36,5,0.138889
+212,"As far as we anticipated, current macro and industry trends are proving to be a significant challenge for a number of our clients, resulting in lower revenue expectations for the third quarter and full-year. ",34,1,0.029412
+213,"However, we remain fully committed to working closely with all of our clients in providing the consistent unmatched reliability that sets CTG apart. ",23,1,0.043478
+214,"We expect to further build on CTG's existing roster of new clients during the third quarter with the goal of exiting 2016 on strong footing and growing momentum.
+
+",29,0,0.0
+215,"We appreciate your time today and look forward to reporting on our continued progress in the upcoming quarters.
+
+",18,0,0.0
+216,"Daniel, you may now disconnect the call. Thank you.
+
+",9,1,0.111111
+217,"Ladies and gentlemen, that does conclude our conference today. ",9,0,0.0
+218,We'd like to thank you for your participation and for using AT&T teleconference. ,15,0,0.0
+219,You may now disconnect.,4,1,0.25

@@ -1,0 +1,11 @@
+{
+  "calls": 2978,
+  "companies": 149,
+  "date_min": "2005-01-11 00:00:00",
+  "date_max": "2024-10-17 00:00:00",
+  "median_total_sentences": 241.0,
+  "median_selected_sentences": 24.0,
+  "top_sentences_per_call": 24,
+  "a_mij_features": 56,
+  "post_endpoint_calls": 0
+}

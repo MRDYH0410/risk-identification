@@ -1,0 +1,339 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,And I would now like to hand over to Andrew Pardey. Mr. ,12,0,0.0
+1,"Pardey, please begin your meeting.
+
+",5,0,0.0
+2,"Thank you, operator, and good morning to everyone who has joined the call this morning. ",15,0,0.0
+3,"As announced with the preliminary production results, production increased 14% on the first quarter to 124,000, 641,000 ounces (sic) [124,641 ounces]. ",24,0,0.0
+4,"The majority of this improvement came from additional open-pit ounces as both mined and feed grades improved from the Q1 levels.
+
+",21,0,0.0
+5,"From a financial perspective, costs remained well controlled with mine production costs up 1% on Q1 2017. ",17,0,0.0
+6,"With increased production, cash cost for the quarter fell 17% to $609 per ounce compared to the first quarter. ",19,0,0.0
+7,EBITDA increased by 24% on the first quarter to $66 million. ,11,0,0.0
+8,"Allowing for the increase in our sustaining capital expenditure, all-in sustaining costs fell 7% to $829 per ounce. ",18,0,0.0
+9,"With a strong second half to the year expected, we maintain our full year guidance at 540,000 ounces at a cash cost of production of $580 per ounce, and all-in sustaining costs of $790 per ounce.
+
+",37,0,0.0
+10,Given the strong free cash flow of $50.,8,0,0.0
+11,"8 million we have generated during the first half of the year, we are delighted to announce a 25% increase in last year's interim dividend to $0.",28,0,0.0
+12,025 per share. ,3,0,0.0
+13,"This dividend will be paid out of cash and liquid assets which stood at $334 million at the 30th of June, which is essentially the same figure as at the end of the first half of 2016. ",37,0,0.0
+14,"This is a notable achievement given that we had paid $178 million in dividend to shareholders and almost $50 million in profit share and royalty payments to the government of Egypt to the end of June 2017.
+
+",37,2,0.054054
+15,"Looking in more detail at the operations, at the open pit, [indiscernible] (02:31) again improved productivity levels to mine a record quarterly total at 17.",26,0,0.0
+16,5 million tonnes. ,3,0,0.0
+17,"As in the first quarter, the majority of the mining during Q2 was focused on east wall cutback with consequent lower grades.
+
+",22,1,0.045455
+18,"In addition, the open pit has mined at a lower cut-off grade approximately 0.",14,0,0.0
+19,"25 grams compared to the reserve model, with low grade oxide in this range reporting to the dump leach from Stage 4 and 5. ",24,0,0.0
+20,"Excluding the dump leach material, open-pit grades for the quarter averaged 0.",12,0,0.0
+21,"80 grams per tonne.
+
+",4,0,0.0
+22,"Towards the end of the last quarter, mining progressed to the higher-grade zones within the middle benches of the Stage 3B, which helped raise the mined grades above the levels seen in Q1. ",33,0,0.0
+23,"We're expecting to mine further high grades from the open pit to the balance of 2017.
+
+",17,0,0.0
+24,"Turning to the underground operations, we enjoyed an excellent quarter with ore production of 293,000 tonnes, well above the guided annualized rate of 1 million tonnes. ",27,0,0.0
+25,"The ratio was up, stoping to development ore, remained consistent compared to Q1 with 59% of the ore coming from stoping and 41% from development.
+
+",25,0,0.0
+26,"Some very high grades were accessed in the quarter leading to high stoping – overall stoping grade of 11 grams per tonne, whilst development grades came in at 5.",28,0,0.0
+27,6 grams per tonne. ,4,0,0.0
+28,"At the narrower vein selective mining operation, quarterly variability in the underground grades is to be expected.
+
+",17,2,0.117647
+29,"Moving on to the processing plant, it achieved a record throughput of just over 3 million tonnes, exceeding the quarterly annualized rate of 12 million tonnes for the first time. ",30,0,0.0
+30,Metallurgical recoveries of 86.,4,0,0.0
+31,7% were the lowest we've achieved for some time. ,10,0,0.0
+32,"Recovery rates were below average, largely due to below average head grades and are expected to increase in line with the average plant head grade during the remainder of the year.
+
+",31,0,0.0
+33,We continue to learn from experience how recoveries vary at the higher throughput rates we are now achieving. ,18,1,0.055556
+34,A strong focus on improving overall metallurgical recoveries while processing increased tonnes through the pad is continuing. ,17,0,0.0
+35,"Several projects are due to completion in the third quarter, including the installation of the VisioFroth, which is an automated control monitoring system that aims to increase the floatation mass pull, an expansion of the elution circuit, and reducing the CIL tailings losses with improved carbon management and carbon monitoring techniques.
+
+",51,2,0.039216
+36,"From a financial perspective, we continue to focus on cash growth and free cash flow. ",15,0,0.0
+37,The business generated free cash flow after all CapEx and exploration of $31 million in the second quarter and over $50 million in the first half of the year. ,29,0,0.0
+38,Revenue increased $10.,3,0,0.0
+39,6 million or 8% from the first quarter due to both higher sales volumes and higher average gold price. ,19,0,0.0
+40,"With cost well controlled, EBITDA rose 24% to $66 million. ",10,0,0.0
+41,"Sustaining capital expenditure increased during the second quarter due to open-pit mining fleet rebuilds and increased underground development.
+
+",18,0,0.0
+42,"Moving briefly on to the exploration activities during the quarter, underground drilling remains the focus of the Sukari exploration program. ",20,0,0.0
+43,"Drilling in the second quarter focused on extending the Amun region at depth, with encouraging intercepts to the west of the main Amun lode and above the interpreted Horus zone.
+
+",30,0,0.0
+44,"At the Cleopatra exploration decline, drill testing targeted the extension of the Antoine zone within the porphyry. ",17,0,0.0
+45,It should be noted that the exploration results reported today from the Cleopatra area are internal in the porphyry. ,19,0,0.0
+46,Drilling results from the contact zone of the porphyry to the west and the host rock will be reported on an ongoing as the results [ph] are attained (06:25). ,30,0,0.0
+47,"At the moment, we currently have three drill rigs operating in Cleopatra with all of them now targeting the western contact.
+
+",21,0,0.0
+48,"In Côte d'Ivoire, exploration focused on regional target generation around the Doropo project, principally through systematic grid mapping, prospecting, soil sampling, and further resource development. ",27,0,0.0
+49,"In Burkina Faso, exploration focused on anomaly development and extensions from the main resource area, prospecting outward from in the resource cluster within 50 kilometers of Konkera and Napelepera.
+
+",29,0,0.0
+50,"Looking forward, the current performance levels of the open-pit, underground, and processing operations both [ph] giving you (07:07) the confidence that we'll meet guidance for the year and demonstrate the potential for further growth in production from the existing Sukari operations. ",43,0,0.0
+51,"In addition, Cleopatra and our West Africa projects offer significant additional growth opportunities.
+
+",13,0,0.0
+52,"With that, I would like to hand back over to the operator for questions. Thank you.
+
+Yeah. Morning. Two questions. ",20,3,0.15
+53,"Firstly, just on cash. ",4,0,0.0
+54,"Obviously, the cash balance continues to grow. ",7,0,0.0
+55,"I wonder, Andrew, if you could talk a little bit about minimum cash balances, especially in light of the positive developments around the second decline and how you think about sort of excess cash and whether we should expect all of that to return to shareholders.
+
+",46,0,0.0
+56,"And secondly, in terms of the second decline, when could we expect an initial resource? ",15,0,0.0
+57,"And then, given the fact that a lot of infrastructure is obviously already on – in place at Sukari, how quickly could that go towards a feasibility study in economics? Thank you.
+
+",31,2,0.064516
+58,"Well, first one, just on the cash balances. ",8,0,0.0
+59,We've always maintained – we've maintained a cash balance of between $250 million and $300 million. ,17,0,0.0
+60,And with the interim dividend payout that we've just announced of $0.,13,0,0.0
+61,"025 per share, that brings the cash balance down to around the $300 million mark. ",15,0,0.0
+62,"And as we've always said, excess cash will be returned to our shareholders.
+
+",14,0,0.0
+63,"With Cleopatra for expansion opportunities, Cleopatra is still really in the development phase with exploration drilling now going on in earnest. ",21,0,0.0
+64,We have three rigs drilling there. ,6,0,0.0
+65,And it's really going to be delivered – how it comes online will be determined by the results that we achieve. ,21,0,0.0
+66,"The principal target is obviously the western contacts, where we see the current high grades that come from the existing Amun and Ptah declines, and that's where the main focus will be.
+
+",33,1,0.030303
+67,"In the interim, there is also results coming back from the Cleopatra area on the Antoine structure that is internal to the porphyry. ",23,0,0.0
+68,"They'll also be getting further drilling on those because they have the potential to bring in production sooner while we're waiting for further drill results to come through from the western contacts.
+
+",34,0,0.0
+69,"The reality is, Cleopatra adding to production. ",7,0,0.0
+70,We've got to complete the drilling first. ,8,0,0.0
+71,"Then, we can make the decision to move into production. ",10,0,0.0
+72,It's not a major change. ,6,0,0.0
+73,The decline is being constructed as though it would be a production decline and have initial capacity of 1 million tonnes per annum. ,23,0,0.0
+74,"And what you do if comes that successful, the underground production would increase and you'd use that to – in place of open-pit ore.
+
+Okay. Thank you.
+
+",27,0,0.0
+75,Thank you very much. ,4,0,0.0
+76,And moving on to the line of Richard Hatch with RBC. ,11,0,0.0
+77,Please go ahead. ,3,0,0.0
+78,"Your line is open.
+
+",4,0,0.0
+79,"Thanks very much. Morning, Andrew. ",5,0,0.0
+80,Thanks for the call. ,4,0,0.0
+81,Three questions from me. ,4,2,0.5
+82,"First one, I know you've given a bit of an update on your court cases in Law 32, in particular. ",21,2,0.095238
+83,Are there any dates out there that you're aware of in terms of when we'll next hear anything from the Egyptian government or is it still a case of wait-and-see and wait for their updates? ,37,0,0.0
+84,"Second one, can you just talk a little bit about cost inflation and how – what kind of cost inflation you're experiencing at the moment and how you're mitigating that?
+
+",31,0,0.0
+85,"And then, my third one was just on this recent Egyptian licensing round. ",13,0,0.0
+86,"I think you decided against participating as you've done before just on account of it being, I think, challenging economics or whatever that the government was looking for you to commit to. ",33,3,0.090909
+87,"Can you just talk about what was challenging in those proposals for the new licensing round, please? Thanks.
+
+Okay. Thanks, Richard. ",21,1,0.047619
+88,I'll answer the first and the third question. ,9,0,0.0
+89,And Ross Jerrard will answer the second question on cost inflation. ,11,3,0.272727
+90,"Regarding the court cases, it's really now – it's as before, it's a wait-and-see. ",16,1,0.0625
+91,"As we get any information, we'll provide updates. ",9,0,0.0
+92,"That's all [ph] I can say in it (11:48).
+
+",11,0,0.0
+93,"Regarding the current – that previous bid round that's just been released, we've said publicly before, we weren't going to participate in it. ",25,0,0.0
+94,The term's unsatisfactory for Centamin to participate in. ,9,0,0.0
+95,And we're still very strongly along the lines we would like to see in Egypt introduce a modern-day mining [indiscernible] (12:07) royalty arrangement. ,25,0,0.0
+96,"We still believe that it would be the best way for Egypt to move forward.
+
+",15,0,0.0
+97,There has been talk that Egypt is going to release another bid round. ,13,0,0.0
+98,It's only talk. ,4,0,0.0
+99,We haven't seen or heard any details of it. ,10,0,0.0
+100,"And obviously, even when it is released, we would then take a look at the terms and conditions and determine whether we would participate in that bid round.
+
+",28,0,0.0
+101,"Andrew, was there kind of term such as government free carry or excess royalty rates and such like that [indiscernible] (12:39)...
+
+",22,0,0.0
+102,"It was basically – it was a 6% royalty and then a 20% production share, and only partial cost recovery.
+
+All right. Okay. Thanks.
+
+",23,0,0.0
+103,"Richard, it's Ross here. ",5,0,0.0
+104,"Just in terms of inflation question, it's ramped up considerably. ",11,0,0.0
+105,"So, when you look at the official inflation stats running late last year, inflation was at about 13%. ",18,0,0.0
+106,"It's now up to 29%, 30% in terms of inflation rate. ",12,0,0.0
+107,That was the official figures out of the Central Bank. ,10,0,0.0
+108,"In terms of what that means for our cost, the big savings are really around salaries. ",16,0,0.0
+109,"There's a little bit of insurance and [indiscernible] (13:18) consumables and food supplies.
+
+",15,0,0.0
+110,And it's really an inverse relationship in terms of our U.S. ,13,0,0.0
+111,dollar versus EGP exchange rate. ,5,0,0.0
+112,"So, we're watching that closely. ",6,0,0.0
+113,We have had a few savings in the first half versus where we expected it to be. ,17,0,0.0
+114,But it's [ph] watching brief (13:34) in terms of where we're going with it. ,17,0,0.0
+115,We certainly think that we're going to have to push up local cost in line within that inflation rate. ,20,0,0.0
+116,"We've seen some [indiscernible] (13:43) effects from transport and the like locally.
+
+",14,0,0.0
+117,"Ross, just remind me what percentage of your costs are local?
+
+",11,0,0.0
+118,There's about 25% that is actually in [ph] EGD (13:55). ,12,0,0.0
+119,But that actually includes our fuel component which is priced in U.S. ,13,0,0.0
+120,"dollars but paid in local currency.
+
+Thanks. Okay. ",8,0,0.0
+121,"But – so now, you're comfortable with the cost guidance based on current inflation rates?
+
+",15,0,0.0
+122,That's right. ,3,0,0.0
+123,That's right. ,3,0,0.0
+124,And the big component is fuel. ,6,0,0.0
+125,[ph] And I set that (14:13) the fuel price for the quarter in advance. ,15,0,0.0
+126,"Probably, when watching brief on that is they recently introduced a retrospective adjustment. ",13,1,0.076923
+127,"So, I mean, at the end of the quarter, we also get a lever in terms of what those fuel costs are. ",22,0,0.0
+128,"So, that's the only change from previous. ",8,0,0.0
+129,"And then, locally, fuel on the street and paid out locally, it has gone up quite a lot. ",18,0,0.0
+130,"And we're expecting some flow on impact on that in terms of transport and consumables.
+
+Right. Thank you.
+
+",19,0,0.0
+131,Thank you very much and moving on to the line of Dan Shaw with Morgan Stanley. ,16,0,0.0
+132,Please go ahead. ,3,0,0.0
+133,"Your line is open.
+
+Hi. Good morning. ",7,0,0.0
+134,Just two questions from me. ,5,2,0.4
+135,"So, firstly on CapEx, if you look at your CapEx on exploration in the first half was around $45 million [ph] of service (15:05). ",25,0,0.0
+136,"I think for the full year, you're still expecting around $125 million. ",13,0,0.0
+137,Is that still the case? ,5,0,0.0
+138,"Will we see a big wait into the second half in terms of CapEx than this year?
+
+",17,1,0.058824
+139,"And then, secondly, just on the court case again, obviously it sounds that there's been some negative developments there in relation to that and on the concession agreement. ",29,1,0.034483
+140,You also mentioned now that Centamin has prepared a report in response to this. ,14,0,0.0
+141,"Can you give any details on the types of things that are contained within that? Thank you.
+
+Hi, Dan. ",19,0,0.0
+142,I'll take the first question on the CapEx spend. ,10,0,0.0
+143,We're certainly expecting a ramp-up in the second half around our CapEx and specifically around our rebuild schedules. ,19,0,0.0
+144,"A lot of that is in train and we're expecting it to ramp up, but certainly still within our budgeted figures. ",22,0,0.0
+145,"But we will see an increase in the second half of the year.
+
+Thanks.
+
+Thank you. ",16,1,0.0625
+146,"And moving on to the line of Alan Spence, Jefferies. ",10,0,0.0
+147,Please go ahead. ,3,0,0.0
+148,Your line is open. ,4,0,0.0
+149,"[indiscernible]
+
+(06:15) Sorry, we've got to answer that second question.
+
+Apologies.
+
+",13,1,0.076923
+150,"In relation to the court case, there's been no real change. ",12,1,0.083333
+151,There was one group that had said that they found Law 32 to be unconstitutional. ,15,1,0.066667
+152,"That is now being sent back to be reviewed again, and then we'll [ph] represent (16:38) it to the court to determine if it's constitutional or not. ",30,1,0.033333
+153,"At the present times, [ph] they don't (16:44) have any impact [indiscernible] (16:45) all our existing court case on hold.
+
+",23,3,0.130435
+154,"Can you guys hear me now?
+
+Yes.
+
+Yes, we can.
+
+All right. Okay. ",13,0,0.0
+155,"It's Alan Spence, Jefferies. ",5,0,0.0
+156,"I just wondered if you could give us an idea on grade you're expecting, particularly from the open pit into the Q3. ",23,0,0.0
+157,You've done the cutback and you mentioned accessing higher grades in June. ,13,1,0.076923
+158,"Is that the run rate into Q3 and just kind of where that will shake out?
+
+",16,0,0.0
+159,"In Q3, with regards further down in the Stage 3 cutback, we think where the grades coming through will be around the 1 gram per tonne mark from that part of the pit. ",33,0,0.0
+160,"Then, you've also got Stage 4 and your Stage 5 cutbacks come in – going ahead as well, which are higher up, which is slightly lower grade. ",27,1,0.037037
+161,"[indiscernible]
+
+(17:39)
+
+The overall grade [indiscernible] (17:41) the mill will be around to 1 to 1.",18,0,0.0
+162,"03 grams per tonne from the open pit.
+
+Okay. Thanks. ",10,0,0.0
+163,"And then following on Dan's question just about H2 CapEx, can you give us a rough split of Q3 versus Q4? ",22,0,0.0
+164,"Are those roughly even or one of a higher weighting?
+
+",10,0,0.0
+165,"They're probably pretty much even, a lot of the orders and everything that are coming through. ",17,1,0.058824
+166,"So, I would basically go 50/50 on it. ",9,0,0.0
+167,"It's got to be very close to that.
+
+Great. Thank you.
+
+Thank you. ",14,0,0.0
+168,"And moving on to the line of Richard Hatch, RBC. ",10,0,0.0
+169,Please go ahead. ,3,0,0.0
+170,"Your line is open.
+
+Thanks. Sorry. ",6,0,0.0
+171,Just a couple of follow-ups. ,5,0,0.0
+172,"The first one, just a boring modeling one. ",8,0,0.0
+173,"Should we expect that 4,000 ounces of gold that you didn't sell over what you produced just flow through into the third quarter? ",25,0,0.0
+174,"And then the second one, just I mean – just on your West African portfolio, you gave us a little bit of an update on what you're doing there. ",29,0,0.0
+175,"I mean, what are the next key catalyst we should look for as you try and take these projects forward or look to take the projects forward? Thanks.
+
+Hi, Richard. ",30,0,0.0
+176,"Just a quick one, so the 4,000 [indiscernible] (18:58) timing and – that was the timing difference into the next month, no issues from that. Yes.
+
+Cheers. Thanks.
+
+Okay. ",30,0,0.0
+177,"And Richard regarding the West African portfolio, we've got that initial resource we announced at Doropo of 1.",19,0,0.0
+178,"3 million ounces, as indicated and inferred, of which 300,000 indicated and 1 million was inferred.
+
+",17,0,0.0
+179,"On Côte d'Ivoire side, it's really about drilling around those areas, [ph] the other (19:29) prospects, that's really what the first half of the year exploration is focused on. ",34,0,0.0
+180,"And the second half is in – focusing more on resource development to determine what we have there, and ideally lift that number towards a 2 million ounce mark. ",28,0,0.0
+181,"So, we can then make a decision, look at the economics of it and determine if we do have a project there or not.
+
+",24,0,0.0
+182,The same thing in Burkina Faso. ,6,0,0.0
+183,"It's really focusing around the Napelepera-Wadaradoo corridor, ignoring the difficult refractory sulfides and determining what we have there and doing further exploration on Napelepera East and West, which are all oxide, to again make the same call.
+
+Thanks. ",39,2,0.051282
+184,"Andrew, can you just remind me what your hurdle rates are for projects?
+
+",13,0,0.0
+185,"Look, we don't go into the detail of hurdle rates. ",11,0,0.0
+186,"But we'd like to see a minimum production of 120,000 to 130,000 ounces a year with costs below $800 an ounce.
+
+All in.
+
+Yeah.
+
+Okay. Thank you.
+
+Great. ",31,0,0.0
+187,Thank you much. ,3,0,0.0
+188,"Thank you very much, everyone, that listened in on the call today. ",12,0,0.0
+189,"If you've got any further questions or any clarification or anything, you've got our contact details, please feel free to contact us. ",24,0,0.0
+190,"Thank you very much.
+
+",4,0,0.0
+191,"Ladies and gentlemen, this concludes today's conference call. ",9,0,0.0
+192,Thank you very much for attending. ,6,0,0.0
+193,You may now disconnect your lines.,6,1,0.166667

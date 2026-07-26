@@ -1,0 +1,451 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,And our first question comes from Andrew Mikitchook of GMP Securities. ,11,0,0.0
+1,"Please go ahead, sir. ",4,0,0.0
+2,"Your line is now open.
+
+",5,0,0.0
+3,"Good morning gentlemen for the second time.
+
+",7,0,0.0
+4,"Good morning, Andrew.
+
+",3,0,0.0
+5,"Good morning, Andrew.
+
+Good morning.
+
+",5,0,0.0
+6,"Just two fairly short follow-up questions, somewhere near the back of, what is this, the Chairman's notes or something like this, Chairman's statement, it says your Chief Executive Officer appointment process is being reassessed, I think, is the correct wording that you're using or that you've chosen to use. ",53,2,0.037736
+7,"Is there anything you can add to explain that?
+
+",9,0,0.0
+8,"Yeah, look, we appointed a headhunting firm here in the UK, that's a global firm that presented candidates to the board. ",22,0,0.0
+9,We reviewed various candidates over the last few months and we reviewed the business that we're managing and the business that we want to grow. ,26,0,0.0
+10,"And at this point in time, with Andrew Pardey, with Pierre Louw and now with the appointment of Andy Davidson in business development, the board's view is that those three individuals can drive the existing business and drive the company forward for the business that we want to run over the coming years. ",54,0,0.0
+11,"And at this point in time, it's not a press – there's no pressing urgency for us to appoint a CEO.
+
+Okay. ",23,3,0.130435
+12,"And my second question was with the expansion that's coming, I'm not sure if it's more towards Andrew or what, but what level of impact on the existing operations would you expect, are you ever going to find yourself completely out of a primary crusher and down for one week or two weeks or something, which would have a real impact say on Q4 or Q1 of next year or something similar to that?
+
+",77,1,0.012987
+13,"Well, let me just start and Andrew can talk about the detail of the tie-in of the two plants and where that overlaps. ",23,0,0.0
+14,"But our guidance for next year in that mine plant does incorporate a pretty, I think, moderate or conservative view of tons throughput for next year at 6.",28,0,0.0
+15,1 million tons. ,3,0,0.0
+16,So we're saying that there's a fairly extended commissioning period next year. ,14,0,0.0
+17,"When you look at the plant that we've got now running at five million tons and commissioning starting early next year, maybe Andrew can talk about areas that there will be tie-ins and shutdowns or...
+
+",36,1,0.027778
+18,"Yeah, with the tie-ins of the existing plants and the new plant, any of the major tie-ins we're trying to schedule with when we'll have relined going under paved – underway in the existing circuit, so there is minimal disruption to the existing operation. ",45,1,0.022222
+19,"We're also installing a new primary crusher which will come in next year, but in the meantime we will have the conveyors going to the new [ph] core four stockpile (04:14) installed before that time and we do have some capacity to crush extra material on top of what we're feeding to the existing circuit to that [ph] core four (04:24) stockpile. ",66,1,0.015152
+20,"So if there was a delay in the crusher, we would still have feed for the new plant.
+
+",18,2,0.111111
+21,"So you are fairly confident you could minimize the outright impact by scheduling, is what you're coming back with?
+
+",20,2,0.1
+22,That is correct. ,3,0,0.0
+23,"The operations team on site and the construction team are working very closely together for all the tie-ins to ensure we minimize disruption.
+
+Right. ",24,0,0.0
+24,I think that's it. ,5,0,0.0
+25,I'll see if anyone else wants to ask any questions behind me. ,13,2,0.153846
+26,"Thank you gentlemen.
+
+",3,0,0.0
+27,Our next question comes from the line of David Haughton of BMO Capital Markets. ,14,1,0.071429
+28,"Please go ahead, your line is now open.
+
+",8,0,0.0
+29,"Hi, Josef and Andrew. ",4,0,0.0
+30,Thank you for giving us the opportunity for another go at you. ,12,0,0.0
+31,"Got a couple of questions just on the underground, I could see that during the quarter you had a combination of development ore and stoping ore, that the production that you're reporting, is that from a combination of both the development ore and the stoping ore, are you putting that development ore through the mills in other words?
+
+",59,1,0.016949
+32,"Yes, everything that we haul out of the underground is put through the plant, David.
+
+",15,0,0.0
+33,"Okay, that's good. ",4,0,0.0
+34,That's what I had presumed. ,6,0,0.0
+35,Behind your guidance of the 10 to 12 grams and you're commentary said that you're happy to stick with it. ,22,0,0.0
+36,"What are you seeing that makes you confident of getting on average that double-digit grade for this year?
+
+Okay. ",19,0,0.0
+37,So I'm looking here at the long section of the underground on Page 16. ,15,0,0.0
+38,"Is that the one that you're referring to?
+
+",9,0,0.0
+39,"I was referring to page – this is the record underground material movement, Slide eight.
+
+All right.
+
+",16,0,0.0
+40,"Breakdown in the graph between development ore and stoping ore.
+
+Yes, I see. All right. ",15,0,0.0
+41,"And from that stoping ore, what kind of grade you're seeing coming out of that? ",16,0,0.0
+42,"Are you differentiating between the grade that you're seeing in the development versus stoping?
+
+",15,0,0.0
+43,"Yes, we record those grades separately.
+
+",6,0,0.0
+44,"So what you're seeing then coming out of the stoping is clearly double-digit grade?
+
+",15,1,0.066667
+45,"In the stopes that we're going into now?
+
+Yes.
+
+",10,0,0.0
+46,"Yes, that's correct.
+
+Okay, good. ",6,0,0.0
+47,"And now thinking about that long section that I'd mentioned on Page 16 previously, what kind of timing do you have to get development and stoping ore out of that additional decline out of the Ptah decline? ",38,1,0.026316
+48,"Would you expect to get something out in 2013 there and what should we be thinking about as the kind of underground mining rates once you get both declines in full operation?
+
+",32,0,0.0
+49,Ptah will still be in a very major development phase next year. ,12,0,0.0
+50,We should hit the first part of the ore body later this year. ,13,0,0.0
+51,But then we need to get in there and drill it out and really understand that part of the ore body. ,21,0,0.0
+52,"So I'd rather be conservative on how we go with developing that northern part of the ore body.
+
+All right. ",21,0,0.0
+53,So – but the location of that decline had been driven by your initial sense of where the better grade was in the underground. ,23,1,0.043478
+54,Is this the kind of stuff that we're seeing at the Hapi Zone where you have the intersection of the flat line structures and the steeper structures? ,28,0,0.0
+55,"These are sort of things you're also looking at at the Ptah development?
+
+",14,0,0.0
+56,"The amount of – the small amount of drilling we have available out there is implying the same features are going on with geology.
+
+Okay. ",24,0,0.0
+57,And should we be able to see 0.,8,0,0.0
+58,"5 million tons per annum coming out of the underground once you get these two declines in operation?
+
+",18,2,0.111111
+59,"Well, the declines will have the capacity to be able to haul out over 0.",15,2,0.133333
+60,"5 million tons...
+
+Okay.
+
+...",4,0,0.0
+61,"with the existing decline, existing ventilation.
+
+Okay. ",7,0,0.0
+62,"That's good for me for now. Thank you.
+
+",9,0,0.0
+63,Our next question comes from the line of George Topping and Dave Hove of Stifel Nicolaus. ,16,3,0.1875
+64,Please go ahead. ,3,0,0.0
+65,"Your line is now open.
+
+",5,0,0.0
+66,"Great, thanks, George here. ",4,0,0.0
+67,"So, Josef, if you could or, Pierre, if you could just drill down on the costs for mining at the open pit and underground, the direct mining costs, the milling costs and the G&A. ",35,2,0.057143
+68,"and I'm trying to ascertain if there's – what – how many dollars have been sent into the capital account?
+
+",20,0,0.0
+69,"Yeah, I'm not sure whether you've gone through the report where we explained that we've now adopted IFRIC 20 adjustment for stripping. ",25,0,0.0
+70,"At this point, we are under-stripping, so we have no money going onto the capital account. ",16,0,0.0
+71,So – and then looking forward for probably the mining plant the next I'd say 12 months from now probably still under-stripping before we're getting into stripping where we can start recognizing an asset. ,35,0,0.0
+72,"So at this point, there's nothing in there. ",9,0,0.0
+73,"There was – although there was the last amount of money from the previous asset that we – the deferred assets that we had that we wrote back in this quarter that was reported in the cash box.
+
+",36,0,0.0
+74,"And how much was that?
+
+",5,0,0.0
+75,"It was about US$5 million.
+
+",6,0,0.0
+76,"Just US$5 million, okay. ",5,0,0.0
+77,"And our models are cash-based, so just looking at the mining cost on a per-ton basis for open pit and underground, what were they... ",24,0,0.0
+78,"[indiscernible]
+
+(10:57) in front of me at the moment, the ounces numbers, I mean it's just a simple calculate back on the ounces and...
+
+",26,0,0.0
+79,"Yeah, I can get the total; obviously, I can work out the total cost per ton. ",16,0,0.0
+80,"But to break it up into mining and milling, so as I can apply different cost inflations to those different parts of your operations, would really need to split it out into direct.
+
+",33,0,0.0
+81,"There we do so open pit mining tons, we show underground mining tons and mill tons and we show the cost per ounce for every item. ",26,0,0.0
+82,"So it is open. It is there.
+
+Okay.
+
+",8,0,0.0
+83,"If you're looking at the title on Page three, you should be able, George, to get the numbers you're looking for.
+
+Okay. ",24,0,0.0
+84,"Well, I would rather go to detail on Page 16.
+
+",10,0,0.0
+85,"Page three, I think you've got a table there that covers your tons and costs, cost is per ounce, but you should be able to get there.
+
+",28,0,0.0
+86,"All right, what's...
+
+Dave Hove.
+
+",6,0,0.0
+87,"Yeah, this is Dave Hove on the line. ",8,0,0.0
+88,"For underground, how much did you capitalize for underground?
+
+",9,0,0.0
+89,"Sorry, what was that?
+
+",4,0,0.0
+90,"On the development cost?
+
+",4,0,0.0
+91,"In terms of – for underground, how much in terms of millions do you capitalize for underground costs?
+
+",17,0,0.0
+92,"We capitalize the sections that we are developing, that's pure development sections. ",13,0,0.0
+93,"We capitalize that amount under work in process and so, we have an ore body that that relates to and we will bring it back to the income statement over those ounces that it relates to.
+
+",36,3,0.083333
+94,"So how much for the quarter?
+
+",6,0,0.0
+95,"We have capitalized during – yeah, we have capitalized – during the six months, we've capitalized the underground, I think if you look at the depreciation schedule, note number nine, you'll see there that we've capitalized about US$54 million in mine development properties for the underground which we are now writing back on the ounces that we declared in January.
+
+I see. ",64,0,0.0
+96,"That $54 million is up for the six months?
+
+Yeah. ",10,0,0.0
+97,"And we had – it's there in Q1 and we back that out, can we?
+
+",15,0,0.0
+98,"Yeah, if you just look at the growth that we've put in, in the mining development, there's a portion there of that $53 million, $54 million that belongs to our previous exploration. ",34,0,0.0
+99,And also there's a portion in there that belongs to capital. ,12,0,0.0
+100,So those items have now come out of work-in-process and we are now writing them off. ,16,0,0.0
+101,"On the ounces, the exploration of the ounces of the ore body and then the underground capital that we've spent we are writing back on the underground ounces.
+
+All right. ",31,0,0.0
+102,"Well, we can try and take – we'll try again and take this off line as we did Q1 because it's quite – can be difficult to get to the actual cash basis which is the basis for our valuation.
+
+",40,1,0.025
+103,"Can I just ask one more question and that's on the labor disruption at the mine that was subsequent to quarter end, just wondered how was it settled, was there additional compensation or benefits that are to be paid?
+
+",40,2,0.05
+104,We don't ever want to go into the real specifics apart from to say that the 30 people that caused the trouble to start with have been suspended and are being investigated by the Ministry of Labor. ,38,1,0.026316
+105,"Our employees have received the government instructed 15% increase to salary and the majority – well, have 1,100 odd employees, apart from the 30 that are suspended, the rest are back at work and happy to be working.
+
+Right. ",39,1,0.025641
+106,"So it's just a 15% in Egyptian pounds and no additional benefits or anything like that that would add to cost in the back half?
+
+",26,0,0.0
+107,"Nothing material, no.
+
+Great. ",4,0,0.0
+108,"When does that 15% take effect, Josef?
+
+July.
+
+July, okay.
+
+",10,0,0.0
+109,"All other allowances are being paid in accordance with the law.
+
+Great. ",12,0,0.0
+110,That's for me. ,4,0,0.0
+111,"Are you done, Dave?
+
+",4,0,0.0
+112,"Yeah, just one last question on underground mining. ",8,0,0.0
+113,"When I back out the Ptah cost, I'm getting like, sub $30 – and I remember from the last call, you're saying they are like hundred or so dollars. ",30,0,0.0
+114,"What's – am I understanding it correctly or are you capitalizing like $70 of it?
+
+",15,0,0.0
+115,"No, I think there might be an error in that calculation. ",11,0,0.0
+116,Our guidance has always been around $70 to $80 a ton. ,11,0,0.0
+117,"I think there might be something there, Dave, that we need to have a look at.
+
+",16,0,0.0
+118,"Okay, all right. ",3,0,0.0
+119,"Great, we'll take that off line. ",7,0,0.0
+120,"Thanks, Pierre and Josef.
+
+",4,0,0.0
+121,"Why don't you shoot through your cards to Pierre and he can have a look at them.
+
+",18,0,0.0
+122,"Right up, will do.
+
+Thank you. ",6,0,0.0
+123,Our next question comes from the line of Andrew Mikitchook of GMP Securities. ,13,2,0.153846
+124,Please go ahead. ,3,0,0.0
+125,"Your line is now open.
+
+Hi, gentlemen. ",7,0,0.0
+126,Unfortunately my question has escaped from me. ,7,0,0.0
+127,"I will – I'll email it through and we'll sort out.
+
+",12,1,0.083333
+128,"All right, Andrew.
+
+",3,0,0.0
+129,"Have a good day.
+
+Thank you.
+
+",6,0,0.0
+130,And our next question comes from the line of Damien (sic) [Daniel McConvey] of Rossport. ,15,1,0.066667
+131,Please go ahead. ,3,0,0.0
+132,"Your line is open.
+
+Hi, everyone. ",6,0,0.0
+133,"Just – and I might have missed the beginning of it, but just – wouldn't mind going through what has to be done phase two cost wise with all the – as you can appreciate this concern about CapEx in a – and being there in March, you're waiting for the contractor to get started, I think in a building one of the plants there, can you just give us maybe a more detailed description of what's going on and what exposure there is for any CapEx escalations in completing phase two?
+
+",91,1,0.010989
+134,"You've got the breakdown of the cost areas right and if we're talking about stage four...
+
+",18,0,0.0
+135,"Stage four, sorry.
+
+",3,0,0.0
+136,"Yes, US$138 million – it's on page six of the quarterly. We're $138.",15,0,0.0
+137,7 million into stage four. ,5,0,0.0
+138,We have broken down for you where we're at in the four or the three main areas. ,18,0,0.0
+139,"At the moment, US$287 million is the budget. ",9,0,0.0
+140,We see it's still a fairly valid estimate. ,9,0,0.0
+141,Contingencies are generally 10% over and above that budget. ,9,0,0.0
+142,We haven't seen the contingency threatened or use of the entire contingency threatened as yet. ,16,2,0.125
+143,"We'll regard at the end of the quarter, that's Q3, how we see our budget to completion. ",19,0,0.0
+144,"But at the moment, we see the main, the big ticket items are either there or on the way there. ",20,0,0.0
+145,And budget will probably be or performance versus budget will probably be driven by the timeliness of delivering the project. ,20,3,0.15
+146,"If we're still constructing in Q2 and Q3 next year, that's when we'll be going past budget.
+
+Until what?
+
+",22,0,0.0
+147,"Rather than any single items being above budget.
+
+Right. ",9,0,0.0
+148,"Well, that's where my main concern is, just timing of the, just tell me where have they – they were behind when we were there in March in terms of getting started, just what's happened since then and if we saw pictures here, what would they kind of show us?
+
+",51,3,0.058824
+149,You'd see the major concrete works having come out of the ground. ,13,0,0.0
+150,"Mill pedestals being completed, raw order pumps down, the power stations complete and approaching commissioning. ",15,0,0.0
+151,"So April, May and June were very good months for construction.
+
+",11,0,0.0
+152,"And in terms of the underground cost, I know Egypt's depressed right now, so it should be helping out from a labor standpoint, but are you getting many – much escalation from what you expected in terms of the local contracts?
+
+No.
+
+Okay. ",43,3,0.069767
+153,"So your confidence level in bringing this in roughly in-line is the same as it would have been a few months ago?
+
+",22,1,0.045455
+154,"Look, April, May and June were the months that we needed to have to get the construction, some momentum beyond construction. ",21,0,0.0
+155,It's always difficult to gauge exactly how you're going when you're in the middle of summer and things were pretty tired and look badly. ,27,2,0.074074
+156,"But I think we're there or thereabouts from beginning commissioning in Q1.
+
+",13,0,0.0
+157,"Is there are any key items, I think you have them all in advance, but is there any key physical items that you're waiting for?
+
+",26,0,0.0
+158,"The critical path items, the order pipeline, but that's more execution rather than delivery of pumps and then delivery of the primary crushers is not scheduled until – well, we won't actually get that in and completed until Q2. ",40,0,0.0
+159,But we are able to crush ahead of where we need to be with the existing crusher that can actually run up towards 10 million tons. ,26,0,0.0
+160,"So whilst it's critical to get it completed, that's something that stuff is commissioning the second plant.
+
+Okay. ",20,0,0.0
+161,"In the contract you were waiting for some response from, the main contracts, the British one, they have responded now and are – satisfactorily – you're satisfied with what you're doing now?
+
+",32,2,0.0625
+162,"I'm not sure what you're referring to. I mean...
+
+",11,0,0.0
+163,"Well, there was one main British general contractor, I have to get the name of it and we...
+
+",18,0,0.0
+164,"We used JBM for – on the – we would initially engage them for EPCM contract.
+
+Right.
+
+",15,0,0.0
+165,"That has become more of a – that's been re-styled to be more AMP and less CNM and we're doing more of the CNM.
+
+",25,0,0.0
+166,And our next question comes from the line of George Topping and Dave Hove from Stifel Nicolaus. ,17,3,0.176471
+167,Please go ahead. ,3,0,0.0
+168,"Your line is now open.
+
+Yeah, great. Thanks. ",8,0,0.0
+169,"Hey, Josef, we took the time there just to recheck the calculations. ",12,0,0.0
+170,Maybe you can help us with it. ,7,0,0.0
+171,"So that's US$50 a ton – US$50 an ounce underground mining times the full production of 67,422 ounces. ",21,0,0.0
+172,So that gets US$3.,5,0,0.0
+173,3 million for the underground. ,5,0,0.0
+174,"So if we divide that by 116,000 tons, which is the underground development, and the underground stopes, that gives us US$29 a ton. ",25,0,0.0
+175,"Are we making a mistake somewhere there or what are we missing?
+
+",12,0,0.0
+176,It just sounds low. ,4,0,0.0
+177,"I'll have to look at that number, George. ",9,0,0.0
+178,It does just sound – doesn't sound right. ,8,0,0.0
+179,"And I would think it'll be more than double that.
+
+",11,0,0.0
+180,"Yeah, if you took just the underground stopes and excluded the underground development, it would be US$52 a ton. ",20,0,0.0
+181,"But then the total gold produced wouldn't be the right number because the underground development ore is going through the plant.
+
+",22,0,0.0
+182,"Okay, maybe the information you have there is not sufficient in calculating the underground, but we can have a look at that when you send your email through.
+
+Perfect. Thanks, Pierre. Thanks, all. Bye.
+
+Okay.
+
+",35,0,0.0
+183,Our next question comes from the line of Andrew Mikitchook of GMP Securities. ,13,2,0.153846
+184,Please go ahead. ,3,0,0.0
+185,"Your line is now open.
+
+",5,0,0.0
+186,"Hi, sorry, just one more question. ",6,0,0.0
+187,Somewhere in here there's a note about the dump leach and saying that you are conserving carbon capacity I think is the conclusion that came out of that. ,29,1,0.034483
+188,"So obviously, we should imply for at least the balance of the year until your new carbon regeneration kiln shows up that you will have less production from the dump leach?
+
+Yes, Andrew. ",33,1,0.030303
+189,That is correct. ,3,0,0.0
+190,We've restricted the flowback from the dump leach. ,9,1,0.111111
+191,"So the numbers that you're seeing reported in there use those.
+
+",12,0,0.0
+192,"And sorry, restricted the flows, so you're just accumulating gold and solution?
+
+Correct. ",14,1,0.071429
+193,"Yeah, that is correct.
+
+Okay. ",5,0,0.0
+194,"And this is still just all oxide right, there's no – there's been no transition material or significant amount of sulfides being...
+
+",23,0,0.0
+195,"No, oxide material that goes onto the dump leach, Andrew.
+
+",10,0,0.0
+196,"Right, so – and there's no opportunities with the transition sulfides, with the dump leach?
+
+No, no.
+
+No, okay. Thank you.
+
+",21,0,0.0
+197,"As there are no further questions, I'll hand the call back to Josef El-Raghy for closing comments.
+
+",18,0,0.0
+198,"Okay, thank you. ",3,0,0.0
+199,We've rounded up a pretty good operational quarter with a sound financial performance as well. ,16,0,0.0
+200,"We'd say that despite – or see that sort of setting up us for a good second half of the year with performance both on operational and financial front should exceed what we did in the first half.
+
+",38,0,0.0
+201,The fuel discussion has gone back and forth amongst quite a few people today. ,14,0,0.0
+202,"I think the bottom line is that you know what the best and worst case scenario for the company is with the cash costs that as you've seen in this quarter being US$565 million and US$729 million, very much in line with our full-year guidance of US$550 million and US$700 million. ",56,1,0.017857
+203,We'll resolve the way we sit within that range over the back end of the year. ,17,0,0.0
+204,"It will change our margin, but it doesn't change the projects that we're working on and it doesn't change our ability to place stage four and complete stage four out of cash flow.
+
+",36,0,0.0
+205,"So we should exit the year in a far better position than we entered it, both on production profile outlook and cash balance, which is how we intend to continue to manage the business and we will look forward to updating you further at the end of Q3. Thank you.",50,0,0.0

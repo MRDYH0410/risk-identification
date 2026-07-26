@@ -1,0 +1,343 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"For opening remarks and introductions, I will turn the call over to Paul Flanders, Chief Financial Officer. ",17,2,0.117647
+1,"Please go ahead, sir.
+
+Good morning. ",6,0,0.0
+2,"By now you should have access to our earnings announcement released earlier this morning, which is also available on our website at www.carrols.",24,0,0.0
+3,"com, under the Investor Relations section.
+
+",6,0,0.0
+4,"With that said, I will now turn the call over to the President and CEO of Carrols Restaurant Group, Dan Accordino.
+
+",21,0,0.0
+5,"Thanks, Paul, and good morning, everyone. ",6,0,0.0
+6,"We are pleased to report that our sales trends improved in the third quarter of 2014, as we posted a solid 3.",22,0,0.0
+7,"3% increase in comparable restaurant sales, our best quarter in almost two years. ",13,0,0.0
+8,"And despite the headwind from more than a 30% increase in beef prices compared to the third quarter of 2013, we were able to increase restaurant-level EBITDA, adjusted EBITDA and our overall restaurant and EBITDA margins, due largely to operational improvements that we've made over the past year at the restaurants acquired from Burger King Corporation back in 2012.
+
+",60,0,0.0
+9,Total restaurant sales increased 6.,5,0,0.0
+10,"8% from the third quarter of 2013, and the strength of our comparable sales increased, sales from the 29 BURGER KING restaurants that we had acquired through the end of the third quarter, offset somewhat by net closings of 14 restaurants over the past year.
+
+",45,0,0.0
+11,"BURGER KING's menu strategy continues to center on a balanced marketing approach, with refreshed value offerings across the menu. ",20,0,0.0
+12,"The 2 for $5 mix-and-match lineup continues to have traction, and during the third quarter featured the Extra Long BBQ Cheeseburger, a Mushroom & Swiss BIG KING and the Spicy Original Chicken Sandwich. ",32,0,0.0
+13,"Premium offerings included the BBQ Bacon WHOPPER, the A.1. ",10,0,0.0
+14,"Bacon Cheeseburger and the Mushroom & Swiss Bacon WHOPPER.
+
+",8,0,0.0
+15,"In August and September, we benefited from the short but successful return of Chicken Fries for a limited time promotion in response to a social media campaign. ",27,0,0.0
+16,"And most recently, BURGER KING began promoting its Chicken Nuggets at $1.",12,0,0.0
+17,49 in early October. ,4,0,0.0
+18,"This attractive value offering has been well received by customers and is driving strong sales trends as we start the fourth quarter.
+
+",22,0,0.0
+19,"Turning to profitability, restaurant-level EBITDA increased $1.",7,0,0.0
+20,"9 million, or 10.2%, to $20.",7,0,0.0
+21,5 million in the third quarter of 2014. ,8,0,0.0
+22,Restaurant-level EBITDA margin increased 34 basis points versus the prior year period. ,12,0,0.0
+23,"The increase in restaurant-level EBITDA included an $800,000 contribution from the restaurants that we have acquired in 2014. ",19,0,0.0
+24,"The year-over-year improvement also reflected higher EBITDA from our restaurants acquired in 2012, due to their strong sales performance in the third quarter of this year, improved management of food costs and the impact from the closing underperforming restaurants over the past year.
+
+",43,0,0.0
+25,"However, EBITDA at our legacy restaurants declined $665,000 and restaurant-level EBITDA margins decreased 109 basis points due mostly to pressures from significantly higher beef prices compared to the prior year quarter. ",32,0,0.0
+26,"Considering that the increase in beef costs negatively impacted margins by approximately 200 basis points, we were generally pleased with our overall results, given the significant headwind.
+
+",27,0,0.0
+27,"During the third quarter, we continued to put the $67 million of net proceeds from the equity offering completed earlier this year to work. ",24,0,0.0
+28,"We remodeled 25 restaurants during the third quarter, and we now expect to complete 100 to 110 remodels for the full year. ",22,0,0.0
+29,"We also accelerated our expansion strategy, and during 2014 have completed the acquisition of 123 BURGER KING restaurants in five separate transactions.
+
+",22,0,0.0
+30,"During the third quarter of 2014, we completed 2 acquisitions for a total of 25 restaurants, including 4 restaurants in the Pittsburgh market, and 21 restaurants in Western New York. ",30,0,0.0
+31,"In early October, we completed the acquisition of 30 restaurants in Eastern North Carolina. ",14,0,0.0
+32,"And as announced in this morning's release, we just yesterday completed our previously announced acquisition of 64 BURGER KING restaurants from Heartland Food. ",24,0,0.0
+33,"These restaurants are primarily located in or around the Nashville, Tennessee; Springfield, Illinois; Terre Haute, Indiana; and Evansville, Indiana markets. ",20,0,0.0
+34,"As of today, we are operating 675 BURGER KING restaurants across 15 states.
+
+",13,0,0.0
+35,"Generally, our near-term attention will turn to the integration of these recently acquired restaurants, as we implement our operating systems and focus on improving the operating and financial performance of these restaurants. ",32,0,0.0
+36,"We believe that there will be opportunities to selectively acquire additional restaurants in the future as we execute our long-term growth plan.
+
+",22,1,0.045455
+37,"In short, sales improved in the third quarter and our results were better, despite the significant headwind from commodity inflation. ",20,0,0.0
+38,"We have made significant strides this year in executing our expansion strategy and building momentum as we position the company for future growth.
+
+",23,0,0.0
+39,"I'll now turn the call over to Paul, to continue our financial review.
+
+Thanks, Dan. ",16,0,0.0
+40,Restaurants sales increased 6.8% to $179.,7,0,0.0
+41,8 million in the third quarter of 2014 from $168.,10,0,0.0
+42,3 million in the prior year period as comparable restaurant sales increased 3.,13,0,0.0
+43,3% compared to a 0.,5,0,0.0
+44,4% gain in the prior year period. ,7,0,0.0
+45,Comparable restaurant sales increased 2.,5,0,0.0
+46,7% at our legacy restaurants and increased 4% at the restaurants acquired in 2012. ,14,0,0.0
+47,The 29 restaurants acquired through the end of the third quarter this year added $7.,15,0,0.0
+48,"8 million in sales for the quarter.
+
+",7,0,0.0
+49,"Our average check was 8% higher compared to the third quarter of 2013, however, customer traffic decreased 4.7%. ",19,0,0.0
+50,"Guest traffic was lower, in part, due to fewer low-price deals such as the $0.",15,0,0.0
+51,"50 ice cream cone that, in 2013, were aimed primarily at driving traffic.
+
+",13,0,0.0
+52,Adjusted EBITDA increased $9.,4,0,0.0
+53,"9%, $1 million, to $11.",5,0,0.0
+54,1 million in the third quarter of 2014 compared to $10.,11,0,0.0
+55,"1 million in the prior year, and adjusted EBITDA margin increased modestly to 6.",14,0,0.0
+56,2% during the quarter. ,4,0,0.0
+57,"Restaurant-level EBITDA increased 10.2%, or $1.",7,0,0.0
+58,"9 million, to $20.",4,0,0.0
+59,"5 million, and restaurant-level EBITDA margins increased 34 basis points. ",10,0,0.0
+60,"Restaurant-level EBITDA margins decreased 109 basis points at our legacy restaurants due to commodity cost pressures and higher wage rates, offset somewhat by lower local advertising expenditures.
+
+",27,2,0.074074
+61,"However, restaurant-level EBITDA margins at the restaurants acquired in 2012 improved 223 basis points due to a strong 4% comparable restaurant sales increase, more effective operational controls, and the favorable impact from closing underperforming restaurants over the past year.
+
+",39,1,0.025641
+62,"On an overall basis, cost of sales increased 30 basis points as a percentage of sales. ",16,0,0.0
+63,"As Dan pointed out, ground beef prices were up 32% from the third quarter last year, negatively impacting cost of sales by approximately 200 basis points. ",26,0,0.0
+64,"The impact of this was largely offset by the improved controls of the 2012 acquired units, cost of sales as a percentage of sales for those restaurants actually decreased 28 basis points compared to our prior year period, and were within 59 basis points of our legacy restaurants. ",48,0,0.0
+65,"On an overall basis, cost of sales also benefited somewhat by an effective price increase of 2%, and by lower promotional discounting.
+
+",22,2,0.090909
+66,"The effect of the restaurants acquired through the end of the third quarter of 2014 did not have a material impact in overall restaurant EBITDA margins, given their minor contribution in the third quarter. ",34,0,0.0
+67,"I will just say, that as we expected, there are clearly opportunities to make improvements as we move forward with the integration of these restaurants.
+
+",25,3,0.12
+68,General and administrative expenses were $10 million or 5.,9,0,0.0
+69,6% of sales in the third quarter of 2014 compared to $8.,12,0,0.0
+70,7 million in the third quarter of 2013 or 5.2% of sales. ,13,0,0.0
+71,"Included in the third quarter of 2014, G&A expenses was $412,000 of acquisition and integration costs.
+
+",18,0,0.0
+72,Depreciation and amortization expense was $9.,6,0,0.0
+73,"3 million, an increase from $8.",6,0,0.0
+74,"5 million in the third quarter of 2013, due primarily to remodeling initiatives over the trailing 12 months and due to our acquisition activity. ",24,0,0.0
+75,Interest expense was flat at $4.,6,0,0.0
+76,"7 million for the quarter.
+
+",5,0,0.0
+77,Our net loss was $1.,5,0,0.0
+78,7 million or $0.,4,0,0.0
+79,"05 per diluted share, on a diluted share base of 34.",11,0,0.0
+80,"8 million shares, compared to a net loss of $2.",10,0,0.0
+81,8 million in the prior year period or $0.,9,0,0.0
+82,"12 per diluted share on a diluted share base of 23 million shares.
+
+",13,0,0.0
+83,"The net loss in the third quarter of 2014 included acquisition and integration cost, along with impairment and other lease charges, which in total were $1.",26,0,0.0
+84,4 million or $0.,4,0,0.0
+85,02 per diluted share after tax. ,6,0,0.0
+86,The net loss in the third quarter of 2013 included impairment and other lease charges of $1.,17,0,0.0
+87,1 million or $0.,4,0,0.0
+88,"03 per diluted share after tax.
+
+",6,0,0.0
+89,"In 2014, the tax benefit includes no Work Opportunity Tax Credits for the year, since these incentives have not been extended since expiring at the end of 2013. ",28,0,0.0
+90,The effective tax benefit was 60.,6,0,0.0
+91,5% in the third quarter compared to 38.,8,0,0.0
+92,6% in the third quarter last year. ,7,0,0.0
+93,The tax benefit in the third quarter this year was impacted by $1.,13,0,0.0
+94,"2 million, or $0.",4,0,0.0
+95,"03 per share, for additional 2013 WOTC tax credits not approved until 2014 due to a lag in certifications by the respective state agencies.
+
+",24,2,0.083333
+96,"At the end of the quarter, our cash balances were $63.",11,0,0.0
+97,"3 million, including $20 million of restricted cash held as collateral for our revolving credit facility. ",16,0,0.0
+98,Total outstanding debt was $158.,5,0,0.0
+99,"7 million at quarter end, which decreased about $0.",9,0,0.0
+100,3 million from last quarter. ,5,0,0.0
+101,"While our cash balances have increased considerably following the completion of the equity offering, we have closed two additional acquisitions since the end of the third quarter for a total outlay of $38.",33,0,0.0
+102,"2 million, including approximately $13.",5,0,0.0
+103,5 million for the purchase of 12 fee-owned properties. ,9,0,0.0
+104,"We intend to enter into sale/leasebacks for most of this real estate and except to complete many of these before the end of the year.
+
+",26,0,0.0
+105,Capital expenditures in the third quarter of 2014 totaled $14.,10,0,0.0
+106,"1 million, including $10 million for restaurant remodeling. ",8,0,0.0
+107,Cash expenditures for the acquisition of the 25 restaurants in the third quarter of 2014 were $12.,17,0,0.0
+108,"3 million, including $1.",4,0,0.0
+109,"1 million for real estate.
+
+",5,0,0.0
+110,"Lastly, we've updated our 2014 guidance as follows: Sales trends are expected to be better than our previous estimates and have also been updated for the recent acquisitions. ",29,0,0.0
+111,Total restaurant sales are now expected to be $690 million to$700 million compared to our previous guidance of $665 million to $675 million. ,24,0,0.0
+112,"This includes the comparable restaurant sales increase for the year of 0% to 1% versus our previous estimate of negative 1% to 0%.
+
+",23,0,0.0
+113,Commodity costs are now expected to increase to approximately 5% compared to our previous estimate of 3% to 4%. ,19,0,0.0
+114,"This change primarily reflects the persistently high beef costs that we are experiencing in the second half of 2014.
+
+",19,0,0.0
+115,"General and administrative expenses are still expected to be approximately $37 million to $39 million, excluding stock compensation costs. ",19,0,0.0
+116,"Adjusted EBITDA is projected to be $36 million to $38 million compared to $36 million to $40 million previously estimated.
+
+",20,0,0.0
+117,"Our annual effective income tax benefit is estimated to be 36% to 38%, excluding the non-recurring – the 2013 WOTC adjustments in the third quarter. ",24,0,0.0
+118,"This rate also excludes any WOTC credits for 2014 new hires since these hiring incentives have not been reinstated or extended by congress.
+
+",23,0,0.0
+119,"Capital expenditures, excluding acquisitions, are expected to approximately $55 million to $58 million including $38 million to $40 million for remodeling a total of 100 to 110 restaurants in 2014 and $4 million for costs to scrape and rebuild three restaurants.
+
+",41,0,0.0
+120,Cash expenditures are expected to be approximately $50.,8,0,0.0
+121,"9 million, excluding inventory, for the purchase of 123 BURGER KING restaurants that have been completed through November 5, 2014. ",20,0,0.0
+122,Such expenditures include approximately $14.,5,0,0.0
+123,"6 million for the purchase of fee-owned real estate.
+
+",9,0,0.0
+124,"Proceeds from sale/leasebacks are anticipated to be approximately $16 million to $18 million, including $6.",16,0,0.0
+125,5 million completed through the third quarter. ,7,0,0.0
+126,"And lastly, we have closed 12 restaurants in 2014, excluding relocations, and we expect to close another 6 to 8 restaurants at the very start of fiscal 2015.
+
+Yeah. ",29,0,0.0
+127,Good morning guys and congrats on the nice acceleration in comps. ,11,0,0.0
+128,"I wanted – if you could give us a little bit more color on how some of the markets you've recently acquired over the past year are progressing, both on a sales and profitability basis.
+
+Yeah. Sure, Will. This is Dan. ",41,0,0.0
+129,"The initial acquisitions that we did in Fort Wayne, Indiana and Pittsburgh are coming along nicely. ",16,0,0.0
+130,We've had those for a little bit longer. ,9,0,0.0
+131,"Each were four-store acquisitions, and they've been assimilated quite well. ",11,0,0.0
+132,"The 21 restaurants in Western New York, we knew would be a bit easier to acquire, because that we've known the operator and for quite some time, and the food cost has already been lowered by roughly 75 basis points in just the few months that we've owned them.
+
+",51,2,0.039216
+133,"The last acquisition, [ph] one week (16:06), the Heartland deal, we just did yesterday. ",15,0,0.0
+134,"So, I have no comment in the Western Carolina acquisition, it's only three weeks old, so it's premature to determine at this point how far along it is.
+
+Got you. ",32,0,0.0
+135,I appreciate it [indiscernible] (16:20). ,6,0,0.0
+136,"As you look at your cash and debt levels, what are your future plans for acquisitions?
+
+",16,0,0.0
+137,"Well, as we said in the call, I mean, I think our focus in the short-term here, clearly, is to be integrating and improving the P&L metrics on the units we just acquired. ",34,2,0.058824
+138,"In the last three weeks, we've acquired almost 100 stores. ",11,0,0.0
+139,"So, I think, our short-term focus clearly is going to be on that. ",13,1,0.076923
+140,"[ph] And I take a look forward more (16:52), maybe we'll do some small deals between now and the refinancing, but I think you won't see us do anything large between now and then.
+
+Got you. ",39,0,0.0
+141,"And last question from me, on quarter-to-date trends, you mentioned the new promotions in October. ",15,1,0.066667
+142,It helped to move comps up a little bit. ,9,0,0.0
+143,"I didn't know if you could comment on what that looked like relative to what we saw in 2Q – I'm sorry in 3Q?
+
+",25,0,0.0
+144,"The October trends are higher than our third quarter cash, we're around about 5% in October.
+
+",17,0,0.0
+145,"We'll go next to Bryan Hunt with Wells Fargo.
+
+",10,0,0.0
+146,"Hi, it's David Colgan for Bryan. ",7,0,0.0
+147,"One question on the traffic, I noticed that it improved sequentially quarter-over-quarter, but still is down at 4.7%. ",19,0,0.0
+148,"Can you address that and how you're thinking about that going forward, is that just something that you will resolve with increased promotions or are there some other levers you can pull there?
+
+",34,1,0.029412
+149,"I think – this is Dan, I think, the traffic certainly is going to be a function of the marketing calendar and we've seen a significant traffic improvement with the $1.",31,0,0.0
+150,49 Nugget promotion. ,3,0,0.0
+151,"And the fourth quarter marketing will continue to be aggressive and the first part of 2015 as far as the plan that we've seen so far, will be a good mix between traffic-generating tactics as well as a continuation of the 2 for $5 mix-and-match.
+
+",46,1,0.021739
+152,"We'll take our next question from Ken Bann with Jefferies.
+
+Good morning. ",13,1,0.076923
+153,"I was just wondering, the lowering of the top end of guidance for EBITDA, is that primarily because of higher commodity cost or is there something else that's increasing costs in the year?
+
+",34,0,0.0
+154,"No, it's primarily being driven by these higher beef prices, when we hit the – at the time of the last call, which is obviously when we issued our last guidance, beef prices were running more – they were up from the prior year, but they were probably $0.20 to $0.",51,0,0.0
+155,25 lower a pound than where they are right now. ,10,0,0.0
+156,"They jumped up very shortly after the call, unfortunately. ",9,1,0.111111
+157,"So, a lot of this – effectively what's happening in the guidance is we've obviously added a lot more stores for the fourth quarter, and the increased EBITDA effect from this has been offset by the higher beef prices.
+
+Okay. ",41,0,0.0
+158,"And can you give us any idea what your outlook at this point is for next year for beef costs?
+
+",20,0,0.0
+159,"Well, we don't -
+
+We don't – oh, go ahead, Paul.
+
+",12,0,0.0
+160,"Go ahead, go ahead.
+
+",4,0,0.0
+161,"We don't obviously purchase the beef; it's just purchased by the co-op, but based upon the intelligence that we're getting currently in terms of the forecast, we're looking at beef to be roughly the same as what it is currently at least for the first six months of next year, where it's going to be a pretty significant increase over the first six months of 2014.
+
+Right, okay. ",73,2,0.027397
+162,"And then, in the table that you gave on the average weekly sales, you gave the weekly sales for the restaurants acquired in 2014, I assume that doesn't include the ones you just acquired and – correct me if I'm wrong in that – and then could you comment on what are the – what's the AUV of the restaurants that you just acquired?
+
+Yeah. ",65,1,0.015385
+163,What was in the table is the average – I think it was even a partial quarter – but it was for the 29 restaurants that we actually had closed either in the late second or in the third quarter. ,38,0,0.0
+164,"And as you can see in the table, those average sales are higher than either our legacy or the restaurants acquired in 2012, which is more a function of those particular transactions.
+
+",32,0,0.0
+165,"The restaurants in Fort Wayne, the four restaurants there, are, I would say, a sort of average restaurants – $1 million, $2 million kind of volumes. ",25,0,0.0
+166,"The four units we've picked up in Pittsburgh are – what's – partly what's driving that higher volume, because those restaurants average about $1.5 million. ",27,0,0.0
+167,"So, you will see that come down as we layer in these additional 94 restaurants, particularly because the Heartland units are a little bit – their lower volumes – probably between $1 million and $1.",33,0,0.0
+168,"1 million on average.
+
+Okay. ",5,0,0.0
+169,"And I would presume that, in that table below that, when you have the restaurant-level EBITDA margin, I would presume then that the Pittsburgh restaurants probably have pretty high margins and that's why that restaurant-level margin for those restaurants is pretty high?
+
+Yeah. ",44,2,0.045455
+170,"It's the Pittsburgh restaurants, as well as, I mean, the major acquisition was the Western New York; those are also higher, so the higher volume restaurants and higher margin units.
+
+Okay.
+
+",32,0,0.0
+171,"And you'll – but you'll see that come down as well.
+
+Right, okay. Okay, understood. ",16,0,0.0
+172,"Okay, thank you very much.
+
+",5,0,0.0
+173,"We'll go next to Brian Vaccaro with Raymond James.
+
+",10,0,0.0
+174,Good morning guys. ,3,0,0.0
+175,Just a couple of quick ones from me. ,8,0,0.0
+176,I wanted to revisit your comments on menu pricing. ,9,0,0.0
+177,Can you – I think you said you took 2% in the current quarter. ,13,0,0.0
+178,"Can you just talk about how much pricing was in the menu in the third quarter and what we should expect in the fourth quarter?
+
+",25,0,0.0
+179,"Yeah, the 2% was not taken – it's cumulative effect of some pricing we've taken over time. ",18,0,0.0
+180,"So, there was about 2% effective price in the third quarter and much of that's carrying into the fourth at this point.
+
+Okay. All right. ",26,0,0.0
+181,That's helpful. ,3,0,0.0
+182,"And then, on the acquisition cost you called out here in third quarter, how much are the acquisition costs expected to be and just confirm that those acquisition costs are in your G&A forecast for the year?
+
+",38,0,0.0
+183,Those costs are not in the G&A forecast. ,9,0,0.0
+184,"I can't – at this point right now, I can't tell you what the projection is for those. ",19,0,0.0
+185,"But there is – some of the transaction costs, clearly for the units we just closed in the fourth quarter, are probably in the number already because legal fees and environmental work and so forth has already been paid for.
+
+Sure. Okay. ",41,0,0.0
+186,"All right, and then just one -
+
+I think the bigger effect in the fourth quarter is going to be from – we've got probably 150 people will be out in these restaurants over the next 7 days or 10 days as we put our systems in.
+
+Okay. ",48,0,0.0
+187,"All right, and then just one quick last one. ",9,0,0.0
+188,"Paul, do you have the ending unit counts at the end of the quarter by class of stores, the legacy, and the class of 2012? ",25,0,0.0
+189,"I think they were 25 in 2014, but if you could just give us the legacy and 2012, that'd be helpful.
+
+",22,1,0.045455
+190,"Yeah, there's – I mean, there were 581 stores at the end of the quarter; 289 were what we refer to as the legacy group, 263 were from the BURGER KING acquisition, and then we – of course, the 29 restaurants that we had acquired.
+
+Yeah, okay. ",46,0,0.0
+191,"Great, thank you.
+
+",3,0,0.0
+192,"Gentlemen, there are no other questions at this time. ",9,0,0.0
+193,"I will turn it back to you for closing remarks.
+
+All right. ",12,0,0.0
+194,"Well, I don't think we have anything material to add at this point, but we appreciate everyone joining us today. ",21,0,0.0
+195,"We look forward to speaking with you again when we report year end. Thank you.
+
+",15,0,0.0
+196,"Ladies and gentlemen, thank you for your participation. ",8,0,0.0
+197,This does conclude today's conference.,6,0,0.0

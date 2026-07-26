@@ -29,3 +29,13 @@ desktop.ini
 
 # 已确认不上传的大型生成文件
 identification/output/sentences_scored_llm_ctx.csv
+
+# Large generated NLP outputs
+/identification/output/sentences_scored_llm_ctx_finbert.csv
+/term_analyse/output/step_5_2_term_tone_shift/term_sentence_occurrences.csv
+
+# Large backup output
+/identification/output/pre_finbert_backup_20260721/sentences_scored_llm_ctx.csv
+
+# Microsoft Office temporary files
+~$*.docx

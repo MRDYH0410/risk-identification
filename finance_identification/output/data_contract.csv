@@ -1,0 +1,151 @@
+﻿finance_company_id,text_company_id,source_type,outcome_z,outcome_name,event_date,event_date_source,exact_event_date,target_cutoff_date,cutoff_date,days_cutoff_to_event,eligible_call_count,primary_eligible,legacy_reference_date,dlrsn,conm
+00507V109,Activision Blizzard,Type_1,1,acquisition_merger,2023-10-18,compustat_delisting_date,1,2022-10-18,2008-07-31,5557.0,1,True,2023-09-29,1,ACTIVISION BLIZZARD INC
+05367P100,Avid Technology,Type_1,1,acquisition_merger,2023-11-08,compustat_delisting_date,1,2022-11-08,2022-11-08,365.0,37,True,2023-10-31,1,AVID TECHNOLOGY INC
+11776U300,BSQUARE Corp.,Type_1,1,acquisition_merger,2023-12-08,compustat_delisting_date,1,2022-12-08,2022-11-10,393.0,29,True,2023-11-30,1,BSQUARE CORP
+13123X508,Callon Petroleum Co.,Type_1,1,acquisition_merger,2024-04-01,compustat_delisting_date,1,2023-04-02,2021-11-04,879.0,26,True,2024-03-28,1,CALLON PETROLEUM CO/DE
+14574X104,Carrols Restaurant Group,Type_1,1,acquisition_merger,2024-05-17,compustat_delisting_date,1,2023-05-18,2023-02-28,444.0,36,True,2024-04-30,1,CARROLS RESTAURANT GROUP INC
+17273K109,CIRCOR International,Type_1,1,acquisition_merger,2023-10-20,compustat_delisting_date,1,2022-10-20,2021-08-10,801.0,24,True,2023-09-29,1,CIRCOR INTL INC
+205477102,Computer Task Group,Type_1,1,acquisition_merger,2023-12-14,compustat_delisting_date,1,2022-12-14,2022-11-08,401.0,61,True,2023-11-30,1,COMPUTER TASK GROUP INC
+209034107,Consolidated Communications Holdings,Type_1,1,acquisition_merger,2024-12-30,compustat_delisting_date,1,2023-12-31,2023-08-08,510.0,40,True,2024-11-29,1,CONSOLIDATED COMM HLDGS INC
+226344208,Crestwood Equity Partners LP,Type_1,1,acquisition_merger,2023-11-03,compustat_delisting_date,1,2022-11-03,2022-11-02,366.0,35,True,2023-10-31,1,CRESTWOOD EQUITY PARTNERS LP
+29076N206,eMagin Corp.,Type_1,1,acquisition_merger,2023-10-18,compustat_delisting_date,1,2022-10-18,2022-08-11,433.0,52,True,2023-09-29,1,EMAGIN CORP
+36227K205,GSE Systems,Type_1,1,acquisition_merger,2024-11-04,compustat_delisting_date,1,2023-11-05,2023-08-14,448.0,43,True,2024-10-31,1,GSE SYSTEMS INC
+419879101,Hawaiian Holdings,Type_1,1,acquisition_merger,2024-09-19,compustat_delisting_date,1,2023-09-20,2023-01-31,597.0,33,True,2024-08-30,1,HAWAIIAN HOLDINGS INC
+420877201,Haynes International,Type_1,1,acquisition_merger,2024-11-23,compustat_delisting_date,1,2023-11-24,2023-08-04,477.0,28,True,2024-10-31,1,HAYNES INTERNATIONAL INC
+42726M106,Heritage-Crystal Clean,Type_1,1,acquisition_merger,2023-10-18,compustat_delisting_date,1,2022-10-18,2022-07-28,447.0,47,True,2023-09-29,1,HERITAGE-CRYSTAL CLEAN INC
+428567101,Hibbett,Type_1,1,acquisition_merger,2024-07-26,compustat_delisting_date,1,2023-07-27,2005-08-19,6916.0,1,True,2024-06-28,1,HIBBETT INC
+435763107,Holly Energy Partners LP,Type_1,1,acquisition_merger,2023-12-01,compustat_delisting_date,1,2022-12-01,2022-02-22,647.0,42,True,2023-11-30,1,HOLLY ENERGY PARTNERS LP
+45253H101,ImmunoGen,Type_1,1,acquisition_merger,2024-02-13,compustat_delisting_date,1,2023-02-13,2022-11-04,466.0,39,True,2024-01-31,1,IMMUNOGEN INC
+46564T107,Iteris,Type_1,1,acquisition_merger,2024-11-04,compustat_delisting_date,1,2023-11-05,2023-08-08,454.0,63,True,2024-10-31,1,ITERIS INC
+483548103,Kaman Corp.,Type_1,1,acquisition_merger,2024-04-23,compustat_delisting_date,1,2023-04-24,2022-11-02,538.0,29,True,2024-03-28,1,KAMAN CORP
+559080106,Magellan Midstream Partners LP,Type_1,1,acquisition_merger,2023-09-25,compustat_delisting_date,1,2022-09-25,2018-08-02,1880.0,6,True,2023-08-31,1,MAGELLAN MIDSTREAM PRTNRS LP
+565849106,Marathon Oil Corp.,Type_1,1,acquisition_merger,2024-11-26,compustat_delisting_date,1,2023-11-27,2023-08-03,481.0,7,True,2024-10-31,1,MARATHON OIL CORP
+575385109,Masonite International Corp.,Type_1,1,acquisition_merger,2024-05-15,compustat_delisting_date,1,2023-05-16,2021-05-05,1106.0,17,True,2024-04-30,1,MASONITE INTERNATIONAL CORP
+60468T105,Mirati Therapeutics,Type_1,1,acquisition_merger,2024-01-24,compustat_delisting_date,1,2023-01-24,2022-08-03,539.0,2,True,2023-12-29,1,MIRATI THERAPEUTICS INC
+636518102,National Instruments Corp.,Type_1,1,acquisition_merger,2023-10-12,compustat_delisting_date,1,2022-10-12,2022-01-27,623.0,12,True,2023-09-29,1,NATIONAL INSTRUMENTS CORP
+65343C102,NextGen Healthcare,Type_1,1,acquisition_merger,2023-11-10,compustat_delisting_date,1,2022-11-10,2022-07-26,472.0,18,True,2023-10-31,1,NEXTGEN HEALTHCARE INC
+67058H102,NuStar Energy LP,Type_1,1,acquisition_merger,2024-05-03,compustat_delisting_date,1,2023-05-04,2016-11-02,2739.0,10,True,2024-04-30,1,NUSTAR ENERGY LP
+670704105,NuVasive,Type_1,1,acquisition_merger,2023-09-05,compustat_delisting_date,1,2022-09-05,2016-07-26,2597.0,7,True,2023-08-31,1,NUVASIVE INC
+692830508,P&F Industries,Type_1,1,acquisition_merger,2023-12-21,compustat_delisting_date,1,2022-12-21,2022-11-10,406.0,34,True,2023-11-30,1,P & F INDUSTRIES  -CL A
+69325Q105,PCTEL,Type_1,1,acquisition_merger,2023-12-18,compustat_delisting_date,1,2022-12-18,2022-11-03,410.0,61,True,2023-11-30,1,PCTEL INC
+69327R101,PDC Energy,Type_1,1,acquisition_merger,2023-08-08,compustat_delisting_date,1,2022-08-08,2022-02-28,526.0,8,True,2023-07-31,1,PDC ENERGY INC
+69336V101,PGT Innovations,Type_1,1,acquisition_merger,2024-04-01,compustat_delisting_date,1,2023-04-02,2023-02-22,404.0,48,True,2024-02-29,1,PGT INNOVATIONS INC
+71375U101,Perficient,Type_1,1,acquisition_merger,2024-10-04,compustat_delisting_date,1,2023-10-05,2023-02-28,584.0,41,True,2024-09-30,1,PERFICIENT INC
+717098206,PFSweb,Type_1,1,acquisition_merger,2023-10-24,compustat_delisting_date,1,2022-10-24,2022-08-08,442.0,48,True,2023-09-29,1,PFSWEB INC
+77634L105,R1 RCM,Type_1,1,acquisition_merger,2024-11-20,compustat_delisting_date,1,2023-11-21,2022-08-03,840.0,24,True,2024-10-31,1,R1 RCM INC
+78469C103,SP Plus Corp.,Type_1,1,acquisition_merger,2024-05-17,compustat_delisting_date,1,2023-05-18,2023-05-03,380.0,63,True,2024-04-30,1,SP PLUS CORP
+83001P109,Six Flags,Type_1,1,acquisition_merger,2024-07-02,compustat_delisting_date,1,2023-07-03,2005-11-08,6811.0,2,True,2010-04-30,1,SIX FLAGS ENTERTAINMENT -OLD
+845467109,Southwestern Energy Co.,Type_1,1,acquisition_merger,2024-10-01,compustat_delisting_date,1,2023-10-02,2005-10-28,6913.0,4,True,2024-09-30,1,SOUTHWESTERN ENERGY CO
+84763A108,Spectrum Pharmaceuticals,Type_1,1,acquisition_merger,2023-08-02,compustat_delisting_date,1,2022-08-02,2022-05-12,447.0,30,True,2023-07-31,1,SPECTRUM PHARMACEUTICALS INC
+858912108,Stericycle,Type_1,1,acquisition_merger,2024-11-06,compustat_delisting_date,1,2023-11-07,2005-10-25,6952.0,2,True,2024-10-31,1,STERICYCLE INC
+92240M108,Vector Group Ltd.,Type_1,1,acquisition_merger,2024-10-09,compustat_delisting_date,1,2023-10-10,2023-08-04,432.0,61,True,2024-09-30,1,VECTOR GROUP LTD
+96145D105,WestRock Co.,Type_1,1,acquisition_merger,2024-07-08,compustat_delisting_date,1,2023-07-09,2020-11-05,1341.0,1,True,2024-06-28,1,WESTROCK CO
+976524108,Wireless Telecom Group,Type_1,1,acquisition_merger,2023-08-04,compustat_delisting_date,1,2022-08-04,2022-05-11,450.0,21,True,2023-07-31,1,WIRELESS TELECOM GROUP INC
+CAWLF-USA,CWC Energy Services Corp.,Type_1,1,acquisition_merger,2023-10-31,legacy_finance_reference_fallback,0,2022-10-31,,,0,False,2023-10-31,,
+CELTF-USA,Centamin Plc,Type_1,1,acquisition_merger,2024-10-31,legacy_finance_reference_fallback,0,2023-11-01,2023-10-19,378.0,48,True,2024-10-31,,
+DOFSQ-USA,Diamond Offshore Drilling,Type_1,1,acquisition_merger,2021-03-31,legacy_finance_reference_fallback,0,2020-03-31,2005-10-26,5635.0,4,True,2021-03-31,,
+EEYUF-USA,Essential Energy Services Ltd.,Type_1,1,acquisition_merger,2023-10-31,legacy_finance_reference_fallback,0,2022-10-31,2020-03-05,1335.0,29,True,2023-10-31,,
+FLYLF-USA,FLYHT Aerospace Solutions Ltd.,Type_1,1,acquisition_merger,2024-11-29,legacy_finance_reference_fallback,0,2023-11-30,2023-11-10,385.0,23,True,2024-11-29,,
+G45667105,HollySys Automation Technologies Ltd.,Type_1,1,acquisition_merger,2024-07-29,compustat_delisting_date,1,2023-07-30,2021-05-13,1173.0,28,True,2024-06-28,1,HOLLYSYS AUTOMATION TECHNOLO
+HTLZF-USA,Hamilton Thorne Ltd.,Type_1,1,acquisition_merger,2024-11-29,legacy_finance_reference_fallback,0,2023-11-30,2023-05-15,564.0,21,True,2024-11-29,,
+IDGBF-USA,Indigo Books & Music,Type_1,1,acquisition_merger,2024-05-31,legacy_finance_reference_fallback,0,2023-06-01,2023-02-10,476.0,29,True,2024-05-31,,
+MACE-USA,Mace Security International,Type_1,1,acquisition_merger,2024-11-29,legacy_finance_reference_fallback,0,2023-11-30,2023-11-16,379.0,47,True,2024-11-29,,
+NCMGF-USA,Newcrest Mining Ltd.,Type_1,1,acquisition_merger,2023-10-31,legacy_finance_reference_fallback,0,2022-10-31,2022-08-18,439.0,27,True,2023-10-31,,
+OPSSF-USA,OpSens,Type_1,1,acquisition_merger,2023-11-30,legacy_finance_reference_fallback,0,2022-11-30,2022-11-22,373.0,8,True,2023-11-30,,
+OROCF-USA,Allkem Ltd.,Type_1,1,acquisition_merger,2023-12-29,legacy_finance_reference_fallback,0,2022-12-29,2022-08-24,492.0,2,True,2023-12-29,,
+OSGIQ-USA,Overseas Shipholding Group,Type_1,1,acquisition_merger,2014-05-30,legacy_finance_reference_fallback,0,2013-05-30,2007-07-26,2500.0,5,True,2014-05-30,,
+PGSVY-USA,PGS ASA,Type_1,1,acquisition_merger,2021-10-29,legacy_finance_reference_fallback,0,2020-10-29,2020-10-22,372.0,44,True,2021-10-29,,
+PPRRF-USA,TrueContext Corp.,Type_1,1,acquisition_merger,2024-04-30,legacy_finance_reference_fallback,0,2023-05-01,2023-03-09,418.0,18,True,2024-04-30,,
+PRRWF-USA,Park Lawn Corp.,Type_1,1,acquisition_merger,2024-07-31,legacy_finance_reference_fallback,0,2023-08-01,2023-05-12,446.0,23,True,2024-07-31,,
+VRXWF-USA,MediaValet,Type_1,1,acquisition_merger,2024-03-28,legacy_finance_reference_fallback,0,2023-03-29,2023-03-14,380.0,8,True,2024-03-28,,
+Y2187A119,Eagle Bulk Shipping,Type_1,1,acquisition_merger,2024-04-09,compustat_delisting_date,1,2023-04-10,2023-03-03,403.0,31,True,2024-03-28,1,EAGLE BULK SHIPPING INC
+Y62197119,Navios Maritime Holdings,Type_1,1,acquisition_merger,2023-12-14,compustat_delisting_date,1,2022-12-14,2022-11-22,387.0,45,True,2023-11-30,1,NAVIOS MARITIME HOLDINGS INC
+00108M102,AG&E Holdings,Type_2,2,bankruptcy,2019-02-04,compustat_delisting_date,1,2018-02-04,2015-02-12,1453.0,5,True,2019-01-31,2,AG&E HOLDINGS INC
+00484M700,Acorda Therapeutics,Type_2,2,bankruptcy,2024-08-22,compustat_delisting_date,1,2023-08-23,2023-08-08,380.0,27,True,2024-07-31,2,ACORDA THERAPEUTICS INC
+02076X102,Old ANR LLC,Type_2,2,bankruptcy,2016-07-28,compustat_delisting_date,1,2015-07-29,2005-11-03,3920.0,1,True,2016-06-30,2,ALPHA NATURAL RESOURCES INC
+05070N202,Audacy,Type_2,2,bankruptcy,2024-10-01,compustat_delisting_date,1,2023-10-02,2023-05-10,510.0,32,True,2024-09-30,2,AUDACY INC
+05462D101,Axion International Holdings,Type_2,2,bankruptcy,2016-06-10,compustat_delisting_date,1,2015-06-11,2014-04-07,795.0,1,True,2016-05-31,2,AXION INTL HOLDINGS INC
+128126208,CalAmp Corp.,Type_2,2,bankruptcy,2024-08-01,compustat_delisting_date,1,2023-08-02,2021-04-22,1197.0,34,True,2024-07-31,2,CALAMP CORP
+137801106,Cano Petroleum,Type_2,2,bankruptcy,2012-08-03,compustat_delisting_date,1,2011-08-04,2009-05-12,1179.0,3,True,2012-07-31,2,CANO PETROLEUM INC
+153435102,Roust Corp.,Type_2,2,bankruptcy,2013-06-06,compustat_delisting_date,1,2012-06-06,2009-03-02,1557.0,7,True,2013-05-31,2,CENTRAL EUROPEAN DIST CORP
+18911Q102,Cloud Peak Energy,Type_2,2,bankruptcy,2019-12-18,compustat_delisting_date,1,2018-12-18,2018-10-25,419.0,17,True,2019-11-29,2,CLOUD PEAK ENERGY INC
+193068202,Coldwater Creek,Type_2,2,bankruptcy,2014-10-01,compustat_delisting_date,1,2013-10-01,2013-09-10,386.0,7,True,2014-09-30,2,COLDWATER CREEK INC
+21036U206,Constar International,Type_2,2,bankruptcy,2011-06-01,compustat_delisting_date,1,2010-06-01,2005-11-09,2030.0,3,True,2011-05-31,2,CONSTAR INTERNATIONAL INC
+218868107,Corinthian Colleges,Type_2,2,bankruptcy,2015-09-23,compustat_delisting_date,1,2014-09-23,2005-10-28,3617.0,2,True,2015-08-31,2,CORINTHIAN COLLEGES INC
+252366109,Dex Liquidating Co.,Type_2,2,bankruptcy,2018-11-30,compustat_delisting_date,1,2017-11-30,2017-08-08,479.0,32,True,2018-10-31,2,DEXTERA SURGICAL INC
+265338707,Dune Energy,Type_2,2,bankruptcy,2015-10-01,compustat_delisting_date,1,2014-10-01,2009-11-04,2157.0,4,True,2015-09-30,2,DUNE ENERGY INC
+278715206,Ebix,Type_2,2,bankruptcy,2024-09-02,compustat_delisting_date,1,2023-09-03,2023-05-10,481.0,46,True,2024-08-30,2,EBIX INC
+28141C104,Education Holdings 1,Type_2,2,bankruptcy,2013-03-15,compustat_delisting_date,1,2012-03-15,2008-05-08,1772.0,5,True,2013-02-28,2,EDUCATION HOLDINGS 1 INC
+285324109,Electroglas,Type_2,2,bankruptcy,2011-05-24,compustat_delisting_date,1,2010-05-24,2008-12-18,887.0,5,True,2011-04-29,2,ELECTROGLAS INC
+292659109,Energy Conversion Devices,Type_2,2,bankruptcy,2012-09-04,compustat_delisting_date,1,2011-09-05,2005-11-08,2492.0,4,True,2012-08-31,2,ENERGY CONVERSION DEV
+302051206,Exide Technologies LLC,Type_2,2,bankruptcy,2015-05-01,compustat_delisting_date,1,2014-05-01,2006-08-09,3187.0,5,True,2015-04-30,2,EXIDE TECHNOLOGIES
+339099103,Fleetwood Enterprises,Type_2,2,bankruptcy,2010-08-23,compustat_delisting_date,1,2009-08-23,2006-03-09,1628.0,5,True,2010-07-30,2,FLEETWOOD ENTERPRISES INC
+350405205,Foundation HealthCare,Type_2,2,bankruptcy,2017-10-19,compustat_delisting_date,1,2016-10-19,2016-08-15,430.0,8,True,2017-09-29,2,FOUNDATION HEALTHCARE INC
+359360104,Frozen Food Express Industries,Type_2,2,bankruptcy,2013-08-20,compustat_delisting_date,1,2012-08-20,2009-03-05,1629.0,5,True,2013-07-31,2,FROZEN FOOD EXPRESS INDS
+37250A106,GeoPharma,Type_2,2,bankruptcy,2013-12-19,compustat_delisting_date,1,2012-12-19,2010-03-02,1388.0,7,True,2013-11-29,2,GEOPHARMA INC
+372910307,Geokinetics,Type_2,2,bankruptcy,2013-05-10,compustat_delisting_date,1,2012-05-10,2011-08-16,633.0,6,True,2013-04-30,2,GEOKINETICS INC
+433507100,Hipcricket,Type_2,2,bankruptcy,2015-05-20,compustat_delisting_date,1,2014-05-20,2012-01-09,1227.0,3,True,2015-04-30,2,HIPCRICKET INC
+45885A409,Internap Holding LLC,Type_2,2,bankruptcy,2020-05-11,compustat_delisting_date,1,2019-05-12,2019-05-09,368.0,31,True,2020-04-30,2,INTERNAP CORP
+460321201,Waterman Logistics,Type_2,2,bankruptcy,2017-07-05,compustat_delisting_date,1,2016-07-05,2016-05-05,426.0,25,True,2017-06-30,2,INTL SHIPHOLDING CORP
+461203101,Invacare Corp.,Type_2,2,bankruptcy,2023-05-05,compustat_delisting_date,1,2022-05-05,2022-03-09,422.0,39,True,2023-04-28,2,INVACARE CORP
+462044207,ION Geophysical Corp.,Type_2,2,bankruptcy,2022-09-13,compustat_delisting_date,1,2021-09-13,2021-08-12,397.0,36,True,2022-08-31,2,ION GEOPHYSICAL CORP
+468202106,Jackson Hewitt Tax Service,Type_2,2,bankruptcy,2011-08-17,compustat_delisting_date,1,2010-08-17,2005-12-01,2085.0,4,True,2011-07-29,2,JACKSON HEWITT TAX SERVICE
+470355207,James River Coal Co.,Type_2,2,bankruptcy,2016-03-23,compustat_delisting_date,1,2015-03-24,2005-11-08,3788.0,1,True,2016-02-29,2,JAMES RIVER COAL CO
+516012200,Lannett Co.,Type_2,2,bankruptcy,2023-06-20,compustat_delisting_date,1,2022-06-20,2022-05-04,412.0,34,True,2023-05-31,2,LANNETT CO INC
+524706108,Revenir Energy,Type_2,2,bankruptcy,2019-12-13,compustat_delisting_date,1,2018-12-13,2018-11-01,407.0,1,True,2019-11-29,2,LEGACY RESERVES INC
+540211109,SONIFI Solutions,Type_2,2,bankruptcy,2013-04-01,compustat_delisting_date,1,2012-04-01,2005-10-20,2720.0,4,True,2013-03-28,2,LODGENET INTERACTIVE CORP
+58463F104,HNI HoldCo,Type_2,2,bankruptcy,2011-07-26,compustat_delisting_date,1,2010-07-26,2006-04-27,1916.0,5,True,2011-06-30,2,MEDICAL STAFFNG NTWRK HLDGS
+598148104,Midway Games,Type_2,2,bankruptcy,2010-06-16,compustat_delisting_date,1,2009-06-16,2006-11-02,1322.0,5,True,2010-05-28,2,MIDWAY GAMES INC
+624581203,Movie Gallery,Type_2,2,bankruptcy,2011-10-28,compustat_delisting_date,1,2010-10-28,2005-11-10,2178.0,4,True,2011-06-30,2,MOVIE GALLERY INC
+637277104,National RV Holdings,Type_2,2,bankruptcy,2010-08-30,compustat_delisting_date,1,2009-08-30,2005-11-08,1756.0,4,True,2010-02-26,2,NATIONAL R V HOLDINGS INC
+67069V108,NXXI,Type_2,2,bankruptcy,2012-01-17,compustat_delisting_date,1,2011-01-17,2009-05-12,980.0,4,True,2011-12-30,2,NUTRITION 21 INC
+68559A208,Orbital Infrastructure Group,Type_2,2,bankruptcy,2023-12-08,compustat_delisting_date,1,2022-12-08,2022-11-14,389.0,38,True,2023-11-30,2,ORBITAL INFRAS GROUP INC
+68572N104,OPP Liquidating Co.,Type_2,2,bankruptcy,2020-03-02,compustat_delisting_date,1,2019-03-03,2018-08-13,567.0,37,True,2020-02-28,2,ORCHIDS PAPER PRODUCTS
+696639103,PHH Liquidation Trust,Type_2,2,bankruptcy,2011-12-12,compustat_delisting_date,1,2010-12-12,2010-07-21,509.0,11,True,2011-11-30,2,PALM HARBOR HOMES INC
+69945P107,The Parent Co.,Type_2,2,bankruptcy,2013-10-08,compustat_delisting_date,1,2012-10-08,2007-12-18,2121.0,1,True,2013-09-30,2,PARENT CO
+69946T207,Pareteum Corp.,Type_2,2,bankruptcy,2022-10-24,compustat_delisting_date,1,2021-10-24,2021-06-17,494.0,26,True,2022-09-30,2,PARETEUM CORP
+70212G101,Particle Drilling Technologies,Type_2,2,bankruptcy,2011-03-21,compustat_delisting_date,1,2010-03-21,2006-08-09,1685.0,1,True,2011-02-28,2,PARTICLE DRILLING TECH INC
+707832309,The Penn Traffic Co.,Type_2,2,bankruptcy,2011-10-17,compustat_delisting_date,1,2010-10-17,2009-09-16,761.0,5,True,2010-04-30,2,PENN TRAFFIC CO
+71426V306,Pernix Therapeutics Holdings,Type_2,2,bankruptcy,2019-06-25,compustat_delisting_date,1,2018-06-25,2018-05-10,411.0,31,True,2019-05-31,2,PERNIX THERAPEUTICS HOLDINGS
+716748306,PetroQuest Energy,Type_2,2,bankruptcy,2019-02-11,compustat_delisting_date,1,2018-02-11,2017-08-03,557.0,11,True,2019-01-31,2,PETROQUEST ENERGY INC
+723443107,Pinnacle Airlines Corp.,Type_2,2,bankruptcy,2013-05-02,compustat_delisting_date,1,2012-05-02,2011-11-03,546.0,9,True,2013-04-30,2,PINNACLE AIRLINES CORP
+74735A104,Quadrant 4 Systems Corp.,Type_2,2,bankruptcy,2018-09-14,compustat_delisting_date,1,2017-09-14,2016-05-18,849.0,2,True,2018-08-31,2,QUADRANT 4 SYSTEMS CORP
+74837R104,Quicksilver Resources,Type_2,2,bankruptcy,2016-09-01,compustat_delisting_date,1,2015-09-02,2014-08-05,758.0,5,True,2016-08-31,2,QUICKSILVER RESOURCES INC
+74838C106,Boardriders,Type_2,2,bankruptcy,2016-02-16,compustat_delisting_date,1,2015-02-16,2005-12-16,3714.0,2,True,2016-01-29,2,QUIKSILVER INC
+74955W307,R.H. Donnelley Corp.,Type_2,2,bankruptcy,2016-08-01,compustat_delisting_date,1,2015-08-02,2005-10-27,3931.0,3,True,2009-12-31,2,DEX MEDIA INC
+752182105,Rand Logistics,Type_2,2,bankruptcy,2018-03-02,compustat_delisting_date,1,2017-03-02,2017-02-14,381.0,32,True,2018-02-28,2,RAND LOGISTICS INC
+760112201,Rentech,Type_2,2,bankruptcy,2018-04-18,compustat_delisting_date,1,2017-04-18,2017-03-16,398.0,29,True,2018-03-29,2,RENTECH INC
+761525609,Revlon Group Holdings LLC,Type_2,2,bankruptcy,2023-05-02,compustat_delisting_date,1,2022-05-02,2021-11-05,543.0,24,True,2023-04-28,2,REVLON INC  -CL A
+767754872,Rite Aid Corp.,Type_2,2,bankruptcy,2024-09-03,compustat_delisting_date,1,2023-09-04,2021-04-15,1237.0,3,True,2024-08-30,2,RITE AID CORP
+812350106,Sears Holdings Corp.,Type_2,2,bankruptcy,2022-11-01,compustat_delisting_date,1,2021-11-01,2018-05-31,1615.0,11,True,2022-10-31,2,SEARS HOLDINGS CORP
+853887206,SRC Liquidation LLC,Type_2,2,bankruptcy,2015-12-21,compustat_delisting_date,1,2014-12-21,2014-10-24,423.0,27,True,2015-11-30,2,STANDARD REGISTER CO
+867652406,SunPower Corp.,Type_2,2,bankruptcy,2024-11-15,compustat_delisting_date,1,2023-11-16,2023-05-03,562.0,18,True,2024-10-31,2,SUNPOWER CORP
+86882C204,Surgalign Holdings,Type_2,2,bankruptcy,2023-10-03,compustat_delisting_date,1,2022-10-03,2022-05-10,511.0,6,True,2023-09-29,2,SURGALIGN HOLDINGS INC
+872962105,TOUSA,Type_2,2,bankruptcy,2013-08-23,compustat_delisting_date,1,2012-08-23,2005-11-09,2844.0,4,True,2013-07-31,2,TOUSA INC
+875378101,Tandy Brands Accessories,Type_2,2,bankruptcy,2021-03-23,compustat_delisting_date,1,2020-03-23,2010-08-26,3862.0,12,True,2021-02-26,2,TANDY BRANDS ACCESSORIES INC
+892782103,Trailer Bridge,Type_2,2,bankruptcy,2012-04-04,compustat_delisting_date,1,2011-04-05,2011-04-01,369.0,10,True,2012-03-30,2,TRAILER BRIDGE INC
+89600B201,Triangle Petroleum Corp.,Type_2,2,bankruptcy,2019-06-24,compustat_delisting_date,1,2018-06-24,2015-09-09,1384.0,9,True,2019-05-31,2,TRIANGLE PETROLEUM CORP
+896106200,Trico Marine Services,Type_2,2,bankruptcy,2012-02-01,compustat_delisting_date,1,2011-02-01,2009-03-02,1066.0,8,True,2011-12-30,2,TRICO MARINE SERVICES INC
+91324T302,UniTek Global Services,Type_2,2,bankruptcy,2015-01-14,compustat_delisting_date,1,2014-01-14,2013-11-13,427.0,11,True,2014-12-31,2,UNITEK GLOBAL SERVICES INC
+925317208,Verso Technologies,Type_2,2,bankruptcy,2013-03-19,compustat_delisting_date,1,2012-03-19,2008-08-07,1685.0,7,True,2012-12-31,2,VERSO TECHNOLOGIES INC
+928551308,VIVUS,Type_2,2,bankruptcy,2020-12-19,compustat_delisting_date,1,2019-12-20,2019-11-05,410.0,25,True,2020-11-30,2,VIVUS INC
+BAS.XX2-USA,Basic Energy Services,Type_2,2,bankruptcy,2016-11-30,legacy_finance_reference_fallback,0,2015-12-01,2009-02-27,2833.0,1,True,2016-11-30,,
+CNWGQ-USA,Cineworld Group Plc,Type_2,2,bankruptcy,2023-07-31,legacy_finance_reference_fallback,0,2022-07-31,2022-03-17,501.0,12,True,2023-07-31,,
+FRPPF-USA,Fraser Papers,Type_2,2,bankruptcy,2017-05-31,legacy_finance_reference_fallback,0,2016-05-31,2008-08-01,3225.0,5,True,2017-05-31,,
+G2022L114,CDC Corp.,Type_2,2,bankruptcy,2012-12-20,compustat_delisting_date,1,2011-12-21,2011-04-21,609.0,3,True,2012-11-30,2,CDC CORP
+G8657Q104,TBS International Plc,Type_2,2,bankruptcy,2012-04-17,compustat_delisting_date,1,2011-04-18,2011-03-15,399.0,11,True,2012-03-30,2,TBS INTERNATIONAL PLC
+MIMOQ-USA,Airspan Networks Holdings,Type_2,2,bankruptcy,2024-09-30,legacy_finance_reference_fallback,0,2023-10-01,2022-11-10,690.0,5,True,2024-09-30,,
+PTSXQ-USA,Point.360,Type_2,2,bankruptcy,2019-06-28,legacy_finance_reference_fallback,0,2018-06-28,2017-02-09,869.0,8,True,2019-06-28,,
+XRGYQ-USA,Xinergy Ltd.,Type_2,2,bankruptcy,2016-01-29,legacy_finance_reference_fallback,0,2015-01-29,2014-08-15,532.0,5,True,2016-01-29,,
+26817F104,DynaVox,Type_3,3,liquidation,2016-04-27,compustat_delisting_date,1,2015-04-28,2013-02-11,1171.0,10,True,2016-03-31,3,DYNAVOX INC
+362393100,GTT Communications,Type_3,3,liquidation,2022-12-30,compustat_delisting_date,1,2021-12-30,2018-11-08,1513.0,37,True,2022-11-30,3,GTT COMMUNICATIONS INC
+431466101,Hill International,Type_3,3,liquidation,2022-12-26,compustat_delisting_date,1,2021-12-26,2021-11-09,412.0,45,True,2022-11-30,3,HILL INTERNATIONAL INC
+460593106,Interphase Corp.,Type_3,3,liquidation,2018-07-09,compustat_delisting_date,1,2017-07-09,2015-08-06,1068.0,16,True,2018-06-29,3,INTERPHASE CORP
+549282101,Luby's,Type_3,3,liquidation,2022-05-31,compustat_delisting_date,1,2021-05-31,2020-02-03,848.0,46,True,2022-04-29,3,LUBYS INC
+81734P206,Sequential Brands Group,Type_3,3,liquidation,2022-03-04,compustat_delisting_date,1,2021-03-04,2020-11-16,473.0,18,True,2022-02-28,3,SEQUENTIAL BRANDS GROUP INC
+87960W203,VJGJ,Type_3,3,liquidation,2022-07-27,compustat_delisting_date,1,2021-07-27,2021-05-25,428.0,35,True,2022-06-30,3,TELIGENT INC
+89214A102,Town Sports International Holdings,Type_3,3,liquidation,2023-01-24,compustat_delisting_date,1,2022-01-24,2015-05-05,2821.0,18,True,2022-12-30,3,TOWN SPORTS INTL HOLDINGS
+ICAYY-USA,Empresas ICA SAB de CV,Type_3,3,liquidation,2022-01-31,legacy_finance_reference_fallback,0,2021-01-31,2015-10-29,2286.0,28,True,2022-01-31,,
+IHLDY-USA,Imperial Logistics Ltd.,Type_3,3,liquidation,2024-03-28,legacy_finance_reference_fallback,0,2023-03-29,2021-09-07,933.0,14,True,2024-03-28,,
+KZMYY-USA,KAZ Minerals Ltd.,Type_3,3,liquidation,2021-05-28,legacy_finance_reference_fallback,0,2020-05-28,2020-02-20,463.0,15,True,2021-05-28,,
+MRWSY-USA,Wm Morrison Supermarkets Ltd.,Type_3,3,liquidation,2024-03-28,legacy_finance_reference_fallback,0,2023-03-29,2021-03-11,1113.0,16,True,2024-03-28,,

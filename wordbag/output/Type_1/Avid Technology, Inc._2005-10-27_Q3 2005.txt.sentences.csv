@@ -1,0 +1,317 @@
+sent_idx,text,token_len,sc_near_risk_count,sc_near_risk_ratio
+0,"raw transcript
+
+Avid Technology, Inc.
+
+",5,0,0.0
+1,"Q3 2005 Earnings Call
+
+Oct. ",5,0,0.0
+2,"27, 2005
+
+Company
+
+
+Ticker
+
+
+Event Type
+
+
+Date
+
+
+www .",8,0,0.0
+3,"Ca ll St r eet . com
+
+•
+
+21 2. 9 31 . ",10,0,0.0
+4,"65 1 5 •
+
+C op yr i g ht © 20 0 4 C a ll S tr ee t
+
+1
+
+Operator: Good day and welcome everyone to the Avid Technology Third Quarter Earnings
+
+Results Conference Call. ",36,0,0.0
+5,Today’s call is being recorded. ,6,0,0.0
+6,"For opening remarks and introduction, I
+
+would like to turn call over to the Director of Investor Relations, Mr Dean Ridlon. ",21,0,0.0
+7,"Please go ahead,
+
+sir.
+
+",4,0,0.0
+8,"Dean Ridlon, Director of Investor Relations
+
+Thank you and good afternoon. ",11,0,0.0
+9,"I’m Dean Ridlon, Avid Technology Inc.’",7,0,0.0
+10,"s Investor Relations
+
+Director. ",4,0,0.0
+11,I’d like welcome you to today’s call. ,9,0,0.0
+12,"Before we begin, please note this call will include
+
+forward-looking statement as defined in the Private Securities Litigation Reform Act of 1995.
+
+",22,2,0.090909
+13,"Including statement about projected growth of existing or new markets and anticipate results of
+
+operations during 2005 and 2006. ",19,1,0.052632
+14,"There are number of factors that could cause actual events or
+
+results to differ materially from those indicated by such statement. ",21,1,0.047619
+15,"Such as competitive factors
+
+including pricing pressure, fluctuating currency exchange rate adverse changes in general
+
+economic or market conditions, particularly in the content-creation industry, delays in product
+
+shipment, market acceptance of Avid’s existing and new product, and other important events and
+
+factors disclosed previously and from time-to-time in Avid’s filings includes the US Securities and
+
+as today October 27, 2005 and should not be relied upon representing our views as of any
+
+subsequent date. ",76,4,0.052632
+16,"Avid undertakes no obligation to review or update these forward-looking
+
+statements. ",11,1,0.090909
+17,"During this call, we’ll be referring to non-GAAP financial measures. ",11,0,0.0
+18,"These non-GAAP
+
+measures are not prepared in accordance with Generally Accepted Accounting Principles. ",13,0,0.0
+19,"The
+
+most directly comparable financial measures calculated in accordance with to GAAP and
+
+reconciliation of these GAAP measures to these non-GAAP measures are contained in the press
+
+release announcing this quarter’s results and available in the investor section of our website
+
+www.avid.com. ",45,0,0.0
+20,"And now I would like to introduce David Krall, President and CEO of Avid.
+
+David A. ",16,0,0.0
+21,"Krall President Chief Executive Officer, Director
+
+Thank you Dean, I’m David Krall and I’d like to welcome you to our third quarter 2005 results
+
+conference call. ",28,0,0.0
+22,"In a moment I will handle the call over to Paul Milbury, our CFO who will provide a
+
+detailed review of this quarter’s financial results then I’ll discuss some highlights from our different
+
+business segments. ",37,0,0.0
+23,"Finally Paul will come back and update our financial outlook for the fourth
+
+your questions. ",15,1,0.066667
+24,Now let’s look at the quarter. ,7,0,0.0
+25,"Today, we reported strong top and bottom-line
+
+results with all segments performing well. ",13,0,0.0
+26,"Including the results from the acquisition of Pinnacle,
+
+revenue in Q3 was $204.",13,0,0.0
+27,"4 million, up 28% sequentially and up over 38% from Q3 of last year.
+
+",14,0,0.0
+28,Non-GAAP net income for the third quarter of 2005 was $24.,11,0,0.0
+29,"2 million, up over 50% sequentially
+
+and up 19% from the third quarter of 2004. ",15,0,0.0
+30,Non-GAAP EPS was $0.,4,0,0.0
+31,"60 per diluted share, up 40%
+
+sequentially and up 3% from Q3 of ’04. ",14,0,0.0
+32,"The integration of Pinnacle into Avid is going well and we
+
+are already beginning to realize the benefits from this combination.
+
+",21,0,0.0
+33,"I’d now like to hand it over to Paul’s to review the quarterly numbers in more detail.
+
+",19,0,0.0
+34,"Paul Milbury, Chief Financial Officer and Vice President
+
+Thanks, David and good afternoon everyone. ",14,0,0.0
+35,"Before I get into the results, I would like to remind
+
+everyone that our earnings press release which is posted on our website includes both GAAP and
+raw transcript
+
+Avid Technology, Inc.
+
+",32,0,0.0
+36,"Q3 2005 Earnings Call
+
+Oct. ",5,0,0.0
+37,"27, 2005
+
+Company
+
+
+Ticker
+
+
+Event Type
+
+
+Date
+
+
+www .",8,0,0.0
+38,"Ca ll St r eet . com
+
+•
+
+21 2. 9 31 . ",10,0,0.0
+39,"65 1 5 •
+
+C op yr i g ht © 20 0 4 C a ll S tr ee t
+
+2
+
+non-GAAP financial statements and tables reconciling the 2 set of numbers. ",31,0,0.0
+40,"During my remarks, I
+
+will be referring primarily to the non-GAAP numbers while encourage you to refer to the financial
+
+statements to reconcile back to the GAAP numbers. ",28,0,0.0
+41,"The adjustments to our GAAP financials are
+
+significant. ",8,0,0.0
+42,"So let me take a minute to summarize the adjustments which are all non-cash and
+
+which are related primarily to acquisition activity. ",22,0,0.0
+43,"The following non-cash acquisition and restricting
+
+related items were excluded from our GAAP P&L to arrive at our non-GAAP net income and
+
+earnings per share. ",26,1,0.038462
+44,"1), in non-recurring in-process R&D charge of $32.",9,0,0.0
+45,"4 million related to the
+
+closing of the Pinnacle transaction, 2), non-cash acquisition related amortization charges of $6.",18,0,0.0
+46,"4
+
+million, 3) restricting cost of $2 million reflecting a revised estimate of a loss on a facility vacated by
+
+Avid in 1999; 4) A non-cash Pinnacle acquisition related tax charge of 1.",33,0,0.0
+47,"2 million offset by
+
+approximately $500,000 of tax benefits related to acquisition related amortization and the
+
+restricting, and 5) $500,000 of non-cash stock based compensations charges related to our
+
+acquisition of M-Audio in 2004. ",36,0,0.0
+48,"We believe that these non-GAAP measures after a more
+
+meaningful insight into normalized operating performance and will assist investors in understanding
+
+results of operations on a comparative basis.
+
+",28,3,0.107143
+49,"reclassifying certain European G&A expenses.
+
+",6,0,0.0
+50,"Prior to Q3 of ’05, we had classified our G&A type expenses incurred in Europe, both internally and
+
+externally as sales and marketing expenses because these costs were primarily to support our
+
+sales function in Europe. ",37,0,0.0
+51,"With the change in our business and the acquisitions of Pinnacle, M-
+
+Audio and NXN, we have increased the overall scope of operations in Europe being supported by
+
+the G&A group to include not only sales, but also significant R&D, manufacturing, customer service
+
+and other functions.
+
+",48,0,0.0
+52,"For this reason, we have decided to reclassify the G&A expenses being occurred in Europe to the
+
+G&A line in our financial statements from the sales of marketing expense line. ",32,0,0.0
+53,"The amounts
+
+reclassified were $1.",5,0,0.0
+54,5 million and $1.,4,0,0.0
+55,9 million in Q3 ’04 and Q3 ’05 respectively. ,9,0,0.0
+56,"For the 9 nine
+
+months ended September 30, ’04 and ’05, the amounts were $3.",15,0,0.0
+57,7 million and $5.,4,0,0.0
+58,"5 million
+
+respectively. ",3,0,0.0
+59,"This reclassification of operating expenses does not impact reported revenue or
+
+reported operating profit.
+
+",14,0,0.0
+60,Now back to the results. ,5,0,0.0
+61,"Q3 revenues were approximately $204 million up from the $160 million in
+
+Q2. ",13,0,0.0
+62,"In line with previous guidance; the acquisition of Pinnacle added more than $30 million to our
+
+revenues sequentially. ",18,0,0.0
+63,Video segment revenues were $118.,5,0,0.0
+64,"9 million, up 25% sequentially.
+
+",5,0,0.0
+65,Pinnacle broadcast added roughly $15.,5,0,0.0
+66,"5 million to video revenues in Q3, so organic growth was
+
+about 9% sequentially and 8% year-over-year. ",17,0,0.0
+67,"Broadcast market sales were up sequentially even
+
+including, I am sorry even excluding the Pinnacle impact. ",16,0,0.0
+68,"Host market sales were slightly lower
+
+sequentially primarily due to sluggish Avid DS Nitris sales as customers await the release of Avid
+
+Symphony Nitris.
+
+",24,3,0.125
+69,Audio revenues were $67 million up from $65.,8,0,0.0
+70,1 million in Q2. ,4,0,0.0
+71,Consumer video revenues will $18.,5,0,0.0
+72,"5
+
+million representing the contribution of the Pinnacle consumer business for the period from closing
+
+on August 9. ",18,0,0.0
+73,"Exchange rates negatively impacted Q3 revenue on a sequential basis by
+
+approximately $2 million non-GAAP gross margins were 54.",19,1,0.052632
+74,"2% slightly better than our previous
+
+guidance. ",7,0,0.0
+75,"As you can see in the financial statements cash to our press release, non-GAAP
+
+operating expenses were $86 million or approximately 42% of revenue in Q3, excluding the in-
+
+process R&D charge, acquisition related amortization, stock-based compensation related to the
+
+acquisition of M-Audio, restructuring cost and tax items. ",49,2,0.040816
+76,"The $13 million sequential increase an
+
+operating expenses form Q2 is related to the acquisition of Pinnacle during the quarter.
+
+",20,0,0.0
+77,Non-GAAP operating income was $24.,5,0,0.0
+78,7 million or 12.,4,0,0.0
+79,"1% of revenue, non-GAAP operating profit for
+
+our video segment was $13.",12,0,0.0
+80,4 million or 11.,4,0,0.0
+81,"3% of revenue and non-GAAP operating profit for our
+
+audio segment was 11.",13,0,0.0
+82,1 million or 16.,4,0,0.0
+83,6% of revenue. ,3,0,0.0
+84,Non-GAAP operating income for our,5,0,0.0
