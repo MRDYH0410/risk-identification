@@ -89,7 +89,6 @@ for index, learner in enumerate(LEARNERS):
 ax.axhline(0, color="#7A8793", linewidth=0.8)
 ax.set_xticks(locations, ["Financial block", "Textual block"])
 ax.set_ylabel("True-class probability drop")
-ax.set_title("Information-block attribution in Model C", fontweight="bold", fontsize=13)
 ax.legend(frameon=False, ncol=3, loc="upper center", bbox_to_anchor=(0.5, 0.99))
 ax.grid(axis="y", color="#E4EBF0")
 ax.grid(axis="x", visible=False)
@@ -153,12 +152,6 @@ for axis, learner in zip(axes, LEARNERS):
     axis.set_ylabel("")
     axis.tick_params(axis="x", rotation=18, labelsize=8.5)
     axis.tick_params(axis="y", rotation=0, labelsize=9)
-fig.suptitle(
-    "Cross-modal joint-priority matrices",
-    fontweight="bold",
-    fontsize=13,
-    y=0.985,
-)
 fig.text(
     0.035,
     0.52,
@@ -176,7 +169,7 @@ fig.text(
     color="#52606D",
     fontsize=8.5,
 )
-fig.subplots_adjust(left=0.25, right=0.98, top=0.955, bottom=0.115, hspace=0.66)
+fig.subplots_adjust(left=0.25, right=0.98, top=0.98, bottom=0.115, hspace=0.66)
 save(fig, "figure_06_cross_modal_joint_priority.png")
 
 print(FIGURES)

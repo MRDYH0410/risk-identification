@@ -10,6 +10,7 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 from matplotlib.colors import TwoSlopeNorm
+from matplotlib.patches import Patch
 
 
 BASE = Path(__file__).resolve().parent
@@ -93,6 +94,13 @@ def positive_normalize(series: pd.Series) -> pd.Series:
     return series / (maximum if maximum > 0 else 1.0)
 
 
+def individual_factor_label(group_type: str, group: str) -> str:
+    if group_type == "financial":
+        return f"F  {FINANCIAL_LABELS.get(group, group)}"
+    role, theme = group.split("|", maxsplit=1)
+    return f"T  {role} × {THEME_LABELS.get(theme, theme.replace('risk_', '').title())}"
+
+
 # Figure 1: modality-level marginal contribution.
 modality = (
     OVERALL[OVERALL["group_type"].eq("modality")]
@@ -123,11 +131,6 @@ for bar, value in zip(bars, modality["mean"]):
 ax.axhline(0, color="#7A8793", linewidth=0.8)
 ax.set_xticks(np.arange(2), ["Financial block", "Textual block"])
 ax.set_ylabel("True-class probability drop")
-ax.set_title(
-    "Information-block attribution in Model C: Ensemble",
-    fontweight="bold",
-    fontsize=13,
-)
 ax.grid(axis="y", color="#E4EBF0")
 ax.grid(axis="x", visible=False)
 ax.spines[["top", "right"]].set_visible(False)
@@ -175,11 +178,6 @@ ax.grid(axis="both", color="#E7EDF2", linewidth=0.7)
 ax.set_axisbelow(True)
 ax.invert_yaxis()
 ax.spines[["top", "right", "left", "bottom"]].set_visible(False)
-ax.set_title(
-    "Financial attribution fingerprints across failure paths: Ensemble",
-    fontweight="bold",
-    fontsize=13,
-)
 fig.text(
     0.5,
     0.01,
@@ -187,7 +185,7 @@ fig.text(
     ha="center",
     color="#52606D",
 )
-fig.subplots_adjust(left=0.31, right=0.98, top=0.90, bottom=0.10)
+fig.subplots_adjust(left=0.31, right=0.98, top=0.97, bottom=0.10)
 save(fig, "figure_02_financial_fingerprint.png")
 
 
@@ -231,11 +229,6 @@ ax.grid(color="#E7EDF2", linewidth=0.7)
 ax.set_axisbelow(True)
 ax.invert_yaxis()
 ax.spines[["top", "right", "left", "bottom"]].set_visible(False)
-ax.set_title(
-    "Which speaker role most often carries the marginal textual signal?",
-    fontweight="bold",
-    fontsize=13,
-)
 fig.text(
     0.5,
     0.01,
@@ -243,7 +236,7 @@ fig.text(
     ha="center",
     color="#52606D",
 )
-fig.subplots_adjust(left=0.18, right=0.98, top=0.89, bottom=0.12)
+fig.subplots_adjust(left=0.18, right=0.98, top=0.97, bottom=0.12)
 save(fig, "figure_03_role_winners.png")
 
 
@@ -276,12 +269,6 @@ for axis, outcome in zip(axes, OUTCOMES):
     axis.set_yticklabels([])
     axis.grid(color="#DDE5EC")
     axis.set_title(f"Type {outcome}", fontweight="bold", pad=12)
-fig.suptitle(
-    "Risk-theme composition profiles: Ensemble",
-    fontweight="bold",
-    fontsize=13,
-    y=0.985,
-)
 fig.text(
     0.5,
     0.01,
@@ -289,7 +276,7 @@ fig.text(
     ha="center",
     color="#52606D",
 )
-fig.subplots_adjust(left=0.04, right=0.96, top=0.78, bottom=0.12, wspace=0.35)
+fig.subplots_adjust(left=0.04, right=0.96, top=0.90, bottom=0.12, wspace=0.35)
 save(fig, "figure_04_theme_profiles.png")
 
 
@@ -336,12 +323,6 @@ for axis, outcome in zip(axes, OUTCOMES):
 axes[0].set_yticks(range(len(ROLES)), ROLES)
 for axis in axes[1:]:
     axis.tick_params(labelleft=False)
-fig.suptitle(
-    "Role × theme textual fingerprints: Ensemble",
-    fontweight="bold",
-    fontsize=13,
-    y=0.98,
-)
 fig.text(
     0.5,
     0.01,
@@ -349,7 +330,7 @@ fig.text(
     ha="center",
     color="#52606D",
 )
-fig.subplots_adjust(left=0.10, right=0.99, top=0.88, bottom=0.19, wspace=0.16)
+fig.subplots_adjust(left=0.10, right=0.99, top=0.96, bottom=0.19, wspace=0.16)
 save(fig, "figure_05_role_theme_fingerprints.png")
 
 
@@ -395,12 +376,6 @@ sns.heatmap(
     ax=ax,
     annot_kws={"fontsize": 9},
 )
-ax.set_title(
-    "Cross-modal joint-priority matrix: Ensemble",
-    fontweight="bold",
-    fontsize=13,
-    pad=12,
-)
 ax.set_xlabel("Textual role × theme", labelpad=8)
 ax.set_ylabel("Financial indicator", labelpad=8)
 ax.tick_params(axis="x", rotation=18, labelsize=8.5)
@@ -413,7 +388,7 @@ fig.text(
     color="#52606D",
     fontsize=8.5,
 )
-fig.subplots_adjust(left=0.24, right=0.98, top=0.88, bottom=0.23)
+fig.subplots_adjust(left=0.24, right=0.98, top=0.96, bottom=0.23)
 save(fig, "figure_06_cross_modal_joint_priority.png")
 
 
@@ -499,11 +474,6 @@ ax.text(
     fontweight="bold",
     color=ORANGE,
 )
-ax.set_title(
-    "Cross-modal co-priority network: Ensemble",
-    fontweight="bold",
-    fontsize=13,
-)
 ax.set_xlim(-0.03, 1.03)
 ax.set_ylim(0, 1.04)
 ax.axis("off")
@@ -514,8 +484,108 @@ fig.text(
     ha="center",
     color="#52606D",
 )
-fig.subplots_adjust(left=0.04, right=0.96, top=0.87, bottom=0.10)
+fig.subplots_adjust(left=0.04, right=0.96, top=0.96, bottom=0.10)
 save(fig, "figure_07_cross_modal_network.png")
+
+
+# Figure 8: direct ranking of individual financial and textual factors.
+# Aggregated modality, role, and theme groups are excluded to avoid counting
+# the same signal at more than one attribution level.
+individual = OVERALL[
+    OVERALL["group_type"].isin(["financial", "role_theme"])
+].copy()
+individual_summary = (
+    individual.groupby(["group_type", "group"])["probability_drop"]
+    .agg(["mean", "std", "count"])
+    .sort_values("mean", ascending=False)
+)
+top_individual = individual_summary.head(10).copy()
+top_labels = [
+    individual_factor_label(group_type, group)
+    for group_type, group in top_individual.index
+]
+top_colors = [
+    BLUE if group_type == "financial" else ORANGE
+    for group_type, _ in top_individual.index
+]
+
+fig, ax = plt.subplots(figsize=(10.8, 6.1))
+y = np.arange(len(top_individual), dtype=float)
+for row_index in range(len(top_individual)):
+    if row_index % 2 == 0:
+        ax.axhspan(
+            row_index - 0.48,
+            row_index + 0.48,
+            color="#F5F7F9",
+            zorder=0,
+        )
+bars = ax.barh(
+    y,
+    top_individual["mean"],
+    height=0.56,
+    xerr=top_individual["std"],
+    color=top_colors,
+    alpha=0.94,
+    edgecolor="white",
+    linewidth=0.6,
+    error_kw={
+        "ecolor": "#65727E",
+        "elinewidth": 0.85,
+        "capsize": 2.5,
+        "capthick": 0.85,
+    },
+    zorder=3,
+)
+ax.axvline(0, color="#6B7785", linewidth=0.9, zorder=2)
+ax.grid(axis="x", color="#DFE6EC", linewidth=0.7, zorder=1)
+ax.grid(axis="y", visible=False)
+ax.set_axisbelow(True)
+ax.set_yticks(y, top_labels)
+ax.invert_yaxis()
+ax.set_xlabel("Mean decrease in true-class probability")
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.tick_params(axis="y", length=0, pad=8)
+for tick_label, (group_type, _) in zip(
+    ax.get_yticklabels(),
+    top_individual.index,
+):
+    tick_label.set_color(BLUE if group_type == "financial" else ORANGE)
+    tick_label.set_fontweight("semibold")
+
+x_min = min(-0.004, float((top_individual["mean"] - top_individual["std"]).min()) - 0.003)
+x_max = max(0.04, float((top_individual["mean"] + top_individual["std"]).max()) + 0.013)
+ax.set_xlim(x_min, x_max)
+label_pad = 0.006 * (x_max - x_min)
+for bar, value in zip(bars, top_individual["mean"]):
+    ax.text(
+        value + label_pad,
+        bar.get_y() + bar.get_height() / 2,
+        f"{value:.3f}",
+        ha="left",
+        va="center",
+        fontsize=8,
+        fontweight="semibold",
+        color="#35414D",
+    )
+ax.legend(
+    handles=[
+        Patch(facecolor=BLUE, label="Financial indicator"),
+        Patch(facecolor=ORANGE, label="Textual role × theme"),
+    ],
+    loc="lower right",
+    frameon=False,
+)
+fig.text(
+    0.5,
+    0.015,
+    "Factors are ranked by their mean marginal contribution; "
+    "error bars show the standard deviation across 30 validation splits.",
+    ha="center",
+    color="#52606D",
+    fontsize=8.3,
+)
+fig.subplots_adjust(left=0.32, right=0.98, top=0.98, bottom=0.13)
+save(fig, "figure_08_top_individual_contributors.png")
 
 
 # Machine-readable statistics for the report builder.

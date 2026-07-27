@@ -93,6 +93,13 @@ def normalize_signed(values: np.ndarray) -> np.ndarray:
     return values / (scale if scale else 1)
 
 
+def individual_factor_label(group_type: str, group: str) -> str:
+    if group_type == "financial":
+        return f"F  {FINANCIAL_LABELS.get(group, group)}"
+    role, theme = group.split("|", maxsplit=1)
+    return f"T  {role} × {THEME_LABELS.get(theme, theme.replace('risk_', '').title())}"
+
+
 # Figure 2: financial fingerprints by learner and failure path.
 financial = CLASS_DATA[CLASS_DATA["group_type"].eq("financial")]
 top_financial = (
@@ -141,12 +148,6 @@ axes[0].set_yticks(
 )
 for axis in axes[1:]:
     axis.tick_params(labelleft=False)
-fig.suptitle(
-    "Financial attribution fingerprints across failure paths",
-    fontweight="bold",
-    fontsize=13,
-    y=0.98,
-)
 fig.text(
     0.5,
     0.02,
@@ -202,11 +203,6 @@ for axis, learner in zip(axes, LEARNERS):
 axes[0].set_yticks(range(len(ROLES)), ROLES)
 for axis in axes[1:]:
     axis.tick_params(labelleft=False)
-fig.suptitle(
-    "Which speaker role most often carries the marginal textual signal?",
-    fontweight="bold",
-    fontsize=13,
-)
 fig.text(
     0.5,
     0.02,
@@ -317,12 +313,6 @@ for axis in axes[-1]:
     )
 for axis in axes[:, 0]:
     axis.set_yticks(range(len(ROLES)), ROLES)
-fig.suptitle(
-    "Role × theme textual fingerprints",
-    fontweight="bold",
-    fontsize=13,
-    y=0.99,
-)
 fig.text(
     0.5,
     0.01,
@@ -430,11 +420,6 @@ for axis, learner in zip(axes, LEARNERS):
     axis.set_xlim(-0.12, 1.14)
     axis.set_ylim(0, 1.04)
     axis.axis("off")
-fig.suptitle(
-    "Cross-modal co-priority network",
-    fontweight="bold",
-    fontsize=13,
-)
 fig.text(
     0.5,
     0.02,
@@ -443,5 +428,129 @@ fig.text(
     color="#52606D",
 )
 save(fig, "figure_07_cross_modal_network.png")
+
+
+# Figure 8: direct ranking of individual financial and textual factors.
+# Aggregated modality, role, and theme groups are excluded to avoid counting
+# the same signal at more than one attribution level.
+individual = OVERALL_DATA[
+    OVERALL_DATA["group_type"].isin(["financial", "role_theme"])
+].copy()
+individual_summary = (
+    individual.groupby(["group_type", "group", "learner"])[
+        "probability_drop"
+    ]
+    .agg(["mean", "std", "count"])
+    .reset_index()
+)
+individual_ranking = (
+    individual_summary.groupby(["group_type", "group"])["mean"]
+    .mean()
+    .sort_values(ascending=False)
+)
+top_individual = individual_ranking.head(10).index.tolist()
+top_frame = pd.DataFrame(
+    top_individual,
+    columns=["group_type", "group"],
+)
+top_frame["label"] = [
+    individual_factor_label(group_type, group)
+    for group_type, group in top_individual
+]
+
+fig, ax = plt.subplots(figsize=(11.8, 6.5))
+y = np.arange(len(top_individual), dtype=float)
+bar_height = 0.22
+offsets = np.linspace(-bar_height, bar_height, len(LEARNERS))
+rendered_values: list[tuple[plt.Rectangle, float]] = []
+for learner, offset in zip(LEARNERS, offsets):
+    learner_panel = (
+        individual_summary[individual_summary["learner"].eq(learner)]
+        .set_index(["group_type", "group"])
+        .reindex(top_individual)
+    )
+    bars = ax.barh(
+        y + offset,
+        learner_panel["mean"],
+        height=bar_height * 0.88,
+        xerr=learner_panel["std"],
+        color=COLORS[learner],
+        alpha=0.92,
+        label=learner,
+        error_kw={
+            "ecolor": "#65727E",
+            "elinewidth": 0.75,
+            "capsize": 2.0,
+            "capthick": 0.75,
+        },
+        zorder=3,
+    )
+    rendered_values.extend(zip(bars, learner_panel["mean"].to_numpy()))
+
+for row_index in range(len(top_individual)):
+    if row_index % 2 == 0:
+        ax.axhspan(
+            row_index - 0.48,
+            row_index + 0.48,
+            color="#F5F7F9",
+            zorder=0,
+        )
+ax.axvline(0, color="#6B7785", linewidth=0.9, zorder=2)
+ax.grid(axis="x", color="#DFE6EC", linewidth=0.7, zorder=1)
+ax.grid(axis="y", visible=False)
+ax.set_axisbelow(True)
+ax.set_yticks(y, top_frame["label"])
+ax.invert_yaxis()
+ax.set_xlabel("Mean decrease in true-class probability")
+ax.legend(
+    loc="lower right",
+    frameon=False,
+    ncol=1,
+    handlelength=1.5,
+)
+ax.spines[["top", "right", "left"]].set_visible(False)
+ax.tick_params(axis="y", length=0, pad=8)
+for tick_label, group_type in zip(ax.get_yticklabels(), top_frame["group_type"]):
+    tick_label.set_color(BLUE if group_type == "financial" else ORANGE)
+    tick_label.set_fontweight("semibold")
+
+all_error_extent = (
+    individual_summary[
+        individual_summary.set_index(["group_type", "group"]).index.isin(
+            top_individual
+        )
+    ]
+    .assign(
+        lower=lambda frame: frame["mean"] - frame["std"],
+        upper=lambda frame: frame["mean"] + frame["std"],
+    )
+)
+x_min = min(-0.012, float(all_error_extent["lower"].min()) - 0.004)
+x_max = max(0.04, float(all_error_extent["upper"].max()) + 0.010)
+ax.set_xlim(x_min, x_max)
+label_pad = 0.004 * (x_max - x_min)
+for bar, value in rendered_values:
+    ax.text(
+        value + (label_pad if value >= 0 else -label_pad),
+        bar.get_y() + bar.get_height() / 2,
+        f"{value:.3f}",
+        ha="left" if value >= 0 else "right",
+        va="center",
+        fontsize=7,
+        color="#35414D",
+    )
+
+fig.text(
+    0.5,
+    0.015,
+    "F = financial indicator; T = textual role × theme. "
+    "Factors are ranked by the mean across learners; error bars show "
+    "the standard deviation across 30 validation splits.",
+    ha="center",
+    color="#52606D",
+    fontsize=8.3,
+)
+fig.subplots_adjust(left=0.30, right=0.98, top=0.98, bottom=0.13)
+save(fig, "figure_08_top_individual_contributors.png")
 
 print(OUTPUT)
